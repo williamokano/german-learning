@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { EbtQuestion, STATE_CODES, type StateCode } from '@core/content/einbuergerung';
+import { EbtHelp, EbtQuestion, STATE_CODES, explanationHtml, segmentTerms, type StateCode } from '@core/content/einbuergerung';
 import {
   MAX_QUESTIONS,
   OFFICIAL,
@@ -72,6 +72,24 @@ describe('Einbürgerungstest catalogue (fragen.json)', () => {
     expect(answerOf('199')).toBe('das Ministerium für Staatssicherheit.');
     expect(answerOf('BE-7')).toBe('Berlin');
     expect(answerOf('MV-10')).toBe('Außenministerin/Außenminister');
+  });
+});
+
+describe('English help (fragen.en.json)', () => {
+  const en: Record<string, unknown> = JSON.parse(readFileSync(resolve(ROOT, 'EINBUERGERUNGSTEST/fragen.en.json'), 'utf8'));
+
+  it('covers exactly the catalogue ids', () => {
+    expect(Object.keys(en).sort()).toEqual([...byId.keys()].sort());
+  });
+
+  it('parses, and every glossary term appears verbatim in the German text', () => {
+    for (const [id, raw] of Object.entries(en)) {
+      const help = EbtHelp.parse(raw);
+      const q = byId.get(id)!;
+      const german = [q.question, ...q.options].join(' ');
+      for (const g of help.glossary) expect(german.includes(g.de), `${id}: ${g.de}`).toBe(true);
+      if (q.imageMode === 'options') expect(help.options).toEqual(['Picture 1', 'Picture 2', 'Picture 3', 'Picture 4']);
+    }
   });
 });
 
@@ -185,5 +203,31 @@ describe('EinbuergerungService', () => {
     const svc = new EinbuergerungService(storage);
     svc.setPrefs({ state: 'TH', count: 50, feedback: 'instant' });
     expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant' });
+  });
+});
+
+describe('segmentTerms', () => {
+  const g = (de: string) => ({ de, en: de.toUpperCase() });
+
+  it('splits text around glossary terms, preferring the longest overlap', () => {
+    const segs = segmentTerms('Die Judikative und die Exekutive', [g('Judikative'), g('Exekutive'), g('Die Judikative')]);
+    expect(segs.map(s => [s.text, s.term?.de ?? null])).toEqual([
+      ['Die Judikative', 'Die Judikative'],
+      [' und die ', null],
+      ['Exekutive', 'Exekutive'],
+    ]);
+  });
+
+  it('marks every occurrence and leaves text without terms intact', () => {
+    expect(segmentTerms('a Wahl b Wahl', [g('Wahl')]).filter(s => s.term)).toHaveLength(2);
+    expect(segmentTerms('nichts', [])).toEqual([{ text: 'nichts' }]);
+    expect(segmentTerms('', [g('x')])).toEqual([]);
+  });
+});
+
+describe('explanationHtml', () => {
+  it('escapes HTML and renders **bold**', () => {
+    expect(explanationHtml('Judges belong to the **Judikative** <script>'))
+      .toBe('Judges belong to the <strong>Judikative</strong> &lt;script&gt;');
   });
 });

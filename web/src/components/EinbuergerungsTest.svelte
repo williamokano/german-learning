@@ -2,7 +2,16 @@
   import { onMount } from 'svelte';
   import { einbuergerung } from '@core/index';
   import type { Attempt, ExamKind, FeedbackMode } from '@core/index';
-  import { STATES, STATE_CODES, isStateCode, type EbtQuestion, type StateCode } from '@core/content/einbuergerung';
+  import {
+    STATES,
+    STATE_CODES,
+    explanationHtml,
+    isStateCode,
+    segmentTerms,
+    type EbtItem,
+    type GlossaryEntry,
+    type StateCode,
+  } from '@core/content/einbuergerung';
   import {
     MAX_QUESTIONS,
     OFFICIAL,
@@ -16,7 +25,7 @@
   } from '@core/engine/einbuergerung';
   import { formatMMSS, remainingSeconds } from '@core/engine/exam-timer';
 
-  let { questions, base }: { questions: EbtQuestion[]; base: string } = $props();
+  let { questions, base }: { questions: EbtItem[]; base: string } = $props();
 
   const byId = $derived(new Map(questions.map(q => [q.id, q])));
   const imgSrc = (file: string) => `${base}/einbuergerungstest/${file}`;
@@ -87,7 +96,7 @@
     kind = nextKind;
     items = nextItems;
     answers = nextItems.map(() => null);
-    current = 0;
+    jumpTo(0);
     startedAt = Date.now();
     now = startedAt;
     result = null;
@@ -116,7 +125,23 @@
 
   function go(delta: number): void {
     const next = current + delta;
-    if (next >= 0 && next < items.length) { current = next; scrollTop(); }
+    if (next >= 0 && next < items.length) { jumpTo(next); scrollTop(); }
+  }
+
+  function jumpTo(i: number): void {
+    current = i;
+    helpOpen = false;
+    activeTerm = null;
+  }
+
+  // ── English help ─────────────────────────────────────────────────────────
+  /** English translation of the current question + options, opened on demand. */
+  let helpOpen = $state(false);
+  /** The glossary word the learner tapped, scoped to its question. */
+  let activeTerm: { qid: string; term: GlossaryEntry } | null = $state(null);
+
+  function toggleTerm(qid: string, term: GlossaryEntry): void {
+    activeTerm = activeTerm?.qid === qid && activeTerm.term.de === term.de ? null : { qid, term };
   }
 
   function requestSubmit(): void {
@@ -166,6 +191,7 @@
       else if (e.key === 'Enter') requestSubmit();
       e.preventDefault();
     } else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
+    else if (e.key.toLowerCase() === 'e' && q?.help) { helpOpen = !helpOpen; e.preventDefault(); }
   }
 
   const fmtDate = (iso: string) =>
@@ -175,7 +201,7 @@
 
 <svelte:window onkeydown={onKey} />
 
-{#snippet questionHead(question: EbtQuestion)}
+{#snippet questionHead(question: EbtItem)}
   <p class="q-tag">
     {#if question.part === 'state' && question.state}
       Landesfrage · {STATES[question.state]}
@@ -184,7 +210,22 @@
     {/if}
     <span class="q-num">Nr. {question.id}</span>
   </p>
-  <p class="q-text">{question.question}</p>
+  <p class="q-text">
+    {#each segmentTerms(question.question, question.help?.glossary) as seg}
+      {#if seg.term}
+        {@const term = seg.term}
+        <button
+          type="button"
+          class="term"
+          class:on={activeTerm?.qid === question.id && activeTerm.term.de === term.de}
+          onclick={() => toggleTerm(question.id, term)}
+        >{seg.text}</button>
+      {:else}{seg.text}{/if}
+    {/each}
+  </p>
+  {#if activeTerm?.qid === question.id}
+    {@render termCard(activeTerm.term)}
+  {/if}
   {#if question.imageMode === 'stem' && question.images}
     <figure class="stem-fig">
       <img src={imgSrc(question.images[0])} alt="Abbildung zur Frage" loading="lazy" />
@@ -193,12 +234,58 @@
   {/if}
 {/snippet}
 
-{#snippet optionBody(question: EbtQuestion, original: number, pos: number)}
+{#snippet optionBody(question: EbtItem, original: number, pos: number, showEn: boolean)}
   <span class="letter" aria-hidden="true">{LETTERS[pos]}</span>
   {#if question.imageMode === 'options' && question.images}
     <img class="opt-img" src={imgSrc(question.images[original])} alt={`Bild ${LETTERS[pos]}`} loading="lazy" />
   {:else}
-    <span class="opt-text">{question.options[original]}</span>
+    <span class="opt-text">
+      {question.options[original]}
+      {#if showEn && question.help}<span class="opt-en" lang="en">{question.help.options[original]}</span>{/if}
+    </span>
+  {/if}
+{/snippet}
+
+{#snippet termCard(term: GlossaryEntry)}
+  <p class="term-card" role="status">
+    <strong lang="de">{term.de}</strong> = <span lang="en">{term.en}</span>
+    {#if term.note}<span class="term-note">({term.note})</span>{/if}
+  </p>
+{/snippet}
+
+{#snippet helpPanel(question: EbtItem)}
+  {#if question.help}
+    <div class="help" lang="en">
+      <p class="help-q">{question.help.question}</p>
+      {#if question.help.glossary.length > 0}
+        <div class="help-words">
+          <span class="help-label">Wörter:</span>
+          {#each question.help.glossary as term}
+            <button
+              type="button"
+              class="word-chip"
+              class:on={activeTerm?.qid === question.id && activeTerm.term.de === term.de}
+              lang="de"
+              onclick={() => toggleTerm(question.id, term)}
+            >{term.de}</button>
+          {/each}
+        </div>
+      {/if}
+    </div>
+  {/if}
+{/snippet}
+
+{#snippet explain(question: EbtItem, chosen: number | null)}
+  {#if question.help}
+    <div class="explain" lang="en">
+      {#if chosen !== null && chosen !== question.answer && question.imageMode !== 'options'}
+        <p>
+          You chose <em>“{question.help.options[chosen]}”</em> — the correct answer is
+          <em>“{question.help.options[question.answer]}”</em>.
+        </p>
+      {/if}
+      <p>{@html explanationHtml(question.help.explanation)}</p>
+    </div>
   {/if}
 {/snippet}
 
@@ -313,6 +400,13 @@
 
       {@render questionHead(q)}
 
+      {#if q.help}
+        <button type="button" class="help-toggle" aria-expanded={helpOpen} onclick={() => (helpOpen = !helpOpen)}>
+          {helpOpen ? 'Englische Hilfe ausblenden' : 'Englische Hilfe'}
+        </button>
+        {#if helpOpen}{@render helpPanel(q)}{/if}
+      {/if}
+
       <div class="options" class:img-grid={q.imageMode === 'options'} role="radiogroup" aria-label="Antworten">
         {#each item.order as original, pos (original)}
           <button
@@ -326,7 +420,7 @@
             disabled={revealed}
             onclick={() => choose(pos)}
           >
-            {@render optionBody(q, original, pos)}
+            {@render optionBody(q, original, pos, helpOpen || revealed)}
           </button>
         {/each}
       </div>
@@ -335,6 +429,7 @@
         <p class="verdict" class:ok={chosen === q.answer} role="status">
           {chosen === q.answer ? 'Richtig!' : 'Leider falsch.'}
         </p>
+        {@render explain(q, chosen)}
       {/if}
 
       <div class="nav">
@@ -360,7 +455,7 @@
               class:ok={instantOk === true}
               class:bad={instantOk === false}
               aria-label={`Frage ${i + 1}${ans !== null ? ', beantwortet' : ''}`}
-              onclick={() => { current = i; }}
+              onclick={() => jumpTo(i)}
             >{i + 1}</button>
           {/each}
         </div>
@@ -371,7 +466,7 @@
           </button>
         </div>
       </details>
-      <p class="kbd-hint">Tastatur: 1–4 oder A–D wählen · ← → blättern · Enter weiter</p>
+      <p class="kbd-hint">Tastatur: 1–4 oder A–D wählen · ← → blättern · Enter weiter · E Englisch</p>
     </section>
 
   {:else if phase === 'result' && result}
@@ -419,13 +514,14 @@
                     class:correct={original === rq.answer}
                     class:wrong={ans === original && original !== rq.answer}
                   >
-                    {@render optionBody(rq, original, pos)}
+                    {@render optionBody(rq, original, pos, original === rq.answer || original === ans)}
                     {#if original === rq.answer}<span class="tag">richtig</span>
                     {:else if ans === original}<span class="tag">deine Antwort</span>{/if}
                   </div>
                 {/each}
               </div>
               {#if ans === null}<p class="field-hint">Nicht beantwortet.</p>{/if}
+              {@render explain(rq, ans)}
             </li>
           {/if}
         {/each}
@@ -556,4 +652,39 @@
   .review { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-5); }
   .review-item { display: flex; flex-direction: column; gap: var(--space-3); padding-top: var(--space-4); border-top: 1px solid var(--border); }
   .review-num { margin: 0; font-size: var(--text-xs); color: var(--text-faint); }
+
+  /* English help */
+  .term {
+    font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: help;
+    text-decoration: underline dotted var(--brand-400); text-decoration-thickness: 2px; text-underline-offset: 0.2em;
+  }
+  .term:hover, .term.on { color: var(--brand-700); text-decoration-style: solid; }
+  .term-card {
+    margin: 0; padding: 0.45rem 0.75rem; border-radius: var(--radius); font-size: var(--text-sm);
+    background: var(--info-bg); border: 1px solid var(--info-border); color: var(--info-fg);
+  }
+  .term-note { color: var(--text-muted); }
+  .help-toggle {
+    align-self: flex-start; font: inherit; font-size: var(--text-sm); font-weight: 600; cursor: pointer;
+    padding: 0.3rem 0.8rem; border-radius: var(--radius-pill);
+    border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text-muted);
+  }
+  .help-toggle[aria-expanded='true'] { border-color: var(--brand-400); color: var(--brand-700); background: var(--brand-50); }
+  .help { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-4); border-left: 3px solid var(--brand-300); background: var(--surface-2); border-radius: 0 var(--radius) var(--radius) 0; }
+  .help-q { margin: 0; font-style: italic; color: var(--text-muted); }
+  .help-words { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+  .help-label { font-size: var(--text-xs); font-weight: 700; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.04em; }
+  .word-chip {
+    font: inherit; font-size: var(--text-sm); cursor: pointer; padding: 0.15rem 0.6rem; border-radius: var(--radius-pill);
+    border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+  }
+  .word-chip.on { border-color: var(--brand-600); background: var(--brand-50); color: var(--brand-700); }
+  .opt-en { display: block; margin-top: 0.15rem; font-size: var(--text-sm); font-weight: 400; font-style: italic; color: var(--text-muted); }
+  .explain {
+    display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius); background: var(--info-bg); border: 1px solid var(--info-border); color: var(--text);
+    font-size: var(--text-sm); line-height: var(--leading-normal);
+  }
+  .explain p { margin: 0; }
+  .explain :global(strong) { color: var(--info-fg); }
 </style>

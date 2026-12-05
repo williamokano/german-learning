@@ -6,11 +6,12 @@ import EinbuergerungsTest from '../components/EinbuergerungsTest.svelte';
 // Einbürgerungstest / "Leben in Deutschland" practice — the full BAMF catalogue
 // (300 general + 16 × 10 state questions, EINBUERGERUNGSTEST/fragen.json).
 
-const entries = await getCollection('einbuergerung');
+const [entries, help] = await Promise.all([getCollection('einbuergerung'), getCollection('einbuergerungEn')]);
+const helpById = new Map(help.map(h => [h.id, h.data]));
 // Catalogue order: general 1–300 first, then the states as listed in the file.
 const order = (id: string) => (/^\d+$/.test(id) ? Number(id) : 1000);
 const questions = entries
-  .map(e => ({ ...e.data, id: e.id }))
+  .map(e => ({ ...e.data, id: e.id, help: helpById.get(e.id) }))
   .sort((a, b) => order(a.id) - order(b.id));
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -22,6 +23,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <p class="lead">
       Alle 460 offiziellen Fragen „Leben in Deutschland“ — 300 allgemeine und 10 pro
       Bundesland. Übe wie in der Prüfung: 33 Fragen, 60 Minuten, bestanden ab 17.
+      Unterstrichene Wörter antippen für die Übersetzung; „Englische Hilfe“ übersetzt die ganze Frage.
     </p>
   </header>
 
