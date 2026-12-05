@@ -114,3 +114,45 @@ export function explanationHtml(text: string): string {
   const escaped = text.replace(/[&<>"']/g, c => ESCAPES[c]);
   return escaped.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 }
+
+// ── Topics (EINBUERGERUNGSTEST/themen.json) ───────────────────────────────────
+
+/** State questions all belong to this topic; general ones are tagged in themen.json. */
+export const STATE_TOPIC = 'land';
+
+export const EbtTopic = z.object({
+  id: z.string().regex(/^[a-z]+$/),
+  de: z.string().min(1),
+  en: z.string().min(1),
+  /** General question ids in this topic (empty for STATE_TOPIC — resolved per Bundesland). */
+  ids: z.array(z.string()),
+});
+export type EbtTopic = z.infer<typeof EbtTopic>;
+
+/** themen.json `{topics, byId}` → one entry per topic with its question ids. */
+export function parseThemen(text: string): EbtTopic[] {
+  const raw = JSON.parse(text) as { topics: { id: string; de: string; en: string }[]; byId: Record<string, string> };
+  return raw.topics.map(t => ({ ...t, ids: Object.keys(raw.byId).filter(id => raw.byId[id] === t.id) }));
+}
+
+// ── Begriffe drills (EINBUERGERUNGSTEST/begriffe.json) ────────────────────────
+
+export const BegriffTerm = z.object({
+  de: z.string().min(1),
+  en: z.string().min(1),
+  defDe: z.string().min(1),
+  defEn: z.string().min(1),
+});
+export type BegriffTerm = z.infer<typeof BegriffTerm>;
+
+export const BegriffSet = z
+  .object({
+    id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+    title: z.string().min(1),
+    titleEn: z.string().min(1),
+    terms: z.array(BegriffTerm).min(2).max(5),
+    items: z.array(z.object({ de: z.string().min(1), en: z.string().min(1), answer: z.string().min(1) })).min(3),
+    questionIds: z.array(z.string()).default([]),
+  })
+  .refine(s => s.items.every(i => s.terms.some(t => t.de === i.answer)), 'every answer must be one of the terms');
+export type BegriffSet = z.infer<typeof BegriffSet>;

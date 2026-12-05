@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { ExerciseSet } from './core/content/schema';
 import { CommittedVocabSet } from './core/content/vocab';
-import { EbtHelp, EbtQuestion } from './core/content/einbuergerung';
+import { BegriffSet, EbtHelp, EbtQuestion, EbtTopic, parseThemen } from './core/content/einbuergerung';
 
 const lessonSchema = z.object({
   level:    z.enum(['A1','A2','B1','B2','C1']).optional(),
@@ -53,4 +53,17 @@ const einbuergerungEn = defineCollection({
   schema: EbtHelp,
 });
 
-export const collections = { lessons, 'lessons-short': lessonsShort, exercises, vocab, einbuergerung, einbuergerungEn };
+const einbuergerungThemen = defineCollection({
+  loader: file('../EINBUERGERUNGSTEST/themen.json', { parser: parseThemen }),
+  schema: EbtTopic,
+});
+
+const einbuergerungBegriffe = defineCollection({
+  loader: file('../EINBUERGERUNGSTEST/begriffe.json', { parser: text => JSON.parse(text).sets }),
+  schema: BegriffSet,
+});
+
+export const collections = {
+  lessons, 'lessons-short': lessonsShort, exercises, vocab,
+  einbuergerung, einbuergerungEn, einbuergerungThemen, einbuergerungBegriffe,
+};

@@ -176,22 +176,22 @@ describe('EinbuergerungService', () => {
 
   it('records attempts and per-question stats', () => {
     const svc = new EinbuergerungService(fakeStorage());
-    svc.record({ state: 'BW', kind: 'custom', askedIds: ['1', '5', 'BW-2'], result, durationSec: 61.4, now: new Date('2026-12-05T10:00:00Z') });
+    svc.record({ state: 'BW', kind: 'custom', answeredIds: ['1', '5', 'BW-2'], result, durationSec: 61.4, now: new Date('2026-12-05T10:00:00Z') });
     expect(svc.history()).toEqual([
       { at: '2026-12-05T10:00:00.000Z', state: 'BW', kind: 'custom', total: 3, correct: 2, passMark: 2, passed: true, durationSec: 61, wrongIds: ['5'] },
     ]);
-    expect(svc.stats()['5']).toEqual({ seen: 1, wrong: 1, lastCorrect: false });
+    expect(svc.stats()['5']).toMatchObject({ seen: 1, wrong: 1, lastCorrect: false, reps: 0, dueAt: '2026-12-06' });
     expect(svc.weakIds()).toEqual(['5']);
 
     // answering it right later takes it out of the weak pool but keeps the count
-    svc.record({ state: 'BW', kind: 'retry', askedIds: ['5'], result: { ...result, total: 1, correct: 1, wrongIds: [] }, durationSec: 5 });
-    expect(svc.stats()['5']).toEqual({ seen: 2, wrong: 1, lastCorrect: true });
+    svc.record({ state: 'BW', kind: 'retry', answeredIds: ['5'], result: { ...result, total: 1, correct: 1, wrongIds: [] }, durationSec: 5, now: new Date('2026-12-06T10:00:00Z') });
+    expect(svc.stats()['5']).toMatchObject({ seen: 2, wrong: 1, lastCorrect: true });
     expect(svc.weakIds()).toEqual([]);
   });
 
   it(`keeps only the last ${HISTORY_LIMIT} attempts`, () => {
     const svc = new EinbuergerungService(fakeStorage());
-    for (let i = 0; i < HISTORY_LIMIT + 5; i++) svc.record({ state: 'BW', kind: 'official', askedIds: [], result, durationSec: i });
+    for (let i = 0; i < HISTORY_LIMIT + 5; i++) svc.record({ state: 'BW', kind: 'official', answeredIds: [], result, durationSec: i });
     expect(svc.history()).toHaveLength(HISTORY_LIMIT);
     expect(svc.history()[0].durationSec).toBe(5);
   });
@@ -199,10 +199,14 @@ describe('EinbuergerungService', () => {
   it('sanitises stored prefs', () => {
     const storage = fakeStorage();
     storage.set('gl:v1:einbuergerung:prefs', { state: 'XX', count: -3, feedback: 'nope' });
-    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end' });
+    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end', dailyGoal: 20 });
     const svc = new EinbuergerungService(storage);
     svc.setPrefs({ state: 'TH', count: 50, feedback: 'instant' });
-    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant' });
+    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant', dailyGoal: 20 });
+    svc.setPrefs({ dailyGoal: 33 });
+    expect(svc.prefs().dailyGoal).toBe(33);
+    svc.setPrefs({ dailyGoal: 7 });
+    expect(svc.prefs().dailyGoal).toBe(20);
   });
 });
 

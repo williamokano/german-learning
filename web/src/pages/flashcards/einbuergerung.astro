@@ -1,0 +1,22 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import EbtWordDeck from '../../components/ebt/EbtWordDeck.svelte';
+
+// Words saved from the Einbürgerungstest live only in the browser (localStorage),
+// so the deck is assembled client-side.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<AppShell
+  title="Meine Wörter — Karteikarten"
+  navKey="flashcards"
+  variant="app"
+  crumbs={[{ label: 'Karteikarten', href: `${base}/flashcards/` }, { label: 'Einbürgerungstest' }]}
+>
+  <header class="page-head">
+    <h1>Meine Wörter: Einbürgerungstest</h1>
+    <p class="lead">Wörter, die du im Einbürgerungstest gespeichert hast.</p>
+  </header>
+
+  <EbtWordDeck base={base} client:load />
+</AppShell>

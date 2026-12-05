@@ -5,13 +5,17 @@
   import {
     STATES,
     STATE_CODES,
+    STATE_TOPIC,
     explanationHtml,
     isStateCode,
     segmentTerms,
+    type BegriffSet,
     type EbtItem,
+    type EbtTopic,
     type GlossaryEntry,
     type StateCode,
   } from '@core/content/einbuergerung';
+  import { shuffle } from '@core/content/flashcards';
   import {
     MAX_QUESTIONS,
     OFFICIAL,
@@ -23,54 +27,147 @@
     type ExamItem,
     type ExamResult,
   } from '@core/engine/einbuergerung';
+  import {
+    BADGES,
+    XP,
+    coverage as coverageOf,
+    dueIds as dueIdsOf,
+    isMastered,
+    levelFor,
+    longestRun,
+    readiness as readinessOf,
+    streak as streakOf,
+    unseenIds as unseenIdsOf,
+    type DayLog,
+    type QuestionStat,
+  } from '@core/engine/einbuergerung-learn';
+  import { isoDate } from '@core/engine/sm2';
+  import { wordFromGlossary, type GameState, type SavedWord } from '@core/services/einbuergerung-service';
   import { formatMMSS, remainingSeconds } from '@core/engine/exam-timer';
+  import EbtProgress from './ebt/EbtProgress.svelte';
+  import BegriffeDrill from './ebt/BegriffeDrill.svelte';
+  import { canSpeak, speak, stopSpeaking } from './ebt/speech';
 
-  let { questions, base }: { questions: EbtItem[]; base: string } = $props();
+  let {
+    questions,
+    base,
+    topics = [],
+    begriffe = [],
+  }: { questions: EbtItem[]; base: string; topics?: EbtTopic[]; begriffe?: BegriffSet[] } = $props();
 
   const byId = $derived(new Map(questions.map(q => [q.id, q])));
   const imgSrc = (file: string) => `${base}/einbuergerungstest/${file}`;
   const LETTERS = ['A', 'B', 'C', 'D'];
   const PRESETS = [10, 20, 50, 100, MAX_QUESTIONS];
+  /** Longest due/weak/topic session in one go — the rest waits for the next round. */
+  const PRACTICE_CAP = 50;
 
   // ── setup ────────────────────────────────────────────────────────────────
+  type Mode = 'official' | 'custom' | 'topic' | 'new' | 'due' | 'retry';
   let stateCode: StateCode | '' = $state('');
-  let lengthMode: 'official' | 'custom' = $state('official');
+  let mode: Mode = $state('official');
   let customCount = $state(20);
+  let topicId = $state('');
   let feedback: FeedbackMode = $state('end');
+  let dailyGoal = $state(20);
   let history: Attempt[] = $state([]);
   let weakIds: string[] = $state([]);
+  let stats: Record<string, QuestionStat> = $state({});
+  let days: Record<string, DayLog> = $state({});
+  let game: GameState = $state({ bestCombo: 0, perfectDrills: [], badges: {} });
+  let words: SavedWord[] = $state([]);
+  let speechOk = $state(false);
+  let mounted = $state(false);
 
   onMount(() => {
     const prefs = einbuergerung.prefs();
     if (prefs.state) stateCode = prefs.state;
     feedback = prefs.feedback;
-    if (prefs.count === OFFICIAL.total) lengthMode = 'official';
-    else { lengthMode = 'custom'; customCount = prefs.count; }
-    refreshHistory();
+    dailyGoal = prefs.dailyGoal;
+    if (prefs.count !== OFFICIAL.total) { mode = 'custom'; customCount = prefs.count; }
+    speechOk = canSpeak();
+    refresh();
+    mounted = true;
+    return stopSpeaking;
   });
 
-  function refreshHistory(): void {
+  function refresh(): void {
     history = einbuergerung.history();
     weakIds = einbuergerung.weakIds();
+    stats = einbuergerung.stats();
+    days = einbuergerung.days();
+    game = einbuergerung.game();
+    words = einbuergerung.words();
   }
 
   const count = $derived(
-    lengthMode === 'official' ? OFFICIAL.total : Math.max(1, Math.min(MAX_QUESTIONS, Math.floor(customCount) || 1)),
+    mode === 'official' ? OFFICIAL.total : Math.max(1, Math.min(MAX_QUESTIONS, Math.floor(customCount) || 1)),
   );
   const split = $derived(composition(count));
+  const generalIds = $derived(questions.filter(q => q.part === 'general').map(q => q.id));
+  const stateIds = $derived(questions.filter(q => q.state === stateCode).map(q => q.id));
+  /** The learner's whole test pool: 300 general + their Bundesland's 10. */
+  const poolIds = $derived([...generalIds, ...stateIds]);
+  const inPool = (id: string) => {
+    const q = byId.get(id);
+    return !!q && (q.part === 'general' || q.state === stateCode);
+  };
   /** Weak questions that belong to the chosen Bundesland's test (general + own state). */
-  const weakForState = $derived(
-    weakIds.filter(id => {
-      const q = byId.get(id);
-      return q && (q.part === 'general' || q.state === stateCode);
-    }),
-  );
+  const weakForState = $derived(weakIds.filter(inPool));
+  const dueForState = $derived(stateCode ? dueIdsOf(poolIds, stats) : []);
+  const unseenForState = $derived(stateCode ? unseenIdsOf(poolIds, stats) : []);
+  const topicIds = (id: string) => (id === STATE_TOPIC ? stateIds : (topics.find(t => t.id === id)?.ids ?? []));
+  const topicMastery = (id: string) => {
+    const ids = topicIds(id);
+    return { total: ids.length, mastered: ids.filter(i => isMastered(stats[i])).length };
+  };
+  const generalTopics = $derived(Object.fromEntries(topics.filter(t => t.id !== STATE_TOPIC).map(t => [t.id, t.ids])));
+
   const recent = $derived([...history].reverse().slice(0, 8));
   const officialRuns = $derived(history.filter(a => a.kind === 'official'));
   const officialPassed = $derived(officialRuns.filter(a => a.passed).length);
 
+  // ── progress / gamification ──────────────────────────────────────────────
+  const xpTotal = $derived(Object.values(days).reduce((s, d) => s + (d.xp || 0), 0));
+  const level = $derived(levelFor(xpTotal));
+  const streakDays = $derived(streakOf(days));
+  const todayAnswered = $derived(days[isoDate(new Date())]?.answered ?? 0);
+  const cov = $derived(stateCode ? coverageOf(poolIds, stats) : null);
+  const ready = $derived(stateCode ? readinessOf(generalIds, stateIds, stats) : null);
+  const recentOfficial = $derived(officialRuns.slice(-5).map(a => a.correct));
+
+  function setGoal(goal: number): void {
+    dailyGoal = goal;
+    einbuergerung.setPrefs({ dailyGoal: goal });
+  }
+
+  /** Badges earned for the first time since the last check (shown on the result screen). */
+  function syncBadges(): string[] {
+    if (!isStateCode(stateCode)) return [];
+    const fresh = einbuergerung.syncBadges({ poolIds, stateIds, topics: generalTopics });
+    game = einbuergerung.game();
+    return fresh;
+  }
+
+  // ── saved words ──────────────────────────────────────────────────────────
+  const isSaved = (term: GlossaryEntry) => {
+    const w = wordFromGlossary(term);
+    return words.some(s => s.de === w.de && s.article === w.article);
+  };
+
+  function toggleSave(term: GlossaryEntry, qid: string): void {
+    einbuergerung.toggleWord(term, qid);
+    words = einbuergerung.words();
+    const fresh = syncBadges();
+    if (fresh.length) toast = fresh;
+  }
+
+  /** Badge unlocks outside a result screen (e.g. saving a word) — a short banner. */
+  let toast: string[] = $state([]);
+  const badgeById = (id: string) => BADGES.find(b => b.id === id);
+
   // ── exam ─────────────────────────────────────────────────────────────────
-  type Phase = 'setup' | 'exam' | 'result';
+  type Phase = 'setup' | 'exam' | 'result' | 'drill';
   let phase: Phase = $state('setup');
   let kind: ExamKind = $state('official');
   let items: ExamItem[] = $state([]);
@@ -79,6 +176,10 @@
   let startedAt = $state(0);
   let now = $state(Date.now());
   let timer: ReturnType<typeof setInterval> | undefined;
+  /** Right answers in a row (practice mode, live). */
+  let run = $state(0);
+  let bestRun = $state(0);
+  let speaking = $state(false);
 
   const timed = $derived(kind === 'official');
   const remaining = $derived(timed ? remainingSeconds(startedAt, OFFICIAL.minutes, now) : 0);
@@ -92,10 +193,13 @@
 
   function begin(nextKind: ExamKind, nextItems: ExamItem[]): void {
     if (!isStateCode(stateCode) || nextItems.length === 0) return;
-    einbuergerung.setPrefs({ state: stateCode, count, feedback });
+    einbuergerung.setPrefs({ state: stateCode, count: mode === 'custom' ? count : OFFICIAL.total, feedback });
     kind = nextKind;
     items = nextItems;
     answers = nextItems.map(() => null);
+    run = 0;
+    bestRun = 0;
+    toast = [];
     jumpTo(0);
     startedAt = Date.now();
     now = startedAt;
@@ -109,18 +213,51 @@
     scrollTop();
   }
 
+  const pick = (ids: string[], n: number) => shuffle(ids).slice(0, n);
+
   function startNew(): void {
     if (!isStateCode(stateCode)) return;
-    begin(lengthMode === 'official' ? 'official' : 'custom', buildExam(questions, stateCode, count));
+    switch (mode) {
+      case 'official':
+      case 'custom':
+        return begin(mode, buildExam(questions, stateCode, count));
+      case 'topic':
+        return begin('topic', buildRetry(questions, pick(topicIds(topicId), PRACTICE_CAP)));
+      case 'new':
+        return begin('new', buildRetry(questions, pick(unseenForState, count)));
+      case 'due':
+        return begin('due', buildRetry(questions, dueForState.slice(0, PRACTICE_CAP)));
+      case 'retry':
+        return startRetry(weakForState.slice(0, PRACTICE_CAP));
+    }
+  }
+
+  /** Same settings again from the result screen (a new draw for random modes). */
+  function again(): void {
+    if (kind === 'retry') startRetry(weakForState.slice(0, PRACTICE_CAP));
+    else startNew();
   }
 
   function startRetry(ids: string[]): void {
     begin('retry', buildRetry(questions, ids));
   }
 
+  const startDisabled = $derived(
+    !stateCode ||
+      (mode === 'topic' && topicIds(topicId).length === 0) ||
+      (mode === 'new' && unseenForState.length === 0) ||
+      (mode === 'due' && dueForState.length === 0) ||
+      (mode === 'retry' && weakForState.length === 0),
+  );
+
   function choose(pos: number): void {
-    if (!item || revealed) return;
+    if (!item || !q || revealed) return;
+    const first = answers[current] === null;
     answers[current] = item.order[pos];
+    if (feedback === 'instant' && first) {
+      run = item.order[pos] === q.answer ? run + 1 : 0;
+      bestRun = Math.max(bestRun, run);
+    }
   }
 
   function go(delta: number): void {
@@ -132,6 +269,16 @@
     current = i;
     helpOpen = false;
     activeTerm = null;
+    stopSpeaking();
+    speaking = false;
+  }
+
+  function readAloud(question: EbtItem, order: number[]): void {
+    if (speaking) { stopSpeaking(); speaking = false; return; }
+    const parts = [question.question];
+    if (question.imageMode !== 'options') order.forEach((o, pos) => parts.push(`${LETTERS[pos]}: ${question.options[o]}`));
+    speaking = true;
+    speak(parts, () => (speaking = false));
   }
 
   // ── English help ─────────────────────────────────────────────────────────
@@ -153,19 +300,34 @@
   // ── result ───────────────────────────────────────────────────────────────
   let result: ExamResult | null = $state(null);
   let showAll = $state(false);
+  let reward: { xp: number; levelUp: string | null; badges: string[]; goalReached: boolean; combo: number } | null = $state(null);
 
   function submit(): void {
     if (phase !== 'exam' || !isStateCode(stateCode)) return;
     clearInterval(timer);
+    stopSpeaking();
     result = scoreExam(items, answers, byId);
-    einbuergerung.record({
+    const wrong = new Set(result.wrongIds);
+    const combo = Math.max(bestRun, longestRun(items.map(i => !wrong.has(i.id))));
+    const levelBefore = level.level;
+    const goalBefore = todayAnswered >= dailyGoal;
+    const { xp } = einbuergerung.record({
       state: stateCode,
       kind,
-      askedIds: items.map(i => i.id),
+      answeredIds: items.filter((_, i) => answers[i] !== null).map(i => i.id),
       result,
       durationSec: (Date.now() - startedAt) / 1000,
+      combo,
     });
-    refreshHistory();
+    refresh();
+    const badges = syncBadges();
+    reward = {
+      xp,
+      levelUp: level.level > levelBefore ? `${level.icon} ${level.name}` : null,
+      badges,
+      goalReached: !goalBefore && todayAnswered >= dailyGoal,
+      combo,
+    };
     showAll = false;
     phase = 'result';
     scrollTop();
@@ -173,8 +335,21 @@
 
   function backToSetup(): void {
     clearInterval(timer);
+    stopSpeaking();
     phase = 'setup';
     scrollTop();
+  }
+
+  function openDrill(): void {
+    toast = [];
+    phase = 'drill';
+    scrollTop();
+  }
+
+  function drillFinished(): void {
+    refresh();
+    const fresh = syncBadges();
+    if (fresh.length) toast = fresh;
   }
 
   function scrollTop(): void {
@@ -192,11 +367,20 @@
       e.preventDefault();
     } else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key.toLowerCase() === 'e' && q?.help) { helpOpen = !helpOpen; e.preventDefault(); }
+    else if (e.key.toLowerCase() === 'l' && speechOk && q && item) { readAloud(q, item.order); e.preventDefault(); }
   }
 
   const fmtDate = (iso: string) =>
     new Date(iso).toLocaleDateString('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric' });
-  const KIND_LABEL: Record<ExamKind, string> = { official: 'Testsimulation', custom: 'Eigene Anzahl', retry: 'Wiederholung' };
+  const KIND_LABEL: Record<ExamKind, string> = {
+    official: 'Testsimulation',
+    custom: 'Eigene Anzahl',
+    retry: 'Wiederholung',
+    topic: 'Thema',
+    new: 'Neue Fragen',
+    due: 'Fällige Fragen',
+  };
+  const topicName = (id: string) => (id === STATE_TOPIC && isStateCode(stateCode) ? STATES[stateCode] : topics.find(t => t.id === id)?.de ?? '');
 </script>
 
 <svelte:window onkeydown={onKey} />
@@ -224,7 +408,7 @@
     {/each}
   </p>
   {#if activeTerm?.qid === question.id}
-    {@render termCard(activeTerm.term)}
+    {@render termCard(activeTerm.term, question.id)}
   {/if}
   {#if question.imageMode === 'stem' && question.images}
     <figure class="stem-fig">
@@ -246,11 +430,17 @@
   {/if}
 {/snippet}
 
-{#snippet termCard(term: GlossaryEntry)}
-  <p class="term-card" role="status">
-    <strong lang="de">{term.de}</strong> = <span lang="en">{term.en}</span>
-    {#if term.note}<span class="term-note">({term.note})</span>{/if}
-  </p>
+{#snippet termCard(term: GlossaryEntry, qid: string)}
+  {@const saved = isSaved(term)}
+  <div class="term-card" role="status">
+    <span class="term-def">
+      <strong lang="de">{term.de}</strong> = <span lang="en">{term.en}</span>
+      {#if term.note}<span class="term-note">({term.note})</span>{/if}
+    </span>
+    <button type="button" class="save" class:saved aria-pressed={saved} onclick={() => toggleSave(term, qid)}>
+      {saved ? '★ gespeichert' : '☆ Karteikarte'}
+    </button>
+  </div>
 {/snippet}
 
 {#snippet helpPanel(question: EbtItem)}
@@ -290,9 +480,33 @@
 {/snippet}
 
 <div class="ebt">
+  {#if toast.length > 0 && phase !== 'result'}
+    <div class="toast" role="status">
+      {#each toast as id}
+        {@const b = badgeById(id)}
+        {#if b}<span>{b.icon} Neues Abzeichen: <strong>{b.name}</strong></span>{/if}
+      {/each}
+      <button type="button" class="toast-x" aria-label="Schließen" onclick={() => (toast = [])}>×</button>
+    </div>
+  {/if}
+
   {#if phase === 'setup'}
+    {#if mounted}
+      <EbtProgress
+        {level}
+        streak={streakDays}
+        today={todayAnswered}
+        {dailyGoal}
+        coverage={cov}
+        readiness={ready}
+        {recentOfficial}
+        badges={game.badges}
+        onGoal={setGoal}
+      />
+    {/if}
+
     <section class="card panel">
-      <h2>Test einrichten</h2>
+      <h2>Was möchtest du üben?</h2>
 
       <label class="field">
         <span class="field-label">In welchem Bundesland wohnst du?</span>
@@ -306,22 +520,74 @@
       </label>
 
       <fieldset class="field">
-        <legend class="field-label">Wie viele Fragen?</legend>
+        <legend class="field-label">Modus</legend>
         <label class="choice">
-          <input type="radio" bind:group={lengthMode} value="official" />
+          <input type="radio" bind:group={mode} value="official" />
           <span>
             <strong>Testsimulation — 33 Fragen</strong>
             <span class="choice-sub">30 allgemeine + 3 Landesfragen, 60 Minuten, bestanden ab 17 richtigen Antworten</span>
           </span>
         </label>
         <label class="choice">
-          <input type="radio" bind:group={lengthMode} value="custom" />
+          <input type="radio" bind:group={mode} value="due" />
           <span>
-            <strong>Eigene Anzahl</strong>
-            <span class="choice-sub">ohne Zeitlimit</span>
+            <strong>Fällige Wiederholung {#if stateCode}<span class="count-pill" class:hot={dueForState.length > 0}>{dueForState.length}</span>{/if}</strong>
+            <span class="choice-sub">Fragen, die du heute wiederholen solltest — richtige kommen seltener, falsche schon morgen wieder</span>
           </span>
         </label>
-        {#if lengthMode === 'custom'}
+        <label class="choice">
+          <input type="radio" bind:group={mode} value="new" />
+          <span>
+            <strong>Nur neue Fragen {#if stateCode}<span class="count-pill">{unseenForState.length}</span>{/if}</strong>
+            <span class="choice-sub">Fragen, die du noch nie gesehen hast</span>
+          </span>
+        </label>
+        <label class="choice">
+          <input type="radio" bind:group={mode} value="topic" />
+          <span>
+            <strong>Nach Thema</strong>
+            <span class="choice-sub">Zusammenhängende Fragen hintereinander üben</span>
+          </span>
+        </label>
+        {#if mode === 'topic'}
+          <div class="topics" role="radiogroup" aria-label="Thema">
+            {#each topics as t}
+              {#if t.id !== STATE_TOPIC || stateCode}
+                {@const m = topicMastery(t.id)}
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={topicId === t.id}
+                  class="topic"
+                  class:active={topicId === t.id}
+                  onclick={() => (topicId = t.id)}
+                >
+                  <span class="t-name">{topicName(t.id)}</span>
+                  <span class="t-en" lang="en">{t.en}</span>
+                  <span class="t-meter" aria-label={`${m.mastered} von ${m.total} gemeistert`}>
+                    <span style:width={`${m.total ? (m.mastered / m.total) * 100 : 0}%`}></span>
+                  </span>
+                  <span class="t-count">{m.mastered}/{m.total} gemeistert</span>
+                </button>
+              {/if}
+            {/each}
+          </div>
+        {/if}
+        <label class="choice">
+          <input type="radio" bind:group={mode} value="retry" />
+          <span>
+            <strong>Schwache Fragen {#if stateCode}<span class="count-pill">{weakForState.length}</span>{/if}</strong>
+            <span class="choice-sub">Alle Fragen, die du zuletzt falsch beantwortet hast</span>
+          </span>
+        </label>
+        <label class="choice">
+          <input type="radio" bind:group={mode} value="custom" />
+          <span>
+            <strong>Eigene Anzahl</strong>
+            <span class="choice-sub">zufällige Fragen, ohne Zeitlimit</span>
+          </span>
+        </label>
+        {#if mode === 'custom' || mode === 'new'}
           <div class="custom">
             <div class="chips">
               {#each PRESETS as p}
@@ -334,10 +600,14 @@
               <span>Anzahl</span>
               <input type="number" min="1" max={MAX_QUESTIONS} bind:value={customCount} />
             </label>
-            <p class="field-hint">
-              {split.general} allgemeine + {split.state} {split.state === 1 ? 'Landesfrage' : 'Landesfragen'} ·
-              bestanden ab {passMark(count)} von {count}
-            </p>
+            {#if mode === 'custom'}
+              <p class="field-hint">
+                {split.general} allgemeine + {split.state} {split.state === 1 ? 'Landesfrage' : 'Landesfragen'} ·
+                bestanden ab {passMark(count)} von {count}
+              </p>
+            {:else}
+              <p class="field-hint">{Math.min(count, unseenForState.length)} von {unseenForState.length} neuen Fragen</p>
+            {/if}
           </div>
         {/if}
       </fieldset>
@@ -350,19 +620,34 @@
         </label>
         <label class="choice">
           <input type="radio" bind:group={feedback} value="instant" />
-          <span><strong>Nach jeder Frage</strong> <span class="choice-sub">Übungsmodus</span></span>
+          <span><strong>Nach jeder Frage</strong> <span class="choice-sub">Übungsmodus mit Erklärung und Serienzähler 🔥</span></span>
         </label>
       </fieldset>
 
       <div class="actions">
-        <button type="button" class="btn btn-primary" disabled={!stateCode} onclick={startNew}>Test starten</button>
-        {#if stateCode && weakForState.length > 0}
-          <button type="button" class="btn btn-secondary" onclick={() => startRetry(weakForState)}>
-            Schwache Fragen üben ({weakForState.length})
+        <button type="button" class="btn btn-primary" disabled={startDisabled} onclick={startNew}>Los geht’s</button>
+      </div>
+      {#if !stateCode}<p class="field-hint">Wähle zuerst dein Bundesland.</p>
+      {:else if mode === 'topic' && !topicId}<p class="field-hint">Wähle ein Thema.</p>
+      {:else if mode === 'due' && dueForState.length === 0}<p class="field-hint">Heute ist nichts fällig. 🎉 Übe neue Fragen oder ein Thema.</p>
+      {:else if mode === 'new' && unseenForState.length === 0}<p class="field-hint">Du hast schon alle Fragen gesehen.</p>
+      {:else if mode === 'retry' && weakForState.length === 0}<p class="field-hint">Keine schwachen Fragen — sehr gut!</p>{/if}
+    </section>
+
+    <section class="card panel more">
+      <h2>Mehr lernen</h2>
+      <div class="more-grid">
+        {#if begriffe.length > 0}
+          <button type="button" class="more-item" onclick={openDrill}>
+            <span class="more-icon" aria-hidden="true">🧩</span>
+            <span><strong>Begriffe unterscheiden</strong><span class="choice-sub">Bundestag oder Bundesrat? Kurze Übungen zu leicht verwechselten Begriffen</span></span>
           </button>
         {/if}
+        <a class="more-item" href={`${base}/flashcards/einbuergerung/`}>
+          <span class="more-icon" aria-hidden="true">🗂️</span>
+          <span><strong>Meine Wörter ({words.length})</strong><span class="choice-sub">Gespeicherte Wörter als Karteikarten wiederholen — tippe im Test ein Wort an und dann „☆ Karteikarte“</span></span>
+        </a>
       </div>
-      {#if !stateCode}<p class="field-hint">Wähle zuerst dein Bundesland.</p>{/if}
     </section>
 
     {#if history.length > 0}
@@ -391,7 +676,8 @@
   {:else if phase === 'exam' && item && q}
     <section class="card panel exam">
       <div class="exam-bar">
-        <span class="exam-progress">Frage {current + 1} von {items.length}</span>
+        <span class="exam-progress">Frage {current + 1} von {items.length}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
+        {#if feedback === 'instant' && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
         <span class="exam-clock" class:low={timed && remaining < 300}>
           {timed ? `⏱ ${formatMMSS(remaining)}` : formatMMSS(elapsed)}
         </span>
@@ -400,12 +686,19 @@
 
       {@render questionHead(q)}
 
-      {#if q.help}
-        <button type="button" class="help-toggle" aria-expanded={helpOpen} onclick={() => (helpOpen = !helpOpen)}>
-          {helpOpen ? 'Englische Hilfe ausblenden' : 'Englische Hilfe'}
-        </button>
-        {#if helpOpen}{@render helpPanel(q)}{/if}
-      {/if}
+      <div class="tools">
+        {#if q.help}
+          <button type="button" class="help-toggle" aria-expanded={helpOpen} onclick={() => (helpOpen = !helpOpen)}>
+            {helpOpen ? 'Englische Hilfe ausblenden' : 'Englische Hilfe'}
+          </button>
+        {/if}
+        {#if speechOk}
+          <button type="button" class="help-toggle" aria-pressed={speaking} onclick={() => readAloud(q, item.order)}>
+            {speaking ? '■ Stopp' : '🔊 Vorlesen'}
+          </button>
+        {/if}
+      </div>
+      {#if q.help && helpOpen}{@render helpPanel(q)}{/if}
 
       <div class="options" class:img-grid={q.imageMode === 'options'} role="radiogroup" aria-label="Antworten">
         {#each item.order as original, pos (original)}
@@ -427,7 +720,7 @@
 
       {#if revealed}
         <p class="verdict" class:ok={chosen === q.answer} role="status">
-          {chosen === q.answer ? 'Richtig!' : 'Leider falsch.'}
+          {chosen === q.answer ? `Richtig! +${XP.correct} XP` : 'Leider falsch.'}
         </p>
         {@render explain(q, chosen)}
       {/if}
@@ -466,12 +759,12 @@
           </button>
         </div>
       </details>
-      <p class="kbd-hint">Tastatur: 1–4 oder A–D wählen · ← → blättern · Enter weiter · E Englisch</p>
+      <p class="kbd-hint">Tastatur: 1–4 oder A–D wählen · ← → blättern · Enter weiter · E Englisch{speechOk ? ' · L vorlesen' : ''}</p>
     </section>
 
   {:else if phase === 'result' && result}
     <section class="card panel result" class:passed={result.passed}>
-      <p class="r-lead">{KIND_LABEL[kind]}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
+      <p class="r-lead">{KIND_LABEL[kind]}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
       <p class="r-score"><strong>{result.correct}</strong> von {result.total} richtig</p>
       <p class="r-verdict">
         {#if result.passed}✅ Bestanden{:else}❌ Nicht bestanden{/if}
@@ -480,13 +773,26 @@
         </span>
       </p>
       <p class="r-time">Zeit: {formatMMSS(Math.floor((now - startedAt) / 1000))}</p>
+      {#if reward}
+        <div class="reward">
+          <span class="xp">+{reward.xp} XP</span>
+          {#if reward.combo >= 5}<span>🔥 {reward.combo} richtig in Folge</span>{/if}
+          {#if reward.goalReached}<span>🎯 Tagesziel erreicht!</span>{/if}
+          {#if streakDays > 1}<span>📅 {streakDays} Tage in Folge</span>{/if}
+          {#if reward.levelUp}<span class="up">⬆ Neue Stufe: <strong>{reward.levelUp}</strong></span>{/if}
+          {#each reward.badges as id}
+            {@const b = badgeById(id)}
+            {#if b}<span class="new-badge">{b.icon} Neues Abzeichen: <strong>{b.name}</strong></span>{/if}
+          {/each}
+        </div>
+      {/if}
       <div class="actions">
         {#if result.wrongIds.length > 0}
           <button type="button" class="btn btn-primary" onclick={() => startRetry(result!.wrongIds)}>
             Falsche Fragen wiederholen ({result.wrongIds.length})
           </button>
         {/if}
-        <button type="button" class="btn btn-secondary" onclick={startNew}>Neuer Test</button>
+        <button type="button" class="btn btn-secondary" onclick={again}>{kind === 'official' || kind === 'custom' ? 'Neuer Test' : 'Nochmal'}</button>
         <button type="button" class="btn btn-ghost" onclick={backToSetup}>Einstellungen</button>
       </div>
     </section>
@@ -527,6 +833,9 @@
         {/each}
       </ol>
     </section>
+
+  {:else if phase === 'drill'}
+    <BegriffeDrill sets={begriffe} onExit={backToSetup} onFinish={drillFinished} />
   {/if}
 </div>
 
@@ -687,4 +996,49 @@
   }
   .explain p { margin: 0; }
   .explain :global(strong) { color: var(--info-fg); }
+  /* learning tools + gamification */
+  .count-pill {
+    display: inline-block; margin-left: 0.35rem; padding: 0 0.5rem; border-radius: var(--radius-pill);
+    font-size: var(--text-xs); font-weight: 700; background: var(--surface-3); color: var(--text-muted); vertical-align: 0.1em;
+  }
+  .count-pill.hot { background: var(--warn-bg); color: var(--warn-fg); }
+  .topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: var(--space-2); padding-left: var(--space-2); }
+  .topic {
+    display: flex; flex-direction: column; gap: 0.2rem; text-align: left; font: inherit; cursor: pointer;
+    padding: 0.55rem 0.75rem; border-radius: var(--radius); border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text);
+  }
+  .topic:hover { border-color: var(--brand-400); }
+  .topic.active { border-color: var(--brand-600); background: var(--brand-50); box-shadow: 0 0 0 1px var(--brand-600); }
+  .t-name { font-weight: 650; }
+  .t-en { font-size: var(--text-xs); color: var(--text-muted); font-style: italic; }
+  .t-meter { height: 5px; border-radius: var(--radius-pill); background: var(--surface-3); overflow: hidden; margin-top: 0.2rem; }
+  .t-meter span { display: block; height: 100%; background: var(--ok-border); }
+  .t-count { font-size: var(--text-xs); color: var(--text-faint); }
+  .more-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: var(--space-3); }
+  .more-item {
+    display: flex; gap: var(--space-3); align-items: flex-start; text-align: left; font: inherit; cursor: pointer; text-decoration: none;
+    padding: 0.75rem 0.9rem; border-radius: var(--radius); border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text);
+  }
+  .more-item:hover { border-color: var(--brand-400); background: var(--surface-hover); }
+  .more-icon { font-size: 1.5rem; line-height: 1; }
+  .tools { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .tools .help-toggle { align-self: auto; }
+  .help-toggle[aria-pressed='true'] { border-color: var(--brand-400); color: var(--brand-700); background: var(--brand-50); }
+  .combo { font-size: var(--text-sm); font-weight: 750; color: var(--warn-fg); }
+  .exam-bar { gap: var(--space-3); }
+  .reward { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .reward > span { padding: 0.25rem 0.7rem; border-radius: var(--radius-pill); background: var(--surface-2); font-size: var(--text-sm); color: var(--text); }
+  .reward .xp { background: var(--brand-600); color: var(--text-invert); font-weight: 750; }
+  .reward .up, .reward .new-badge { background: var(--warn-bg); color: var(--warn-fg); }
+  .toast {
+    position: sticky; top: var(--space-3); z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3);
+    padding: 0.6rem 2.4rem 0.6rem 1rem; border-radius: var(--radius); background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-fg);
+  }
+  .toast-x { position: absolute; right: 0.5rem; top: 50%; transform: translateY(-50%); font: inherit; font-size: var(--text-lg); background: none; border: 0; cursor: pointer; color: inherit; }
+  .term-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+  .save {
+    font: inherit; font-size: var(--text-xs); font-weight: 650; cursor: pointer; padding: 0.15rem 0.6rem; border-radius: var(--radius-pill);
+    border: 1px solid var(--info-border); background: var(--surface); color: var(--info-fg);
+  }
+  .save.saved { background: var(--info-fg); color: var(--surface); border-color: var(--info-fg); }
 </style>

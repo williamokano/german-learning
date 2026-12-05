@@ -1,0 +1,1348 @@
+{
+  "sets": [
+    {
+      "id": "gewalten",
+      "title": "Legislative, Exekutive, Judikative",
+      "titleEn": "The three branches of power",
+      "terms": [
+        {
+          "de": "Legislative",
+          "en": "legislature",
+          "defDe": "macht die Gesetze (z. B. Bundestag und Bundesrat)",
+          "defEn": "makes the laws (e.g. the Bundestag and the Bundesrat)"
+        },
+        {
+          "de": "Exekutive",
+          "en": "executive",
+          "defDe": "führt die Gesetze aus (z. B. Regierung, Polizei, Behörden)",
+          "defEn": "carries out the laws (e.g. the government, the police, public authorities)"
+        },
+        {
+          "de": "Judikative",
+          "en": "judiciary",
+          "defDe": "spricht Recht (die Gerichte mit ihren Richterinnen und Richtern)",
+          "defEn": "administers justice (the courts and their judges)"
+        }
+      ],
+      "items": [
+        {
+          "de": "Der Bundestag beschließt Gesetze. Er gehört zur …",
+          "en": "The Bundestag passes laws. It belongs to the …",
+          "answer": "Legislative"
+        },
+        {
+          "de": "Auch der Bundesrat wirkt an den Gesetzen mit. Er gehört zur …",
+          "en": "The Bundesrat also takes part in making laws. It belongs to the …",
+          "answer": "Legislative"
+        },
+        {
+          "de": "Eine Richterin spricht ein Urteil. Sie arbeitet für die …",
+          "en": "A judge delivers a verdict. She works for the …",
+          "answer": "Judikative"
+        },
+        {
+          "de": "Die Gerichte gehören nicht zur Exekutive, sondern zur …",
+          "en": "The courts do not belong to the executive but to the …",
+          "answer": "Judikative"
+        },
+        {
+          "de": "Die Polizei achtet darauf, dass alle die Gesetze einhalten. Sie gehört zur …",
+          "en": "The police make sure that everyone obeys the laws. They belong to the …",
+          "answer": "Exekutive"
+        },
+        {
+          "de": "Das Finanzamt und die Ministerien gehören zur …",
+          "en": "The tax office and the ministries belong to the …",
+          "answer": "Exekutive"
+        },
+        {
+          "de": "Die Bundesregierung führt die Gesetze aus. Sie gehört zur …",
+          "en": "The federal government carries out the laws. It belongs to the …",
+          "answer": "Exekutive"
+        }
+      ],
+      "questionIds": [
+        "32",
+        "54",
+        "60",
+        "63",
+        "143",
+        "144",
+        "145"
+      ]
+    },
+    {
+      "id": "verfassungsorgane",
+      "title": "Bundestag, Bundesrat, Bundesregierung, Bundesversammlung",
+      "titleEn": "The federal bodies",
+      "terms": [
+        {
+          "de": "Bundestag",
+          "en": "Bundestag (federal parliament)",
+          "defDe": "das Parlament für ganz Deutschland; das Volk wählt es alle 4 Jahre",
+          "defEn": "the parliament for all of Germany; the people elect it every 4 years"
+        },
+        {
+          "de": "Bundesrat",
+          "en": "Bundesrat (Federal Council)",
+          "defDe": "Vertretung der 16 Länder; so wirken sie an Bundesgesetzen mit",
+          "defEn": "represents the 16 federal states; through it they help make federal laws"
+        },
+        {
+          "de": "Bundesregierung",
+          "en": "federal government",
+          "defDe": "Bundeskanzler und Bundesminister (das Bundeskabinett)",
+          "defEn": "the Federal Chancellor and the federal ministers (the federal cabinet)"
+        },
+        {
+          "de": "Bundesversammlung",
+          "en": "Federal Convention",
+          "defDe": "kommt alle 5 Jahre zusammen und wählt den Bundespräsidenten",
+          "defEn": "meets every 5 years to elect the Federal President"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wer wählt den Bundespräsidenten?",
+          "en": "Who elects the Federal President?",
+          "answer": "Bundesversammlung"
+        },
+        {
+          "de": "Alle Abgeordneten des Parlaments und genauso viele Personen aus den Ländern bilden zusammen die …",
+          "en": "All members of parliament plus the same number of people sent by the states together form the …",
+          "answer": "Bundesversammlung"
+        },
+        {
+          "de": "Wer wählt den Bundeskanzler?",
+          "en": "Who elects the Federal Chancellor?",
+          "answer": "Bundestag"
+        },
+        {
+          "de": "Welches Parlament wählen die Bürgerinnen und Bürger alle vier Jahre direkt?",
+          "en": "Which parliament do citizens elect directly every four years?",
+          "answer": "Bundestag"
+        },
+        {
+          "de": "Die Bundesländer wirken an den Gesetzen des Bundes mit. Das machen sie durch den …",
+          "en": "The federal states take part in making federal laws. They do this through the …",
+          "answer": "Bundesrat"
+        },
+        {
+          "de": "Vertreterinnen und Vertreter der Landesregierungen sitzen im …",
+          "en": "Representatives of the state governments sit in the …",
+          "answer": "Bundesrat"
+        },
+        {
+          "de": "Der Bundeskanzler und die Bundesministerinnen und Bundesminister bilden zusammen die …",
+          "en": "The Federal Chancellor and the federal ministers together form the …",
+          "answer": "Bundesregierung"
+        },
+        {
+          "de": "Die Opposition im Bundestag kontrolliert die …",
+          "en": "The opposition in the Bundestag scrutinises the …",
+          "answer": "Bundesregierung"
+        }
+      ],
+      "questionIds": [
+        "65",
+        "74",
+        "81",
+        "83",
+        "85",
+        "86",
+        "90"
+      ]
+    },
+    {
+      "id": "spitzenaemter",
+      "title": "Bundeskanzler, Bundespräsident, Bundestagspräsident, Bundesratspräsident",
+      "titleEn": "Who holds which top office?",
+      "terms": [
+        {
+          "de": "Bundeskanzler",
+          "en": "Federal Chancellor",
+          "defDe": "Chef der Bundesregierung; bestimmt die Richtlinien der Politik",
+          "defEn": "head of the federal government; sets the main lines of policy"
+        },
+        {
+          "de": "Bundespräsident",
+          "en": "Federal President",
+          "defDe": "Staatsoberhaupt; repräsentiert Deutschland, regiert aber nicht",
+          "defEn": "head of state; represents Germany but does not govern"
+        },
+        {
+          "de": "Bundestagspräsident",
+          "en": "President of the Bundestag",
+          "defDe": "leitet die Sitzungen des Bundestages",
+          "defEn": "chairs the sessions of the Bundestag"
+        },
+        {
+          "de": "Bundesratspräsident",
+          "en": "President of the Bundesrat",
+          "defDe": "leitet den Bundesrat; das Amt wechselt jedes Jahr zwischen den Ländern",
+          "defEn": "chairs the Bundesrat; the office rotates among the states every year"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wer ist das Staatsoberhaupt von Deutschland?",
+          "en": "Who is Germany's head of state?",
+          "answer": "Bundespräsident"
+        },
+        {
+          "de": "Wer schlägt dem Bundestag eine Person für das Amt des Bundeskanzlers vor?",
+          "en": "Who proposes a candidate for the office of Federal Chancellor to the Bundestag?",
+          "answer": "Bundespräsident"
+        },
+        {
+          "de": "Wer leitet das Bundeskabinett?",
+          "en": "Who leads the federal cabinet?",
+          "answer": "Bundeskanzler"
+        },
+        {
+          "de": "Friedrich Merz ist seit 2025 …",
+          "en": "Since 2025, Friedrich Merz has been …",
+          "answer": "Bundeskanzler"
+        },
+        {
+          "de": "Wer leitet die Sitzungen im Parlament für ganz Deutschland?",
+          "en": "Who chairs the sessions of the parliament for all of Germany?",
+          "answer": "Bundestagspräsident"
+        },
+        {
+          "de": "Bei seiner ersten Sitzung wählt der neue Bundestag zuerst seine Präsidentin oder seinen Präsidenten. Dieses Amt heißt …",
+          "en": "At its first session, the new Bundestag first elects its president. This office is called …",
+          "answer": "Bundestagspräsident"
+        },
+        {
+          "de": "Wer vertritt den Bundespräsidenten, wenn er krank oder verhindert ist?",
+          "en": "Who stands in for the Federal President when he is ill or unable to act?",
+          "answer": "Bundesratspräsident"
+        },
+        {
+          "de": "Dieses Amt wechselt jedes Jahr zwischen den Ministerpräsidenten der Länder. Es ist der …",
+          "en": "This office rotates every year among the states' Minister-Presidents. It is the …",
+          "answer": "Bundesratspräsident"
+        }
+      ],
+      "questionIds": [
+        "57",
+        "58",
+        "70",
+        "72",
+        "82",
+        "84",
+        "87"
+      ]
+    },
+    {
+      "id": "erst-zweitstimme",
+      "title": "Erststimme und Zweitstimme",
+      "titleEn": "First vote and second vote",
+      "terms": [
+        {
+          "de": "Erststimme",
+          "en": "first vote",
+          "defDe": "wählt eine Person (Direktkandidat) im eigenen Wahlkreis",
+          "defEn": "a vote for a person (constituency candidate) in your own constituency"
+        },
+        {
+          "de": "Zweitstimme",
+          "en": "second vote",
+          "defDe": "wählt eine Partei; entscheidet, wie viele Sitze sie im Bundestag bekommt",
+          "defEn": "a vote for a party; decides how many seats it gets in the Bundestag"
+        }
+      ],
+      "items": [
+        {
+          "de": "Eine Kandidatin oder einen Kandidaten aus meinem Wahlkreis wähle ich mit der …",
+          "en": "I vote for a candidate from my constituency with the …",
+          "answer": "Erststimme"
+        },
+        {
+          "de": "Auf dem Stimmzettel für den Bundestag steht links die …",
+          "en": "On the Bundestag ballot paper, on the left is the …",
+          "answer": "Erststimme"
+        },
+        {
+          "de": "Mit welcher Stimme wähle ich eine Person und nicht eine Partei?",
+          "en": "Which vote do I use to choose a person rather than a party?",
+          "answer": "Erststimme"
+        },
+        {
+          "de": "Die Liste einer Partei wähle ich mit der …",
+          "en": "I vote for a party's list with the …",
+          "answer": "Zweitstimme"
+        },
+        {
+          "de": "Welche Stimme entscheidet, wie viele Sitze eine Partei im Bundestag bekommt?",
+          "en": "Which vote decides how many seats a party gets in the Bundestag?",
+          "answer": "Zweitstimme"
+        },
+        {
+          "de": "Für die 5%-Hürde zählt die …",
+          "en": "For the 5% threshold, what counts is the …",
+          "answer": "Zweitstimme"
+        }
+      ],
+      "questionIds": [
+        "93",
+        "113",
+        "117"
+      ]
+    },
+    {
+      "id": "wahlgrundsaetze",
+      "title": "allgemein, unmittelbar, frei, gleich, geheim",
+      "titleEn": "The principles of German elections",
+      "terms": [
+        {
+          "de": "allgemein",
+          "en": "universal",
+          "defDe": "alle Staatsbürgerinnen und Staatsbürger ab 18 dürfen wählen",
+          "defEn": "all citizens aged 18 or over may vote"
+        },
+        {
+          "de": "unmittelbar",
+          "en": "direct",
+          "defDe": "man wählt die Abgeordneten direkt, ohne Zwischenstufe",
+          "defEn": "you elect the members of parliament directly, with no body in between"
+        },
+        {
+          "de": "frei",
+          "en": "free",
+          "defDe": "niemand darf mich zwingen oder beeinflussen, wie ich wähle",
+          "defEn": "nobody may force or pressure me in how I vote"
+        },
+        {
+          "de": "gleich",
+          "en": "equal",
+          "defDe": "jede Stimme zählt genauso viel",
+          "defEn": "every vote counts the same"
+        },
+        {
+          "de": "geheim",
+          "en": "secret",
+          "defDe": "niemand darf sehen oder erfahren, wen ich wähle",
+          "defEn": "nobody may see or find out whom I vote for"
+        }
+      ],
+      "items": [
+        {
+          "de": "Ich wähle allein in der Wahlkabine. Niemand sieht meinen Stimmzettel. Die Wahl ist …",
+          "en": "I vote alone in the polling booth. Nobody sees my ballot paper. The election is …",
+          "answer": "geheim"
+        },
+        {
+          "de": "Die Stimme einer reichen Frau zählt genauso viel wie die Stimme eines armen Mannes. Die Wahl ist …",
+          "en": "A rich woman's vote counts exactly as much as a poor man's vote. The election is …",
+          "answer": "gleich"
+        },
+        {
+          "de": "Mein Chef darf mir nicht sagen, welche Partei ich wählen soll. Die Wahl ist …",
+          "en": "My boss may not tell me which party to vote for. The election is …",
+          "answer": "frei"
+        },
+        {
+          "de": "Niemand bekommt Nachteile, weil er eine bestimmte Partei gewählt hat. Die Wahl ist …",
+          "en": "Nobody suffers disadvantages because they voted for a particular party. The election is …",
+          "answer": "frei"
+        },
+        {
+          "de": "Alle deutschen Staatsbürgerinnen und Staatsbürger ab 18 dürfen wählen, egal ob Mann oder Frau, arm oder reich. Die Wahl ist …",
+          "en": "All German citizens aged 18 or over may vote, whether man or woman, poor or rich. The election is …",
+          "answer": "allgemein"
+        },
+        {
+          "de": "Wir wählen die Abgeordneten direkt. Es gibt keine Wahlmänner dazwischen. Die Wahl ist …",
+          "en": "We elect the members of parliament directly. There are no electors in between. The election is …",
+          "answer": "unmittelbar"
+        }
+      ],
+      "questionIds": [
+        "5",
+        "112",
+        "119",
+        "122"
+      ]
+    },
+    {
+      "id": "wahlen",
+      "title": "Kommunalwahl, Landtagswahl, Bundestagswahl, Europawahl",
+      "titleEn": "Which election is which?",
+      "terms": [
+        {
+          "de": "Kommunalwahl",
+          "en": "local election",
+          "defDe": "Wahl von Gemeinderat, Stadtrat oder Kreistag",
+          "defEn": "election of the municipal council, city council or district council"
+        },
+        {
+          "de": "Landtagswahl",
+          "en": "state election",
+          "defDe": "Wahl des Parlaments eines Bundeslandes (Landtag)",
+          "defEn": "election of a federal state's parliament (Landtag)"
+        },
+        {
+          "de": "Bundestagswahl",
+          "en": "federal election",
+          "defDe": "Wahl des Parlaments für ganz Deutschland, normalerweise alle 4 Jahre",
+          "defEn": "election of the parliament for all of Germany, normally every 4 years"
+        },
+        {
+          "de": "Europawahl",
+          "en": "European election",
+          "defDe": "Wahl des Europäischen Parlaments, alle 5 Jahre",
+          "defEn": "election of the European Parliament, every 5 years"
+        }
+      ],
+      "items": [
+        {
+          "de": "Den Stadtrat oder den Gemeinderat wählt man bei der …",
+          "en": "You elect the city council or the municipal council in the …",
+          "answer": "Kommunalwahl"
+        },
+        {
+          "de": "Bei welcher Wahl wählt man in vielen Bundesländern auch die Bürgermeisterin oder den Bürgermeister?",
+          "en": "At which election do people in many states also elect the mayor?",
+          "answer": "Kommunalwahl"
+        },
+        {
+          "de": "Das Parlament eines Bundeslandes wählt man bei der …",
+          "en": "You elect the parliament of a federal state in the …",
+          "answer": "Landtagswahl"
+        },
+        {
+          "de": "In Niedersachsen wählt man alle fünf Jahre ein neues Landesparlament. Das ist die …",
+          "en": "In Lower Saxony a new state parliament is elected every five years. That is the …",
+          "answer": "Landtagswahl"
+        },
+        {
+          "de": "Das Parlament für ganz Deutschland wählt man bei der …",
+          "en": "You elect the parliament for all of Germany in the …",
+          "answer": "Bundestagswahl"
+        },
+        {
+          "de": "Alle vier Jahre wählen die Bürgerinnen und Bürger einen neuen Bundestag. Diese Wahl heißt …",
+          "en": "Every four years citizens elect a new Bundestag. This election is called the …",
+          "answer": "Bundestagswahl"
+        },
+        {
+          "de": "Abgeordnete für das Parlament in Straßburg wählt man bei der …",
+          "en": "You elect members of the parliament in Strasbourg in the …",
+          "answer": "Europawahl"
+        },
+        {
+          "de": "Diese Wahl findet in allen 27 EU-Ländern statt. Es ist die …",
+          "en": "This election takes place in all 27 EU countries. It is the …",
+          "answer": "Europawahl"
+        }
+      ],
+      "questionIds": [
+        "62",
+        "124",
+        "129",
+        "230",
+        "232"
+      ]
+    },
+    {
+      "id": "staatsebenen",
+      "title": "Bund, Bundesland, Gemeinde",
+      "titleEn": "The three levels of the state",
+      "terms": [
+        {
+          "de": "Bund",
+          "en": "federal level (the Federation)",
+          "defDe": "der Gesamtstaat Deutschland, z. B. für Außenpolitik und Verteidigung",
+          "defEn": "Germany as a whole, e.g. responsible for foreign policy and defence"
+        },
+        {
+          "de": "Bundesland",
+          "en": "federal state (Land)",
+          "defDe": "eines der 16 Länder, z. B. Bayern; zuständig z. B. für die Schulen",
+          "defEn": "one of the 16 states, e.g. Bavaria; responsible e.g. for schools"
+        },
+        {
+          "de": "Gemeinde",
+          "en": "municipality (Kommune)",
+          "defDe": "Stadt oder Dorf; die unterste politische Ebene (Kommune)",
+          "defEn": "a town or village; the lowest political level (Kommune)"
+        }
+      ],
+      "items": [
+        {
+          "de": "Die Außenpolitik und die Armee sind Aufgaben vom …",
+          "en": "Foreign policy and the armed forces are the responsibility of the …",
+          "answer": "Bund"
+        },
+        {
+          "de": "Die Kanzlerin oder der Kanzler leitet die Regierung vom …",
+          "en": "The chancellor heads the government of the …",
+          "answer": "Bund"
+        },
+        {
+          "de": "Für die Schulpolitik ist in Deutschland vor allem zuständig: das …",
+          "en": "In Germany, school policy is mainly the responsibility of the …",
+          "answer": "Bundesland"
+        },
+        {
+          "de": "Bayern, Hessen und Sachsen sind Beispiele für ein …",
+          "en": "Bavaria, Hesse and Saxony are examples of a …",
+          "answer": "Bundesland"
+        },
+        {
+          "de": "Eine Ministerpräsidentin oder ein Ministerpräsident leitet die Regierung von einem …",
+          "en": "A Minister-President heads the government of a …",
+          "answer": "Bundesland"
+        },
+        {
+          "de": "Ein Bürgermeister ist das Oberhaupt einer …",
+          "en": "A mayor is the head of a …",
+          "answer": "Gemeinde"
+        },
+        {
+          "de": "Das Ordnungsamt gehört zur Verwaltung der …",
+          "en": "The public order office is part of the administration of the …",
+          "answer": "Gemeinde"
+        },
+        {
+          "de": "Die Wahlbenachrichtigung vor einer Wahl bekomme ich von meiner …",
+          "en": "Before an election I receive the polling card from my …",
+          "answer": "Gemeinde"
+        }
+      ],
+      "questionIds": [
+        "49",
+        "56",
+        "64",
+        "67",
+        "69",
+        "126"
+      ]
+    },
+    {
+      "id": "regierungschefs",
+      "title": "Ministerpräsident, Bürgermeister, Landrat",
+      "titleEn": "Who leads a state, a town, a district?",
+      "terms": [
+        {
+          "de": "Ministerpräsident",
+          "en": "Minister-President (state premier)",
+          "defDe": "leitet die Regierung eines Bundeslandes (nicht in den Stadtstaaten)",
+          "defEn": "heads the government of a federal state (not in the city-states)"
+        },
+        {
+          "de": "Bürgermeister",
+          "en": "mayor",
+          "defDe": "Oberhaupt einer Gemeinde; in Berlin und Hamburg auch Chef des Landes",
+          "defEn": "head of a town or municipality; in Berlin and Hamburg also head of the state government"
+        },
+        {
+          "de": "Landrat",
+          "en": "district administrator",
+          "defDe": "leitet einen Landkreis (mehrere Gemeinden zusammen)",
+          "defEn": "heads a rural district (Landkreis), which groups several municipalities"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wie heißt der Chef der Landesregierung in Bayern oder Sachsen?",
+          "en": "What is the head of the state government in Bavaria or Saxony called?",
+          "answer": "Ministerpräsident"
+        },
+        {
+          "de": "Der Landtag wählt die Chefin oder den Chef der Landesregierung. Das Amt heißt …",
+          "en": "The state parliament elects the head of the state government. The office is called …",
+          "answer": "Ministerpräsident"
+        },
+        {
+          "de": "In allen Bundesländern außer Berlin, Hamburg und Bremen heißt der Regierungschef …",
+          "en": "In every federal state except Berlin, Hamburg and Bremen, the head of government is called …",
+          "answer": "Ministerpräsident"
+        },
+        {
+          "de": "Wer ist das Oberhaupt einer Stadt oder eines Dorfes?",
+          "en": "Who is the head of a town or a village?",
+          "answer": "Bürgermeister"
+        },
+        {
+          "de": "In Berlin heißt der Chef der Landesregierung „Regierender …“.",
+          "en": "In Berlin the head of the state government is called the 'Governing …'.",
+          "answer": "Bürgermeister"
+        },
+        {
+          "de": "Viele kleine Gemeinden bilden zusammen einen Landkreis. Wer leitet den Landkreis?",
+          "en": "Many small municipalities together form a rural district. Who heads the district?",
+          "answer": "Landrat"
+        },
+        {
+          "de": "In den meisten Bundesländern wählen die Menschen im Landkreis den Chef der Kreisverwaltung direkt. Er heißt …",
+          "en": "In most federal states, the people of a rural district elect the head of the district administration directly. He is called …",
+          "answer": "Landrat"
+        }
+      ],
+      "questionIds": [
+        "37",
+        "131",
+        "BW-9",
+        "BE-9",
+        "HH-9",
+        "HB-9"
+      ]
+    },
+    {
+      "id": "parlament",
+      "title": "Regierung, Opposition, Koalition, Fraktion",
+      "titleEn": "Who is who in parliament",
+      "terms": [
+        {
+          "de": "Regierung",
+          "en": "government",
+          "defDe": "Regierungschef und Ministerinnen/Minister; sie führen die Politik",
+          "defEn": "the head of government and the ministers; they run the country's policy"
+        },
+        {
+          "de": "Opposition",
+          "en": "opposition",
+          "defDe": "alle Abgeordneten, die nicht zu den Regierungsparteien gehören",
+          "defEn": "all members of parliament who do not belong to the governing parties"
+        },
+        {
+          "de": "Koalition",
+          "en": "coalition",
+          "defDe": "Zusammenarbeit von Parteien, um gemeinsam zu regieren",
+          "defEn": "parties working together to govern jointly"
+        },
+        {
+          "de": "Fraktion",
+          "en": "parliamentary group",
+          "defDe": "alle Abgeordneten einer Partei im Parlament",
+          "defEn": "all members of parliament from one party"
+        }
+      ],
+      "items": [
+        {
+          "de": "Die Abgeordneten, die nicht zu den Regierungsparteien gehören, nennt man …",
+          "en": "The members of parliament who do not belong to the governing parties are called the …",
+          "answer": "Opposition"
+        },
+        {
+          "de": "Die Parteien, die nicht regieren, bilden im Parlament die …",
+          "en": "The parties that are not in government form the … in parliament.",
+          "answer": "Opposition"
+        },
+        {
+          "de": "Die Opposition kritisiert und kontrolliert die …",
+          "en": "The opposition criticises and scrutinises the …",
+          "answer": "Regierung"
+        },
+        {
+          "de": "Die Ministerinnen und Minister gehören zur …",
+          "en": "The ministers belong to the …",
+          "answer": "Regierung"
+        },
+        {
+          "de": "SPD, Grüne und FDP regierten von 2021 bis 2024 zusammen. Das war eine …",
+          "en": "The SPD, the Greens and the FDP governed together from 2021 to 2024. That was a …",
+          "answer": "Koalition"
+        },
+        {
+          "de": "Nach der Wahl suchen Parteien Partner und schließen einen Vertrag. So entsteht eine …",
+          "en": "After the election, parties look for partners and sign an agreement. This creates a …",
+          "answer": "Koalition"
+        },
+        {
+          "de": "Die Abgeordneten einer Partei im Bundestag bilden zusammen eine …",
+          "en": "The members of one party in the Bundestag together form a …",
+          "answer": "Fraktion"
+        },
+        {
+          "de": "Wenn Abgeordnete zu einer anderen Partei wechseln, wechseln sie im Bundestag auch die …",
+          "en": "When members of parliament switch to another party, in the Bundestag they also switch their …",
+          "answer": "Fraktion"
+        }
+      ],
+      "questionIds": [
+        "13",
+        "31",
+        "88",
+        "89",
+        "98",
+        "103"
+      ]
+    },
+    {
+      "id": "grundgesetz",
+      "title": "Grundgesetz, Grundrecht, Gesetz",
+      "titleEn": "Constitution, fundamental right, law",
+      "terms": [
+        {
+          "de": "Grundgesetz",
+          "en": "Basic Law (constitution)",
+          "defDe": "die Verfassung Deutschlands seit 1949; steht über allen anderen Gesetzen",
+          "defEn": "Germany's constitution since 1949; it ranks above all other laws"
+        },
+        {
+          "de": "Grundrecht",
+          "en": "fundamental right",
+          "defDe": "ein Recht aus dem Grundgesetz, z. B. die Meinungsfreiheit",
+          "defEn": "a right guaranteed by the Basic Law, e.g. freedom of expression"
+        },
+        {
+          "de": "Gesetz",
+          "en": "law (statute)",
+          "defDe": "eine Regel, die das Parlament beschließt; sie muss zur Verfassung passen",
+          "defEn": "a rule passed by parliament; it must comply with the constitution"
+        }
+      ],
+      "items": [
+        {
+          "de": "Die deutsche Verfassung heißt …",
+          "en": "The German constitution is called the …",
+          "answer": "Grundgesetz"
+        },
+        {
+          "de": "„Die Würde des Menschen ist unantastbar.“ So beginnt Artikel 1 im …",
+          "en": "'Human dignity shall be inviolable.' This is how Article 1 begins in the …",
+          "answer": "Grundgesetz"
+        },
+        {
+          "de": "Seit dem 23. Mai 1949 gilt das …",
+          "en": "Since 23 May 1949 the following has been in force: the …",
+          "answer": "Grundgesetz"
+        },
+        {
+          "de": "Die Meinungsfreiheit ist ein …",
+          "en": "Freedom of expression is a …",
+          "answer": "Grundrecht"
+        },
+        {
+          "de": "Die Pressefreiheit kann man nicht abschaffen, denn sie ist ein …",
+          "en": "Freedom of the press cannot be abolished, because it is a …",
+          "answer": "Grundrecht"
+        },
+        {
+          "de": "Über die Rente beschließt der Bundestag ein neues …",
+          "en": "On pensions, the Bundestag passes a new …",
+          "answer": "Gesetz"
+        },
+        {
+          "de": "Im Bundestag reicht die einfache Mehrheit für ein normales …",
+          "en": "In the Bundestag a simple majority is enough for an ordinary …",
+          "answer": "Gesetz"
+        }
+      ],
+      "questionIds": [
+        "4",
+        "6",
+        "7",
+        "11",
+        "12",
+        "18",
+        "42"
+      ]
+    },
+    {
+      "id": "staatsformen",
+      "title": "Monarchie, Diktatur, Demokratie, Rechtsstaat",
+      "titleEn": "Forms of state",
+      "terms": [
+        {
+          "de": "Monarchie",
+          "en": "monarchy",
+          "defDe": "ein König oder eine Königin ist Staatsoberhaupt",
+          "defEn": "a king or queen is head of state"
+        },
+        {
+          "de": "Diktatur",
+          "en": "dictatorship",
+          "defDe": "eine Person oder Partei hat alle Macht; es gibt keine freien Wahlen",
+          "defEn": "one person or party holds all power; there are no free elections"
+        },
+        {
+          "de": "Demokratie",
+          "en": "democracy",
+          "defDe": "das Volk wählt in freien Wahlen; alle Staatsgewalt geht vom Volk aus",
+          "defEn": "the people vote in free elections; all state power comes from the people"
+        },
+        {
+          "de": "Rechtsstaat",
+          "en": "state under the rule of law",
+          "defDe": "alle, auch der Staat, müssen sich an die Gesetze halten",
+          "defEn": "everyone, including the state itself, must obey the law"
+        }
+      ],
+      "items": [
+        {
+          "de": "In dieser Staatsform ist ein König oder eine Königin das Staatsoberhaupt. Sie heißt …",
+          "en": "In this form of state a king or queen is head of state. It is called …",
+          "answer": "Monarchie"
+        },
+        {
+          "de": "Das Amt des Staatsoberhaupts wird in der Familie weitergegeben, vom König an den Sohn oder die Tochter. Das ist typisch für eine …",
+          "en": "The office of head of state is passed down in the family, from the king to his son or daughter. That is typical of a …",
+          "answer": "Monarchie"
+        },
+        {
+          "de": "Die Nationalsozialisten errichteten 1933 in Deutschland eine …",
+          "en": "In 1933 the National Socialists set up a … in Germany.",
+          "answer": "Diktatur"
+        },
+        {
+          "de": "Es gibt keine freien Wahlen und keine Pressefreiheit. Eine Partei hat alle Macht. Das ist eine …",
+          "en": "There are no free elections and no press freedom. One party has all the power. That is a …",
+          "answer": "Diktatur"
+        },
+        {
+          "de": "Im Herbst 1989 wurde die DDR von einer Diktatur zur …",
+          "en": "In autumn 1989 the GDR changed from a dictatorship to a …",
+          "answer": "Demokratie"
+        },
+        {
+          "de": "„Alle Staatsgewalt geht vom Volke aus.“ Das ist das Prinzip der …",
+          "en": "'All state power comes from the people.' That is the principle of …",
+          "answer": "Demokratie"
+        },
+        {
+          "de": "Auch die Polizei und die Regierung müssen sich an die Gesetze halten. Deutschland ist ein …",
+          "en": "The police and the government must obey the laws too. Germany is a …",
+          "answer": "Rechtsstaat"
+        },
+        {
+          "de": "Wenn eine Behörde falsch entscheidet, kann ich vor ein unabhängiges Gericht gehen. Das gehört zum …",
+          "en": "If an authority makes a wrong decision, I can go to an independent court. That is part of the …",
+          "answer": "Rechtsstaat"
+        }
+      ],
+      "questionIds": [
+        "3",
+        "22",
+        "34",
+        "52",
+        "53",
+        "157",
+        "158",
+        "196"
+      ]
+    },
+    {
+      "id": "brd-ddr",
+      "title": "Bundesrepublik oder DDR?",
+      "titleEn": "West or East Germany (1949–1990)?",
+      "terms": [
+        {
+          "de": "Bundesrepublik",
+          "en": "Federal Republic of Germany (West Germany)",
+          "defDe": "1949 im Westen gegründet; Demokratie mit Grundgesetz, bis 1990 Hauptstadt Bonn",
+          "defEn": "founded in 1949 in the west; a democracy with the Basic Law, capital Bonn until 1990"
+        },
+        {
+          "de": "DDR",
+          "en": "German Democratic Republic (East Germany)",
+          "defDe": "1949–1990 im Osten; Diktatur der SED mit Planwirtschaft",
+          "defEn": "1949–1990 in the east; an SED dictatorship with a planned economy"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wer baute 1961 die Mauer in Berlin?",
+          "en": "Who built the Berlin Wall in 1961?",
+          "answer": "DDR"
+        },
+        {
+          "de": "Die Stasi war der Geheimdienst der …",
+          "en": "The Stasi was the secret police of the …",
+          "answer": "DDR"
+        },
+        {
+          "de": "Welcher deutsche Staat war Mitglied im Warschauer Pakt?",
+          "en": "Which German state was a member of the Warsaw Pact?",
+          "answer": "DDR"
+        },
+        {
+          "de": "Sachsen, Thüringen und Brandenburg gehörten früher zur …",
+          "en": "Saxony, Thuringia and Brandenburg used to belong to the …",
+          "answer": "DDR"
+        },
+        {
+          "de": "Konrad Adenauer war der erste Kanzler der …",
+          "en": "Konrad Adenauer was the first chancellor of the …",
+          "answer": "Bundesrepublik"
+        },
+        {
+          "de": "Welcher deutsche Staat trat 1955 der NATO bei?",
+          "en": "Which German state joined NATO in 1955?",
+          "answer": "Bundesrepublik"
+        },
+        {
+          "de": "Welcher deutsche Staat hatte die soziale Marktwirtschaft und das „Wirtschaftswunder“?",
+          "en": "Which German state had the social market economy and the 'economic miracle'?",
+          "answer": "Bundesrepublik"
+        },
+        {
+          "de": "Welcher deutsche Staat gründete 1957 mit Frankreich, Italien und den Benelux-Ländern die EWG?",
+          "en": "Which German state founded the EEC in 1957 with France, Italy and the Benelux countries?",
+          "answer": "Bundesrepublik"
+        }
+      ],
+      "questionIds": [
+        "151",
+        "165",
+        "172",
+        "183",
+        "187",
+        "202",
+        "203",
+        "207",
+        "208"
+      ]
+    },
+    {
+      "id": "gerichte",
+      "title": "Arbeitsgericht, Familiengericht, Verwaltungsgericht, Bundesverfassungsgericht",
+      "titleEn": "Which court is responsible?",
+      "terms": [
+        {
+          "de": "Arbeitsgericht",
+          "en": "labour court",
+          "defDe": "Streit zwischen Arbeitnehmer und Arbeitgeber, z. B. bei einer Kündigung",
+          "defEn": "disputes between employees and employers, e.g. about a dismissal"
+        },
+        {
+          "de": "Familiengericht",
+          "en": "family court",
+          "defDe": "Scheidung, Sorgerecht, Unterhalt",
+          "defEn": "divorce, custody, maintenance payments"
+        },
+        {
+          "de": "Verwaltungsgericht",
+          "en": "administrative court",
+          "defDe": "Streit mit einer Behörde, z. B. mit der Stadt oder der Ausländerbehörde",
+          "defEn": "disputes with a public authority, e.g. the city or the immigration office"
+        },
+        {
+          "de": "Bundesverfassungsgericht",
+          "en": "Federal Constitutional Court",
+          "defDe": "in Karlsruhe; prüft, ob Gesetze mit dem Grundgesetz vereinbar sind",
+          "defEn": "in Karlsruhe; checks whether laws are compatible with the Basic Law"
+        }
+      ],
+      "items": [
+        {
+          "de": "Mein Chef hat mir ohne Grund gekündigt. Ich klage beim …",
+          "en": "My boss fired me without a reason. I take legal action at the …",
+          "answer": "Arbeitsgericht"
+        },
+        {
+          "de": "Meine Firma zahlt seit drei Monaten meinen Lohn nicht. Zuständig ist das …",
+          "en": "My company has not paid my wages for three months. The responsible court is the …",
+          "answer": "Arbeitsgericht"
+        },
+        {
+          "de": "Ein Ehepaar lässt sich scheiden. Zuständig ist das …",
+          "en": "A married couple is getting divorced. The responsible court is the …",
+          "answer": "Familiengericht"
+        },
+        {
+          "de": "Getrennte Eltern streiten über das Sorgerecht für ihr Kind. Sie gehen zum …",
+          "en": "Separated parents disagree about custody of their child. They go to the …",
+          "answer": "Familiengericht"
+        },
+        {
+          "de": "Die Stadt lehnt meinen Antrag auf eine Baugenehmigung ab. Ich klage beim …",
+          "en": "The city rejects my application for a building permit. I take legal action at the …",
+          "answer": "Verwaltungsgericht"
+        },
+        {
+          "de": "Die Ausländerbehörde verlängert meinen Aufenthaltstitel nicht. Ich klage beim …",
+          "en": "The immigration office does not extend my residence permit. I take legal action at the …",
+          "answer": "Verwaltungsgericht"
+        },
+        {
+          "de": "Welches Gericht entscheidet, ob ein Gesetz gegen das Grundgesetz verstößt?",
+          "en": "Which court decides whether a law violates the Basic Law?",
+          "answer": "Bundesverfassungsgericht"
+        },
+        {
+          "de": "Welches Gericht in Karlsruhe ist für die Auslegung der Verfassung zuständig?",
+          "en": "Which court in Karlsruhe is responsible for interpreting the constitution?",
+          "answer": "Bundesverfassungsgericht"
+        }
+      ],
+      "questionIds": [
+        "80",
+        "136",
+        "137"
+      ]
+    },
+    {
+      "id": "justiz-berufe",
+      "title": "Richter, Rechtsanwalt, Staatsanwalt, Schöffe",
+      "titleEn": "Who does what in court?",
+      "terms": [
+        {
+          "de": "Richter",
+          "en": "judge",
+          "defDe": "leitet den Prozess und spricht das Urteil; gehört zur Judikative",
+          "defEn": "leads the trial and delivers the verdict; part of the judiciary"
+        },
+        {
+          "de": "Rechtsanwalt",
+          "en": "lawyer",
+          "defDe": "berät Menschen bei Rechtsfragen und vertritt sie vor Gericht",
+          "defEn": "advises people on legal questions and represents them in court"
+        },
+        {
+          "de": "Staatsanwalt",
+          "en": "public prosecutor",
+          "defDe": "ermittelt bei Straftaten und erhebt Anklage",
+          "defEn": "investigates crimes and brings charges"
+        },
+        {
+          "de": "Schöffe",
+          "en": "lay judge",
+          "defDe": "ehrenamtlicher Richter ohne Jurastudium; entscheidet mit über Schuld und Strafe",
+          "defEn": "volunteer judge without legal training; helps decide on guilt and sentence"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wer arbeitet am Gericht, leitet den Prozess und spricht das Urteil?",
+          "en": "Who works at the court, leads the trial and delivers the verdict?",
+          "answer": "Richter"
+        },
+        {
+          "de": "Bei einer Scheidung entscheidet am Familiengericht allein ein …",
+          "en": "In a divorce, the decision at the family court is made by a single …",
+          "answer": "Richter"
+        },
+        {
+          "de": "Ich habe Streit mit meinem Vermieter und brauche rechtlichen Rat. Ich gehe zu einem …",
+          "en": "I have a dispute with my landlord and need legal advice. I go to a …",
+          "answer": "Rechtsanwalt"
+        },
+        {
+          "de": "Wer verteidigt die angeklagte Person vor Gericht?",
+          "en": "Who defends the accused person in court?",
+          "answer": "Rechtsanwalt"
+        },
+        {
+          "de": "Wer erhebt Anklage gegen eine Person, die eine Straftat begangen haben soll?",
+          "en": "Who brings charges against a person suspected of a crime?",
+          "answer": "Staatsanwalt"
+        },
+        {
+          "de": "Wer leitet nach einer Straftat die Ermittlungen, zusammen mit der Polizei?",
+          "en": "Who leads the investigation after a crime, together with the police?",
+          "answer": "Staatsanwalt"
+        },
+        {
+          "de": "Ein Bürger ohne Jurastudium entscheidet im Strafprozess ehrenamtlich mit über Schuld und Strafe. Er ist …",
+          "en": "A citizen without legal training helps decide on guilt and sentence in a criminal trial as a volunteer. He is a …",
+          "answer": "Schöffe"
+        }
+      ],
+      "questionIds": [
+        "140",
+        "141",
+        "142",
+        "150"
+      ]
+    },
+    {
+      "id": "arbeitswelt",
+      "title": "Gewerkschaft, Arbeitgeberverband, Betriebsrat",
+      "titleEn": "Who speaks for whom at work?",
+      "terms": [
+        {
+          "de": "Gewerkschaft",
+          "en": "trade union",
+          "defDe": "vertritt die Interessen der Arbeitnehmer, z. B. ver.di oder IG Metall",
+          "defEn": "represents employees' interests, e.g. ver.di or IG Metall"
+        },
+        {
+          "de": "Arbeitgeberverband",
+          "en": "employers' association",
+          "defDe": "vertritt die Interessen der Firmen, z. B. bei Tarifverhandlungen",
+          "defEn": "represents companies' interests, e.g. in collective wage bargaining"
+        },
+        {
+          "de": "Betriebsrat",
+          "en": "works council",
+          "defDe": "von den Beschäftigten einer Firma gewählt; hilft ihnen im Betrieb",
+          "defEn": "elected by the staff of one company; helps them at their workplace"
+        }
+      ],
+      "items": [
+        {
+          "de": "Die IG Metall und ver.di sind Beispiele für eine …",
+          "en": "IG Metall and ver.di are examples of a …",
+          "answer": "Gewerkschaft"
+        },
+        {
+          "de": "Wer kann die Arbeitnehmerinnen und Arbeitnehmer zu einem Streik aufrufen?",
+          "en": "Who can call on employees to go on strike?",
+          "answer": "Gewerkschaft"
+        },
+        {
+          "de": "Wer verhandelt für die Firmen einer Branche mit den Gewerkschaften über die Löhne?",
+          "en": "Who negotiates wages with the unions on behalf of the companies in an industry?",
+          "answer": "Arbeitgeberverband"
+        },
+        {
+          "de": "Ein Zusammenschluss von Unternehmen, der ihre Interessen vertritt, heißt …",
+          "en": "An association of companies that represents their interests is called an …",
+          "answer": "Arbeitgeberverband"
+        },
+        {
+          "de": "Die Beschäftigten einer Firma wählen ihn. Er hilft ihnen bei Problemen mit dem Chef. Das ist der …",
+          "en": "The staff of a company elect it. It helps them with problems with the boss. That is the …",
+          "answer": "Betriebsrat"
+        },
+        {
+          "de": "Vor jeder Kündigung muss die Firma ihn anhören, wenn es ihn in der Firma gibt. Das ist der …",
+          "en": "Before any dismissal the company must consult it, if the company has one. That is the …",
+          "answer": "Betriebsrat"
+        }
+      ],
+      "questionIds": [
+        "101",
+        "135",
+        "286"
+      ]
+    },
+    {
+      "id": "sozialversicherung",
+      "title": "Die Zweige der Sozialversicherung",
+      "titleEn": "The branches of social insurance",
+      "terms": [
+        {
+          "de": "Krankenversicherung",
+          "en": "health insurance",
+          "defDe": "bezahlt Arzt, Krankenhaus und Medikamente",
+          "defEn": "pays for doctors, hospital treatment and medicine"
+        },
+        {
+          "de": "Rentenversicherung",
+          "en": "pension insurance",
+          "defDe": "zahlt im Alter die Rente",
+          "defEn": "pays your pension in old age"
+        },
+        {
+          "de": "Arbeitslosenversicherung",
+          "en": "unemployment insurance",
+          "defDe": "zahlt Arbeitslosengeld, wenn man die Arbeit verliert",
+          "defEn": "pays unemployment benefit if you lose your job"
+        },
+        {
+          "de": "Pflegeversicherung",
+          "en": "long-term care insurance",
+          "defDe": "hilft, wenn man dauerhaft Pflege braucht, z. B. im Alter",
+          "defEn": "helps if you need long-term care, e.g. in old age"
+        },
+        {
+          "de": "Unfallversicherung",
+          "en": "statutory accident insurance",
+          "defDe": "hilft nach Unfällen bei der Arbeit oder auf dem Arbeitsweg",
+          "defEn": "covers accidents at work or on the way to and from work"
+        }
+      ],
+      "items": [
+        {
+          "de": "Ich bin krank und gehe zum Arzt. Die Kosten bezahlt meine …",
+          "en": "I am ill and go to the doctor. The costs are paid by my …",
+          "answer": "Krankenversicherung"
+        },
+        {
+          "de": "Herr Yılmaz ist 67 und arbeitet nicht mehr. Er bekommt jeden Monat Geld von der …",
+          "en": "Mr Yılmaz is 67 and no longer works. He receives money every month from the …",
+          "answer": "Rentenversicherung"
+        },
+        {
+          "de": "Frau Novak hat ihre Arbeit verloren. Für einige Zeit bekommt sie Geld von der …",
+          "en": "Ms Novak has lost her job. For a while she receives money from the …",
+          "answer": "Arbeitslosenversicherung"
+        },
+        {
+          "de": "Eine alte Frau kann sich nicht mehr allein waschen und anziehen. Für die Hilfe zahlt die …",
+          "en": "An elderly woman can no longer wash and dress herself. The help is paid for by the …",
+          "answer": "Pflegeversicherung"
+        },
+        {
+          "de": "Ich falle auf dem Weg zur Arbeit vom Fahrrad und verletze mich. Zuständig ist die gesetzliche …",
+          "en": "I fall off my bike on the way to work and get hurt. The responsible insurance is the statutory …",
+          "answer": "Unfallversicherung"
+        },
+        {
+          "de": "Für diese Versicherung zahlt nur der Arbeitgeber die Beiträge, nicht der Arbeitnehmer. Es ist die …",
+          "en": "For this insurance only the employer pays contributions, not the employee. It is the …",
+          "answer": "Unfallversicherung"
+        }
+      ],
+      "questionIds": [
+        "36",
+        "45",
+        "97",
+        "100",
+        "285"
+      ]
+    },
+    {
+      "id": "aemter",
+      "title": "Einwohnermeldeamt, Standesamt, Ordnungsamt, Jugendamt, Finanzamt",
+      "titleEn": "Which office do I go to?",
+      "terms": [
+        {
+          "de": "Einwohnermeldeamt",
+          "en": "residents' registration office",
+          "defDe": "hier meldet man seine Wohnung an oder um (oft heißt es Bürgeramt)",
+          "defEn": "where you register your address or a move (often called Bürgeramt)"
+        },
+        {
+          "de": "Standesamt",
+          "en": "registry office",
+          "defDe": "hier heiratet man; es beurkundet auch Geburten und Todesfälle",
+          "defEn": "where you get married; it also records births and deaths"
+        },
+        {
+          "de": "Ordnungsamt",
+          "en": "public order office",
+          "defDe": "sorgt in der Gemeinde für Ordnung, z. B. bei Lärm oder Falschparken",
+          "defEn": "keeps public order in the town, e.g. noise or illegal parking"
+        },
+        {
+          "de": "Jugendamt",
+          "en": "youth welfare office",
+          "defDe": "hilft Familien und schützt Kinder, z. B. bei Erziehungsproblemen",
+          "defEn": "supports families and protects children, e.g. with parenting problems"
+        },
+        {
+          "de": "Finanzamt",
+          "en": "tax office",
+          "defDe": "hier gibt man die Steuererklärung ab; es erhebt Steuern",
+          "defEn": "where you file your tax return; it collects taxes"
+        }
+      ],
+      "items": [
+        {
+          "de": "Ich ziehe in eine neue Wohnung. Ich melde mich an beim …",
+          "en": "I am moving into a new flat. I register at the …",
+          "answer": "Einwohnermeldeamt"
+        },
+        {
+          "de": "Wir möchten heiraten. Zuerst gehen wir zum …",
+          "en": "We want to get married. First we go to the …",
+          "answer": "Standesamt"
+        },
+        {
+          "de": "Ein Baby ist geboren. Die Geburt wird beurkundet beim …",
+          "en": "A baby has been born. The birth is registered at the …",
+          "answer": "Standesamt"
+        },
+        {
+          "de": "Eltern haben Probleme bei der Erziehung ihrer Kinder. Hilfe bekommen sie beim …",
+          "en": "Parents are having problems bringing up their children. They can get help from the …",
+          "answer": "Jugendamt"
+        },
+        {
+          "de": "Ein Kind wird zu Hause geschlagen. Die Nachbarn informieren das …",
+          "en": "A child is being beaten at home. The neighbours inform the …",
+          "answer": "Jugendamt"
+        },
+        {
+          "de": "Ich schicke meine Steuererklärung an das …",
+          "en": "I send my tax return to the …",
+          "answer": "Finanzamt"
+        },
+        {
+          "de": "Mein Steuerbescheid ist falsch. Ich lege Einspruch ein beim …",
+          "en": "My tax assessment is wrong. I lodge an objection with the …",
+          "answer": "Finanzamt"
+        },
+        {
+          "de": "Ein Auto parkt seit Tagen auf dem Gehweg. Das kann ich melden beim …",
+          "en": "A car has been parked on the pavement for days. I can report it to the …",
+          "answer": "Ordnungsamt"
+        }
+      ],
+      "questionIds": [
+        "56",
+        "253",
+        "255",
+        "258",
+        "265",
+        "273",
+        "280"
+      ]
+    },
+    {
+      "id": "eu-organe",
+      "title": "Europäisches Parlament, Europäische Kommission, Europäischer Rat",
+      "titleEn": "The main EU institutions",
+      "terms": [
+        {
+          "de": "Europäisches Parlament",
+          "en": "European Parliament",
+          "defDe": "die Bürger der EU wählen es alle 5 Jahre; Sitz in Straßburg",
+          "defEn": "EU citizens elect it every 5 years; its seat is in Strasbourg"
+        },
+        {
+          "de": "Europäische Kommission",
+          "en": "European Commission",
+          "defDe": "schlägt EU-Gesetze vor und achtet darauf, dass die Länder sie einhalten",
+          "defEn": "proposes EU laws and checks that the member states follow them"
+        },
+        {
+          "de": "Europäischer Rat",
+          "en": "European Council",
+          "defDe": "Treffen der Staats- und Regierungschefs der EU-Länder; setzt die großen Ziele",
+          "defEn": "summit of the EU's heads of state or government; sets the overall direction"
+        }
+      ],
+      "items": [
+        {
+          "de": "Wen wählen die Bürgerinnen und Bürger bei der Europawahl direkt?",
+          "en": "Whom do citizens elect directly in the European election?",
+          "answer": "Europäisches Parlament"
+        },
+        {
+          "de": "Welches EU-Organ hat seinen Sitz in Straßburg?",
+          "en": "Which EU institution has its seat in Strasbourg?",
+          "answer": "Europäisches Parlament"
+        },
+        {
+          "de": "Wer schlägt neue Gesetze für die EU vor?",
+          "en": "Who proposes new laws for the EU?",
+          "answer": "Europäische Kommission"
+        },
+        {
+          "de": "Welches EU-Organ leitet Ursula von der Leyen?",
+          "en": "Which EU institution does Ursula von der Leyen head?",
+          "answer": "Europäische Kommission"
+        },
+        {
+          "de": "Welches EU-Organ achtet darauf, dass alle EU-Länder das EU-Recht einhalten?",
+          "en": "Which EU institution makes sure that all EU countries comply with EU law?",
+          "answer": "Europäische Kommission"
+        },
+        {
+          "de": "Wo treffen sich die Staats- und Regierungschefs der EU-Länder, zum Beispiel der deutsche Bundeskanzler?",
+          "en": "Where do the heads of state or government of the EU countries meet, for example the German Chancellor?",
+          "answer": "Europäischer Rat"
+        },
+        {
+          "de": "Welches EU-Organ bestimmt bei Gipfeltreffen die großen politischen Ziele der EU?",
+          "en": "Which EU institution sets the EU's overall political goals at summits?",
+          "answer": "Europäischer Rat"
+        }
+      ],
+      "questionIds": [
+        "230",
+        "232",
+        "234",
+        "238"
+      ]
+    }
+  ]
+}

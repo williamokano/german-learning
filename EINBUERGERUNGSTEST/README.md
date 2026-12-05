@@ -58,3 +58,14 @@ python3 -I scripts/einbuergerungstest/extract_images.py "$D/katalog.pdf" "$D/bam
 `join.py` prints every fuzzy match and every problem — review them, then
 re-check the answers (`git diff EINBUERGERUNGSTEST/fragen.json`) before
 committing. Needs `pdftotext`/`pdfimages` (poppler) and Pillow.
+
+## Learning data
+
+- `themen.json` — one topic per general question (8 topics; state questions form the
+  topic "Mein Bundesland" in code). Check: `python3 -I scripts/einbuergerungstest/check_themen.py EINBUERGERUNGSTEST/fragen.json EINBUERGERUNGSTEST/themen.json`
+- `begriffe.json` — "Begriffe unterscheiden" drills: 18 sets of look-alike terms
+  (Bundestag/Bundesrat, Legislative/Exekutive/Judikative …), each linked to the catalogue
+  questions where the swap matters. Check: `python3 -I scripts/einbuergerungstest/check_begriffe.py EINBUERGERUNGSTEST/fragen.json EINBUERGERUNGSTEST/begriffe.json`
+
+Time-sensitive drill items to revisit when office holders change: `spitzenaemter`
+("Friedrich Merz ist seit 2025 …") and `eu-organe` (Ursula von der Leyen leads the Commission).
