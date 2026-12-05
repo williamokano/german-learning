@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import AppShell from '../layouts/AppShell.astro';
+import EinbuergerungsTest from '../components/EinbuergerungsTest.svelte';
+
+// Einbürgerungstest / "Leben in Deutschland" practice — the full BAMF catalogue
+// (300 general + 16 × 10 state questions, EINBUERGERUNGSTEST/fragen.json).
+
+const entries = await getCollection('einbuergerung');
+// Catalogue order: general 1–300 first, then the states as listed in the file.
+const order = (id: string) => (/^\d+$/.test(id) ? Number(id) : 1000);
+const questions = entries
+  .map(e => ({ ...e.data, id: e.id }))
+  .sort((a, b) => order(a.id) - order(b.id));
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<AppShell title="Einbürgerungstest · Deutsch lernen" navKey="einbuergerungstest" variant="app">
+  <header class="page-head">
+    <h1>Einbürgerungstest</h1>
+    <p class="lead">
+      Alle 460 offiziellen Fragen „Leben in Deutschland“ — 300 allgemeine und 10 pro
+      Bundesland. Übe wie in der Prüfung: 33 Fragen, 60 Minuten, bestanden ab 17.
+    </p>
+  </header>
+
+  <EinbuergerungsTest questions={questions} base={base} client:load />
+
+  <p class="source">
+    Quelle: Bundesamt für Migration und Flüchtlinge (BAMF), Gesamtfragenkatalog,
+    Stand 07.05.2025.
+  </p>
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+  .source { margin-top: var(--space-6); font-size: var(--text-xs); color: var(--text-faint); }
+</style>

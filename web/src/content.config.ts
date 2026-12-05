@@ -1,7 +1,8 @@
 import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { ExerciseSet } from './core/content/schema';
 import { CommittedVocabSet } from './core/content/vocab';
+import { EbtQuestion } from './core/content/einbuergerung';
 
 const lessonSchema = z.object({
   level:    z.enum(['A1','A2','B1','B2','C1']).optional(),
@@ -40,4 +41,10 @@ const vocab = defineCollection({
   schema: CommittedVocabSet,
 });
 
-export const collections = { lessons, 'lessons-short': lessonsShort, exercises, vocab };
+// Einbürgerungstest catalogue: one JSON array, each object has its own `id`.
+const einbuergerung = defineCollection({
+  loader: file('../EINBUERGERUNGSTEST/fragen.json'),
+  schema: EbtQuestion,
+});
+
+export const collections = { lessons, 'lessons-short': lessonsShort, exercises, vocab, einbuergerung };

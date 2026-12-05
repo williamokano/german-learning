@@ -12,6 +12,7 @@ import { FehlerbuchService } from '@core/services/fehlerbuch';
 import { PathService } from '@core/services/path-service';
 import { PillSettingsService } from '@core/services/pill-settings-service';
 import { StudyPlanService } from '@core/services/study-plan-service';
+import { EinbuergerungService } from '@core/services/einbuergerung-service';
 
 import.meta.env.BASE_URL;
 
@@ -25,8 +26,9 @@ const fehlerbuch        = new FehlerbuchService(storage, srs);
 const path              = new PathService(storage, () => progress.passedLessonIds());
 const pillSettings      = new PillSettingsService(storage);
 const studyPlan          = new StudyPlanService(storage);
+const einbuergerung      = new EinbuergerungService(storage);
 
-export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan };
+export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan, einbuergerung };
 export type { StorageService }   from '@core/services/storage';
 export type { CourseProgress }   from '@core/services/progress';
 export type { AudioServiceInterface } from '@core/services/audio';
@@ -39,3 +41,4 @@ export type { MixItem, DailyGoal } from '@core/engine/daily-mix';
 export type { PillSettings } from '@core/services/pill-settings-service';
 export type { StudyPlan, StudyPlanDay } from '@core/engine/study-plan';
 export type { StudyPlanTarget } from '@core/services/study-plan-service';
+export type { Attempt, EbtPrefs, FeedbackMode, ExamKind } from '@core/services/einbuergerung-service';
