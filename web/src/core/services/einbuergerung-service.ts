@@ -30,7 +30,7 @@ const WORDS_KEY = 'gl:v1:einbuergerung:words';
 export const HISTORY_LIMIT = 100;
 export const DAILY_GOALS = [10, 20, 33, 50] as const;
 
-export type ExamKind = 'official' | 'custom' | 'retry' | 'topic' | 'new' | 'due';
+export type ExamKind = 'official' | 'custom' | 'retry' | 'topic' | 'new' | 'due' | 'endless';
 export type FeedbackMode = 'end' | 'instant';
 
 export interface Attempt {

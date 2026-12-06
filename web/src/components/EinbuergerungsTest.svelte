@@ -35,6 +35,8 @@
     isMastered,
     levelFor,
     longestRun,
+    nextStat,
+    pickEndless,
     readiness as readinessOf,
     streak as streakOf,
     unseenIds as unseenIdsOf,
@@ -63,7 +65,7 @@
   const PRACTICE_CAP = 50;
 
   // ── setup ────────────────────────────────────────────────────────────────
-  type Mode = 'official' | 'custom' | 'topic' | 'new' | 'due' | 'retry';
+  type Mode = 'official' | 'endless' | 'custom' | 'topic' | 'new' | 'due' | 'retry';
   let stateCode: StateCode | '' = $state('');
   let mode: Mode = $state('official');
   let customCount = $state(20);
@@ -187,8 +189,11 @@
   const item = $derived(items[current]);
   const q = $derived(item ? byId.get(item.id) : undefined);
   const chosen = $derived(answers[current] ?? null);
+  /** Endless mode always shows the solution right away. */
+  const endless = $derived(kind === 'endless');
+  const instant = $derived(feedback === 'instant' || endless);
   /** In practice mode an answered question is locked and shows the solution. */
-  const revealed = $derived(feedback === 'instant' && chosen !== null);
+  const revealed = $derived(instant && chosen !== null);
   const answeredCount = $derived(answers.filter(a => a !== null).length);
 
   function begin(nextKind: ExamKind, nextItems: ExamItem[]): void {
@@ -221,6 +226,10 @@
       case 'official':
       case 'custom':
         return begin(mode, buildExam(questions, stateCode, count));
+      case 'endless': {
+        const first = pickEndless(poolIds, stats, []);
+        return begin('endless', first ? buildRetry(questions, [first]) : []);
+      }
       case 'topic':
         return begin('topic', buildRetry(questions, pick(topicIds(topicId), PRACTICE_CAP)));
       case 'new':
@@ -236,6 +245,22 @@
   function again(): void {
     if (kind === 'retry') startRetry(weakForState.slice(0, PRACTICE_CAP));
     else startNew();
+  }
+
+  /** Endless mode: append a freshly drawn question and move to it. */
+  function nextEndless(): void {
+    const recent = items.map(i => i.id);
+    // Answers given in this session aren't stored yet, so weigh them in locally.
+    const live = { ...stats };
+    items.forEach((it, i) => {
+      const a = answers[i];
+      if (a !== null) live[it.id] = nextStat(live[it.id], a === byId.get(it.id)?.answer, new Date());
+    });
+    const id = pickEndless(poolIds, live, recent);
+    if (!id) return;
+    items = [...items, ...buildRetry(questions, [id])];
+    answers = [...answers, null];
+    go(1);
   }
 
   function startRetry(ids: string[]): void {
@@ -254,7 +279,7 @@
     if (!item || !q || revealed) return;
     const first = answers[current] === null;
     answers[current] = item.order[pos];
-    if (feedback === 'instant' && first) {
+    if (instant && first) {
       run = item.order[pos] === q.answer ? run + 1 : 0;
       bestRun = Math.max(bestRun, run);
     }
@@ -292,8 +317,19 @@
   }
 
   function requestSubmit(): void {
+    if (endless) return finishEndless();
     const open = items.length - answeredCount;
     if (open > 0 && !confirm(`${open} ${open === 1 ? 'Frage ist' : 'Fragen sind'} noch offen. Trotzdem abgeben?`)) return;
+    submit();
+  }
+
+  /** Ends an endless session: only answered questions count; none answered → back to setup. */
+  function finishEndless(): void {
+    const keep = items.map((_, i) => i).filter(i => answers[i] !== null);
+    if (keep.length === 0) return backToSetup();
+    items = keep.map(i => items[i]!);
+    answers = keep.map(i => answers[i]!);
+    current = Math.min(current, items.length - 1);
     submit();
   }
 
@@ -363,7 +399,8 @@
     if (n >= 0 && e.key.length === 1) { choose(n); e.preventDefault(); }
     else if (e.key === 'ArrowRight' || (e.key === 'Enter' && chosen !== null)) {
       if (current < items.length - 1) go(1);
-      else if (e.key === 'Enter') requestSubmit();
+      else if (endless && chosen !== null) nextEndless();
+      else if (e.key === 'Enter' && !endless) requestSubmit();
       e.preventDefault();
     } else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
     else if (e.key.toLowerCase() === 'e' && q?.help) { helpOpen = !helpOpen; e.preventDefault(); }
@@ -379,6 +416,7 @@
     topic: 'Thema',
     new: 'Neue Fragen',
     due: 'Fällige Fragen',
+    endless: 'Endlos-Modus',
   };
   const topicName = (id: string) => (id === STATE_TOPIC && isStateCode(stateCode) ? STATES[stateCode] : topics.find(t => t.id === id)?.de ?? '');
 </script>
@@ -529,6 +567,13 @@
           </span>
         </label>
         <label class="choice">
+          <input type="radio" bind:group={mode} value="endless" />
+          <span>
+            <strong>Endlos-Modus ♾️</strong>
+            <span class="choice-sub">Eine Frage nach der anderen, so lange du willst — mit Lösung sofort; falsche und fällige Fragen kommen öfter</span>
+          </span>
+        </label>
+        <label class="choice">
           <input type="radio" bind:group={mode} value="due" />
           <span>
             <strong>Fällige Wiederholung {#if stateCode}<span class="count-pill" class:hot={dueForState.length > 0}>{dueForState.length}</span>{/if}</strong>
@@ -612,6 +657,7 @@
         {/if}
       </fieldset>
 
+      {#if mode !== 'endless'}
       <fieldset class="field">
         <legend class="field-label">Lösungen anzeigen</legend>
         <label class="choice">
@@ -623,6 +669,7 @@
           <span><strong>Nach jeder Frage</strong> <span class="choice-sub">Übungsmodus mit Erklärung und Serienzähler 🔥</span></span>
         </label>
       </fieldset>
+      {/if}
 
       <div class="actions">
         <button type="button" class="btn btn-primary" disabled={startDisabled} onclick={startNew}>Los geht’s</button>
@@ -664,9 +711,11 @@
               <span class="h-date">{fmtDate(a.at)}</span>
               <span class="h-kind">{KIND_LABEL[a.kind]} · {a.state}</span>
               <span class="h-score">{a.correct}/{a.total}</span>
-              <span class="badge" class:pass={a.passed} class:fail={!a.passed}>
-                {a.passed ? 'bestanden' : 'nicht bestanden'}
-              </span>
+              {#if a.kind !== 'endless'}
+                <span class="badge" class:pass={a.passed} class:fail={!a.passed}>
+                  {a.passed ? 'bestanden' : 'nicht bestanden'}
+                </span>
+              {/if}
             </li>
           {/each}
         </ul>
@@ -676,13 +725,13 @@
   {:else if phase === 'exam' && item && q}
     <section class="card panel exam">
       <div class="exam-bar">
-        <span class="exam-progress">Frage {current + 1} von {items.length}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
-        {#if feedback === 'instant' && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
+        <span class="exam-progress">{#if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
+        {#if instant && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
         <span class="exam-clock" class:low={timed && remaining < 300}>
           {timed ? `⏱ ${formatMMSS(remaining)}` : formatMMSS(elapsed)}
         </span>
       </div>
-      <div class="bar" aria-hidden="true"><span style:width={`${(answeredCount / items.length) * 100}%`}></span></div>
+      {#if !endless}<div class="bar" aria-hidden="true"><span style:width={`${(answeredCount / items.length) * 100}%`}></span></div>{/if}
 
       {@render questionHead(q)}
 
@@ -729,17 +778,23 @@
         <button type="button" class="btn btn-ghost" disabled={current === 0} onclick={() => go(-1)}>← Zurück</button>
         {#if current < items.length - 1}
           <button type="button" class="btn btn-primary" onclick={() => go(1)}>Weiter →</button>
+        {:else if endless}
+          <span class="nav-end">
+            <button type="button" class="btn btn-secondary" onclick={finishEndless}>Beenden</button>
+            <button type="button" class="btn btn-primary" disabled={chosen === null} onclick={nextEndless}>Nächste Frage →</button>
+          </span>
         {:else}
           <button type="button" class="btn btn-primary" onclick={requestSubmit}>Test abgeben</button>
         {/if}
       </div>
 
+      {#if !endless}
       <details class="jump">
         <summary>Übersicht · {answeredCount} von {items.length} beantwortet</summary>
         <div class="dots">
           {#each items as it, i}
             {@const ans = answers[i]}
-            {@const instantOk = feedback === 'instant' && ans !== null ? ans === byId.get(it.id)?.answer : null}
+            {@const instantOk = instant && ans !== null ? ans === byId.get(it.id)?.answer : null}
             <button
               type="button"
               class="dot"
@@ -759,6 +814,7 @@
           </button>
         </div>
       </details>
+      {/if}
       <p class="kbd-hint">Tastatur: 1–4 oder A–D wählen · ← → blättern · Enter weiter · E Englisch{speechOk ? ' · L vorlesen' : ''}</p>
     </section>
 
@@ -766,12 +822,16 @@
     <section class="card panel result" class:passed={result.passed}>
       <p class="r-lead">{KIND_LABEL[kind]}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
       <p class="r-score"><strong>{result.correct}</strong> von {result.total} richtig</p>
+      {#if kind === 'endless'}
+      <p class="r-verdict">{Math.round((result.correct / result.total) * 100)} % richtig</p>
+      {:else}
       <p class="r-verdict">
         {#if result.passed}✅ Bestanden{:else}❌ Nicht bestanden{/if}
         <span class="r-mark">
           ({kind === 'official' ? 'Bestehensgrenze' : 'entspricht'} {result.passMark} von {result.total}{kind === 'official' ? '' : ' — wie 17 von 33'})
         </span>
       </p>
+      {/if}
       <p class="r-time">Zeit: {formatMMSS(Math.floor((now - startedAt) / 1000))}</p>
       {#if reward}
         <div class="reward">
@@ -931,6 +991,7 @@
   .verdict { margin: 0; font-weight: 700; color: var(--err-fg); }
   .verdict.ok { color: var(--ok-fg); }
   .nav { display: flex; justify-content: space-between; gap: var(--space-3); }
+  .nav-end { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-3); }
 
   .jump summary { cursor: pointer; font-size: var(--text-sm); color: var(--text-muted); }
   .dots { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: var(--space-3); }

@@ -89,6 +89,42 @@ export function unseenIds(poolIds: readonly string[], stats: Record<string, Ques
   return poolIds.filter(id => !stats[id]);
 }
 
+/** How many of the latest questions the endless mode keeps out of the next draw. */
+export const ENDLESS_GAP = 20;
+
+/**
+ * Next question for the endless (free-for-all) mode: a weighted random draw from
+ * the whole pool. Questions whose last answer was wrong weigh most, then due
+ * reviews, then unseen ones; questions answered right and not yet due still come
+ * up now and then. The last `ENDLESS_GAP` questions are skipped so nothing repeats
+ * straight away (unless the pool is that small).
+ */
+export function pickEndless(
+  poolIds: readonly string[],
+  stats: Record<string, QuestionStat>,
+  recent: readonly string[],
+  rng: () => number = Math.random,
+  now: Date = new Date(),
+): string | null {
+  if (poolIds.length === 0) return null;
+  const n = Math.min(ENDLESS_GAP, poolIds.length - 1);
+  const gap = new Set(n > 0 ? recent.slice(-n) : []);
+  const candidates = poolIds.filter(id => !gap.has(id));
+  const weight = (id: string): number => {
+    const s = stats[id];
+    if (!s) return 3;
+    if (!s.lastCorrect) return 5;
+    return isDue(s, now) ? 4 : 1;
+  };
+  const weights = candidates.map(weight);
+  let r = rng() * weights.reduce((a, b) => a + b, 0);
+  for (let i = 0; i < candidates.length; i++) {
+    r -= weights[i]!;
+    if (r < 0) return candidates[i]!;
+  }
+  return candidates[candidates.length - 1] ?? null;
+}
+
 // ── readiness ────────────────────────────────────────────────────────────────
 
 /** Assumed chance for a never-seen question: better than a blind guess (25 %), since many are common sense. */

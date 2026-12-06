@@ -13,6 +13,8 @@ import {
   levelFor,
   longestRun,
   nextStat,
+  pickEndless,
+  ENDLESS_GAP,
   readiness,
   bestStreak,
   streak,
@@ -247,5 +249,32 @@ describe('EinbuergerungService — skipped questions', () => {
     expect(Object.keys(svc.stats()).sort()).toEqual(['1', '2']);
     expect(svc.days()['2026-12-05']).toEqual({ answered: 2, correct: 1, xp: 12 });
     expect(svc.history()[0]).toMatchObject({ total: 10, correct: 1 });
+  });
+});
+
+describe('pickEndless (free-for-all draw)', () => {
+  const now = new Date('2026-12-06T10:00:00Z');
+  const pool = Array.from({ length: 40 }, (_, i) => String(i + 1));
+  const right: QuestionStat = { seen: 2, wrong: 0, lastCorrect: true, reps: 2, dueAt: '2026-12-20' };
+  const wrong: QuestionStat = { seen: 1, wrong: 1, lastCorrect: false, dueAt: '2026-12-07' };
+  let seed = 1;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+  it('returns null for an empty pool and the only id for a pool of one', () => {
+    expect(pickEndless([], {}, [], rng, now)).toBeNull();
+    expect(pickEndless(['7'], {}, ['7'], rng, now)).toBe('7');
+  });
+
+  it('never repeats one of the last ENDLESS_GAP questions', () => {
+    const recent = pool.slice(0, ENDLESS_GAP);
+    for (let i = 0; i < 200; i++) expect(recent).not.toContain(pickEndless(pool, {}, recent, rng, now));
+  });
+
+  it('favours wrong answers over mastered ones', () => {
+    const stats: Record<string, QuestionStat> = Object.fromEntries(pool.map(id => [id, right]));
+    stats['1'] = wrong;
+    const hits = Array.from({ length: 2000 }, () => pickEndless(pool, stats, [], rng, now)).filter(id => id === '1').length;
+    // weight 5 vs 39 × 1 → about 11 % of draws, versus 2.5 % without the boost
+    expect(hits / 2000).toBeGreaterThan(0.07);
   });
 });
