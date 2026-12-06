@@ -466,6 +466,49 @@
     scrollToCard(examEl);
   }
 
+  /**
+   * Phones: the question and all its answers should fit on one screen (between the
+   * top bar and the pinned Zurück/Weiter bar). When a card is too tall, shrink in
+   * order: the photo above the question, the answer pictures, line spacing, then the text (to 85 %).
+   */
+  function fitCard(): void {
+    const el = examEl;
+    if (!el) return;
+    for (const v of ['--fit', '--fit-img', '--stem-max']) el.style.removeProperty(v);
+    delete el.dataset.tight;
+    if (window.innerWidth > 600) return;
+    const last = el.querySelector<HTMLElement>('.options .option:last-child');
+    if (!last) return;
+    const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
+    const nav = el.querySelector<HTMLElement>('.nav');
+    const navH = nav && getComputedStyle(nav).position === 'sticky' ? nav.offsetHeight : 0;
+    const avail = window.innerHeight - bar - navH;
+    const over = () => last.getBoundingClientRect().bottom - el.getBoundingClientRect().top + 12 - avail;
+    if (over() <= 0) return;
+    const stem = el.querySelector<HTMLImageElement>('.stem-fig img');
+    if (stem && stem.offsetHeight > 0) {
+      el.style.setProperty('--stem-max', `${Math.max(90, stem.offsetHeight - over())}px`);
+      if (over() <= 0) return;
+    }
+    const optImg = el.querySelector<HTMLElement>('.opt-img');
+    if (optImg && optImg.offsetHeight > 0) {
+      const rows = Math.ceil(el.querySelectorAll('.opt-img').length / 2);
+      el.style.setProperty('--fit-img', String(Math.max(0.5, (optImg.offsetHeight - over() / rows) / optImg.offsetHeight)));
+      if (over() <= 0) return;
+    }
+    // Tighter line spacing and padding first; smaller text only if that's not enough.
+    el.dataset.tight = '';
+    if (over() <= 0) return;
+    for (const f of [0.95, 0.9, 0.85]) {
+      el.style.setProperty('--fit', String(f));
+      if (over() <= 0) return;
+    }
+  }
+
+  $effect(() => {
+    if (phase === 'exam' && current >= 0 && items.length) void tick().then(fitCard);
+  });
+
   function scrollToCard(el: HTMLElement | null | undefined): void {
     if (!el) return scrollTop();
     const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
@@ -520,7 +563,7 @@
   const topicName = (id: string) => (id === STATE_TOPIC && isStateCode(stateCode) ? STATES[stateCode] : topics.find(t => t.id === id)?.de ?? '');
 </script>
 
-<svelte:window onkeydown={onKey} />
+<svelte:window onkeydown={onKey} onresize={fitCard} />
 
 {#snippet questionHead(question: EbtItem)}
   <p class="q-tag">
@@ -810,7 +853,7 @@
     {/if}
 
   {:else if phase === 'exam' && item && q}
-    <section class="card panel exam" bind:this={examEl}>
+    <section class="card panel exam" bind:this={examEl} onloadcapture={fitCard}>
       <div class="exam-bar">
         <span class="exam-progress">{#if kasten}Karteikasten · Frage {current + 1} von {items.length}{:else if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
         {#if instant && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
@@ -1098,16 +1141,16 @@
 
   .q-tag { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); gap: var(--space-3); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-700); }
   .q-num { margin-left: auto; color: var(--text-faint); }
-  .q-text { margin: 0; font-size: var(--text-lg); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
+  .q-text { margin: 0; font-size: calc(var(--text-lg) * var(--fit, 1)); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
   .stem-fig { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); }
-  .stem-fig img { max-width: min(100%, 26rem); height: auto; border-radius: var(--radius); background: var(--surface-2); }
+  .stem-fig img { max-width: min(100%, 26rem); max-height: var(--stem-max, none); width: auto; height: auto; object-fit: contain; border-radius: var(--radius); background: var(--surface-2); }
   .stem-fig figcaption { font-size: var(--text-xs); color: var(--text-faint); }
 
   .options { display: flex; flex-direction: column; gap: var(--space-2); }
   .options.img-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .option {
-    display: flex; align-items: center; gap: var(--space-3); text-align: left; padding: 0.65rem 0.9rem;
-    font: inherit; font-size: var(--text-base); border: 1.5px solid var(--border-strong); border-radius: var(--radius);
+    display: flex; align-items: center; gap: var(--space-3); text-align: left; padding: calc(0.65rem * var(--fit, 1)) 0.9rem;
+    font: inherit; font-size: calc(var(--text-base) * var(--fit, 1)); border: 1.5px solid var(--border-strong); border-radius: var(--radius);
     background: var(--surface); color: var(--text); cursor: pointer;
     transition: background var(--transition), border-color var(--transition);
   }
@@ -1123,7 +1166,7 @@
   }
   .option.selected .letter { background: var(--brand-600); color: var(--text-invert); }
   .opt-text { flex: 1 1 0; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
-  .opt-img { display: block; width: 100%; height: 8rem; object-fit: contain; background: var(--surface); border-radius: var(--radius-sm); }
+  .opt-img { display: block; width: 100%; height: calc(8rem * var(--fit-img, 1)); object-fit: contain; background: var(--surface); border-radius: var(--radius-sm); }
   .compact .opt-img { height: 5.5rem; }
   .tag { margin-left: auto; font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
   .img-grid .tag { margin-left: 0; }
@@ -1135,6 +1178,9 @@
   .verdict { margin: 0; font-weight: 700; color: var(--err-fg); }
   .verdict.ok { color: var(--ok-fg); }
   .nav { display: flex; justify-content: space-between; gap: var(--space-3); }
+  .exam:global([data-tight]) .q-text, .exam:global([data-tight]) .opt-text { line-height: 1.35; }
+  .exam:global([data-tight]) .options { gap: 0.4rem; }
+  .exam:global([data-tight]) .option { padding-block: 0.45rem; }
   .mark { flex-shrink: 0; margin-left: auto; font-size: var(--text-lg); font-weight: 800; line-height: 1; }
   .img-grid .mark { position: absolute; top: 0.4rem; right: 0.5rem; }
   .img-grid .option { position: relative; }
