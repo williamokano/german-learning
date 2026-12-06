@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import { einbuergerung } from '@core/index';
   import type { Attempt, ExamKind, FeedbackMode } from '@core/index';
   import {
@@ -233,7 +233,7 @@
       now = Date.now();
       if (timed && remaining <= 0) submit();
     }, 1000);
-    scrollTop();
+    void tick().then(scrollToExam);
   }
 
   const pick = (ids: string[], n: number) => shuffle(ids).slice(0, n);
@@ -323,7 +323,7 @@
 
   function go(delta: number): void {
     const next = current + delta;
-    if (next >= 0 && next < items.length) { jumpTo(next); scrollTop(); }
+    if (next >= 0 && next < items.length) { jumpTo(next); scrollToExam(); }
   }
 
   function jumpTo(i: number): void {
@@ -428,6 +428,18 @@
 
   function scrollTop(): void {
     if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
+  }
+
+  /** The exam card, so moving between questions keeps it in view instead of jumping to the page intro. */
+  let examEl: HTMLElement | undefined = $state();
+
+  /** Brings the top of the question card just below the sticky top bar (only if it's scrolled out of view). */
+  function scrollToExam(): void {
+    if (!examEl) return scrollTop();
+    const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
+    const top = examEl.getBoundingClientRect().top;
+    if (top >= bar && top < window.innerHeight / 3) return;
+    window.scrollTo({ top: Math.max(0, window.scrollY + top - bar - 8) });
   }
 
   function onKey(e: KeyboardEvent): void {
@@ -766,7 +778,7 @@
     {/if}
 
   {:else if phase === 'exam' && item && q}
-    <section class="card panel exam">
+    <section class="card panel exam" bind:this={examEl}>
       <div class="exam-bar">
         <span class="exam-progress">{#if kasten}Karteikasten · Frage {current + 1} von {items.length}{:else if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
         {#if instant && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
@@ -865,7 +877,7 @@
               class:ok={instantOk === true}
               class:bad={instantOk === false}
               aria-label={`Frage ${i + 1}${ans !== null ? ', beantwortet' : ''}`}
-              onclick={() => jumpTo(i)}
+              onclick={() => { jumpTo(i); scrollToExam(); }}
             >{i + 1}</button>
           {/each}
         </div>
