@@ -13,6 +13,9 @@ import {
   levelFor,
   longestRun,
   nextStat,
+  boxOf,
+  isDue,
+  isProblem,
   pickEndless,
   ENDLESS_GAP,
   readiness,
@@ -25,6 +28,7 @@ import {
 import { BegriffSet, EbtQuestion, STATE_TOPIC, parseThemen } from '@core/content/einbuergerung';
 import { EinbuergerungService, wordFromGlossary } from '@core/services/einbuergerung-service';
 import type { StorageService } from '@core/services/storage';
+import { isoDate } from '@core/engine/sm2';
 
 const ROOT = resolve(__dirname, '../../../..');
 const day = (iso: string, hour = 12) => new Date(`${iso}T${String(hour).padStart(2, '0')}:00:00`);
@@ -38,51 +42,114 @@ function fakeStorage(): StorageService {
   };
 }
 
-describe('nextStat (spaced repetition per question)', () => {
-  it('schedules a right answer for tomorrow, then 6 days later', () => {
-    const a = nextStat(undefined, true, day('2026-12-01'));
-    expect(a).toMatchObject({ seen: 1, wrong: 0, lastCorrect: true, reps: 1, dueAt: '2026-12-02' });
-    const b = nextStat(a, true, day('2026-12-02'));
-    expect(b).toMatchObject({ seen: 2, reps: 2, dueAt: '2026-12-08' });
-    expect(isMastered(b)).toBe(true);
+describe('nextStat (Karteikasten)', () => {
+  it('puts a question answered right the first time in Fach 1, due tomorrow', () => {
+    expect(nextStat(undefined, true, day('2026-12-01'))).toMatchObject({ seen: 1, wrong: 0, lastCorrect: true, box: 1, dueAt: '2026-12-02' });
   });
 
-  it('brings a wrong answer back tomorrow and resets mastery', () => {
-    const mastered = nextStat(nextStat(undefined, true, day('2026-12-01')), true, day('2026-12-02'));
-    const miss = nextStat(mastered, false, day('2026-12-08'));
-    expect(miss).toMatchObject({ wrong: 1, lastCorrect: false, reps: 0, dueAt: '2026-12-09' });
-    expect(isMastered(miss)).toBe(false);
+  it('moves up one Fach per due right answer: 1 → 3 → 7 → 21 → 60 days', () => {
+    let s = nextStat(undefined, true, day('2026-12-01'));
+    const path: [string, number, string][] = [
+      ['2026-12-02', 2, '2026-12-05'],
+      ['2026-12-05', 3, '2026-12-12'],
+      ['2026-12-12', 4, '2027-01-02'],
+      ['2027-01-02', 5, '2027-03-03'],
+      ['2027-03-03', 5, '2027-05-02'],
+    ];
+    for (const [when, box, due] of path) {
+      s = nextStat(s, true, day(when));
+      expect(s).toMatchObject({ box, dueAt: due });
+    }
+    expect(isMastered(s)).toBe(true);
   });
 
-  it('does not advance the schedule for a second right answer on the same day', () => {
+  it('counts as learned only from Fach 4 — right on 3 spaced days after Fach 1', () => {
+    let s = nextStat(undefined, true, day('2026-12-01'));
+    s = nextStat(s, true, day('2026-12-02'));
+    s = nextStat(s, true, day('2026-12-05'));
+    expect(isMastered(s)).toBe(false);
+    s = nextStat(s, true, day('2026-12-12'));
+    expect(isMastered(s)).toBe(true);
+  });
+
+  it('ignores a right answer before the due day (no early promotion)', () => {
     const a = nextStat(undefined, true, day('2026-12-01', 9));
     const b = nextStat(a, true, day('2026-12-01', 18));
-    expect(b).toMatchObject({ seen: 2, reps: 1, dueAt: '2026-12-02' });
+    expect(b).toMatchObject({ seen: 2, box: 1, dueAt: '2026-12-02' });
   });
 
-  it('upgrades stats written before scheduling existed', () => {
-    const legacy: QuestionStat = { seen: 3, wrong: 1, lastCorrect: true };
-    expect(nextStat(legacy, true, day('2026-12-01'))).toMatchObject({ seen: 4, wrong: 1, reps: 1, dueAt: '2026-12-02' });
+  it('sends a wrong answer back to the Lernfach, due at once, and counts a lapse', () => {
+    let s = nextStat(undefined, true, day('2026-12-01'));
+    s = nextStat(s, true, day('2026-12-02'));
+    const miss = nextStat(s, false, day('2026-12-05'));
+    expect(miss).toMatchObject({ wrong: 1, box: 0, lapses: 1, dueAt: '2026-12-05' });
+    expect(isDue(miss, day('2026-12-05'))).toBe(true);
+    // a first-time wrong answer is not a lapse
+    expect(nextStat(undefined, false, day('2026-12-01'))).toMatchObject({ box: 0, lapses: 0 });
+  });
+
+  it('leaves the Lernfach only after 2 right answers in a row', () => {
+    let s = nextStat(undefined, false, day('2026-12-01'));
+    s = nextStat(s, true, day('2026-12-01'));
+    expect(s).toMatchObject({ box: 0, streak: 1 });
+    s = nextStat(s, false, day('2026-12-01'));
+    expect(s).toMatchObject({ box: 0, streak: 0 });
+    s = nextStat(s, true, day('2026-12-01'));
+    s = nextStat(s, true, day('2026-12-01'));
+    expect(s).toMatchObject({ box: 1, dueAt: '2026-12-02' });
+  });
+
+  it('flags a Problemfrage after 4 lapses', () => {
+    let s = nextStat(undefined, true, day('2026-12-01'));
+    for (let i = 0; i < 4; i++) {
+      expect(isProblem(s)).toBe(false);
+      s = nextStat(s, false, day('2026-12-02'));
+      s = nextStat(nextStat(s, true, day('2026-12-02')), true, day('2026-12-02'));
+    }
+    expect(s.lapses).toBe(4);
+    expect(isProblem(s)).toBe(true);
+  });
+
+  it('schedules nothing after the day before the exam', () => {
+    let s = nextStat(undefined, true, day('2026-12-01'), '2026-12-10');
+    s = nextStat(s, true, day('2026-12-02'), '2026-12-10');
+    s = nextStat(s, true, day('2026-12-05'), '2026-12-10');
+    expect(s).toMatchObject({ box: 3, dueAt: '2026-12-09' }); // +7 days would be 12-12
+    // past exam: normal intervals again
+    expect(nextStat(undefined, true, day('2026-12-20'), '2026-12-10')).toMatchObject({ dueAt: '2026-12-21' });
+  });
+
+  it('reads stats from the SM-2 era as boxes', () => {
+    expect(boxOf({ seen: 3, wrong: 1, lastCorrect: false, reps: 0 })).toBe(0);
+    expect(boxOf({ seen: 1, wrong: 0, lastCorrect: true, reps: 1 })).toBe(1);
+    expect(boxOf({ seen: 4, wrong: 0, lastCorrect: true, reps: 3 })).toBe(3);
+    expect(boxOf({ seen: 3, wrong: 1, lastCorrect: true })).toBe(1);
+    const next = nextStat({ seen: 2, wrong: 0, lastCorrect: true, reps: 2, dueAt: '2026-12-01' } as QuestionStat, true, day('2026-12-01'));
+    expect(next).toMatchObject({ seen: 3, box: 4 });
+    expect(next).not.toHaveProperty('reps');
   });
 });
 
 describe('coverage / dueIds / unseenIds', () => {
   const now = day('2026-12-10');
   const stats: Record<string, QuestionStat> = {
-    a: { seen: 2, wrong: 0, lastCorrect: true, reps: 2, dueAt: '2026-12-15' },
-    b: { seen: 1, wrong: 1, lastCorrect: false, reps: 0, dueAt: '2026-12-08' },
-    c: { seen: 1, wrong: 0, lastCorrect: true, reps: 1, dueAt: '2026-12-10' },
-    d: { seen: 1, wrong: 0, lastCorrect: true }, // legacy, unscheduled → due
-    x: { seen: 1, wrong: 1, lastCorrect: false, dueAt: '2026-12-01' }, // outside the pool
+    a: { seen: 4, wrong: 0, lastCorrect: true, box: 4, dueAt: '2026-12-30' },
+    b: { seen: 1, wrong: 1, lastCorrect: false, box: 0, dueAt: '2026-12-08' },
+    c: { seen: 1, wrong: 0, lastCorrect: true, box: 1, dueAt: '2026-12-10' },
+    d: { seen: 2, wrong: 0, lastCorrect: true, box: 2, dueAt: '2026-12-09' },
+    f: { seen: 9, wrong: 5, lastCorrect: true, box: 1, lapses: 4, dueAt: '2026-12-09' },
+    x: { seen: 1, wrong: 1, lastCorrect: false, box: 0, dueAt: '2026-12-01' }, // outside the pool
   };
-  const pool = ['a', 'b', 'c', 'd', 'e'];
+  const pool = ['a', 'b', 'c', 'd', 'e', 'f'];
 
-  it('counts seen, mastered, shaky and due within the pool only', () => {
-    expect(coverage(pool, stats, now)).toEqual({ total: 5, seen: 4, mastered: 1, shaky: 1, due: 3 });
+  it('counts per box, learned, Lernfach, due and Problemfragen within the pool only', () => {
+    expect(coverage(pool, stats, now)).toEqual({
+      total: 6, seen: 5, mastered: 1, shaky: 1, due: 4, boxes: [1, 2, 1, 0, 1, 0], problems: 1,
+    });
   });
 
-  it('orders due questions most-overdue first', () => {
-    expect(dueIds(pool, stats, now)).toEqual(['d', 'b', 'c']);
+  it('queues lowest Fach first, then most overdue', () => {
+    expect(dueIds(pool, stats, now)).toEqual(['b', 'f', 'c', 'd']);
   });
 
   it('lists never-seen questions', () => {
@@ -102,7 +169,7 @@ describe('readiness', () => {
   });
 
   it('is near-certain when everything was answered right repeatedly', () => {
-    const stats = Object.fromEntries([...general, ...state].map(id => [id, { seen: 3, wrong: 0, lastCorrect: true, reps: 3 }]));
+    const stats = Object.fromEntries([...general, ...state].map(id => [id, { seen: 3, wrong: 0, lastCorrect: true, box: 4 }]));
     const r = readiness(general, state, stats);
     expect(r.basedOn).toBe(310);
     expect(r.passChance).toBeGreaterThan(0.999);
@@ -150,7 +217,7 @@ describe('badges', () => {
     attempts: [], stats: {}, poolIds: ['1', '2', 'BY-1'], stateIds: ['BY-1'], topics: { t: ['1'] },
     bestStreak: 0, bestCombo: 0, wordsSaved: 0, perfectDrills: 0,
   };
-  const ok: QuestionStat = { seen: 2, wrong: 0, lastCorrect: true, reps: 2, dueAt: '2027-01-01' };
+  const ok: QuestionStat = { seen: 4, wrong: 0, lastCorrect: true, box: 4, dueAt: '2027-01-01' };
 
   it('earns nothing on a blank slate', () => {
     expect(earnedBadges(base)).toEqual([]);
@@ -255,8 +322,8 @@ describe('EinbuergerungService — skipped questions', () => {
 describe('pickEndless (free-for-all draw)', () => {
   const now = new Date('2026-12-06T10:00:00Z');
   const pool = Array.from({ length: 40 }, (_, i) => String(i + 1));
-  const right: QuestionStat = { seen: 2, wrong: 0, lastCorrect: true, reps: 2, dueAt: '2026-12-20' };
-  const wrong: QuestionStat = { seen: 1, wrong: 1, lastCorrect: false, dueAt: '2026-12-07' };
+  const right: QuestionStat = { seen: 4, wrong: 0, lastCorrect: true, box: 4, dueAt: '2026-12-20' };
+  const wrong: QuestionStat = { seen: 1, wrong: 1, lastCorrect: false, box: 0, dueAt: '2026-12-06' };
   let seed = 1;
   const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 
@@ -274,7 +341,35 @@ describe('pickEndless (free-for-all draw)', () => {
     const stats: Record<string, QuestionStat> = Object.fromEntries(pool.map(id => [id, right]));
     stats['1'] = wrong;
     const hits = Array.from({ length: 2000 }, () => pickEndless(pool, stats, [], rng, now)).filter(id => id === '1').length;
-    // weight 5 vs 39 × 1 → about 11 % of draws, versus 2.5 % without the boost
+    // weight 5 vs 39 × 0.5 → about 20 % of draws, versus 2.5 % without the boost
     expect(hits / 2000).toBeGreaterThan(0.07);
+  });
+});
+
+describe('EinbuergerungService — Karteikasten rounds', () => {
+  it('saves each answer at once and does not re-apply them when the round is recorded', () => {
+    const svc = new EinbuergerungService(fakeStorage());
+    const now = day('2026-12-06');
+    svc.answer('7', false, now);
+    svc.answer('7', true, now);
+    svc.answer('7', true, now);
+    expect(svc.stats()['7']).toMatchObject({ seen: 3, wrong: 1, box: 1 });
+    const { attempt, xp } = svc.record({
+      state: 'BY', kind: 'kasten', answeredIds: ['7', '7', '7'], statsSaved: true, now,
+      result: { total: 3, correct: 2, passMark: 2, passed: true, wrongIds: ['7'] }, durationSec: 30,
+    });
+    expect(svc.stats()['7']).toMatchObject({ seen: 3, wrong: 1, box: 1 });
+    expect(xp).toBe(2 * 10 + 2);
+    expect(attempt.wrongIds).toEqual(['7']);
+    expect(svc.days()[isoDate(now)]).toMatchObject({ answered: 3, correct: 2 });
+  });
+
+  it('caps intervals at the stored exam date', () => {
+    const svc = new EinbuergerungService(fakeStorage());
+    svc.setPrefs({ examDate: '2026-12-10' });
+    svc.answer('9', true, day('2026-12-06'));
+    expect(svc.stats()['9']!.dueAt).toBe('2026-12-07');
+    svc.answer('9', true, day('2026-12-07'));
+    expect(svc.stats()['9']).toMatchObject({ box: 2, dueAt: '2026-12-09' }); // +3 days would be exam day
   });
 });

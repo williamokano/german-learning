@@ -32,7 +32,10 @@
     XP,
     coverage as coverageOf,
     dueIds as dueIdsOf,
+    boxOf,
     isMastered,
+    isProblem,
+    rightCount,
     levelFor,
     longestRun,
     nextStat,
@@ -48,6 +51,7 @@
   import { formatMMSS, remainingSeconds } from '@core/engine/exam-timer';
   import EbtProgress from './ebt/EbtProgress.svelte';
   import BegriffeDrill from './ebt/BegriffeDrill.svelte';
+  import KarteikastenPanel from './ebt/KarteikastenPanel.svelte';
   import { canSpeak, speak, stopSpeaking } from './ebt/speech';
 
   let {
@@ -63,15 +67,18 @@
   const PRESETS = [10, 20, 50, 100, MAX_QUESTIONS];
   /** Longest due/weak/topic session in one go — the rest waits for the next round. */
   const PRACTICE_CAP = 50;
+  /** Karteikasten round size (box-0 repeats come on top). */
+  const KASTEN_CAP = 30;
 
   // ── setup ────────────────────────────────────────────────────────────────
-  type Mode = 'official' | 'endless' | 'custom' | 'topic' | 'new' | 'due' | 'retry';
+  type Mode = 'official' | 'endless' | 'custom' | 'topic' | 'new';
   let stateCode: StateCode | '' = $state('');
   let mode: Mode = $state('official');
   let customCount = $state(20);
   let topicId = $state('');
   let feedback: FeedbackMode = $state('end');
   let dailyGoal = $state(20);
+  let examDate: string | null = $state(null);
   let history: Attempt[] = $state([]);
   let weakIds: string[] = $state([]);
   let stats: Record<string, QuestionStat> = $state({});
@@ -86,6 +93,7 @@
     if (prefs.state) stateCode = prefs.state;
     feedback = prefs.feedback;
     dailyGoal = prefs.dailyGoal;
+    examDate = prefs.examDate;
     if (prefs.count !== OFFICIAL.total) { mode = 'custom'; customCount = prefs.count; }
     speechOk = canSpeak();
     refresh();
@@ -137,6 +145,11 @@
   const cov = $derived(stateCode ? coverageOf(poolIds, stats) : null);
   const ready = $derived(stateCode ? readinessOf(generalIds, stateIds, stats) : null);
   const recentOfficial = $derived(officialRuns.slice(-5).map(a => a.correct));
+
+  function setExamDate(date: string | null): void {
+    examDate = date;
+    einbuergerung.setPrefs({ examDate: date });
+  }
 
   function setGoal(goal: number): void {
     dailyGoal = goal;
@@ -191,7 +204,11 @@
   const chosen = $derived(answers[current] ?? null);
   /** Endless mode always shows the solution right away. */
   const endless = $derived(kind === 'endless');
-  const instant = $derived(feedback === 'instant' || endless);
+  /** Karteikasten round: saves each answer at once and repeats Lernfach questions. */
+  const kasten = $derived(kind === 'kasten');
+  const instant = $derived(feedback === 'instant' || endless || kasten);
+  /** Box move per answered position in a Karteikasten round. */
+  let moves: ({ from: number | null; to: number } | undefined)[] = $state([]);
   /** In practice mode an answered question is locked and shows the solution. */
   const revealed = $derived(instant && chosen !== null);
   const answeredCount = $derived(answers.filter(a => a !== null).length);
@@ -204,6 +221,7 @@
     answers = nextItems.map(() => null);
     run = 0;
     bestRun = 0;
+    moves = [];
     toast = [];
     jumpTo(0);
     startedAt = Date.now();
@@ -234,16 +252,18 @@
         return begin('topic', buildRetry(questions, pick(topicIds(topicId), PRACTICE_CAP)));
       case 'new':
         return begin('new', buildRetry(questions, pick(unseenForState, count)));
-      case 'due':
-        return begin('due', buildRetry(questions, dueForState.slice(0, PRACTICE_CAP)));
-      case 'retry':
-        return startRetry(weakForState.slice(0, PRACTICE_CAP));
     }
+  }
+
+  /** Karteikasten round over today's due questions, in queue order (lowest Fach first). */
+  function startKasten(): void {
+    begin('kasten', dueForState.slice(0, KASTEN_CAP).flatMap(id => buildRetry(questions, [id])));
   }
 
   /** Same settings again from the result screen (a new draw for random modes). */
   function again(): void {
     if (kind === 'retry') startRetry(weakForState.slice(0, PRACTICE_CAP));
+    else if (kind === 'kasten') startKasten();
     else startNew();
   }
 
@@ -270,9 +290,7 @@
   const startDisabled = $derived(
     !stateCode ||
       (mode === 'topic' && topicIds(topicId).length === 0) ||
-      (mode === 'new' && unseenForState.length === 0) ||
-      (mode === 'due' && dueForState.length === 0) ||
-      (mode === 'retry' && weakForState.length === 0),
+      (mode === 'new' && unseenForState.length === 0),
   );
 
   function choose(pos: number): void {
@@ -283,6 +301,24 @@
       run = item.order[pos] === q.answer ? run + 1 : 0;
       bestRun = Math.max(bestRun, run);
     }
+    if (kasten && first) kastenAnswer(item.id, item.order[pos] === q.answer);
+  }
+
+  /**
+   * Saves a Karteikasten answer at once and, while the question is still in the
+   * Lernfach, queues it again a few questions later (unless it's already pending).
+   */
+  function kastenAnswer(id: string, correct: boolean): void {
+    const before = stats[id];
+    const after = einbuergerung.answer(id, correct);
+    stats = { ...stats, [id]: after };
+    moves[current] = { from: before ? boxOf(before) : null, to: boxOf(after) };
+    if (boxOf(after) !== 0) return;
+    if (items.some((it, i) => i > current && it.id === id && answers[i] === null)) return;
+    const at = Math.min(items.length, current + 3 + Math.floor(Math.random() * 3));
+    items = [...items.slice(0, at), ...buildRetry(questions, [id]), ...items.slice(at)];
+    answers = [...answers.slice(0, at), null, ...answers.slice(at)];
+    moves = [...moves.slice(0, at), undefined, ...moves.slice(at)];
   }
 
   function go(delta: number): void {
@@ -317,18 +353,19 @@
   }
 
   function requestSubmit(): void {
-    if (endless) return finishEndless();
+    if (endless || kasten) return finishOpen();
     const open = items.length - answeredCount;
     if (open > 0 && !confirm(`${open} ${open === 1 ? 'Frage ist' : 'Fragen sind'} noch offen. Trotzdem abgeben?`)) return;
     submit();
   }
 
-  /** Ends an endless session: only answered questions count; none answered → back to setup. */
-  function finishEndless(): void {
+  /** Ends an endless/Karteikasten round: only answered questions count; none answered → back to setup. */
+  function finishOpen(): void {
     const keep = items.map((_, i) => i).filter(i => answers[i] !== null);
     if (keep.length === 0) return backToSetup();
     items = keep.map(i => items[i]!);
     answers = keep.map(i => answers[i]!);
+    moves = keep.map(i => moves[i]);
     current = Math.min(current, items.length - 1);
     submit();
   }
@@ -354,6 +391,7 @@
       result,
       durationSec: (Date.now() - startedAt) / 1000,
       combo,
+      statsSaved: kind === 'kasten',
     });
     refresh();
     const badges = syncBadges();
@@ -417,7 +455,24 @@
     new: 'Neue Fragen',
     due: 'Fällige Fragen',
     endless: 'Endlos-Modus',
+    kasten: 'Karteikasten',
   };
+  const fachName = (b: number) => (b === 0 ? 'Lernfach' : `Fach ${b}`);
+  /** Karteikasten round summary per question, start Fach vs. end Fach: moved up vs. fell back. */
+  const kastenSummary = $derived.by(() => {
+    const net = new Map<string, { from: number | null; to: number }>();
+    moves.forEach((m, i) => {
+      const id = items[i]?.id;
+      if (!m || !id) return;
+      const seen = net.get(id);
+      net.set(id, { from: seen ? seen.from : m.from, to: m.to });
+    });
+    const all = [...net.values()];
+    return {
+      up: all.filter(m => m.from === null || m.to > m.from).length,
+      back: all.filter(m => m.from !== null && m.to < m.from).length,
+    };
+  });
   const topicName = (id: string) => (id === STATE_TOPIC && isStateCode(stateCode) ? STATES[stateCode] : topics.find(t => t.id === id)?.de ?? '');
 </script>
 
@@ -430,6 +485,7 @@
     {:else}
       Allgemeine Frage
     {/if}
+    {#if isProblem(stats[question.id])}<span class="problem-tag" title="Schon oft falsch beantwortet — lies die Erklärung genau">⚠ Problemfrage</span>{/if}
     <span class="q-num">Nr. {question.id}</span>
   </p>
   <p class="q-text">
@@ -541,6 +597,9 @@
         badges={game.badges}
         onGoal={setGoal}
       />
+      {#if cov}
+        <KarteikastenPanel coverage={cov} due={dueForState.length} {examDate} onStart={startKasten} onExamDate={setExamDate} />
+      {/if}
     {/if}
 
     <section class="card panel">
@@ -571,13 +630,6 @@
           <span>
             <strong>Endlos-Modus ♾️</strong>
             <span class="choice-sub">Eine Frage nach der anderen, so lange du willst — mit Lösung sofort; falsche und fällige Fragen kommen öfter</span>
-          </span>
-        </label>
-        <label class="choice">
-          <input type="radio" bind:group={mode} value="due" />
-          <span>
-            <strong>Fällige Wiederholung {#if stateCode}<span class="count-pill" class:hot={dueForState.length > 0}>{dueForState.length}</span>{/if}</strong>
-            <span class="choice-sub">Fragen, die du heute wiederholen solltest — richtige kommen seltener, falsche schon morgen wieder</span>
           </span>
         </label>
         <label class="choice">
@@ -618,13 +670,6 @@
             {/each}
           </div>
         {/if}
-        <label class="choice">
-          <input type="radio" bind:group={mode} value="retry" />
-          <span>
-            <strong>Schwache Fragen {#if stateCode}<span class="count-pill">{weakForState.length}</span>{/if}</strong>
-            <span class="choice-sub">Alle Fragen, die du zuletzt falsch beantwortet hast</span>
-          </span>
-        </label>
         <label class="choice">
           <input type="radio" bind:group={mode} value="custom" />
           <span>
@@ -676,9 +721,7 @@
       </div>
       {#if !stateCode}<p class="field-hint">Wähle zuerst dein Bundesland.</p>
       {:else if mode === 'topic' && !topicId}<p class="field-hint">Wähle ein Thema.</p>
-      {:else if mode === 'due' && dueForState.length === 0}<p class="field-hint">Heute ist nichts fällig. 🎉 Übe neue Fragen oder ein Thema.</p>
-      {:else if mode === 'new' && unseenForState.length === 0}<p class="field-hint">Du hast schon alle Fragen gesehen.</p>
-      {:else if mode === 'retry' && weakForState.length === 0}<p class="field-hint">Keine schwachen Fragen — sehr gut!</p>{/if}
+      {:else if mode === 'new' && unseenForState.length === 0}<p class="field-hint">Du hast schon alle Fragen gesehen.</p>{/if}
     </section>
 
     <section class="card panel more">
@@ -711,7 +754,7 @@
               <span class="h-date">{fmtDate(a.at)}</span>
               <span class="h-kind">{KIND_LABEL[a.kind]} · {a.state}</span>
               <span class="h-score">{a.correct}/{a.total}</span>
-              {#if a.kind !== 'endless'}
+              {#if a.kind !== 'endless' && a.kind !== 'kasten'}
                 <span class="badge" class:pass={a.passed} class:fail={!a.passed}>
                   {a.passed ? 'bestanden' : 'nicht bestanden'}
                 </span>
@@ -725,7 +768,7 @@
   {:else if phase === 'exam' && item && q}
     <section class="card panel exam">
       <div class="exam-bar">
-        <span class="exam-progress">{#if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
+        <span class="exam-progress">{#if kasten}Karteikasten · Frage {current + 1} von {items.length}{:else if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
         {#if instant && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
         <span class="exam-clock" class:low={timed && remaining < 300}>
           {timed ? `⏱ ${formatMMSS(remaining)}` : formatMMSS(elapsed)}
@@ -768,19 +811,38 @@
       </div>
 
       {#if revealed}
+        {@const move = kasten ? moves[current] : undefined}
+        {@const st = stats[q.id]}
         <p class="verdict" class:ok={chosen === q.answer} role="status">
           {chosen === q.answer ? `Richtig! +${XP.correct} XP` : 'Leider falsch.'}
+          {#if move}
+            <span class="move">
+              {#if move.from === null}→ {fachName(move.to)}
+              {:else if move.to === move.from}{fachName(move.to)}{move.to === 0 ? ' — kommt gleich nochmal' : ''}
+              {:else}{fachName(move.from)} → {fachName(move.to)}{/if}
+            </span>
+          {/if}
         </p>
+        {#if kasten && st}<p class="tally">Bisher: ✓ {rightCount(st)} · ✗ {st.wrong}</p>{/if}
         {@render explain(q, chosen)}
       {/if}
 
       <div class="nav">
         <button type="button" class="btn btn-ghost" disabled={current === 0} onclick={() => go(-1)}>← Zurück</button>
-        {#if current < items.length - 1}
+        {#if kasten}
+          <span class="nav-end">
+            {#if current < items.length - 1}
+              <button type="button" class="btn btn-secondary" onclick={finishOpen}>Beenden</button>
+              <button type="button" class="btn btn-primary" onclick={() => go(1)}>Weiter →</button>
+            {:else}
+              <button type="button" class="btn btn-primary" disabled={chosen === null} onclick={finishOpen}>Runde beenden</button>
+            {/if}
+          </span>
+        {:else if current < items.length - 1}
           <button type="button" class="btn btn-primary" onclick={() => go(1)}>Weiter →</button>
         {:else if endless}
           <span class="nav-end">
-            <button type="button" class="btn btn-secondary" onclick={finishEndless}>Beenden</button>
+            <button type="button" class="btn btn-secondary" onclick={finishOpen}>Beenden</button>
             <button type="button" class="btn btn-primary" disabled={chosen === null} onclick={nextEndless}>Nächste Frage →</button>
           </span>
         {:else}
@@ -788,7 +850,7 @@
         {/if}
       </div>
 
-      {#if !endless}
+      {#if !endless && !kasten}
       <details class="jump">
         <summary>Übersicht · {answeredCount} von {items.length} beantwortet</summary>
         <div class="dots">
@@ -822,8 +884,11 @@
     <section class="card panel result" class:passed={result.passed}>
       <p class="r-lead">{KIND_LABEL[kind]}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
       <p class="r-score"><strong>{result.correct}</strong> von {result.total} richtig</p>
-      {#if kind === 'endless'}
+      {#if kind === 'endless' || kind === 'kasten'}
       <p class="r-verdict">{Math.round((result.correct / result.total) * 100)} % richtig</p>
+      {#if kind === 'kasten'}
+        <p class="r-time">⬆ {kastenSummary.up} aufgestiegen · ⬇ {kastenSummary.back} zurückgefallen</p>
+      {/if}
       {:else}
       <p class="r-verdict">
         {#if result.passed}✅ Bestanden{:else}❌ Nicht bestanden{/if}
@@ -952,8 +1017,8 @@
   .bar { height: 4px; background: var(--surface-3); border-radius: var(--radius-pill); overflow: hidden; }
   .bar span { display: block; height: 100%; background: var(--brand-500); transition: width var(--transition); }
 
-  .q-tag { margin: 0; display: flex; justify-content: space-between; gap: var(--space-3); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-700); }
-  .q-num { color: var(--text-faint); }
+  .q-tag { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); gap: var(--space-3); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-700); }
+  .q-num { margin-left: auto; color: var(--text-faint); }
   .q-text { margin: 0; font-size: var(--text-lg); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
   .stem-fig { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); }
   .stem-fig img { max-width: min(100%, 26rem); height: auto; border-radius: var(--radius); background: var(--surface-2); }
@@ -991,6 +1056,9 @@
   .verdict { margin: 0; font-weight: 700; color: var(--err-fg); }
   .verdict.ok { color: var(--ok-fg); }
   .nav { display: flex; justify-content: space-between; gap: var(--space-3); }
+  .problem-tag { font-size: var(--text-xs); font-weight: 700; color: var(--warn-fg); background: var(--warn-bg); padding: 0.05rem 0.5rem; border-radius: var(--radius-pill); text-transform: none; letter-spacing: 0; }
+  .move { margin-left: 0.4rem; font-weight: 600; color: var(--text-muted); }
+  .tally { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
   .nav-end { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-3); }
 
   .jump summary { cursor: pointer; font-size: var(--text-sm); color: var(--text-muted); }
