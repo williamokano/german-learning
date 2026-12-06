@@ -57,6 +57,9 @@
   --text-subtle: #556274;
   --text-faint:  #5f6b7d;  /* ≥ 4.5:1 on every light surface (WCAG AA) */
   --text-invert: #ffffff;
+  /* Picture popup: always dark behind photos, light text and controls on top (both themes). */
+  --media-scrim: #0b0d12;
+  --on-media: #ffffff;
 
   --border:        #e2e8f0;
   --border-strong: #cbd5e1;

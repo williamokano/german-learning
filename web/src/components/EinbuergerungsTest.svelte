@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, tick } from 'svelte';
   import { einbuergerung } from '@core/index';
   import type { Attempt, ExamKind, FeedbackMode } from '@core/index';
   import {
@@ -212,6 +212,9 @@
   /** In practice mode an answered question is locked and shows the solution. */
   const revealed = $derived(instant && chosen !== null);
   const answeredCount = $derived(answers.filter(a => a !== null).length);
+  /** Only a full test (official or custom size) gets Bestanden / Nicht bestanden; practice rounds just show the score. */
+  const examLike = $derived(kind === 'official' || kind === 'custom');
+  const skipped = $derived(answers.length - answeredCount);
 
   function begin(nextKind: ExamKind, nextItems: ExamItem[]): void {
     if (!isStateCode(stateCode) || nextItems.length === 0) return;
@@ -233,7 +236,7 @@
       now = Date.now();
       if (timed && remaining <= 0) submit();
     }, 1000);
-    scrollTop();
+    void tick().then(scrollToExam);
   }
 
   const pick = (ids: string[], n: number) => shuffle(ids).slice(0, n);
@@ -302,6 +305,20 @@
       bestRun = Math.max(bestRun, run);
     }
     if (kasten && first) kastenAnswer(item.id, item.order[pos] === q.answer);
+    if (instant) void tick().then(showVerdict);
+  }
+
+  /** The right/wrong line under the options in practice mode. */
+  let verdictEl: HTMLElement | undefined = $state();
+
+  /**
+   * On a phone the verdict and explanation land below the fold, so the learner
+   * couldn't see whether they were right. Scroll just enough to show it.
+   */
+  function showVerdict(): void {
+    if (!verdictEl) return;
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    verdictEl.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
   }
 
   /**
@@ -323,11 +340,12 @@
 
   function go(delta: number): void {
     const next = current + delta;
-    if (next >= 0 && next < items.length) { jumpTo(next); scrollTop(); }
+    if (next >= 0 && next < items.length) { jumpTo(next); scrollToExam(); }
   }
 
   function jumpTo(i: number): void {
     current = i;
+    ask = null;
     helpOpen = false;
     activeTerm = null;
     stopSpeaking();
@@ -352,10 +370,20 @@
     activeTerm = activeTerm?.qid === qid && activeTerm.term.de === term.de ? null : { qid, term };
   }
 
+  /** In-page confirmation (instead of the browser's confirm()) for handing in with open questions, or quitting. */
+  let ask: 'submit' | 'cancel' | null = $state(null);
+  let askEl: HTMLElement | undefined = $state();
+  /** Positions (0-based) of questions still without an answer. */
+  const openPositions = $derived(answers.flatMap((a, i) => (a === null ? [i] : [])));
+
+  function openAsk(what: 'submit' | 'cancel'): void {
+    ask = what;
+    void tick().then(() => askEl?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+  }
+
   function requestSubmit(): void {
     if (endless || kasten) return finishOpen();
-    const open = items.length - answeredCount;
-    if (open > 0 && !confirm(`${open} ${open === 1 ? 'Frage ist' : 'Fragen sind'} noch offen. Trotzdem abgeben?`)) return;
+    if (openPositions.length > 0) return openAsk('submit');
     submit();
   }
 
@@ -404,7 +432,7 @@
     };
     showAll = false;
     phase = 'result';
-    scrollTop();
+    void tick().then(() => scrollToCard(document.querySelector<HTMLElement>('.ebt .result')));
   }
 
   function backToSetup(): void {
@@ -430,8 +458,73 @@
     if (typeof window !== 'undefined') window.scrollTo({ top: 0 });
   }
 
+  /** The exam card, so moving between questions keeps it in view instead of jumping to the page intro. */
+  let examEl: HTMLElement | undefined = $state();
+
+  /** Brings the top of the question card just below the sticky top bar (only if it's scrolled out of view). */
+  function scrollToExam(): void {
+    scrollToCard(examEl);
+  }
+
+  /**
+   * Phones: the question and all its answers should fit on one screen (between the
+   * top bar and the pinned Zurück/Weiter bar). When a card is too tall, shrink in
+   * order: the photo above the question, line spacing, then the text (to 85 %).
+   * Questions whose answers are pictures are left as they are.
+   */
+  function fitCard(): void {
+    const el = examEl;
+    if (!el) return;
+    for (const v of ['--fit', '--stem-max']) el.style.removeProperty(v);
+    delete el.dataset.tight;
+    // Picture answers (e.g. Landeswappen) already work well as they are: leave them alone.
+    if (window.innerWidth > 600 || el.querySelector('.opt-img')) return;
+    const last = el.querySelector<HTMLElement>('.options .option:last-child');
+    if (!last) return;
+    const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
+    const nav = el.querySelector<HTMLElement>('.nav');
+    const navH = nav && getComputedStyle(nav).position === 'sticky' ? nav.offsetHeight : 0;
+    const avail = window.innerHeight - bar - navH;
+    const over = () => last.getBoundingClientRect().bottom - el.getBoundingClientRect().top + 12 - avail;
+    if (over() <= 0) return;
+    const stem = el.querySelector<HTMLImageElement>('.stem-fig img');
+    if (stem && stem.offsetHeight > 0) {
+      el.style.setProperty('--stem-max', `${Math.max(90, stem.offsetHeight - over())}px`);
+      if (over() <= 0) return;
+    }
+    // Tighter line spacing and padding first; smaller text only if that's not enough.
+    el.dataset.tight = '';
+    if (over() <= 0) return;
+    for (const f of [0.95, 0.9, 0.85]) {
+      el.style.setProperty('--fit', String(f));
+      if (over() <= 0) return;
+    }
+  }
+
+  $effect(() => {
+    if (phase === 'exam' && current >= 0 && items.length) void tick().then(fitCard);
+  });
+
+  function scrollToCard(el: HTMLElement | null | undefined): void {
+    if (!el) return scrollTop();
+    const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
+    const top = el.getBoundingClientRect().top;
+    if (top >= bar && top < window.innerHeight / 3) return;
+    window.scrollTo({ top: Math.max(0, window.scrollY + top - bar - 8) });
+  }
+
+  // ── picture popup ────────────────────────────────────────────────────────
+  /** Question photos show as a cropped preview of fixed size; tapping opens the whole picture. */
+  let zoom: { src: string; credit?: string } | null = $state(null);
+  let zoomDlg: HTMLDialogElement | undefined = $state();
+
+  function openZoom(src: string, credit?: string): void {
+    zoom = { src, credit };
+    void tick().then(() => zoomDlg?.showModal());
+  }
+
   function onKey(e: KeyboardEvent): void {
-    if (phase !== 'exam' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (zoom || phase !== 'exam' || e.metaKey || e.ctrlKey || e.altKey) return;
     if ((e.target as HTMLElement | null)?.closest('input, select, textarea')) return;
     const n = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
     if (n >= 0 && e.key.length === 1) { choose(n); e.preventDefault(); }
@@ -476,7 +569,7 @@
   const topicName = (id: string) => (id === STATE_TOPIC && isStateCode(stateCode) ? STATES[stateCode] : topics.find(t => t.id === id)?.de ?? '');
 </script>
 
-<svelte:window onkeydown={onKey} />
+<svelte:window onkeydown={onKey} onresize={fitCard} />
 
 {#snippet questionHead(question: EbtItem)}
   <p class="q-tag">
@@ -505,8 +598,14 @@
     {@render termCard(activeTerm.term, question.id)}
   {/if}
   {#if question.imageMode === 'stem' && question.images}
+    {@const src = imgSrc(question.images[0])}
     <figure class="stem-fig">
-      <img src={imgSrc(question.images[0])} alt="Abbildung zur Frage" loading="lazy" />
+      <button type="button" class="zoom-thumb" aria-label="Bild vergrößern" onclick={() => openZoom(src, question.imageCredit)}>
+        <img {src} alt="Abbildung zur Frage" loading="lazy" />
+        <span class="zoom-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg>
+        </span>
+      </button>
       {#if question.imageCredit}<figcaption>{question.imageCredit}</figcaption>{/if}
     </figure>
   {/if}
@@ -766,7 +865,7 @@
     {/if}
 
   {:else if phase === 'exam' && item && q}
-    <section class="card panel exam">
+    <section class="card panel exam" bind:this={examEl} onloadcapture={fitCard}>
       <div class="exam-bar">
         <span class="exam-progress">{#if kasten}Karteikasten · Frage {current + 1} von {items.length}{:else if endless}Frage {current + 1} · {answers.filter((a, i) => a !== null && a === byId.get(items[i]!.id)?.answer).length} richtig{:else}Frage {current + 1} von {items.length}{/if}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}</span>
         {#if instant && run >= 3}<span class="combo" aria-live="polite">🔥 {run} in Folge</span>{/if}
@@ -806,6 +905,8 @@
             onclick={() => choose(pos)}
           >
             {@render optionBody(q, original, pos, helpOpen || revealed)}
+            {#if revealed && original === q.answer}<span class="mark" aria-label="richtig">✓</span>
+            {:else if revealed && chosen === original}<span class="mark" aria-label="falsch">✗</span>{/if}
           </button>
         {/each}
       </div>
@@ -813,8 +914,8 @@
       {#if revealed}
         {@const move = kasten ? moves[current] : undefined}
         {@const st = stats[q.id]}
-        <p class="verdict" class:ok={chosen === q.answer} role="status">
-          {chosen === q.answer ? `Richtig! +${XP.correct} XP` : 'Leider falsch.'}
+        <p class="verdict" class:ok={chosen === q.answer} role="status" bind:this={verdictEl}>
+          {chosen === q.answer ? `✓ Richtig! +${XP.correct} XP` : '✗ Leider falsch.'}
           {#if move}
             <span class="move">
               {#if move.from === null}→ {fachName(move.to)}
@@ -825,6 +926,36 @@
         </p>
         {#if kasten && st}<p class="tally">Bisher: ✓ {rightCount(st)} · ✗ {st.wrong}</p>{/if}
         {@render explain(q, chosen)}
+      {:else if chosen !== null}
+        <p class="saved-hint" role="status">Antwort gespeichert — ob sie richtig ist, siehst du nach dem Abgeben (wie in der echten Prüfung).</p>
+      {/if}
+
+      {#if ask}
+        <div class="ask" role="alertdialog" aria-labelledby="ask-title" bind:this={askEl}>
+          {#if ask === 'submit'}
+            <p id="ask-title" class="ask-title">
+              {openPositions.length === 1 ? 'Eine Frage ist' : `${openPositions.length} Fragen sind`} noch nicht beantwortet
+            </p>
+            <p class="ask-text">Offene Fragen zählen als falsch. Tippe eine Nummer an, um sie noch zu beantworten.</p>
+            <div class="ask-open">
+              {#each openPositions.slice(0, 40) as i}
+                <button type="button" class="dot" onclick={() => { jumpTo(i); scrollToExam(); }}>{i + 1}</button>
+              {/each}
+              {#if openPositions.length > 40}<span class="ask-text">…</span>{/if}
+            </div>
+            <div class="ask-actions">
+              <button type="button" class="btn btn-primary" onclick={() => { jumpTo(openPositions[0]!); scrollToExam(); }}>Zur ersten offenen Frage</button>
+              <button type="button" class="btn btn-ghost" onclick={() => { ask = null; submit(); }}>Trotzdem abgeben</button>
+            </div>
+          {:else}
+            <p id="ask-title" class="ask-title">Test abbrechen?</p>
+            <p class="ask-text">Das Ergebnis wird nicht gespeichert.</p>
+            <div class="ask-actions">
+              <button type="button" class="btn btn-secondary" onclick={() => (ask = null)}>Weitermachen</button>
+              <button type="button" class="btn btn-ghost danger" onclick={() => { ask = null; backToSetup(); }}>Abbrechen</button>
+            </div>
+          {/if}
+        </div>
       {/if}
 
       <div class="nav">
@@ -865,13 +996,13 @@
               class:ok={instantOk === true}
               class:bad={instantOk === false}
               aria-label={`Frage ${i + 1}${ans !== null ? ', beantwortet' : ''}`}
-              onclick={() => jumpTo(i)}
+              onclick={() => { jumpTo(i); scrollToExam(); }}
             >{i + 1}</button>
           {/each}
         </div>
         <div class="jump-actions">
           <button type="button" class="btn btn-sm btn-secondary" onclick={requestSubmit}>Jetzt abgeben</button>
-          <button type="button" class="btn btn-sm btn-ghost" onclick={() => { if (confirm('Test abbrechen? Das Ergebnis wird nicht gespeichert.')) backToSetup(); }}>
+          <button type="button" class="btn btn-sm btn-ghost" onclick={() => openAsk('cancel')}>
             Abbrechen
           </button>
         </div>
@@ -881,10 +1012,13 @@
     </section>
 
   {:else if phase === 'result' && result}
-    <section class="card panel result" class:passed={result.passed}>
+    <section class="card panel result" class:passed={examLike ? result.passed : result.correct === result.total}>
       <p class="r-lead">{KIND_LABEL[kind]}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
       <p class="r-score"><strong>{result.correct}</strong> von {result.total} richtig</p>
-      {#if kind === 'endless' || kind === 'kasten'}
+      {#if skipped > 0}
+        <p class="r-split">✓ {result.correct} richtig · ✗ {result.total - result.correct - skipped} falsch · <strong>{skipped} nicht beantwortet</strong></p>
+      {/if}
+      {#if !examLike}
       <p class="r-verdict">{Math.round((result.correct / result.total) * 100)} % richtig</p>
       {#if kind === 'kasten'}
         <p class="r-time">⬆ {kastenSummary.up} aufgestiegen · ⬇ {kastenSummary.back} zurückgefallen</p>
@@ -951,7 +1085,7 @@
                   </div>
                 {/each}
               </div>
-              {#if ans === null}<p class="field-hint">Nicht beantwortet.</p>{/if}
+              {#if ans === null}<p class="skip-note">Nicht beantwortet — zählt als falsch.</p>{/if}
               {@render explain(rq, ans)}
             </li>
           {/if}
@@ -962,6 +1096,17 @@
   {:else if phase === 'drill'}
     <BegriffeDrill sets={begriffe} onExit={backToSetup} onFinish={drillFinished} />
   {/if}
+
+  <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
+  <dialog class="zoom" bind:this={zoomDlg} aria-label="Bild vergrößert" onclose={() => (zoom = null)} onclick={e => { if (e.target === zoomDlg) zoomDlg?.close(); }}>
+    {#if zoom}
+      <button type="button" class="zoom-close" aria-label="Schließen" onclick={() => zoomDlg?.close()}>✕</button>
+      <figure>
+        <img src={zoom.src} alt="Abbildung zur Frage, vergrößert" />
+        {#if zoom.credit}<figcaption>{zoom.credit}</figcaption>{/if}
+      </figure>
+    {/if}
+  </dialog>
 </div>
 
 <style>
@@ -1019,16 +1164,41 @@
 
   .q-tag { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); gap: var(--space-3); font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-700); }
   .q-num { margin-left: auto; color: var(--text-faint); }
-  .q-text { margin: 0; font-size: var(--text-lg); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
+  .q-text { margin: 0; font-size: calc(var(--text-lg) * var(--fit, 1)); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
   .stem-fig { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); }
-  .stem-fig img { max-width: min(100%, 26rem); height: auto; border-radius: var(--radius); background: var(--surface-2); }
+  /* Fixed-size, cropped preview; the full picture opens in the popup. */
+  .zoom-thumb {
+    position: relative; display: block; width: 100%; max-width: 26rem; padding: 0; border: 0;
+    border-radius: var(--radius); overflow: hidden; background: var(--surface-2); cursor: zoom-in;
+  }
+  .stem-fig .zoom-thumb img { display: block; width: 100%; height: var(--stem-max, 11rem); object-fit: cover; object-position: center 35%; }
+  @media (min-width: 601px) { .stem-fig .zoom-thumb img { height: var(--stem-max, 14rem); } }
+  .zoom-icon {
+    position: absolute; right: 0.5rem; bottom: 0.5rem; display: grid; place-items: center; width: 2rem; height: 2rem;
+    border-radius: 50%; background: rgb(0 0 0 / 0.6); color: var(--on-media); pointer-events: none;
+  }
+  .zoom-thumb:focus-visible { outline: 2px solid var(--brand-600); outline-offset: 2px; }
+  dialog.zoom {
+    width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--space-4);
+    border: 0; background: var(--media-scrim); color: var(--on-media);
+  }
+  dialog.zoom[open] { display: grid; place-items: center; }
+  dialog.zoom::backdrop { background: var(--media-scrim); }
+  dialog.zoom figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 100%; max-height: 100%; }
+  dialog.zoom img { max-width: 100%; max-height: calc(100dvh - 6rem); object-fit: contain; border-radius: var(--radius-sm); }
+  dialog.zoom figcaption { font-size: var(--text-xs); color: rgb(255 255 255 / 0.75); text-align: center; }
+  .zoom-close {
+    position: fixed; top: calc(var(--space-3) + env(safe-area-inset-top)); right: var(--space-3); width: 2.75rem; height: 2.75rem;
+    display: grid; place-items: center; border-radius: 50%; border: 0; font-size: 1.25rem; cursor: pointer;
+    background: rgb(255 255 255 / 0.15); color: var(--on-media);
+  }
   .stem-fig figcaption { font-size: var(--text-xs); color: var(--text-faint); }
 
   .options { display: flex; flex-direction: column; gap: var(--space-2); }
   .options.img-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .option {
-    display: flex; align-items: center; gap: var(--space-3); text-align: left; padding: 0.65rem 0.9rem;
-    font: inherit; font-size: var(--text-base); border: 1.5px solid var(--border-strong); border-radius: var(--radius);
+    display: flex; align-items: center; gap: var(--space-3); text-align: left; padding: calc(0.65rem * var(--fit, 1)) 0.9rem;
+    font: inherit; font-size: calc(var(--text-base) * var(--fit, 1)); border: 1.5px solid var(--border-strong); border-radius: var(--radius);
     background: var(--surface); color: var(--text); cursor: pointer;
     transition: background var(--transition), border-color var(--transition);
   }
@@ -1056,6 +1226,22 @@
   .verdict { margin: 0; font-weight: 700; color: var(--err-fg); }
   .verdict.ok { color: var(--ok-fg); }
   .nav { display: flex; justify-content: space-between; gap: var(--space-3); }
+  .exam:global([data-tight]) .q-text, .exam:global([data-tight]) .opt-text { line-height: 1.35; }
+  .exam:global([data-tight]) .options { gap: 0.4rem; }
+  .exam:global([data-tight]) .option { padding-block: 0.45rem; }
+  .mark { flex-shrink: 0; margin-left: auto; font-size: var(--text-lg); font-weight: 800; line-height: 1; }
+  .img-grid .mark { position: absolute; top: 0.4rem; right: 0.5rem; }
+  .img-grid .option { position: relative; }
+  .saved-hint { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  /* Phones: keep Zurück / Weiter pinned to the bottom of the screen, so the next step is always one tap away. */
+  @media (max-width: 600px) {
+    .exam .nav {
+      position: sticky; bottom: 0; z-index: 4;
+      margin-inline: calc(-1 * var(--space-4)); padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+      background: var(--surface); border-top: 1px solid var(--border);
+    }
+    .verdict { scroll-margin-bottom: 5rem; }
+  }
   .problem-tag { font-size: var(--text-xs); font-weight: 700; color: var(--warn-fg); background: var(--warn-bg); padding: 0.05rem 0.5rem; border-radius: var(--radius-pill); text-transform: none; letter-spacing: 0; }
   .move { margin-left: 0.4rem; font-weight: 600; color: var(--text-muted); }
   .tally { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
@@ -1083,6 +1269,19 @@
   .r-score strong { font-size: var(--text-3xl); }
   .r-verdict { margin: 0; font-size: var(--text-lg); font-weight: 700; }
   .r-mark { font-size: var(--text-sm); font-weight: 400; color: var(--text-muted); }
+  .r-split { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  .r-split strong, .skip-note { color: var(--warn-fg); }
+  .skip-note { margin: 0; font-size: var(--text-sm); font-weight: 600; }
+  .ask {
+    display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4);
+    border: 1.5px solid var(--warn-border); border-radius: var(--radius);
+    background: var(--warn-bg); scroll-margin-bottom: 6rem;
+  }
+  .ask-title { margin: 0; font-weight: 700; color: var(--text); }
+  .ask-text { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  .ask-open { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .ask-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .ask-actions .danger { color: var(--err-fg); }
   .r-time { margin: 0; font-size: var(--text-sm); color: var(--text-faint); }
 
   .review-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
