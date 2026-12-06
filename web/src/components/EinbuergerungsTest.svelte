@@ -517,8 +517,18 @@
     window.scrollTo({ top: Math.max(0, window.scrollY + top - bar - 8) });
   }
 
+  // ── picture popup ────────────────────────────────────────────────────────
+  /** Question photos show as a cropped preview of fixed size; tapping opens the whole picture. */
+  let zoom: { src: string; credit?: string } | null = $state(null);
+  let zoomDlg: HTMLDialogElement | undefined = $state();
+
+  function openZoom(src: string, credit?: string): void {
+    zoom = { src, credit };
+    void tick().then(() => zoomDlg?.showModal());
+  }
+
   function onKey(e: KeyboardEvent): void {
-    if (phase !== 'exam' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (zoom || phase !== 'exam' || e.metaKey || e.ctrlKey || e.altKey) return;
     if ((e.target as HTMLElement | null)?.closest('input, select, textarea')) return;
     const n = '1234'.indexOf(e.key) >= 0 ? '1234'.indexOf(e.key) : 'abcd'.indexOf(e.key.toLowerCase());
     if (n >= 0 && e.key.length === 1) { choose(n); e.preventDefault(); }
@@ -592,8 +602,14 @@
     {@render termCard(activeTerm.term, question.id)}
   {/if}
   {#if question.imageMode === 'stem' && question.images}
+    {@const src = imgSrc(question.images[0])}
     <figure class="stem-fig">
-      <img src={imgSrc(question.images[0])} alt="Abbildung zur Frage" loading="lazy" />
+      <button type="button" class="zoom-thumb" aria-label="Bild vergrößern" onclick={() => openZoom(src, question.imageCredit)}>
+        <img {src} alt="Abbildung zur Frage" loading="lazy" />
+        <span class="zoom-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" /></svg>
+        </span>
+      </button>
       {#if question.imageCredit}<figcaption>{question.imageCredit}</figcaption>{/if}
     </figure>
   {/if}
@@ -1084,6 +1100,17 @@
   {:else if phase === 'drill'}
     <BegriffeDrill sets={begriffe} onExit={backToSetup} onFinish={drillFinished} />
   {/if}
+
+  <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
+  <dialog class="zoom" bind:this={zoomDlg} aria-label="Bild vergrößert" onclose={() => (zoom = null)} onclick={e => { if (e.target === zoomDlg) zoomDlg?.close(); }}>
+    {#if zoom}
+      <button type="button" class="zoom-close" aria-label="Schließen" onclick={() => zoomDlg?.close()}>✕</button>
+      <figure>
+        <img src={zoom.src} alt="Abbildung zur Frage, vergrößert" />
+        {#if zoom.credit}<figcaption>{zoom.credit}</figcaption>{/if}
+      </figure>
+    {/if}
+  </dialog>
 </div>
 
 <style>
@@ -1143,7 +1170,32 @@
   .q-num { margin-left: auto; color: var(--text-faint); }
   .q-text { margin: 0; font-size: calc(var(--text-lg) * var(--fit, 1)); font-weight: 650; color: var(--text); line-height: var(--leading-snug); }
   .stem-fig { margin: 0; display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); }
-  .stem-fig img { max-width: min(100%, 26rem); max-height: var(--stem-max, none); width: auto; height: auto; object-fit: contain; border-radius: var(--radius); background: var(--surface-2); }
+  /* Fixed-size, cropped preview; the full picture opens in the popup. */
+  .zoom-thumb {
+    position: relative; display: block; width: 100%; max-width: 26rem; padding: 0; border: 0;
+    border-radius: var(--radius); overflow: hidden; background: var(--surface-2); cursor: zoom-in;
+  }
+  .stem-fig .zoom-thumb img { display: block; width: 100%; height: var(--stem-max, 11rem); object-fit: cover; object-position: center 35%; }
+  @media (min-width: 601px) { .stem-fig .zoom-thumb img { height: var(--stem-max, 14rem); } }
+  .zoom-icon {
+    position: absolute; right: 0.5rem; bottom: 0.5rem; display: grid; place-items: center; width: 2rem; height: 2rem;
+    border-radius: 50%; background: rgb(0 0 0 / 0.6); color: #fff; pointer-events: none;
+  }
+  .zoom-thumb:focus-visible { outline: 2px solid var(--brand-600); outline-offset: 2px; }
+  dialog.zoom {
+    width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--space-4);
+    border: 0; background: #0b0d12; color: #fff;
+  }
+  dialog.zoom[open] { display: grid; place-items: center; }
+  dialog.zoom::backdrop { background: #0b0d12; }
+  dialog.zoom figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 100%; max-height: 100%; }
+  dialog.zoom img { max-width: 100%; max-height: calc(100dvh - 6rem); object-fit: contain; border-radius: var(--radius-sm); }
+  dialog.zoom figcaption { font-size: var(--text-xs); color: rgb(255 255 255 / 0.75); text-align: center; }
+  .zoom-close {
+    position: fixed; top: calc(var(--space-3) + env(safe-area-inset-top)); right: var(--space-3); width: 2.75rem; height: 2.75rem;
+    display: grid; place-items: center; border-radius: 50%; border: 0; font-size: 1.25rem; cursor: pointer;
+    background: rgb(255 255 255 / 0.15); color: #fff;
+  }
   .stem-fig figcaption { font-size: var(--text-xs); color: var(--text-faint); }
 
   .options { display: flex; flex-direction: column; gap: var(--space-2); }
