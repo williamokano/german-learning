@@ -1,5 +1,5 @@
 // EinbuergerungService — remembers Einbürgerungstest attempts, per-question stats and
-// spaced-repetition schedule, the learner's setup, daily XP log, saved words and
+// Karteikasten box, the learner's setup, daily XP log, saved words and
 // earned badges. Everything sits under gl:v1:einbuergerung:* so the Sicherung
 // backup picks it up automatically.
 
@@ -9,6 +9,7 @@ import type { ExamResult } from '@core/engine/einbuergerung';
 import { isoDate } from '@core/engine/sm2';
 import {
   XP,
+  boxOf,
   bestStreak,
   earnedBadges,
   examXp,
@@ -30,7 +31,7 @@ const WORDS_KEY = 'gl:v1:einbuergerung:words';
 export const HISTORY_LIMIT = 100;
 export const DAILY_GOALS = [10, 20, 33, 50] as const;
 
-export type ExamKind = 'official' | 'custom' | 'retry' | 'topic' | 'new' | 'due' | 'endless';
+export type ExamKind = 'official' | 'custom' | 'retry' | 'topic' | 'new' | 'due' | 'endless' | 'kasten';
 export type FeedbackMode = 'end' | 'instant';
 
 export interface Attempt {
@@ -51,6 +52,8 @@ export interface EbtPrefs {
   feedback: FeedbackMode;
   /** Questions per day that count as "goal reached". */
   dailyGoal: number;
+  /** Test date (YYYY-MM-DD): no Karteikasten review gets scheduled after it. */
+  examDate: string | null;
 }
 
 /** Gamification bookkeeping that can't be derived from history/stats. */
@@ -73,7 +76,7 @@ export interface SavedWord {
   at: string;
 }
 
-const DEFAULT_PREFS: EbtPrefs = { state: null, count: 33, feedback: 'end', dailyGoal: 20 };
+const DEFAULT_PREFS: EbtPrefs = { state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null };
 
 const isRecord = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 
@@ -133,6 +136,8 @@ export class EinbuergerungService {
    * stat + schedule, logs the day's XP and keeps the best right-answer streak.
    * Skipped questions still count as wrong in the score, but they weren't really
    * seen, so they leave the stats and the repetition schedule alone.
+   * Karteikasten sessions save every answer as it happens (`answer`), so they pass
+   * `statsSaved` and every answered occurrence in `answeredIds` (repeats included).
    */
   record(input: {
     state: StateCode;
@@ -143,6 +148,8 @@ export class EinbuergerungService {
     durationSec: number;
     /** Longest run of right answers in this exam. */
     combo?: number;
+    /** Stats were already updated answer by answer. */
+    statsSaved?: boolean;
     now?: Date;
   }): { attempt: Attempt; xp: number } {
     const { result } = input;
@@ -156,20 +163,31 @@ export class EinbuergerungService {
       passMark: result.passMark,
       passed: result.passed,
       durationSec: Math.max(0, Math.round(input.durationSec)),
-      wrongIds: result.wrongIds,
+      wrongIds: [...new Set(result.wrongIds)],
     };
     this.storage.set(HISTORY_KEY, [...this.history(), attempt].slice(-HISTORY_LIMIT));
 
-    const wrong = new Set(result.wrongIds);
-    const stats = this.stats();
-    for (const id of input.answeredIds) stats[id] = nextStat(stats[id], !wrong.has(id), now);
-    this.storage.set(STATS_KEY, stats);
+    if (!input.statsSaved) {
+      const wrong = new Set(result.wrongIds);
+      const stats = this.stats();
+      const examDate = this.prefs().examDate;
+      for (const id of input.answeredIds) stats[id] = nextStat(stats[id], !wrong.has(id), now, examDate);
+      this.storage.set(STATS_KEY, stats);
+    }
 
     const answered = input.answeredIds.length;
     const xp = examXp({ correct: result.correct, answered, total: result.total, official: input.kind === 'official', passed: result.passed });
     this.logDay(answered, result.correct, xp, now);
     if (input.combo) this.bumpCombo(input.combo);
     return { attempt, xp };
+  }
+
+  /** Saves one answer straight away (Karteikasten sessions); returns the question's new state. */
+  answer(id: string, correct: boolean, now: Date = new Date()): QuestionStat {
+    const stats = this.stats();
+    stats[id] = nextStat(stats[id], correct, now, this.prefs().examDate);
+    this.storage.set(STATS_KEY, stats);
+    return stats[id]!;
   }
 
   /** Records a Begriffe drill round (no question stats — drills aren't catalogue questions). */
@@ -211,10 +229,10 @@ export class EinbuergerungService {
     return fresh;
   }
 
-  /** Ids whose latest answer was wrong — the "Schwache Fragen" pool. */
+  /** Ids in box 0 (Lernen) — answered wrong and not yet relearned. */
   weakIds(): string[] {
     return Object.entries(this.stats())
-      .filter(([, s]) => !s.lastCorrect)
+      .filter(([, s]) => boxOf(s) === 0)
       .map(([id]) => id);
   }
 
@@ -256,6 +274,7 @@ export class EinbuergerungService {
       count: Number.isInteger(raw.count) && (raw.count as number) > 0 ? (raw.count as number) : DEFAULT_PREFS.count,
       feedback: raw.feedback === 'instant' ? 'instant' : 'end',
       dailyGoal: (DAILY_GOALS as readonly number[]).includes(raw.dailyGoal as number) ? (raw.dailyGoal as number) : DEFAULT_PREFS.dailyGoal,
+      examDate: typeof raw.examDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.examDate) ? raw.examDate : null,
     };
   }
 

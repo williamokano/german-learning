@@ -90,9 +90,9 @@
         <span class="s-shaky" style:width={`${pct(coverage.shaky, coverage.total)}%`}></span>
       </div>
       <p class="legend">
-        <span><i class="s-mastered"></i>gemeistert (an 2 Tagen richtig)</span>
+        <span><i class="s-mastered"></i>gemeistert (Fach 4–5)</span>
         <span><i class="s-seen"></i>gelernt</span>
-        <span><i class="s-shaky"></i>zuletzt falsch ({coverage.shaky})</span>
+        <span><i class="s-shaky"></i>im Lernfach ({coverage.shaky})</span>
       </p>
     </div>
   {/if}

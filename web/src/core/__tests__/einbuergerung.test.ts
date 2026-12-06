@@ -180,12 +180,16 @@ describe('EinbuergerungService', () => {
     expect(svc.history()).toEqual([
       { at: '2026-12-05T10:00:00.000Z', state: 'BW', kind: 'custom', total: 3, correct: 2, passMark: 2, passed: true, durationSec: 61, wrongIds: ['5'] },
     ]);
-    expect(svc.stats()['5']).toMatchObject({ seen: 1, wrong: 1, lastCorrect: false, reps: 0, dueAt: '2026-12-06' });
+    expect(svc.stats()['5']).toMatchObject({ seen: 1, wrong: 1, lastCorrect: false, box: 0 });
+    expect(svc.stats()['1']).toMatchObject({ seen: 1, wrong: 0, box: 1 });
     expect(svc.weakIds()).toEqual(['5']);
 
-    // answering it right later takes it out of the weak pool but keeps the count
-    svc.record({ state: 'BW', kind: 'retry', answeredIds: ['5'], result: { ...result, total: 1, correct: 1, wrongIds: [] }, durationSec: 5, now: new Date('2026-12-06T10:00:00Z') });
-    expect(svc.stats()['5']).toMatchObject({ seen: 2, wrong: 1, lastCorrect: true });
+    // it leaves the Lernfach after 2 right answers in a row, keeping the count
+    const once = { ...result, total: 1, correct: 1, wrongIds: [] };
+    svc.record({ state: 'BW', kind: 'retry', answeredIds: ['5'], result: once, durationSec: 5, now: new Date('2026-12-06T10:00:00Z') });
+    expect(svc.weakIds()).toEqual(['5']);
+    svc.record({ state: 'BW', kind: 'retry', answeredIds: ['5'], result: once, durationSec: 5, now: new Date('2026-12-06T10:05:00Z') });
+    expect(svc.stats()['5']).toMatchObject({ seen: 3, wrong: 1, lastCorrect: true, box: 1 });
     expect(svc.weakIds()).toEqual([]);
   });
 
@@ -199,14 +203,18 @@ describe('EinbuergerungService', () => {
   it('sanitises stored prefs', () => {
     const storage = fakeStorage();
     storage.set('gl:v1:einbuergerung:prefs', { state: 'XX', count: -3, feedback: 'nope' });
-    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end', dailyGoal: 20 });
+    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null });
     const svc = new EinbuergerungService(storage);
     svc.setPrefs({ state: 'TH', count: 50, feedback: 'instant' });
-    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant', dailyGoal: 20 });
+    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant', dailyGoal: 20, examDate: null });
     svc.setPrefs({ dailyGoal: 33 });
     expect(svc.prefs().dailyGoal).toBe(33);
     svc.setPrefs({ dailyGoal: 7 });
     expect(svc.prefs().dailyGoal).toBe(20);
+    svc.setPrefs({ examDate: '2027-02-15' });
+    expect(svc.prefs().examDate).toBe('2027-02-15');
+    svc.setPrefs({ examDate: 'soon' as unknown as string });
+    expect(svc.prefs().examDate).toBeNull();
   });
 });
 

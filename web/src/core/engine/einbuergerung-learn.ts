@@ -1,88 +1,166 @@
-// Einbürgerungstest learning layer — spaced repetition, coverage, readiness and
+// Einbürgerungstest learning layer — Karteikasten (Leitner boxes), coverage, readiness and
 // gamification (XP, levels, streak, badges). Pure functions; storage lives in
 // EinbuergerungService and UI in the Svelte components.
 
-import { review, isoDate, type Sm2Schedule } from '@core/engine/sm2';
+import { isoDate } from '@core/engine/sm2';
 import { OFFICIAL } from '@core/engine/einbuergerung';
 
-// ── per-question state ───────────────────────────────────────────────────────
+// ── per-question state: the Karteikasten (Leitner boxes) ─────────────────────
+//
+//   Lernen (0) ──2× richtig in Folge──▶ 1 ─1 Tag─▶ 2 ─3 Tage─▶ 3 ─7 Tage─▶ 4 ✔ ─21 Tage─▶ 5 ─60 Tage─▶ 5 …
+//      ▲                                                                         │
+//      └────────────────────── any wrong answer (lapse if box ≥ 1) ──────────────┘
+//
+// A question you get right the first time starts in box 1. Only a right answer on or
+// after the due day moves it up — re-asking it minutes later proves nothing about
+// long-term memory. Box 4+ = "gelernt": out of the forced queue, back now and then as
+// a check-up that the earlier answers weren't a fluke.
+
+export const BOX_DAYS = [0, 1, 3, 7, 21, 60] as const;
+export const LAST_BOX = BOX_DAYS.length - 1;
+/** Box from which a question counts as learned (right on 3 spaced days after box 1). */
+export const LEARNED_BOX = 4;
+/** Right answers in a row that move a question out of box 0 (Lernen). */
+export const RELEARN_STREAK = 2;
+/** Lapses (wrong after having left box 0) that mark a question as a Problemfrage. */
+export const PROBLEM_LAPSES = 4;
 
 export interface QuestionStat {
   seen: number;
   wrong: number;
-  /** Whether the most recent answer was right — "still shaky" vs. "fixed now". */
+  /** Whether the most recent answer was right. */
   lastCorrect: boolean;
-  // SM-2 schedule (absent on stats written before spaced repetition existed).
-  reps?: number;
-  intervalDays?: number;
-  ease?: number;
+  /** Karteikasten box 0–5 (absent on stats written before the boxes existed). */
+  box?: number;
+  /** Right answers in a row while in box 0. */
+  streak?: number;
+  /** Times it fell back to box 0 after having been learned once. */
+  lapses?: number;
   dueAt?: string; // local calendar date YYYY-MM-DD
   lastAt?: string; // local calendar date of the latest answer
+  /** Legacy SM-2 repetitions — only read to place old stats in a box. */
+  reps?: number;
+}
+
+/** The question's box; stats from the SM-2 era map onto it (wrong → 0, right on 2+ days → 3). */
+export function boxOf(s: QuestionStat): number {
+  if (typeof s.box === 'number') return s.box;
+  if (!s.lastCorrect) return 0;
+  return (s.reps ?? 0) >= 2 ? 3 : 1;
+}
+
+export const rightCount = (s: QuestionStat) => s.seen - s.wrong;
+
+function addDays(day: string, n: number): string {
+  const d = new Date(`${day}T12:00:00`);
+  d.setDate(d.getDate() + n);
+  return isoDate(d);
 }
 
 /**
- * One answer → the question's next state. Right = SM-2 "good", wrong = "again".
- * A second right answer on the same day doesn't advance the schedule (re-asking a
- * question minutes later proves nothing about long-term memory); a wrong one always resets.
+ * One answer → the question's next state (see the diagram above). With an `examDate`,
+ * no review is scheduled after the day before the exam.
  */
-export function nextStat(prev: QuestionStat | undefined, correct: boolean, now: Date = new Date()): QuestionStat {
+export function nextStat(
+  prev: QuestionStat | undefined,
+  correct: boolean,
+  now: Date = new Date(),
+  examDate?: string | null,
+): QuestionStat {
   const today = isoDate(now);
-  const base: QuestionStat = prev ?? { seen: 0, wrong: 0, lastCorrect: false };
-  const counts = { seen: base.seen + 1, wrong: base.wrong + (correct ? 0 : 1), lastCorrect: correct, lastAt: today };
-  if (correct && base.lastAt === today && base.lastCorrect && base.dueAt) {
-    return { ...base, ...counts };
+  const counts = {
+    seen: (prev?.seen ?? 0) + 1,
+    wrong: (prev?.wrong ?? 0) + (correct ? 0 : 1),
+    lastCorrect: correct,
+    lastAt: today,
+  };
+  const box = prev ? boxOf(prev) : null;
+  const lapses = prev?.lapses ?? 0;
+  const at = (b: number, extra: Partial<QuestionStat> = {}): QuestionStat => {
+    let dueAt = addDays(today, BOX_DAYS[b]!);
+    if (examDate && b > 0) {
+      const cap = addDays(examDate, -1);
+      if (cap > today && dueAt > cap) dueAt = cap;
+    }
+    return { ...counts, box: b, streak: 0, lapses, dueAt, ...extra };
+  };
+
+  if (!correct) return at(0, { lapses: box !== null && box > 0 ? lapses + 1 : lapses });
+  if (box === null) return at(1);
+  if (box === 0) {
+    const streak = (prev?.streak ?? 0) + 1;
+    return streak >= RELEARN_STREAK ? at(1) : at(0, { streak });
   }
-  const schedule = review(scheduleOf(base), correct ? 'good' : 'again', now);
-  return { ...base, ...counts, ...schedule };
+  // Right before it was due: counts, but the box and schedule stay.
+  if (!isDue(prev, now)) return { ...counts, box, streak: 0, lapses, dueAt: prev!.dueAt };
+  return at(Math.min(box + 1, LAST_BOX));
 }
 
-function scheduleOf(s: QuestionStat): Sm2Schedule | null {
-  if (!s.dueAt) return null;
-  return { reps: s.reps ?? 0, intervalDays: s.intervalDays ?? 0, ease: s.ease ?? 2.5, dueAt: s.dueAt };
-}
-
-/** Right on two different days in a row — the question has stuck. */
+/** Learned: right on enough spaced days to leave the forced queue. */
 export function isMastered(s: QuestionStat | undefined): boolean {
-  return !!s && s.lastCorrect && (s.reps ?? 0) >= 2;
+  return !!s && boxOf(s) >= LEARNED_BOX;
 }
 
-/** Seen before and scheduled for today or earlier. Unseen questions are "new", not due. */
+export function isProblem(s: QuestionStat | undefined): boolean {
+  return !!s && (s.lapses ?? 0) >= PROBLEM_LAPSES;
+}
+
+/** Seen before and due today or earlier; box 0 is always due. Unseen questions are "new". */
 export function isDue(s: QuestionStat | undefined, now: Date = new Date()): boolean {
-  return !!s && (!s.dueAt || s.dueAt <= isoDate(now));
+  if (!s) return false;
+  return boxOf(s) === 0 || !s.dueAt || s.dueAt <= isoDate(now);
 }
 
 export interface Coverage {
   total: number;
   seen: number;
+  /** Learned (box ≥ 4). */
   mastered: number;
-  /** Latest answer wrong. */
+  /** In box 0 — latest answer wrong, not yet relearned. */
   shaky: number;
   due: number;
+  /** Seen questions per box, index = box. */
+  boxes: number[];
+  problems: number;
 }
 
 export function coverage(poolIds: readonly string[], stats: Record<string, QuestionStat>, now: Date = new Date()): Coverage {
-  const c: Coverage = { total: poolIds.length, seen: 0, mastered: 0, shaky: 0, due: 0 };
+  const c: Coverage = { total: poolIds.length, seen: 0, mastered: 0, shaky: 0, due: 0, boxes: BOX_DAYS.map(() => 0), problems: 0 };
   for (const id of poolIds) {
     const s = stats[id];
     if (!s) continue;
+    const box = boxOf(s);
     c.seen++;
-    if (isMastered(s)) c.mastered++;
-    if (!s.lastCorrect) c.shaky++;
+    c.boxes[box]!++;
+    if (box >= LEARNED_BOX) c.mastered++;
+    if (box === 0) c.shaky++;
     if (isDue(s, now)) c.due++;
+    if (isProblem(s)) c.problems++;
   }
   return c;
 }
 
-/** Due questions, most overdue first (wrong-last ones before right-last ones on a tie). */
-export function dueIds(poolIds: readonly string[], stats: Record<string, QuestionStat>, now: Date = new Date()): string[] {
-  return poolIds
-    .filter(id => isDue(stats[id], now))
+/**
+ * The Karteikasten queue: due questions, lowest box first, then most overdue. Ties
+ * are shuffled so the order can't be memorised as a sequence.
+ */
+export function dueIds(
+  poolIds: readonly string[],
+  stats: Record<string, QuestionStat>,
+  now: Date = new Date(),
+  rng: () => number = Math.random,
+): string[] {
+  const due = poolIds.filter(id => isDue(stats[id], now)).map(id => ({ id, tie: rng() }));
+  return due
     .sort((a, b) => {
-      const sa = stats[a]!, sb = stats[b]!;
+      const sa = stats[a.id]!, sb = stats[b.id]!;
+      const ba = boxOf(sa), bb = boxOf(sb);
+      if (ba !== bb) return ba - bb;
       const da = sa.dueAt ?? '', db = sb.dueAt ?? '';
       if (da !== db) return da < db ? -1 : 1;
-      return Number(sa.lastCorrect) - Number(sb.lastCorrect);
-    });
+      return a.tie - b.tie;
+    })
+    .map(d => d.id);
 }
 
 export function unseenIds(poolIds: readonly string[], stats: Record<string, QuestionStat>): string[] {
@@ -94,9 +172,8 @@ export const ENDLESS_GAP = 20;
 
 /**
  * Next question for the endless (free-for-all) mode: a weighted random draw from
- * the whole pool. Questions whose last answer was wrong weigh most, then due
- * reviews, then unseen ones; questions answered right and not yet due still come
- * up now and then. The last `ENDLESS_GAP` questions are skipped so nothing repeats
+ * the whole pool. Box 0 (Lernen) weighs most, then due reviews, then unseen
+ * ones; questions not yet due come up now and then, learned ones (box ≥ 4) rarely. The last `ENDLESS_GAP` questions are skipped so nothing repeats
  * straight away (unless the pool is that small).
  */
 export function pickEndless(
@@ -113,8 +190,10 @@ export function pickEndless(
   const weight = (id: string): number => {
     const s = stats[id];
     if (!s) return 3;
-    if (!s.lastCorrect) return 5;
-    return isDue(s, now) ? 4 : 1;
+    const box = boxOf(s);
+    if (box === 0) return 5;
+    if (isDue(s, now)) return 4;
+    return box >= LEARNED_BOX ? 0.5 : 1;
   };
   const weights = candidates.map(weight);
   let r = rng() * weights.reduce((a, b) => a + b, 0);
@@ -129,15 +208,16 @@ export function pickEndless(
 
 /** Assumed chance for a never-seen question: better than a blind guess (25 %), since many are common sense. */
 export const P_UNSEEN = 0.4;
+/** Recall chance by box (index = box). */
+const BOX_RECALL = [0.3, 0.88, 0.92, 0.95, 0.97, 0.98] as const;
 
 /** Estimated chance of answering this question right next time. */
 export function recallChance(s: QuestionStat | undefined): number {
   if (!s || s.seen === 0) return P_UNSEEN;
-  // Lifetime accuracy (Laplace-smoothed) blended with the latest answer, which says
-  // more about today's memory; a mastered question (right on 2+ days) is trusted most.
-  const accuracy = (s.seen - s.wrong + 1) / (s.seen + 2);
-  const latest = !s.lastCorrect ? 0.3 : isMastered(s) ? 0.97 : 0.9;
-  return 0.4 * accuracy + 0.6 * latest;
+  // Lifetime accuracy (Laplace-smoothed) blended with the box, which says more about
+  // today's memory: the higher the box, the more spaced days it was right on.
+  const accuracy = (rightCount(s) + 1) / (s.seen + 2);
+  return 0.4 * accuracy + 0.6 * BOX_RECALL[boxOf(s)]!;
 }
 
 function binomial(n: number, p: number): number[] {
