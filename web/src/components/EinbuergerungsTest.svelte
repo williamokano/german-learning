@@ -212,6 +212,9 @@
   /** In practice mode an answered question is locked and shows the solution. */
   const revealed = $derived(instant && chosen !== null);
   const answeredCount = $derived(answers.filter(a => a !== null).length);
+  /** Only a full test (official or custom size) gets Bestanden / Nicht bestanden; practice rounds just show the score. */
+  const examLike = $derived(kind === 'official' || kind === 'custom');
+  const skipped = $derived(answers.length - answeredCount);
 
   function begin(nextKind: ExamKind, nextItems: ExamItem[]): void {
     if (!isStateCode(stateCode) || nextItems.length === 0) return;
@@ -342,6 +345,7 @@
 
   function jumpTo(i: number): void {
     current = i;
+    ask = null;
     helpOpen = false;
     activeTerm = null;
     stopSpeaking();
@@ -366,10 +370,20 @@
     activeTerm = activeTerm?.qid === qid && activeTerm.term.de === term.de ? null : { qid, term };
   }
 
+  /** In-page confirmation (instead of the browser's confirm()) for handing in with open questions, or quitting. */
+  let ask: 'submit' | 'cancel' | null = $state(null);
+  let askEl: HTMLElement | undefined = $state();
+  /** Positions (0-based) of questions still without an answer. */
+  const openPositions = $derived(answers.flatMap((a, i) => (a === null ? [i] : [])));
+
+  function openAsk(what: 'submit' | 'cancel'): void {
+    ask = what;
+    void tick().then(() => askEl?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+  }
+
   function requestSubmit(): void {
     if (endless || kasten) return finishOpen();
-    const open = items.length - answeredCount;
-    if (open > 0 && !confirm(`${open} ${open === 1 ? 'Frage ist' : 'Fragen sind'} noch offen. Trotzdem abgeben?`)) return;
+    if (openPositions.length > 0) return openAsk('submit');
     submit();
   }
 
@@ -418,7 +432,7 @@
     };
     showAll = false;
     phase = 'result';
-    scrollTop();
+    void tick().then(() => scrollToCard(document.querySelector<HTMLElement>('.ebt .result')));
   }
 
   function backToSetup(): void {
@@ -449,9 +463,13 @@
 
   /** Brings the top of the question card just below the sticky top bar (only if it's scrolled out of view). */
   function scrollToExam(): void {
-    if (!examEl) return scrollTop();
+    scrollToCard(examEl);
+  }
+
+  function scrollToCard(el: HTMLElement | null | undefined): void {
+    if (!el) return scrollTop();
     const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
-    const top = examEl.getBoundingClientRect().top;
+    const top = el.getBoundingClientRect().top;
     if (top >= bar && top < window.innerHeight / 3) return;
     window.scrollTo({ top: Math.max(0, window.scrollY + top - bar - 8) });
   }
@@ -857,6 +875,34 @@
         <p class="saved-hint" role="status">Antwort gespeichert — ob sie richtig ist, siehst du nach dem Abgeben (wie in der echten Prüfung).</p>
       {/if}
 
+      {#if ask}
+        <div class="ask" role="alertdialog" aria-labelledby="ask-title" bind:this={askEl}>
+          {#if ask === 'submit'}
+            <p id="ask-title" class="ask-title">
+              {openPositions.length === 1 ? 'Eine Frage ist' : `${openPositions.length} Fragen sind`} noch nicht beantwortet
+            </p>
+            <p class="ask-text">Offene Fragen zählen als falsch. Tippe eine Nummer an, um sie noch zu beantworten.</p>
+            <div class="ask-open">
+              {#each openPositions.slice(0, 40) as i}
+                <button type="button" class="dot" onclick={() => { jumpTo(i); scrollToExam(); }}>{i + 1}</button>
+              {/each}
+              {#if openPositions.length > 40}<span class="ask-text">…</span>{/if}
+            </div>
+            <div class="ask-actions">
+              <button type="button" class="btn btn-primary" onclick={() => { jumpTo(openPositions[0]!); scrollToExam(); }}>Zur ersten offenen Frage</button>
+              <button type="button" class="btn btn-ghost" onclick={() => { ask = null; submit(); }}>Trotzdem abgeben</button>
+            </div>
+          {:else}
+            <p id="ask-title" class="ask-title">Test abbrechen?</p>
+            <p class="ask-text">Das Ergebnis wird nicht gespeichert.</p>
+            <div class="ask-actions">
+              <button type="button" class="btn btn-secondary" onclick={() => (ask = null)}>Weitermachen</button>
+              <button type="button" class="btn btn-ghost danger" onclick={() => { ask = null; backToSetup(); }}>Abbrechen</button>
+            </div>
+          {/if}
+        </div>
+      {/if}
+
       <div class="nav">
         <button type="button" class="btn btn-ghost" disabled={current === 0} onclick={() => go(-1)}>← Zurück</button>
         {#if kasten}
@@ -901,7 +947,7 @@
         </div>
         <div class="jump-actions">
           <button type="button" class="btn btn-sm btn-secondary" onclick={requestSubmit}>Jetzt abgeben</button>
-          <button type="button" class="btn btn-sm btn-ghost" onclick={() => { if (confirm('Test abbrechen? Das Ergebnis wird nicht gespeichert.')) backToSetup(); }}>
+          <button type="button" class="btn btn-sm btn-ghost" onclick={() => openAsk('cancel')}>
             Abbrechen
           </button>
         </div>
@@ -911,10 +957,13 @@
     </section>
 
   {:else if phase === 'result' && result}
-    <section class="card panel result" class:passed={result.passed}>
+    <section class="card panel result" class:passed={examLike ? result.passed : result.correct === result.total}>
       <p class="r-lead">{KIND_LABEL[kind]}{kind === 'topic' && topicId ? ` · ${topicName(topicId)}` : ''}{isStateCode(stateCode) ? ` · ${STATES[stateCode]}` : ''}</p>
       <p class="r-score"><strong>{result.correct}</strong> von {result.total} richtig</p>
-      {#if kind === 'endless' || kind === 'kasten'}
+      {#if skipped > 0}
+        <p class="r-split">✓ {result.correct} richtig · ✗ {result.total - result.correct - skipped} falsch · <strong>{skipped} nicht beantwortet</strong></p>
+      {/if}
+      {#if !examLike}
       <p class="r-verdict">{Math.round((result.correct / result.total) * 100)} % richtig</p>
       {#if kind === 'kasten'}
         <p class="r-time">⬆ {kastenSummary.up} aufgestiegen · ⬇ {kastenSummary.back} zurückgefallen</p>
@@ -981,7 +1030,7 @@
                   </div>
                 {/each}
               </div>
-              {#if ans === null}<p class="field-hint">Nicht beantwortet.</p>{/if}
+              {#if ans === null}<p class="skip-note">Nicht beantwortet — zählt als falsch.</p>{/if}
               {@render explain(rq, ans)}
             </li>
           {/if}
@@ -1126,6 +1175,19 @@
   .r-score strong { font-size: var(--text-3xl); }
   .r-verdict { margin: 0; font-size: var(--text-lg); font-weight: 700; }
   .r-mark { font-size: var(--text-sm); font-weight: 400; color: var(--text-muted); }
+  .r-split { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  .r-split strong, .skip-note { color: var(--warn-fg); }
+  .skip-note { margin: 0; font-size: var(--text-sm); font-weight: 600; }
+  .ask {
+    display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4);
+    border: 1.5px solid var(--warn-border); border-radius: var(--radius);
+    background: var(--warn-bg); scroll-margin-bottom: 6rem;
+  }
+  .ask-title { margin: 0; font-weight: 700; color: var(--text); }
+  .ask-text { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  .ask-open { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .ask-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .ask-actions .danger { color: var(--err-fg); }
   .r-time { margin: 0; font-size: var(--text-sm); color: var(--text-faint); }
 
   .review-head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); flex-wrap: wrap; }
