@@ -1,0 +1,20 @@
+{
+  "name": "Deutsch lernen",
+  "short_name": "Deutsch",
+  "description": "Deutschkurs A1–C1, Karteikarten und Einbürgerungstest — auch offline.",
+  "lang": "de",
+  "start_url": "/german-learning/",
+  "scope": "/german-learning/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2043eb",
+  "icons": [
+    { "src": "/german-learning/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/german-learning/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/german-learning/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Heute", "url": "/german-learning/today/" },
+    { "name": "Einbürgerungstest", "url": "/german-learning/einbuergerungstest/" }
+  ]
+}

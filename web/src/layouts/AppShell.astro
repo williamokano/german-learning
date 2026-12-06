@@ -33,6 +33,28 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <title>{title}</title>
+    <meta name="theme-color" content="#2043eb" />
+    <link rel="manifest" href={`${base}/manifest.webmanifest`} />
+    <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
+    <link rel="icon" href={`${base}/favicon.ico`} sizes="32x32" />
+    <link rel="apple-touch-icon" href={`${base}/icons/apple-touch-icon.png`} />
+    {import.meta.env.PROD && (
+      /* Offline support (sw.js is generated at build). Ask for persistent storage once
+         the learner has progress worth keeping, so the browser won't evict it. */
+      <script is:inline define:vars={{ base }}>
+        if ('serviceWorker' in navigator) {
+          window.addEventListener('load', function () {
+            navigator.serviceWorker.register(base + '/sw.js', { scope: base + '/' }).catch(function () {});
+            try {
+              var has = Object.keys(localStorage).some(function (k) { return k.indexOf('gl:v1:') === 0; });
+              if (has && navigator.storage && navigator.storage.persisted) {
+                navigator.storage.persisted().then(function (p) { if (!p) navigator.storage.persist(); });
+              }
+            } catch (e) { /* storage blocked */ }
+          });
+        }
+      </script>
+    )}
     {/* Set the theme before first paint so there is no light/dark flash. */}
     <script is:inline>
       (function () {
