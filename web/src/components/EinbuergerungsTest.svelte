@@ -302,6 +302,20 @@
       bestRun = Math.max(bestRun, run);
     }
     if (kasten && first) kastenAnswer(item.id, item.order[pos] === q.answer);
+    if (instant) void tick().then(showVerdict);
+  }
+
+  /** The right/wrong line under the options in practice mode. */
+  let verdictEl: HTMLElement | undefined = $state();
+
+  /**
+   * On a phone the verdict and explanation land below the fold, so the learner
+   * couldn't see whether they were right. Scroll just enough to show it.
+   */
+  function showVerdict(): void {
+    if (!verdictEl) return;
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    verdictEl.scrollIntoView({ block: 'nearest', behavior: smooth ? 'smooth' : 'auto' });
   }
 
   /**
@@ -818,6 +832,8 @@
             onclick={() => choose(pos)}
           >
             {@render optionBody(q, original, pos, helpOpen || revealed)}
+            {#if revealed && original === q.answer}<span class="mark" aria-label="richtig">✓</span>
+            {:else if revealed && chosen === original}<span class="mark" aria-label="falsch">✗</span>{/if}
           </button>
         {/each}
       </div>
@@ -825,8 +841,8 @@
       {#if revealed}
         {@const move = kasten ? moves[current] : undefined}
         {@const st = stats[q.id]}
-        <p class="verdict" class:ok={chosen === q.answer} role="status">
-          {chosen === q.answer ? `Richtig! +${XP.correct} XP` : 'Leider falsch.'}
+        <p class="verdict" class:ok={chosen === q.answer} role="status" bind:this={verdictEl}>
+          {chosen === q.answer ? `✓ Richtig! +${XP.correct} XP` : '✗ Leider falsch.'}
           {#if move}
             <span class="move">
               {#if move.from === null}→ {fachName(move.to)}
@@ -837,6 +853,8 @@
         </p>
         {#if kasten && st}<p class="tally">Bisher: ✓ {rightCount(st)} · ✗ {st.wrong}</p>{/if}
         {@render explain(q, chosen)}
+      {:else if chosen !== null}
+        <p class="saved-hint" role="status">Antwort gespeichert — ob sie richtig ist, siehst du nach dem Abgeben (wie in der echten Prüfung).</p>
       {/if}
 
       <div class="nav">
@@ -1068,6 +1086,19 @@
   .verdict { margin: 0; font-weight: 700; color: var(--err-fg); }
   .verdict.ok { color: var(--ok-fg); }
   .nav { display: flex; justify-content: space-between; gap: var(--space-3); }
+  .mark { flex-shrink: 0; margin-left: auto; font-size: var(--text-lg); font-weight: 800; line-height: 1; }
+  .img-grid .mark { position: absolute; top: 0.4rem; right: 0.5rem; }
+  .img-grid .option { position: relative; }
+  .saved-hint { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
+  /* Phones: keep Zurück / Weiter pinned to the bottom of the screen, so the next step is always one tap away. */
+  @media (max-width: 600px) {
+    .exam .nav {
+      position: sticky; bottom: 0; z-index: 4;
+      margin-inline: calc(-1 * var(--space-4)); padding: var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));
+      background: var(--surface); border-top: 1px solid var(--border);
+    }
+    .verdict { scroll-margin-bottom: 5rem; }
+  }
   .problem-tag { font-size: var(--text-xs); font-weight: 700; color: var(--warn-fg); background: var(--warn-bg); padding: 0.05rem 0.5rem; border-radius: var(--radius-pill); text-transform: none; letter-spacing: 0; }
   .move { margin-left: 0.4rem; font-weight: 600; color: var(--text-muted); }
   .tally { margin: 0; font-size: var(--text-sm); color: var(--text-muted); }
