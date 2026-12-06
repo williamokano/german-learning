@@ -469,14 +469,16 @@
   /**
    * Phones: the question and all its answers should fit on one screen (between the
    * top bar and the pinned Zurück/Weiter bar). When a card is too tall, shrink in
-   * order: the photo above the question, the answer pictures, line spacing, then the text (to 85 %).
+   * order: the photo above the question, line spacing, then the text (to 85 %).
+   * Questions whose answers are pictures are left as they are.
    */
   function fitCard(): void {
     const el = examEl;
     if (!el) return;
-    for (const v of ['--fit', '--fit-img', '--stem-max']) el.style.removeProperty(v);
+    for (const v of ['--fit', '--stem-max']) el.style.removeProperty(v);
     delete el.dataset.tight;
-    if (window.innerWidth > 600) return;
+    // Picture answers (e.g. Landeswappen) already work well as they are: leave them alone.
+    if (window.innerWidth > 600 || el.querySelector('.opt-img')) return;
     const last = el.querySelector<HTMLElement>('.options .option:last-child');
     if (!last) return;
     const bar = document.querySelector<HTMLElement>('.topbar')?.offsetHeight ?? 0;
@@ -488,12 +490,6 @@
     const stem = el.querySelector<HTMLImageElement>('.stem-fig img');
     if (stem && stem.offsetHeight > 0) {
       el.style.setProperty('--stem-max', `${Math.max(90, stem.offsetHeight - over())}px`);
-      if (over() <= 0) return;
-    }
-    const optImg = el.querySelector<HTMLElement>('.opt-img');
-    if (optImg && optImg.offsetHeight > 0) {
-      const rows = Math.ceil(el.querySelectorAll('.opt-img').length / 2);
-      el.style.setProperty('--fit-img', String(Math.max(0.5, (optImg.offsetHeight - over() / rows) / optImg.offsetHeight)));
       if (over() <= 0) return;
     }
     // Tighter line spacing and padding first; smaller text only if that's not enough.
@@ -1218,7 +1214,7 @@
   }
   .option.selected .letter { background: var(--brand-600); color: var(--text-invert); }
   .opt-text { flex: 1 1 0; min-width: 0; overflow-wrap: break-word; hyphens: auto; }
-  .opt-img { display: block; width: 100%; height: calc(8rem * var(--fit-img, 1)); object-fit: contain; background: var(--surface); border-radius: var(--radius-sm); }
+  .opt-img { display: block; width: 100%; height: 8rem; object-fit: contain; background: var(--surface); border-radius: var(--radius-sm); }
   .compact .opt-img { height: 5.5rem; }
   .tag { margin-left: auto; font-size: var(--text-xs); font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; }
   .img-grid .tag { margin-left: 0; }
