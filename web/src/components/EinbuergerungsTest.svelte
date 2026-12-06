@@ -1179,22 +1179,22 @@
   @media (min-width: 601px) { .stem-fig .zoom-thumb img { height: var(--stem-max, 14rem); } }
   .zoom-icon {
     position: absolute; right: 0.5rem; bottom: 0.5rem; display: grid; place-items: center; width: 2rem; height: 2rem;
-    border-radius: 50%; background: rgb(0 0 0 / 0.6); color: #fff; pointer-events: none;
+    border-radius: 50%; background: rgb(0 0 0 / 0.6); color: var(--on-media); pointer-events: none;
   }
   .zoom-thumb:focus-visible { outline: 2px solid var(--brand-600); outline-offset: 2px; }
   dialog.zoom {
     width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: var(--space-4);
-    border: 0; background: #0b0d12; color: #fff;
+    border: 0; background: var(--media-scrim); color: var(--on-media);
   }
   dialog.zoom[open] { display: grid; place-items: center; }
-  dialog.zoom::backdrop { background: #0b0d12; }
+  dialog.zoom::backdrop { background: var(--media-scrim); }
   dialog.zoom figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 100%; max-height: 100%; }
   dialog.zoom img { max-width: 100%; max-height: calc(100dvh - 6rem); object-fit: contain; border-radius: var(--radius-sm); }
   dialog.zoom figcaption { font-size: var(--text-xs); color: rgb(255 255 255 / 0.75); text-align: center; }
   .zoom-close {
     position: fixed; top: calc(var(--space-3) + env(safe-area-inset-top)); right: var(--space-3); width: 2.75rem; height: 2.75rem;
     display: grid; place-items: center; border-radius: 50%; border: 0; font-size: 1.25rem; cursor: pointer;
-    background: rgb(255 255 255 / 0.15); color: #fff;
+    background: rgb(255 255 255 / 0.15); color: var(--on-media);
   }
   .stem-fig figcaption { font-size: var(--text-xs); color: var(--text-faint); }
 
