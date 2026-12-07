@@ -4,6 +4,7 @@
 
 import { isoDate } from '@core/engine/sm2';
 import { OFFICIAL } from '@core/engine/einbuergerung';
+import { shuffle } from '@core/content/flashcards';
 
 // ── per-question state: the Karteikasten (Leitner boxes) ─────────────────────
 //
@@ -167,14 +168,55 @@ export function unseenIds(poolIds: readonly string[], stats: Record<string, Ques
   return poolIds.filter(id => !stats[id]);
 }
 
+/**
+ * Hard cap on the share of a test (or of the endless stream) spent on reviews: due
+ * and Lernfach questions. However many answers went wrong, the rest stays free for
+ * questions not seen yet, so the whole catalogue gets covered.
+ */
+export const REVIEW_SHARE = 0.25;
+
+/** Seen, not due yet: least recently answered first. */
+function notDueOrder(ids: readonly string[], stats: Record<string, QuestionStat>, now: Date, rng: () => number): string[] {
+  return ids
+    .filter(id => stats[id] && !isDue(stats[id], now))
+    .map(id => ({ id, at: stats[id]!.lastAt ?? '', tie: rng() }))
+    .sort((a, b) => (a.at !== b.at ? (a.at < b.at ? -1 : 1) : a.tie - b.tie))
+    .map(d => d.id);
+}
+
+/**
+ * `n` questions of `ids` for a test: at most `REVIEW_SHARE` of them reviews (Lernfach
+ * first, then most overdue), the rest unseen ones. Only when no unseen ones are
+ * left do further reviews fill the test, then the least recently answered. A plain
+ * random draw keeps repeating questions: after 10 tests of 30 out of 300, a third
+ * would still be unseen.
+ */
+export function selectForTest(
+  ids: readonly string[],
+  stats: Record<string, QuestionStat>,
+  n: number,
+  rng: () => number = Math.random,
+  now: Date = new Date(),
+): string[] {
+  const reviews = dueIds(ids, stats, now, rng);
+  const cap = Math.min(n, Math.round(n * REVIEW_SHARE));
+  const picked = reviews.slice(0, cap);
+  const unseen = shuffle(unseenIds(ids, stats), rng);
+  for (const more of [unseen, reviews.slice(cap), notDueOrder(ids, stats, now, rng)]) {
+    picked.push(...more.slice(0, n - picked.length));
+  }
+  return shuffle(picked, rng);
+}
+
 /** How many of the latest questions the endless mode keeps out of the next draw. */
 export const ENDLESS_GAP = 20;
 
 /**
- * Next question for the endless (free-for-all) mode: a weighted random draw from
- * the whole pool. Box 0 (Lernen) weighs most, then due reviews, then unseen
- * ones; questions not yet due come up now and then, learned ones (box ≥ 4) rarely. The last `ENDLESS_GAP` questions are skipped so nothing repeats
- * straight away (unless the pool is that small).
+ * Next question for the endless (free-for-all) mode. Every `1 / REVIEW_SHARE`-th
+ * draw is a review slot (Lernfach first, then most overdue); the others go to
+ * unseen questions. A slot with nothing to offer falls back to the other kind,
+ * then to the least recently answered question. The last `ENDLESS_GAP` questions
+ * are skipped so nothing repeats straight away (unless the pool is that small).
  */
 export function pickEndless(
   poolIds: readonly string[],
@@ -187,21 +229,12 @@ export function pickEndless(
   const n = Math.min(ENDLESS_GAP, poolIds.length - 1);
   const gap = new Set(n > 0 ? recent.slice(-n) : []);
   const candidates = poolIds.filter(id => !gap.has(id));
-  const weight = (id: string): number => {
-    const s = stats[id];
-    if (!s) return 3;
-    const box = boxOf(s);
-    if (box === 0) return 5;
-    if (isDue(s, now)) return 4;
-    return box >= LEARNED_BOX ? 0.5 : 1;
-  };
-  const weights = candidates.map(weight);
-  let r = rng() * weights.reduce((a, b) => a + b, 0);
-  for (let i = 0; i < candidates.length; i++) {
-    r -= weights[i]!;
-    if (r < 0) return candidates[i]!;
-  }
-  return candidates[candidates.length - 1] ?? null;
+  const every = Math.round(1 / REVIEW_SHARE);
+  const reviewSlot = recent.length % every === every - 1;
+  const reviews = dueIds(candidates, stats, now, rng);
+  const unseen = shuffle(unseenIds(candidates, stats), rng);
+  const [first, second] = reviewSlot ? [reviews, unseen] : [unseen, reviews];
+  return first[0] ?? second[0] ?? notDueOrder(candidates, stats, now, rng)[0] ?? null;
 }
 
 // ── readiness ────────────────────────────────────────────────────────────────

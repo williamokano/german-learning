@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
   import { einbuergerung } from '@core/index';
-  import type { Attempt, ExamKind, FeedbackMode } from '@core/index';
+  import type { Attempt, ExamKind, FeedbackMode, Selection } from '@core/index';
   import {
     STATES,
     STATE_CODES,
@@ -40,6 +40,7 @@
     longestRun,
     nextStat,
     pickEndless,
+    selectForTest,
     readiness as readinessOf,
     streak as streakOf,
     unseenIds as unseenIdsOf,
@@ -77,6 +78,7 @@
   let customCount = $state(20);
   let topicId = $state('');
   let feedback: FeedbackMode = $state('end');
+  let selection: Selection = $state('smart');
   let dailyGoal = $state(20);
   let examDate: string | null = $state(null);
   let history: Attempt[] = $state([]);
@@ -92,6 +94,7 @@
     const prefs = einbuergerung.prefs();
     if (prefs.state) stateCode = prefs.state;
     feedback = prefs.feedback;
+    selection = prefs.selection;
     dailyGoal = prefs.dailyGoal;
     examDate = prefs.examDate;
     if (prefs.count !== OFFICIAL.total) { mode = 'custom'; customCount = prefs.count; }
@@ -218,7 +221,7 @@
 
   function begin(nextKind: ExamKind, nextItems: ExamItem[]): void {
     if (!isStateCode(stateCode) || nextItems.length === 0) return;
-    einbuergerung.setPrefs({ state: stateCode, count: mode === 'custom' ? count : OFFICIAL.total, feedback });
+    einbuergerung.setPrefs({ state: stateCode, count: mode === 'custom' ? count : OFFICIAL.total, feedback, selection });
     kind = nextKind;
     items = nextItems;
     answers = nextItems.map(() => null);
@@ -246,7 +249,10 @@
     switch (mode) {
       case 'official':
       case 'custom':
-        return begin(mode, buildExam(questions, stateCode, count));
+        // Same format as the real test either way; 'smart' asks unseen questions first and caps reviews.
+        return begin(mode, selection === 'smart'
+          ? buildExam(questions, stateCode, count, Math.random, (ids, n) => selectForTest(ids, stats, n))
+          : buildExam(questions, stateCode, count));
       case 'endless': {
         const first = pickEndless(poolIds, stats, []);
         return begin('endless', first ? buildRetry(questions, [first]) : []);
@@ -800,6 +806,20 @@
           </div>
         {/if}
       </fieldset>
+
+      {#if mode === 'official' || mode === 'custom'}
+      <fieldset class="field">
+        <legend class="field-label">Fragenauswahl</legend>
+        <label class="choice">
+          <input type="radio" bind:group={selection} value="smart" />
+          <span><strong>Lernoptimiert</strong> <span class="choice-sub">zuerst neue Fragen, höchstens ¼ Wiederholungen</span></span>
+        </label>
+        <label class="choice">
+          <input type="radio" bind:group={selection} value="random" />
+          <span><strong>Zufällig</strong> <span class="choice-sub">30 + 3 Fragen ganz zufällig, wie in der echten Prüfung</span></span>
+        </label>
+      </fieldset>
+      {/if}
 
       {#if mode !== 'endless'}
       <fieldset class="field">

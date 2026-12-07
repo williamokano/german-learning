@@ -33,6 +33,8 @@ export const DAILY_GOALS = [10, 20, 33, 50] as const;
 
 export type ExamKind = 'official' | 'custom' | 'retry' | 'topic' | 'new' | 'due' | 'endless' | 'kasten';
 export type FeedbackMode = 'end' | 'instant';
+/** How a test picks its questions: unseen first with reviews capped, or a plain random draw like the real test. */
+export type Selection = 'smart' | 'random';
 
 export interface Attempt {
   at: string; // ISO timestamp of submission
@@ -54,6 +56,7 @@ export interface EbtPrefs {
   dailyGoal: number;
   /** Test date (YYYY-MM-DD): no Karteikasten review gets scheduled after it. */
   examDate: string | null;
+  selection: Selection;
 }
 
 /** Gamification bookkeeping that can't be derived from history/stats. */
@@ -76,7 +79,7 @@ export interface SavedWord {
   at: string;
 }
 
-const DEFAULT_PREFS: EbtPrefs = { state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null };
+const DEFAULT_PREFS: EbtPrefs = { state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null, selection: 'smart' };
 
 const isRecord = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 
@@ -275,6 +278,7 @@ export class EinbuergerungService {
       feedback: raw.feedback === 'instant' ? 'instant' : 'end',
       dailyGoal: (DAILY_GOALS as readonly number[]).includes(raw.dailyGoal as number) ? (raw.dailyGoal as number) : DEFAULT_PREFS.dailyGoal,
       examDate: typeof raw.examDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.examDate) ? raw.examDate : null,
+      selection: raw.selection === 'random' ? 'random' : 'smart',
     };
   }
 

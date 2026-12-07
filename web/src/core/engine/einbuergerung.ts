@@ -43,24 +43,29 @@ function toItems(questions: EbtQuestion[], rng: () => number): ExamItem[] {
   return questions.map(q => ({ id: q.id, order: shuffle([0, 1, 2, 3], rng) }));
 }
 
+/** Picks `n` of `ids` for an exam. */
+export type Select = (ids: string[], n: number) => string[];
+
 /**
- * Draws a fresh exam: random general + state questions (see `composition`), mixed
+ * Draws a fresh exam: general + state questions (see `composition`), mixed
  * together, each with its options in a new random order — the same question seen
- * twice will usually (not always) show its options differently.
+ * twice will usually (not always) show its options differently. `select` chooses
+ * the questions of each part; by default a plain random draw.
  */
 export function buildExam(
   catalogue: EbtQuestion[],
   state: StateCode,
   count: number,
   rng: () => number = Math.random,
+  select: Select = (ids, n) => shuffle(ids, rng).slice(0, n),
 ): ExamItem[] {
   const { general, state: nState } = composition(count);
-  const generalPool = catalogue.filter(q => q.part === 'general');
-  const statePool = catalogue.filter(q => q.part === 'state' && q.state === state);
+  const byId = new Map(catalogue.map(q => [q.id, q]));
+  const ids = (keep: (q: EbtQuestion) => boolean) => catalogue.filter(keep).map(q => q.id);
   const picked = [
-    ...shuffle(generalPool, rng).slice(0, general),
-    ...shuffle(statePool, rng).slice(0, nState),
-  ];
+    ...select(ids(q => q.part === 'general'), general),
+    ...select(ids(q => q.part === 'state' && q.state === state), nState),
+  ].map(id => byId.get(id)!);
   return toItems(shuffle(picked, rng), rng);
 }
 

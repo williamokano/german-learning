@@ -41,4 +41,4 @@ export type { MixItem, DailyGoal } from '@core/engine/daily-mix';
 export type { PillSettings } from '@core/services/pill-settings-service';
 export type { StudyPlan, StudyPlanDay } from '@core/engine/study-plan';
 export type { StudyPlanTarget } from '@core/services/study-plan-service';
-export type { Attempt, EbtPrefs, FeedbackMode, ExamKind } from '@core/services/einbuergerung-service';
+export type { Attempt, EbtPrefs, FeedbackMode, ExamKind, Selection } from '@core/services/einbuergerung-service';

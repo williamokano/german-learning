@@ -203,10 +203,10 @@ describe('EinbuergerungService', () => {
   it('sanitises stored prefs', () => {
     const storage = fakeStorage();
     storage.set('gl:v1:einbuergerung:prefs', { state: 'XX', count: -3, feedback: 'nope' });
-    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null });
+    expect(new EinbuergerungService(storage).prefs()).toEqual({ state: null, count: 33, feedback: 'end', dailyGoal: 20, examDate: null, selection: 'smart' });
     const svc = new EinbuergerungService(storage);
     svc.setPrefs({ state: 'TH', count: 50, feedback: 'instant' });
-    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant', dailyGoal: 20, examDate: null });
+    expect(svc.prefs()).toEqual({ state: 'TH', count: 50, feedback: 'instant', dailyGoal: 20, examDate: null, selection: 'smart' });
     svc.setPrefs({ dailyGoal: 33 });
     expect(svc.prefs().dailyGoal).toBe(33);
     svc.setPrefs({ dailyGoal: 7 });
@@ -215,6 +215,10 @@ describe('EinbuergerungService', () => {
     expect(svc.prefs().examDate).toBe('2027-02-15');
     svc.setPrefs({ examDate: 'soon' as unknown as string });
     expect(svc.prefs().examDate).toBeNull();
+    svc.setPrefs({ selection: 'random' });
+    expect(svc.prefs().selection).toBe('random');
+    svc.setPrefs({ selection: 'nope' as unknown as 'random' });
+    expect(svc.prefs().selection).toBe('smart');
   });
 });
 

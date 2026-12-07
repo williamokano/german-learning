@@ -17,7 +17,9 @@ import {
   isDue,
   isProblem,
   pickEndless,
+  selectForTest,
   ENDLESS_GAP,
+  REVIEW_SHARE,
   readiness,
   bestStreak,
   streak,
@@ -337,12 +339,53 @@ describe('pickEndless (free-for-all draw)', () => {
     for (let i = 0; i < 200; i++) expect(recent).not.toContain(pickEndless(pool, {}, recent, rng, now));
   });
 
-  it('favours wrong answers over mastered ones', () => {
+  it('caps reviews at REVIEW_SHARE of the draws while unseen questions are left', () => {
+    // 20 questions answered wrong, 20 never seen: the wrong ones must not crowd out the new ones.
+    const stats: Record<string, QuestionStat> = Object.fromEntries(pool.slice(0, 20).map(id => [id, wrong]));
+    const recent: string[] = [];
+    for (let i = 0; i < 16; i++) recent.push(pickEndless(pool, stats, recent, rng, now)!);
+    expect(recent.filter(id => stats[id]).length).toBe(16 * REVIEW_SHARE);
+    expect(new Set(recent).size).toBe(16);
+  });
+
+  it('serves reviews in every slot once everything has been seen', () => {
     const stats: Record<string, QuestionStat> = Object.fromEntries(pool.map(id => [id, right]));
     stats['1'] = wrong;
-    const hits = Array.from({ length: 2000 }, () => pickEndless(pool, stats, [], rng, now)).filter(id => id === '1').length;
-    // weight 5 vs 39 × 0.5 → about 20 % of draws, versus 2.5 % without the boost
-    expect(hits / 2000).toBeGreaterThan(0.07);
+    expect(pickEndless(pool, stats, [], rng, now)).toBe('1');
+  });
+});
+
+describe('selectForTest (which questions a test asks)', () => {
+  const now = new Date('2026-12-06T10:00:00Z');
+  const pool = Array.from({ length: 300 }, (_, i) => String(i + 1));
+  const wrong: QuestionStat = { seen: 1, wrong: 1, lastCorrect: false, box: 0, dueAt: '2026-12-06', lastAt: '2026-12-06' };
+  const notDue = (lastAt: string): QuestionStat => ({ seen: 1, wrong: 0, lastCorrect: true, box: 1, dueAt: '2026-12-20', lastAt });
+  let seed = 3;
+  const rng = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+
+  it('takes at most REVIEW_SHARE reviews and fills the rest with unseen questions', () => {
+    const stats: Record<string, QuestionStat> = Object.fromEntries(pool.slice(0, 100).map(id => [id, wrong]));
+    const picked = selectForTest(pool, stats, 30, rng, now);
+    expect(new Set(picked).size).toBe(30);
+    expect(picked.filter(id => stats[id]).length).toBe(Math.round(30 * REVIEW_SHARE));
+  });
+
+  it('covers the whole pool in pool / n tests when every answer is right', () => {
+    const stats: Record<string, QuestionStat> = {};
+    const seen = new Set<string>();
+    for (let t = 0; t < 10; t++) {
+      for (const id of selectForTest(pool, stats, 30, rng, now)) {
+        seen.add(id);
+        stats[id] = notDue('2026-12-06');
+      }
+    }
+    expect(seen.size).toBe(300);
+  });
+
+  it('without unseen questions: due ones first, then the least recently answered', () => {
+    const ids = ['a', 'b', 'c', 'd'];
+    const stats = { a: wrong, b: notDue('2026-12-05'), c: notDue('2026-11-01'), d: notDue('2026-12-04') };
+    expect(selectForTest(ids, stats, 2, rng, now).sort()).toEqual(['a', 'c']);
   });
 });
 
