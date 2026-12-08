@@ -55,8 +55,11 @@ jobs:
       - name: Validate vocab.yml and assert no needsReview markers remain
         run: npx --yes tsx build/import-vocab.ts --all --check
 
-      - name: Typecheck
+      - name: Typecheck (.astro, .ts and .svelte)
         run: pnpm -C web typecheck
+
+      - name: Lint
+        run: pnpm -C web lint
 
       - name: Run unit tests
         run: pnpm -C web test

@@ -12,7 +12,7 @@ import {
 } from '@core/content/drills';
 import type { ExerciseSetEntry, DrillItem } from '@core/content/drills';
 
-function ex(id: string, skill?: string): ExerciseUnion {
+function ex(id: string, _skill?: string): ExerciseUnion {
   return { id, block: 'A', title: id, type: 'free-write', parts: [] } as unknown as ExerciseUnion;
 }
 

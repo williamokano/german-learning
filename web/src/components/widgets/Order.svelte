@@ -18,9 +18,9 @@
   let mounted = false;
 
   // Stable shuffled pool display order per item
-  const shuffledOrders = exercise.items.map((item, i) =>
+  const shuffledOrders = $derived(exercise.items.map((item, i) =>
     seededShuffle(item.tiles.length, `${exercise.id}-${i}`)
-  );
+  ));
 
   onMount(() => {
     const saved = progress.loadAnswers(lessonId, exercise.id) as Record<string, number[]> | null;

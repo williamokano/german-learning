@@ -76,7 +76,7 @@
 
   // Scored practice tasks outside every skill (e.g. the A1 grammar bonus section)
   // still render, but are labelled as not counting toward the exam result.
-  const inGrid = new Set(examGrid.skills.flatMap(sk => sk.exerciseIds));
+  const inGrid = $derived(new Set(examGrid.skills.flatMap(sk => sk.exerciseIds)));
   const isExtra = (ex: ExerciseUnion) =>
     !inGrid.has(ex.id) && ex.type !== 'free-write' && ex.type !== 'speaking-prompt';
 

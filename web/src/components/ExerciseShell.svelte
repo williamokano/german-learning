@@ -46,7 +46,7 @@
   let results: ItemResult[] = $state([]);
 
   // ---- standalone (per-exercise) checking ----
-  const scored = exercise.type !== 'free-write' && exercise.type !== 'speaking-prompt';
+  const scored = $derived(exercise.type !== 'free-write' && exercise.type !== 'speaking-prompt');
   let localGraded = $state(false);
   let emptyHint = $state(false);
   let tally: { correct: number; scoreable: number } | null = $state(null);

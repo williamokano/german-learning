@@ -17,7 +17,7 @@
   } = $props();
 
   let mounted = $state(false);
-  let session: FlashcardSession | null = $state(null);
+  let session = $state<FlashcardSession | null>(null);
   let cardMap: Map<string, FlashCard> = $state(new Map());
   let flipped = $state(false);
 
@@ -77,12 +77,6 @@
     return withArticle(card.entry) + (card.entry.plural ? ` · Plural: ${card.entry.plural}` : '');
   }
 
-  function articleClass(entry: VocabEntryType): string {
-    if (entry.article === 'der') return 'article-der';
-    if (entry.article === 'die') return 'article-die';
-    if (entry.article === 'das') return 'article-das';
-    return '';
-  }
 
   function rate(rating: Rating): void {
     if (!session || !currentCard) return;

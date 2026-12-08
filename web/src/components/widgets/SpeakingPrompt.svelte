@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onDestroy, onMount } from 'svelte';
+  import { onDestroy, onMount, untrack } from 'svelte';
   import type { ItemResult } from '@core/content/types';
   import type { SpeakingPromptExercise } from '@core/content/types';
 
@@ -14,10 +14,12 @@
     | { status: 'recorded'; url: string }
     | { status: 'error'; message: string };
 
-  let partState: PartState[] = $state(exercise.parts.map(() => ({ status: 'idle' })));
+  // Per-part recording state starts from the exercise the widget was mounted with.
+  let partState = $state<PartState[]>(untrack(() => exercise.parts.map(() => ({ status: 'idle' }))));
   let recordingSupported = $state(false);
 
   // MediaRecorder instances aren't reactive data — kept out of $state, one per part.
+  // eslint-disable-next-line svelte/prefer-svelte-reactivity
   const recorders = new Map<number, MediaRecorder>();
 
   onMount(() => {
@@ -63,7 +65,7 @@
   }
 
   onDestroy(() => {
-    for (const [i, recorder] of recorders) {
+    for (const recorder of recorders.values()) {
       if (recorder.state !== 'inactive') recorder.stop();
     }
     for (const state of partState) revoke(state);
@@ -80,7 +82,7 @@
   }
 
   export function reset(): void {
-    for (const [i, recorder] of recorders) {
+    for (const recorder of recorders.values()) {
       if (recorder.state !== 'inactive') recorder.stop();
     }
     for (const state of partState) revoke(state);
@@ -111,7 +113,6 @@
             </button>
             <span class="rec-indicator" aria-live="polite">● Aufnahme läuft…</span>
           {:else if partState[i].status === 'recorded'}
-            <!-- svelte-ignore a11y_media_has_caption -->
             <audio controls src={partState[i].url}></audio>
             <button type="button" class="btn-rerecord" onclick={() => rerecord(i)}>🔁 Neu aufnehmen</button>
           {:else if partState[i].status === 'error'}

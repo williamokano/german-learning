@@ -14,8 +14,6 @@ import { PillSettingsService } from '@core/services/pill-settings-service';
 import { StudyPlanService } from '@core/services/study-plan-service';
 import { EinbuergerungService } from '@core/services/einbuergerung-service';
 
-import.meta.env.BASE_URL;
-
 const storage  = new LocalStorageStorage();
 const progress = new ProgressService(storage);
 const audio    = new AudioService(import.meta.env.BASE_URL);

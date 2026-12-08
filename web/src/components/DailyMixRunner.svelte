@@ -34,7 +34,6 @@
   let manifest: PathNode[] = $state([]);
   let items: MixItem[] = $state([]);
   let position = $state(0);
-  let stats = $state({ newPills: 0, dueCards: 0, interleavedDrills: 0, fehlerbuch: 0, total: 0 });
   // Surface build failures inline instead of throwing — otherwise the user would
   // see "Lade Daily Mix …" forever (mounted stays false), with no UI feedback and
   // no log. Cleared on every `computeMix` call.
@@ -50,7 +49,7 @@
   function computeMix(): void {
     mixError = null;
     try {
-      manifest = buildPathManifest({ lessons, vocabSets: vocabSets as PathManifestVocabSetInput[] });
+      manifest = buildPathManifest({ lessons, vocabSets });
       const goal: DailyGoal = pillSettings.get().dailyGoal;
       const cardStates = srs.getAllCardStates() as Record<string, CardStateLike>;
       const curated: FehlerbuchEntry[] = fehlerbuch.startReview(fehlerbuchPoolSize);
@@ -60,14 +59,15 @@
 
       const result = buildDailyMix({
         currentLessonId,
-        vocabSets: vocabSets as VocabSetType[],
+        // today.astro strips importer-only fields (tags, needsReview, reviewNote) to keep
+        // the page small; the mix never reads them, so the sets are VocabSetType for its purposes.
+        vocabSets: vocabSets as unknown as VocabSetType[],
         cardStates,
         exerciseEntries,
         fehlerbuchEntries: curated,
         goal,
       });
       items = result.items;
-      stats = result.stats;
       position = 0;
       tally = {
         vocab: { again: 0, hard: 0, good: 0, easy: 0 },
@@ -80,7 +80,6 @@
       // the console. Reset items so an empty-state UI doesn't render stale data.
       mixError = 'Daily Mix konnte nicht geladen werden. Bitte Seite aktualisieren (F5).';
       items = [];
-      stats = { newPills: 0, dueCards: 0, interleavedDrills: 0, fehlerbuch: 0, total: 0 };
       console.error('[DailyMixRunner] computeMix failed:', err);
     }
   }
@@ -90,8 +89,8 @@
     mounted = true;
   });
 
-  const current = $derived(!finished ? items[position] : undefined);
   const finished = $derived(mounted && items.length > 0 && position >= items.length);
+  const current = $derived(!finished ? items[position] : undefined);
   const noItems = $derived(mounted && items.length === 0);
 
   function rateVocab(rating: Rating): void {

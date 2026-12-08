@@ -368,8 +368,8 @@ function parseTableDataRow(row: string, kind: NonNullable<TableKind>): DraftEntr
 // ─── Token parser (unchanged behaviour + new patterns) ────────────────────
 
 const ARTICLES = new Set(['der', 'die', 'das']);
-const DECORATION = /[⚠️🔊✏️💡🎧✅❗❓→·↔|/]/gu;
-const ARTICLE_WORD: Record<string, RegExp> = { der: /\bder\b/, die: /\bdie\b/, das: /\bdas\b/ };
+// \uFE0F is the emoji variation selector that follows ⚠ and ✏ in ⚠️ / ✏️.
+const DECORATION = /(?:[⚠🔊✏💡🎧✅❗❓→·↔|/]|\uFE0F)/gu;
 
 /** Split on connector pairs (↔) and multi-option (/) before tokenising, so each piece
  *  becomes its own vocab entry.  `A ↔ B` and `A / B / C` each yield 2+ entries. */

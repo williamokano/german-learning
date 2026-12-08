@@ -13,7 +13,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",
-    "typecheck": "astro check",
+    "typecheck": "astro check && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+    "lint": "eslint .",
     "gen-exercises": "npx tsx ../build/gen-exercises.ts",
     "strip-lesson": "npx tsx ../build/strip-lesson.ts"
   },
@@ -27,8 +28,15 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
+    "@eslint/js": "^10.0.1",
     "@types/node": "^25.9.3",
+    "eslint": "^10.16.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.15.0",
+    "svelte-check": "^4.7.9",
+    "svelte-eslint-parser": "^1.13.0",
     "typescript": "^6.0.3",
+    "typescript-eslint": "^8.74.0",
     "unist-util-visit": "^5.1.0",
     "vitest": "^4.1.8"
   }
