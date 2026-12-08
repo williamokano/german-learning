@@ -4,6 +4,7 @@
   import type { ItemResult } from '@core/content/types';
   import type { TrueFalseExercise } from '@core/content/types';
   import { progress } from '@core/index';
+  import AudioClip from '../AudioClip.svelte';
 
   let {
     exercise,
@@ -11,12 +12,14 @@
     results,
     lessonId,
     audioDir = '',
+    exam = false,
   }: {
     exercise: TrueFalseExercise;
     graded: boolean;
     results: ItemResult[];
     lessonId: string;
     audioDir?: string;
+    exam?: boolean;
   } = $props();
 
   // answers: { [itemIndex]: true | false | null }
@@ -79,7 +82,7 @@
     <div class="item" class:has-audio={!!item.audio}>
       {#if item.audio}
         <div class="item-audio">
-          <audio-play data-src="{audioDir}{item.audio}" data-enable-replay="1" data-replay-limit="2"></audio-play>
+          <AudioClip src="{audioDir}{item.audio}" {exam} />
         </div>
       {/if}
       <span class="statement">{i + 1}. <InlineText text={item.q} /></span>

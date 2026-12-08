@@ -40,6 +40,7 @@ audio-play {
 /* enhanced controls: seek / restart / progress / replay-info */
 .audio-controls {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.4rem;
   vertical-align: middle;
@@ -47,7 +48,8 @@ audio-play {
 
 .audio-seek-back,
 .audio-seek-forward,
-.audio-restart {
+.audio-restart,
+.audio-rate {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -64,7 +66,8 @@ audio-play {
 }
 .audio-seek-back:hover,
 .audio-seek-forward:hover,
-.audio-restart:hover {
+.audio-restart:hover,
+.audio-rate:hover {
   background: var(--brand-600);
   color: var(--text-invert);
   border-color: var(--brand-600);
@@ -76,9 +79,16 @@ audio-play {
   color: var(--text-faint);
 }
 
+.audio-rate {
+  min-width: 2.75rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
 .audio-progress {
-  width: 140px;
-  height: 6px;
+  width: 10rem;
+  max-width: 40vw;
+  height: 8px;
   background: var(--surface-3);
   border: 1px solid var(--border);
   border-radius: var(--radius-pill);
@@ -97,4 +107,21 @@ audio-play {
   font-size: var(--text-sm);
   color: var(--text-subtle);
   white-space: nowrap;
+}
+
+.audio-time {
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* Touch screens: 44 px tap targets (WCAG 2.5.5), a taller progress bar to hit. */
+@media (pointer: coarse) {
+  .audio-btn { width: 2.75rem; height: 2.75rem; font-size: 0.85rem; }
+  .audio-seek-back,
+  .audio-seek-forward,
+  .audio-restart,
+  .audio-rate { height: 2.75rem; min-width: 2.75rem; }
+  .audio-progress { height: 12px; }
 }

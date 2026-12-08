@@ -20,6 +20,7 @@
   import { progress, fehlerbuch } from '@core/index';
   import type { ExerciseScore } from '@core/engine/scoring';
   import type { Block } from '@core/content/types';
+  import AudioClip from './AudioClip.svelte';
 
   let {
     exercise,
@@ -28,6 +29,7 @@
     audioDir,
     level,
     standalone = false,
+    exam = false,
     onChecked,
   }: {
     exercise: ExerciseUnion;
@@ -39,6 +41,8 @@
     /** Lesson pages (#470): the exercise is checked on its own via "Prüfen", its
      *  grading persists, and `onChecked` reports it to the page summary. */
     standalone?: boolean;
+    /** Inside the exam simulator: audio gets the exam replay limit. */
+    exam?: boolean;
     onChecked?: (score: ExerciseScore | null) => void;
   } = $props();
 
@@ -133,7 +137,7 @@
   {/if}
   {#if exercise.audio}
     <div class="exercise-audio">
-      <audio-play data-src="{audioDir}{exercise.audio}" data-enable-replay="1" data-replay-limit="2"></audio-play>
+      <AudioClip src="{audioDir}{exercise.audio}" {exam} />
     </div>
   {/if}
 
@@ -153,9 +157,9 @@
   {:else if exercise.type === 'gap-bank'}
     <GapBank bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} />
   {:else if exercise.type === 'single-choice'}
-    <SingleChoice bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} {audioDir} />
+    <SingleChoice bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} {audioDir} {exam} />
   {:else if exercise.type === 'true-false'}
-    <TrueFalse bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} {audioDir} />
+    <TrueFalse bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} {audioDir} {exam} />
   {:else if exercise.type === 'matching'}
     <Matching bind:this={widgetRef} {exercise} graded={isGraded} {results} {lessonId} />
   {:else if exercise.type === 'categorize'}

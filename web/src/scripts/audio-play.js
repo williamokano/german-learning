@@ -7,12 +7,18 @@
  * New optional data attributes (all optional; default preserves existing behavior):
  * - data-enable-replay="1"         : show restart button / replay UI
  * - data-replay-limit="2"         : number of allowed replays (integer). If omitted or empty => unlimited.
- * - data-enable-seeking="1"        : show seek back/forward buttons and progress bar
+ *                                   Exam players only; they also get no speed control (#483).
+ * - data-enable-seeking="1"        : show seek back/forward buttons, progress bar and time
  * - data-seek-step="5"            : seek step in seconds (default 5)
+ *
+ * Any player with controls and no replay limit gets a speed button (0,75× / 1× / 1,25×).
+ * The chosen speed is stored and applies to every player on every page.
  *
  * Inner text (optional) is shown as a label beside ▶.
  * One-active-clip policy via "audio-play:stop" document event.
  */
+
+import { RATE_KEY, nextRate, parseRate, rateLabel, formatTime, replayInfoText } from './audio-utils';
 
 // import.meta.env.BASE_URL is replaced by Vite at build time.
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -27,6 +33,8 @@ class AudioPlayElement extends HTMLElement {
   #backBtn = null;
   #forwardBtn = null;
   #replayInfo = null;
+  #rateBtn = null;
+  #time = null;
 
   // config
   #enableReplay = false;
@@ -38,9 +46,11 @@ class AudioPlayElement extends HTMLElement {
   // state
   #playedOnce = false;
   #ended = false;
+  #label = '';
 
   connectedCallback() {
     const label = this.textContent.trim();
+    this.#label = label;
     this.innerHTML = '';
 
     // read configuration from data- attributes (strings)
@@ -68,9 +78,8 @@ class AudioPlayElement extends HTMLElement {
     this.#btn.type = 'button';
     this.#btn.className = 'audio-btn';
     this.#btn.innerHTML = '&#9654;'; // ▶
-    this.#btn.setAttribute('aria-label',
-      label ? `${label} abspielen` : 'Audio abspielen');
     this.appendChild(this.#btn);
+    this.#setPlayingUi(false);
 
     // optional controls container (seek/restart/progress)
     if (this.#enableSeeking || this.#enableReplay) {
@@ -83,8 +92,8 @@ class AudioPlayElement extends HTMLElement {
         this.#backBtn.type = 'button';
         this.#backBtn.className = 'audio-seek-back';
         this.#backBtn.innerHTML = '&#9198;'; // small back icon (fallback)
-        this.#backBtn.title = `-${this.#seekStep}s`;
-        this.#backBtn.setAttribute('aria-label', `Seek back ${this.#seekStep} seconds`);
+        this.#backBtn.title = `${this.#seekStep} s zurück`;
+        this.#backBtn.setAttribute('aria-label', `${this.#seekStep} Sekunden zurück`);
         this.#controls.appendChild(this.#backBtn);
 
         // forward button
@@ -92,8 +101,8 @@ class AudioPlayElement extends HTMLElement {
         this.#forwardBtn.type = 'button';
         this.#forwardBtn.className = 'audio-seek-forward';
         this.#forwardBtn.innerHTML = '&#9197;'; // small forward icon (fallback)
-        this.#forwardBtn.title = `+${this.#seekStep}s`;
-        this.#forwardBtn.setAttribute('aria-label', `Seek forward ${this.#seekStep} seconds`);
+        this.#forwardBtn.title = `${this.#seekStep} s vor`;
+        this.#forwardBtn.setAttribute('aria-label', `${this.#seekStep} Sekunden vor`);
         this.#controls.appendChild(this.#forwardBtn);
       }
 
@@ -103,8 +112,8 @@ class AudioPlayElement extends HTMLElement {
         this.#restartBtn.type = 'button';
         this.#restartBtn.className = 'audio-restart';
         this.#restartBtn.innerHTML = '&#8634;'; // ↺
-        this.#restartBtn.title = 'Start over';
-        this.#restartBtn.setAttribute('aria-label', 'Start audio from the beginning');
+        this.#restartBtn.title = 'Von vorn';
+        this.#restartBtn.setAttribute('aria-label', 'Von vorn abspielen');
         this.#controls.appendChild(this.#restartBtn);
 
         // replay info
@@ -121,10 +130,26 @@ class AudioPlayElement extends HTMLElement {
         this.#progress.setAttribute('role', 'progressbar');
         this.#progress.setAttribute('aria-valuemin', '0');
         this.#progress.setAttribute('aria-valuemax', '100');
+        this.#progress.setAttribute('aria-label', 'Fortschritt');
         this.#progressInner = document.createElement('div');
         this.#progressInner.className = 'audio-progress-inner';
         this.#progress.appendChild(this.#progressInner);
         this.#controls.appendChild(this.#progress);
+
+        // elapsed / total, e.g. "0:12 / 1:05"
+        this.#time = document.createElement('span');
+        this.#time.className = 'audio-time';
+        this.#time.textContent = formatTime(0);
+        this.#controls.appendChild(this.#time);
+      }
+
+      // speed: practice players only; exam players play at normal speed
+      if (this.#replayLimit == null) {
+        this.#rateBtn = document.createElement('button');
+        this.#rateBtn.type = 'button';
+        this.#rateBtn.className = 'audio-rate';
+        this.#controls.appendChild(this.#rateBtn);
+        this.#showRate(this.#storedRate());
       }
 
       this.appendChild(this.#controls);
@@ -152,6 +177,14 @@ class AudioPlayElement extends HTMLElement {
     if (this.#backBtn) this.#backBtn.addEventListener('click', () => this.#seekBy(-this.#seekStep));
     if (this.#forwardBtn) this.#forwardBtn.addEventListener('click', () => this.#seekBy(this.#seekStep));
     if (this.#restartBtn) this.#restartBtn.addEventListener('click', () => this.#restart());
+    if (this.#rateBtn) {
+      this.#rateBtn.addEventListener('click', () => {
+        const rate = nextRate(this.#storedRate());
+        try { localStorage.setItem(RATE_KEY, String(rate)); } catch { /* storage blocked: this page only */ }
+        document.dispatchEvent(new CustomEvent('audio-play:rate', { detail: rate }));
+      });
+      document.addEventListener('audio-play:rate', (e) => this.#showRate(e.detail));
+    }
 
     if (this.#progress) {
       this.#progress.addEventListener('click', (e) => {
@@ -167,6 +200,8 @@ class AudioPlayElement extends HTMLElement {
       const src = `${BASE}/${this.dataset.src}`;
       this.#audio = new Audio(src);
       this.#audio.preload = 'metadata';
+      if (this.#rateBtn) this.#applyRate(this.#storedRate());
+      this.#audio.addEventListener('loadedmetadata', () => this.#onTimeUpdate());
       this.#audio.addEventListener('ended', () => {
         this.#ended = true;
         this.#pause();
@@ -205,17 +240,13 @@ class AudioPlayElement extends HTMLElement {
         this.#ended = false;
       }
       this.#audio.play().catch(() => {});
-      this.#btn.innerHTML = '&#9646;&#9646;'; // ⏸
-      this.#btn.dataset.playing = '1';
+      this.#setPlayingUi(true);
     }
   }
 
   #pause() {
     this.#audio?.pause();
-    if (this.#btn) {
-      this.#btn.innerHTML = '&#9654;';
-      this.#btn.dataset.playing = '0';
-    }
+    if (this.#btn) this.#setPlayingUi(false);
     // keep element around for seeking / replay UI; do not null out
   }
 
@@ -237,8 +268,7 @@ class AudioPlayElement extends HTMLElement {
     this.#ended = false;
     document.dispatchEvent(new CustomEvent('audio-play:stop', { detail: this }));
     this.#audio.play().catch(() => {});
-    this.#btn.innerHTML = '&#9646;&#9646;'; // ⏸
-    this.#btn.dataset.playing = '1';
+    this.#setPlayingUi(true);
     this.#playedOnce = true;
   }
 
@@ -259,7 +289,7 @@ class AudioPlayElement extends HTMLElement {
 
   #showReplayBlocked() {
     if (this.#replayInfo) {
-      this.#replayInfo.textContent = 'No replays remaining';
+      this.#replayInfo.textContent = replayInfoText(0);
     } else {
       // quick visual feedback by disabling restart button if present
       if (this.#restartBtn) this.#restartBtn.disabled = true;
@@ -272,7 +302,7 @@ class AudioPlayElement extends HTMLElement {
       this.#replayInfo.textContent = '';
       return;
     }
-    this.#replayInfo.textContent = `${this.#remainingReplays} replay(s) remaining`;
+    this.#replayInfo.textContent = replayInfoText(this.#remainingReplays);
     if (this.#remainingReplays !== null && this.#remainingReplays <= 0 && this.#restartBtn) {
       this.#restartBtn.disabled = true;
     }
@@ -306,6 +336,31 @@ class AudioPlayElement extends HTMLElement {
     const pct = dur > 0 ? Math.round((pos / dur) * 100) : 0;
     this.#progressInner.style.width = `${pct}%`;
     this.#progress.setAttribute('aria-valuenow', String(pct));
+    this.#progress.setAttribute('aria-valuetext', `${formatTime(pos)} von ${formatTime(dur)}`);
+    if (this.#time) this.#time.textContent = `${formatTime(pos)} / ${formatTime(dur)}`;
+  }
+
+  #setPlayingUi(playing) {
+    this.#btn.innerHTML = playing ? '&#9646;&#9646;' : '&#9654;'; // ⏸ / ▶
+    this.#btn.dataset.playing = playing ? '1' : '0';
+    const what = this.#label || 'Audio';
+    this.#btn.setAttribute('aria-label', playing ? `${what} pausieren` : `${what} abspielen`);
+  }
+
+  #storedRate() {
+    try { return parseRate(localStorage.getItem(RATE_KEY)); } catch { return 1; }
+  }
+
+  #applyRate(rate) {
+    if (this.#audio) this.#audio.playbackRate = rate;
+  }
+
+  #showRate(rate) {
+    if (!this.#rateBtn) return;
+    this.#rateBtn.textContent = rateLabel(rate);
+    this.#rateBtn.setAttribute('aria-label', `Tempo ${rateLabel(rate)}, ändern`);
+    this.#rateBtn.title = 'Tempo ändern';
+    this.#applyRate(rate);
   }
 }
 

@@ -38,6 +38,8 @@ const STANDALONE: Record<string, { label: string; href: string }> = {
   hoeren:      { label: 'Hörverstehen',       href: 'hoeren' },
 };
 const standalone = STANDALONE[level];
+/** HOEREN sets are listening comprehension: audio + multiple choice, no gaps. */
+const isListening = data.lesson.startsWith('HV/');
 const displayLevel = (data.level ?? level).toUpperCase();
 
 const BLOCK_NAMES: Record<string, string> = {
@@ -127,11 +129,16 @@ const crumbs = standalone
 
       <div class="aside-card card aside-tip">
         <h2 class="aside-title">So funktioniert's</h2>
-        <p>
-          Fülle die Lücken aus und klicke auf <strong>Auswerten</strong>.
-          Du bekommst sofort pro Aufgabe eine Rückmeldung und am Ende eine
-          Prozentzahl.
-        </p>
+        {isListening
+          ? <p>
+              Hör dir jeden Text an, so oft du willst, auch langsamer (Tempo 0,75×).
+              Wähle dann die richtige Antwort und klicke auf <strong>Auswerten</strong>.
+            </p>
+          : <p>
+              Fülle die Lücken aus und klicke auf <strong>Auswerten</strong>.
+              Du bekommst sofort pro Aufgabe eine Rückmeldung und am Ende eine
+              Prozentzahl.
+            </p>}
       </div>
     </aside>
   </div>

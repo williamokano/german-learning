@@ -99,6 +99,7 @@
       {lessonId}
       {audioDir}
       {level}
+      exam
     />
   {/each}
 
