@@ -19,7 +19,7 @@
   let mounted = false;
 
   // Stable display order for bank tokens, seeded by exercise id
-  const bankOrder = seededShuffle(exercise.bank.length, exercise.id);
+  const bankOrder = $derived(seededShuffle(exercise.bank.length, exercise.id));
 
   onMount(() => {
     const saved = progress.loadAnswers(lessonId, exercise.id) as Record<string, number | null> | null;

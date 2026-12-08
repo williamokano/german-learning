@@ -22,9 +22,9 @@
     level?: string;
   } = $props();
 
-  const scoredIds = exercises
+  const scoredIds = $derived(exercises
     .filter(e => e.type !== 'free-write' && e.type !== 'speaking-prompt')
-    .map(e => e.id);
+    .map(e => e.id));
 
   let checks: Record<string, ExerciseScore> = $state({});
   let shellRefs: Array<{ checkIfAttempted(): boolean; resetAll(): void }> = [];

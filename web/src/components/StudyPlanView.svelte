@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import { path, studyPlan } from '@core/index';
   import type { PathNode, PathNodeId, CheckpointQuizNode } from '@core/content/path';
   import type { StudyPlan } from '@core/engine/study-plan';
@@ -10,7 +10,7 @@
 
   let { manifest, base = '' }: { manifest: PathNode[]; base?: string } = $props();
 
-  const checkpoints = manifest.filter((n): n is CheckpointQuizNode => n.kind === 'checkpoint-quiz');
+  const checkpoints = $derived(manifest.filter((n): n is CheckpointQuizNode => n.kind === 'checkpoint-quiz'));
 
   const todayIso = (() => {
     const d = new Date();
@@ -18,7 +18,8 @@
   })();
 
   let mounted = $state(false);
-  let selectedTarget = $state<PathNodeId>(checkpoints[0]?.id ?? '');
+  // Starts at the first checkpoint; the learner's own pick (or saved target) takes over.
+  let selectedTarget = $state<PathNodeId>(untrack(() => checkpoints[0]?.id ?? ''));
   let selectedDate = $state(todayIso);
   let plan = $state<StudyPlan | null>(null);
 

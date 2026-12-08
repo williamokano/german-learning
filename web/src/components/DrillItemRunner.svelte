@@ -11,8 +11,8 @@
     { item: DrillItem; onAdvance: (correct: number, scoreable: number) => void; } = $props();
 
   let graded = $state(false);
-  let correct = $state(false);
-  let scoreable = $state(false);
+  let correct = $state(0);
+  let scoreable = $state(0);
   let shellRef = $state<{ check(): ReturnType<ExerciseShell['check']>; reset(): void } | null>(null);
 
   function check(): void {
@@ -31,8 +31,8 @@
     const itemCorrect = correct;
     const itemScoreable = scoreable;
     graded = false;
-    correct = false;
-    scoreable = false;
+    correct = 0;
+    scoreable = 0;
     shellRef?.reset();
     onAdvance(itemCorrect, itemScoreable);
   }

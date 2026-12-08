@@ -58,14 +58,14 @@ describe('PillSettingsService', () => {
 
   it('recovers gracefully from an unknown dailyGoal value', () => {
     const storage = fakeStorage();
-    storage.set('gl:v1:pill:settings', { revision: 1, dailyGoal: 'extreme' as any });
+    storage.set('gl:v1:pill:settings', { revision: 1, dailyGoal: 'extreme' as never });
     expect(new PillSettingsService(storage).get().dailyGoal).toBe('regular');
   });
 
   it('ignores set() with an invalid goal rather than corrupting storage', () => {
     const storage = fakeStorage();
     new PillSettingsService(storage).set('casual');
-    new PillSettingsService(storage).set('extreme' as any);
+    new PillSettingsService(storage).set('extreme' as never);
     expect(new PillSettingsService(storage).get().dailyGoal).toBe('casual');
   });
 });

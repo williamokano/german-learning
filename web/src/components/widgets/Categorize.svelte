@@ -127,6 +127,9 @@
   <!-- Buckets -->
   <div class="buckets">
     {#each exercise.buckets as bucket}
+      <!-- The whole bucket is a larger mouse/touch target; keyboard users use the
+           bucket-label button inside it, which does the same thing (#530). -->
+      <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
       <div
         class="bucket"
         class:targetable={!graded && selected !== null}

@@ -74,10 +74,10 @@
   // ── setup ────────────────────────────────────────────────────────────────
   type Mode = 'official' | 'endless' | 'custom' | 'topic' | 'new';
   let stateCode: StateCode | '' = $state('');
-  let mode: Mode = $state('official');
+  let mode = $state<Mode>('official');
   let customCount = $state(20);
   let topicId = $state('');
-  let feedback: FeedbackMode = $state('end');
+  let feedback = $state<FeedbackMode>('end');
   let selection: Selection = $state('smart');
   let dailyGoal = $state(20);
   let examDate: string | null = $state(null);
@@ -187,7 +187,7 @@
   // ── exam ─────────────────────────────────────────────────────────────────
   type Phase = 'setup' | 'exam' | 'result' | 'drill';
   let phase: Phase = $state('setup');
-  let kind: ExamKind = $state('official');
+  let kind = $state<ExamKind>('official');
   let items: ExamItem[] = $state([]);
   let answers: (number | null)[] = $state([]);
   let current = $state(0);
@@ -559,6 +559,8 @@
   const fachName = (b: number) => (b === 0 ? 'Lernfach' : `Fach ${b}`);
   /** Karteikasten round summary per question, start Fach vs. end Fach: moved up vs. fell back. */
   const kastenSummary = $derived.by(() => {
+    // A scratch map rebuilt on every run of this $derived, never read reactively.
+    // eslint-disable-next-line svelte/prefer-svelte-reactivity
     const net = new Map<string, { from: number | null; to: number }>();
     moves.forEach((m, i) => {
       const id = items[i]?.id;
@@ -673,6 +675,8 @@
           <em>“{question.help.options[question.answer]}”</em>.
         </p>
       {/if}
+      <!-- explanationHtml escapes the text first and only adds <strong> for **bold**. -->
+      <!-- eslint-disable-next-line svelte/no-at-html-tags -->
       <p>{@html explanationHtml(question.help.explanation)}</p>
     </div>
   {/if}
@@ -1117,7 +1121,6 @@
     <BegriffeDrill sets={begriffe} onExit={backToSetup} onFinish={drillFinished} />
   {/if}
 
-  <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
   <dialog class="zoom" bind:this={zoomDlg} aria-label="Bild vergrößert" onclose={() => (zoom = null)} onclick={e => { if (e.target === zoomDlg) zoomDlg?.close(); }}>
     {#if zoom}
       <button type="button" class="zoom-close" aria-label="Schließen" onclick={() => zoomDlg?.close()}>✕</button>
@@ -1349,7 +1352,6 @@
     display: inline-block; margin-left: 0.35rem; padding: 0 0.5rem; border-radius: var(--radius-pill);
     font-size: var(--text-xs); font-weight: 700; background: var(--surface-3); color: var(--text-muted); vertical-align: 0.1em;
   }
-  .count-pill.hot { background: var(--warn-bg); color: var(--warn-fg); }
   .topics { display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: var(--space-2); padding-left: var(--space-2); }
   .topic {
     display: flex; flex-direction: column; gap: 0.2rem; text-align: left; font: inherit; cursor: pointer;

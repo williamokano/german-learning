@@ -31,6 +31,8 @@
   }
 
   const grouped = $derived.by(() => {
+    // A scratch map rebuilt on every run of this $derived, never read reactively.
+    // eslint-disable-next-line svelte/prefer-svelte-reactivity
     const map = new Map<string, PathNode[]>();
     for (const node of manifest) {
       if (!map.has(node.level)) map.set(node.level, []);

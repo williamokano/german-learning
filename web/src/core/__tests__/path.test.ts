@@ -61,7 +61,7 @@ describe('buildPathManifest', () => {
     const manifest = buildPathManifest({ lessons, vocabSets: sets });
     expect(manifest.map(n => n.kind)).toEqual(['lesson-pill','lesson-pill','lesson-pill']);
     expect(manifest.map(n => n.lessonId)).toEqual(['A1/01','A1/02','A1/03']);
-    expect((manifest[2] as any).vocabEntryCount).toBe(7);
+    expect((manifest[2] as { vocabEntryCount?: number }).vocabEntryCount).toBe(7);
   });
 
   it('emits checkpoint-quiz for pruefungstraining lessons regardless of vocab presence', () => {

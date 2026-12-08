@@ -49,7 +49,7 @@
   let now = $state(0);
   let timerId: ReturnType<typeof setInterval> | undefined;
   let testRunnerRef: { auswerten(): void } | null = $state(null);
-  let examResult: ExamResult | null = $state(null);
+  let examResult = $state<ExamResult | null>(null);
 
   function startClock(): void {
     startedAt = Date.now();

@@ -9,7 +9,6 @@
  * - data-replay-limit="2"         : number of allowed replays (integer). If omitted or empty => unlimited.
  * - data-enable-seeking="1"        : show seek back/forward buttons and progress bar
  * - data-seek-step="5"            : seek step in seconds (default 5)
- * - data-show-waveform="0"        : reserved for future waveform integration (no-op for now)
  *
  * Inner text (optional) is shown as a label beside ▶.
  * One-active-clip policy via "audio-play:stop" document event.
@@ -35,7 +34,6 @@ class AudioPlayElement extends HTMLElement {
   #remainingReplays = null;
   #enableSeeking = false;
   #seekStep = 5;
-  #showWaveform = false;
 
   // state
   #playedOnce = false;
@@ -49,7 +47,6 @@ class AudioPlayElement extends HTMLElement {
     this.#enableReplay = this.dataset.enableReplay === '1' || this.dataset.enableReplay === 'true';
     this.#enableSeeking = this.dataset.enableSeeking === '1' || this.dataset.enableSeeking === 'true';
     this.#seekStep = Number(this.dataset.seekStep) || this.#seekStep;
-    this.#showWaveform = this.dataset.showWaveform === '1' || this.dataset.showWaveform === 'true';
 
     if (this.dataset.replayLimit != null && this.dataset.replayLimit !== '') {
       const n = Number(this.dataset.replayLimit);
@@ -204,7 +201,7 @@ class AudioPlayElement extends HTMLElement {
       document.dispatchEvent(new CustomEvent('audio-play:stop', { detail: this }));
       // If the audio was ended and the user hits play, resume from 0 (most likely)
       if (this.#ended) {
-        try { this.#audio.currentTime = 0; } catch (e) { /* ignore */ }
+        try { this.#audio.currentTime = 0; } catch { /* ignore */ }
         this.#ended = false;
       }
       this.#audio.play().catch(() => {});
@@ -236,7 +233,7 @@ class AudioPlayElement extends HTMLElement {
       this.#updateReplayInfo();
     }
 
-    try { this.#audio.currentTime = 0; } catch (e) { /* ignore */ }
+    try { this.#audio.currentTime = 0; } catch { /* ignore */ }
     this.#ended = false;
     document.dispatchEvent(new CustomEvent('audio-play:stop', { detail: this }));
     this.#audio.play().catch(() => {});
@@ -255,7 +252,7 @@ class AudioPlayElement extends HTMLElement {
     try {
       const t = this.#audio.currentTime || 0;
       return t < 1.0;
-    } catch (e) {
+    } catch {
       return true;
     }
   }
@@ -289,7 +286,7 @@ class AudioPlayElement extends HTMLElement {
       t = Math.max(0, Math.min(this.#audio.duration || Infinity, t + deltaSeconds));
       this.#audio.currentTime = t;
       // if seeking while paused, leave paused; if playing, continue playing
-    } catch (e) { /* ignore */ }
+    } catch { /* ignore */ }
   }
 
   #seekToPercent(pct) {
@@ -299,7 +296,7 @@ class AudioPlayElement extends HTMLElement {
       const dur = this.#audio.duration || 0;
       const t = Math.max(0, Math.min(dur, pct * dur));
       this.#audio.currentTime = t;
-    } catch (e) { /* ignore */ }
+    } catch { /* ignore */ }
   }
 
   #onTimeUpdate() {

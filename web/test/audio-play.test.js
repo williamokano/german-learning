@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach } from 'vitest';
 
 // The test ensures the component renders optional controls when enabled via attributes.
 describe('audio-play custom element', () => {

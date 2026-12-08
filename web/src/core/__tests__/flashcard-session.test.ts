@@ -78,8 +78,8 @@ describe('FlashcardSessionService', () => {
 
   it('restart always builds a fresh session, even mid-progress', () => {
     const svc = new FlashcardSessionService(fakeStorage());
-    let session = svc.getOrStart('A1/03:lesson', entries, () => 0);
-    session = svc.rate(session, session.cardKeys[0], 'good');
+    const session = svc.getOrStart('A1/03:lesson', entries, () => 0);
+    svc.rate(session, session.cardKeys[0], 'good');
     const restarted = svc.restart('A1/03:lesson', entries, () => 0);
     expect(restarted.position).toBe(0);
     expect(restarted.sessionRatings).toEqual({});

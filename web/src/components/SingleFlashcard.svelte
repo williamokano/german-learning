@@ -29,12 +29,6 @@
     return withArticle(entry) + (entry.plural ? ` · Plural: ${entry.plural}` : '');
   }
 
-  function articleClass(): string {
-    if (entry.article === 'der') return 'article-der';
-    if (entry.article === 'die') return 'article-die';
-    if (entry.article === 'das') return 'article-das';
-    return '';
-  }
 
   function rate(rating: Rating): void {
     flipped = false;
