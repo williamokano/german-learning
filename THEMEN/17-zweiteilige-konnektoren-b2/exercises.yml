@@ -1,0 +1,345 @@
+lesson: "EX/17-zweiteilige-konnektoren-b2"
+title: "einerseits … andererseits, zum einen … zum anderen, teils … teils, mal … mal, ob … oder — B2"
+topic: "Zweiteilige Konnektoren"
+level: B2
+intro: >
+  Auf B2 kommen Paare dazu, mit denen man abwägt, aufzählt und
+  relativiert. einerseits … andererseits wägt zwei Seiten ab; zum einen …
+  zum anderen zählt zwei Gründe auf; teils … teils heißt „zum Teil … zum
+  Teil“; mal … mal beschreibt einen Wechsel. Diese vier sind Adverbien:
+  Stehen sie am Satzanfang, folgt direkt das Verb (Einerseits verdient
+  sie gut, andererseits hat sie kaum Freizeit.). ob … oder (nicht) macht
+  einen Umstand unwichtig. Der Hauptsatz danach beginnt mit seinem
+  eigenen ersten Satzglied: Ob es regnet oder nicht, wir fahren los.
+  nicht etwa … sondern korrigiert eine falsche Erwartung (Er hat nicht
+  etwa gekündigt, sondern er ist befördert worden.). Verbindet weder …
+  noch zwei ganze Sätze, steht nach weder und nach noch das Verb vor dem
+  Subjekt. je … desto übst du in den Sets zu den Je-Konstruktionen.
+exercises:
+
+  # ── Block A — Basistraining ───────────────────────────────────────────────
+
+  - id: A1
+    block: A
+    type: matching
+    title: "Welches Paar macht was?"
+    instructions: "Ordne jedem Konnektorenpaar seine Funktion zu. Eine Funktion bleibt übrig."
+    instructionsEn: "Match each connector pair to its function. One function is left over."
+    left:
+      - { key: "1", text: "einerseits … andererseits" }
+      - { key: "2", text: "zum einen … zum anderen" }
+      - { key: "3", text: "teils … teils" }
+      - { key: "4", text: "mal … mal" }
+      - { key: "5", text: "ob … oder (nicht)" }
+      - { key: "6", text: "nicht etwa … sondern" }
+    right:
+      - { key: "a", text: "eine falsche Erwartung korrigieren" }
+      - { key: "b", text: "einen Wechsel beschreiben: manchmal so, manchmal anders" }
+      - { key: "c", text: "zwei Seiten einer Sache abwägen" }
+      - { key: "d", text: "eine Folge ausdrücken" }
+      - { key: "e", text: "sagen, dass etwas egal ist: in jedem Fall" }
+      - { key: "f", text: "zwei Gründe nacheinander aufzählen" }
+      - { key: "g", text: "sagen, dass etwas zum Teil so und zum Teil anders ist" }
+    answers:
+      "1": "c"
+      "2": "f"
+      "3": "g"
+      "4": "b"
+      "5": "e"
+      "6": "a"
+
+  - id: A2
+    block: A
+    type: gap-text
+    listLayout: true
+    title: "Der zweite Teil"
+    instructions: "Ergänze den zweiten Teil des Paares."
+    instructionsEn: "Fill in the second half of the pair."
+    text: |
+      1. Einerseits möchte ich mehr reisen, {1} will ich Geld sparen.
+      2. Zum einen ist die Wohnung zu teuer, zum {2} liegt sie zu weit vom Büro entfernt.
+      3. Die Reaktionen auf den Vorschlag waren teils positiv, {3} negativ.
+      4. Das Aprilwetter ist launisch: Mal schneit es, {4} ist es fast sommerlich warm.
+      5. Ob mit dem Auto {5} mit dem Zug, die Fahrt dauert drei Stunden.
+      6. Das Problem ist nicht etwa das Geld, {6} die fehlende Zeit.
+    answers:
+      "1": "andererseits"
+      "2": "anderen"
+      "3": "teils"
+      "4": "mal"
+      "5": "oder"
+      "6": "sondern"
+
+  - id: A3
+    block: A
+    type: order
+    title: "Satzbau: wann steht das Verb direkt danach?"
+    instructions: "Bring die Kacheln in die richtige Reihenfolge. Nach einerseits, andererseits, zum einen, zum anderen, mal, weder und noch am Satzanfang kommt das Verb direkt danach."
+    instructionsEn: "Put the tiles in order. When einerseits, andererseits, zum einen, zum anderen, mal, weder or noch opens a clause, the verb comes right after it."
+    items:
+      - tiles: ["Einerseits", "verdient", "sie", "gut,", "andererseits", "hat", "sie", "kaum Freizeit."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        note: "Einerseits verdient sie gut, andererseits hat sie kaum Freizeit."
+      - tiles: ["Zum einen", "fehlt", "das Geld,", "zum anderen", "fehlt", "die Zeit."]
+        answer: [0, 1, 2, 3, 4, 5]
+        note: "Zum einen fehlt das Geld, zum anderen fehlt die Zeit."
+      - tiles: ["Mal", "ist", "er", "bester Laune,", "mal", "sagt", "er", "kein Wort."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        note: "Mal ist er bester Laune, mal sagt er kein Wort."
+      - tiles: ["Ob", "du", "willst", "oder nicht,", "du", "musst", "den Vertrag", "unterschreiben."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        alt: [[0, 1, 2, 3, 6, 5, 4, 7]]
+        note: "Ob du willst oder nicht, du musst den Vertrag unterschreiben. Der ob-Teil steht vor dem Satz; der Hauptsatz hat sein eigenes erstes Satzglied (du), dann das Verb."
+      - tiles: ["Weder", "hat", "die Firma", "geantwortet,", "noch", "hat", "sie", "das Geld", "zurückgezahlt."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+        note: "Weder hat die Firma geantwortet, noch hat sie das Geld zurückgezahlt."
+
+  # ── Block B — Vertiefung ──────────────────────────────────────────────────
+
+  - id: B1
+    block: B
+    type: single-choice
+    title: "Welche Fortsetzung ist richtig?"
+    instructions: "Wähle die Fortsetzung mit der richtigen Wortstellung (a, b oder c)."
+    instructionsEn: "Choose the continuation with the correct word order (a, b, or c)."
+    items:
+      - q: "Einerseits ist die Stelle sicher,"
+        options: [{ key: a, text: "andererseits ist das Gehalt niedrig." }, { key: b, text: "andererseits das Gehalt ist niedrig." }, { key: c, text: "andererseits niedrig das Gehalt ist." }]
+        answer: a
+        why: "andererseits ist ein Adverb im Vorfeld → Verb direkt danach."
+      - q: "Ob du zustimmst oder nicht,"
+        options: [{ key: a, text: "werden wir morgen abstimmen." }, { key: b, text: "wir stimmen morgen ab." }, { key: c, text: "morgen abstimmen wir." }]
+        answer: b
+        why: "Der ob … oder-Teil steht vor dem Satz. Der Hauptsatz beginnt mit seinem eigenen ersten Satzglied: wir stimmen …"
+      - q: "Mal kommt der Bus zu früh,"
+        options: [{ key: a, text: "mal er kommt zu spät." }, { key: b, text: "mal zu spät er kommt." }, { key: c, text: "mal kommt er zu spät." }]
+        answer: c
+        why: "mal im Vorfeld → Verb direkt danach."
+      - q: "Er hat nicht etwa gekündigt,"
+        options: [{ key: a, text: "sondern er ist befördert worden." }, { key: b, text: "sondern ist er befördert worden." }, { key: c, text: "sondern befördert worden er ist." }]
+        answer: a
+        why: "Nach sondern bleibt die Wortstellung normal: Subjekt, dann Verb."
+      - q: "Weder hat sie sich entschuldigt,"
+        options: [{ key: a, text: "noch sie hat das Geld zurückgegeben." }, { key: b, text: "noch hat sie das Geld zurückgegeben." }, { key: c, text: "noch das Geld sie hat zurückgegeben." }]
+        answer: b
+        why: "Nach noch (zwei ganze Sätze): Verb vor dem Subjekt."
+      - q: "Teils lag es am Wetter,"
+        options: [{ key: a, text: "teils lag es an der schlechten Organisation." }, { key: b, text: "teils es lag an der schlechten Organisation." }, { key: c, text: "teils an der Organisation es lag." }]
+        answer: a
+        why: "teils im Vorfeld → Verb direkt danach."
+
+  - id: B2
+    block: B
+    type: gap-bank
+    title: "Lückentext: Die Vier-Tage-Woche"
+    instructions: "Fülle die 8 Lücken mit den Wörtern aus dem Kasten. Zwei Wörter bleiben übrig."
+    instructionsEn: "Fill the 8 gaps with the words from the box. Two words are left over."
+    text: |
+      Die Vier-Tage-Woche wird gerade überall diskutiert. Die Idee klingt
+      {1} verlockend, andererseits gibt es auch Risiken. Die ersten
+      Erfahrungen sind {2} positiv, teils ernüchternd. Zum {3} berichten
+      viele Beschäftigte, dass sie sich besser erholen, zum {4} sinkt in
+      manchen Betrieben die Zahl der Krankmeldungen. In der Pflege ist das
+      Problem allerdings nicht {5} die Arbeitszeit, sondern der
+      Personalmangel. In den Teams herrscht {6} Begeisterung, mal Skepsis.
+      Ob man das Modell gut findet {7} nicht, eines ist klar: Die Arbeit
+      wird {8} weniger, sondern nur auf weniger Tage verteilt.
+    bank: ["einerseits", "andererseits", "teils", "einen", "anderen", "etwa", "mal", "oder", "nicht", "noch"]
+    answers:
+      "1": "einerseits"
+      "2": "teils"
+      "3": "einen"
+      "4": "anderen"
+      "5": "etwa"
+      "6": "mal"
+      "7": "oder"
+      "8": "nicht"
+
+  - id: B3
+    block: B
+    type: single-choice
+    title: "Welches Paar passt?"
+    instructions: "Wähle das Konnektorenpaar, das inhaltlich passt (a, b oder c)."
+    instructionsEn: "Choose the connector pair that fits the meaning (a, b, or c)."
+    items:
+      - q: "Sie arbeitet ___ im Büro, ___ im Homeoffice, je nach Woche."
+        options: [{ key: a, text: "mal … mal" }, { key: b, text: "weder … noch" }, { key: c, text: "nicht etwa … sondern" }]
+        answer: a
+        why: "Ein Wechsel, je nach Woche → mal … mal."
+      - q: "___ ist das Auto praktisch, ___ kostet es viel Geld."
+        options: [{ key: a, text: "Teils … teils" }, { key: b, text: "Einerseits … andererseits" }, { key: c, text: "Nicht etwa … sondern" }]
+        answer: b
+        why: "Zwei Seiten werden abgewogen → einerseits … andererseits."
+      - q: "Ich ziehe um, ___ wegen der Arbeit, ___ wegen meiner Familie."
+        options: [{ key: a, text: "zum einen … zum anderen" }, { key: b, text: "ob … oder" }, { key: c, text: "nicht etwa … sondern" }]
+        answer: a
+        why: "Zwei Gründe werden aufgezählt → zum einen … zum anderen."
+      - q: "___ Sommer ___ Winter, er geht jeden Morgen joggen."
+        options: [{ key: a, text: "Teils … teils" }, { key: b, text: "Mal … mal" }, { key: c, text: "Ob … oder" }]
+        answer: c
+        why: "Die Jahreszeit ist egal, er joggt in jedem Fall → ob … oder."
+      - q: "Die Gäste waren ___ begeistert, ___ eher gelangweilt."
+        options: [{ key: a, text: "teils … teils" }, { key: b, text: "ob … oder" }, { key: c, text: "nicht etwa … sondern" }]
+        answer: a
+        why: "Ein Teil der Gäste so, ein Teil anders → teils … teils."
+      - q: "Er hat ___ aus Faulheit abgesagt, ___ weil er krank war."
+        options: [{ key: a, text: "zum einen … zum anderen" }, { key: b, text: "nicht etwa … sondern" }, { key: c, text: "mal … mal" }]
+        answer: b
+        why: "Eine falsche Erwartung (Faulheit) wird korrigiert → nicht etwa … sondern."
+      - q: "In unserem Dorf fährt nachts ___ der Bus ___ die Bahn."
+        options: [{ key: a, text: "teils … teils" }, { key: b, text: "einerseits … andererseits" }, { key: c, text: "weder … noch" }]
+        answer: c
+        why: "Keins von beiden fährt → weder … noch."
+
+  # ── Block C — Sprachbausteine ─────────────────────────────────────────────
+
+  - id: C1
+    block: C
+    type: single-choice
+    title: "Sprachbausteine Teil 1 — Leserbrief: Innenstadt ohne Autos"
+    instructions: "Wähle für jede Lücke die richtige Lösung (a, b oder c). Die Sätze bilden einen Leserbrief."
+    instructionsEn: "Choose the right option for each gap (a, b, or c). The sentences form one letter to the editor."
+    items:
+      - q: "Ihr Artikel war zwar gut recherchiert, ___ in einem Punkt muss ich widersprechen."
+        options: [{ key: a, text: "sondern" }, { key: b, text: "aber" }, { key: c, text: "andererseits" }]
+        answer: b
+        why: "zwar … aber."
+      - q: "Eine autofreie Innenstadt ist ___ ein Gewinn für die Umwelt, andererseits leiden viele Geschäfte."
+        options: [{ key: a, text: "einerseits" }, { key: b, text: "teils" }, { key: c, text: "mal" }]
+        answer: a
+        why: "Zweiter Teil andererseits → einerseits."
+      - q: "Zum einen kommen weniger Kunden, zum ___ fehlen Parkplätze für Lieferanten."
+        options: [{ key: a, text: "zweiten" }, { key: b, text: "einen" }, { key: c, text: "anderen" }]
+        answer: c
+        why: "zum einen … zum anderen."
+      - q: "Die Anwohner reagieren ___ erleichtert, teils verärgert."
+        options: [{ key: a, text: "mal" }, { key: b, text: "teils" }, { key: c, text: "zum einen" }]
+        answer: b
+        why: "Zweiter Teil teils → teils … teils."
+      - q: "___ mit dem Fahrrad oder mit dem Bus: Ältere Menschen kommen schlechter in die Stadt."
+        options: [{ key: a, text: "Ob" }, { key: b, text: "Weder" }, { key: c, text: "Mal" }]
+        answer: a
+        why: "Egal, welches Verkehrsmittel → ob … oder."
+      - q: "Mein Problem ist nicht etwa der Verkehr, ___ die fehlende Planung."
+        options: [{ key: a, text: "aber" }, { key: b, text: "oder" }, { key: c, text: "sondern" }]
+        answer: c
+        why: "nicht etwa … sondern."
+      - q: "Die Busse fahren ___ pünktlich, mal mit großer Verspätung."
+        options: [{ key: a, text: "zwar" }, { key: b, text: "mal" }, { key: c, text: "teils" }]
+        answer: b
+        why: "Zweiter Teil mal → mal … mal."
+      - q: "Die Stadt hat die Bürger weder gefragt, ___ hat sie Alternativen angeboten."
+        options: [{ key: a, text: "noch" }, { key: b, text: "oder" }, { key: c, text: "aber" }]
+        answer: a
+        why: "weder … noch; danach Verb vor dem Subjekt (hat sie)."
+
+  - id: C2
+    block: C
+    type: gap-bank
+    title: "Sprachbausteine Teil 2 — Umfrage: Wie wohnen junge Erwachsene? (Wortbank)"
+    instructions: "Fülle die 10 Lücken. Drei Wörter im Kasten bleiben übrig."
+    instructionsEn: "Fill the 10 gaps. Three words in the box are left over."
+    text: |
+      Eine neue Umfrage zeigt ein gemischtes Bild. Junge Erwachsene wohnen
+      {1} bei ihren Eltern, teils in Wohngemeinschaften, nur wenige allein.
+      Die Gründe dafür sind zum {2} die hohen Mieten, zum {3} die vielen
+      befristeten Arbeitsverträge. Die meisten wünschen sich {4} mehr
+      Selbstständigkeit, andererseits schätzen sie die Sicherheit zu Hause.
+      Die Stimmung schwankt: Mal überwiegt der Wunsch nach Freiheit, {5}
+      die Angst vor den Kosten. Interessant ist, dass das Einkommen {6}
+      etwa der wichtigste Faktor ist, sondern die Lage der Wohnung.
+      Günstige Wohnungen sind knapp, ob in der Stadt {7} auf dem Land.
+      Weder die Politik {8} die Vermieter haben bisher eine Lösung
+      gefunden. Viele Befragte wollen deshalb nicht nur eine Wohnung
+      mieten, {9} auch Eigentum bilden. Teils sind sie optimistisch, {10}
+      sehen sie schwarz.
+    bank: ["teils", "teils", "einen", "anderen", "einerseits", "mal", "nicht", "oder", "noch", "sondern", "andererseits", "entweder", "aber"]
+    answers:
+      "1": "teils"
+      "2": "einen"
+      "3": "anderen"
+      "4": "einerseits"
+      "5": "mal"
+      "6": "nicht"
+      "7": "oder"
+      "8": "noch"
+      "9": "sondern"
+      "10": "teils"
+
+  # ── Block D — Wiederholung & Selbsttest ───────────────────────────────────
+
+  - id: D1
+    block: D
+    type: gap-text
+    listLayout: true
+    title: "Beide Teile ergänzen"
+    instructions: "Ergänze beide Teile des Paares (bei Satz 5 nur den ersten)."
+    instructionsEn: "Fill in both halves of the pair (in sentence 5 only the first)."
+    text: |
+      1. {1} ist die Wohnung hell, {2} ist sie sehr laut.
+      2. Die Kritiken waren {3} begeistert, {4} vernichtend.
+      3. Er kommt {5} pünktlich, {6} eine halbe Stunde zu spät.
+      4. {7} jung {8} alt: Beim Stadtfest tanzen alle mit.
+      5. Sie hat {9} etwa gekündigt, sondern ihr Vertrag ist ausgelaufen.
+    answers:
+      "1": "Einerseits"
+      "2": "andererseits"
+      "3": "teils"
+      "4": "teils"
+      "5": "mal"
+      "6": "mal"
+      "7": "Ob"
+      "8": "oder"
+      "9": "nicht"
+
+  - id: D2
+    block: D
+    type: single-choice
+    optionLayout: block
+    title: "Selbsttest"
+    instructions: "Wähle die richtige Lösung (a, b oder c). Das ist dein Abschlusstest für dieses Set."
+    instructionsEn: "Choose the correct option (a, b, or c). This is your final check for this set."
+    items:
+      - q: "Einerseits spart das Homeoffice Zeit, …"
+        options:
+          - { key: a, text: "andererseits fehlt der Kontakt zu den Kollegen." }
+          - { key: b, text: "andererseits der Kontakt zu den Kollegen fehlt." }
+          - { key: c, text: "andererseits der Kontakt fehlt zu den Kollegen." }
+        answer: a
+        why: "andererseits im Vorfeld → Verb direkt danach."
+      - q: "Ob du mitkommst oder nicht, …"
+        options:
+          - { key: a, text: "fahre ich um acht los." }
+          - { key: b, text: "ich fahre um acht los." }
+          - { key: c, text: "um acht los ich fahre." }
+        answer: b
+        why: "Nach dem ob … oder-Teil hat der Hauptsatz sein eigenes erstes Satzglied: ich fahre …"
+      - q: "Welcher Satz korrigiert eine falsche Erwartung?"
+        options:
+          - { key: a, text: "Mal regnet es, mal scheint die Sonne." }
+          - { key: b, text: "Teils lag es am Geld, teils an der Zeit." }
+          - { key: c, text: "Er ist nicht etwa krank, sondern einfach müde." }
+        answer: c
+        why: "nicht etwa … sondern korrigiert eine Erwartung (krank)."
+      - q: "Die Meinungen im Team waren ___ positiv, ___ skeptisch."
+        options:
+          - { key: a, text: "weder … noch" }
+          - { key: b, text: "teils … teils" }
+          - { key: c, text: "ob … oder" }
+        answer: b
+        why: "Ein Teil so, ein Teil anders → teils … teils."
+      - q: "Zum einen ist die Miete zu hoch, …"
+        options:
+          - { key: a, text: "zum anderen ist der Weg zur Arbeit zu weit." }
+          - { key: b, text: "zum anderen der Weg zur Arbeit ist zu weit." }
+          - { key: c, text: "zum zweiten ist der Weg zur Arbeit zu weit." }
+        answer: a
+        why: "zum einen … zum anderen; zum anderen im Vorfeld → Verb direkt danach."
+      - q: "Weder hat er zugehört, …"
+        options:
+          - { key: a, text: "noch er hat Fragen gestellt." }
+          - { key: b, text: "noch Fragen er hat gestellt." }
+          - { key: c, text: "noch hat er Fragen gestellt." }
+        answer: c
+        why: "Nach noch (zwei ganze Sätze): Verb vor dem Subjekt."
+    notes: "5–6 von 6 richtig? Dann kannst du mit zweiteiligen Konnektoren abwägen, aufzählen und relativieren. je … desto / umso übst du in den Sets zu den Je-Konstruktionen (B1 und B2)."

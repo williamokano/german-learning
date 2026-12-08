@@ -3,17 +3,19 @@ title: "Zweiteilige Konnektoren — B1"
 topic: "Zweiteilige Konnektoren"
 level: B1
 intro: >
-  Standalone drill set, not tied to any lesson. Five connectors always
-  come in two parts, one before each item being linked: sowohl … als
-  auch (both … and), nicht nur … sondern auch (not only … but also),
-  entweder … oder (either … or), weder … noch (neither … nor), zwar …
-  aber (indeed/it's true … but). Most behave like normal coordinating
-  conjunctions — no change to word order. weder … noch is the
-  exception: when it links two full clauses, the clause after noch
-  gets Verb-Subjekt-Inversion (Er hat weder Zeit, noch hat er Lust),
-  unlike aber/oder/sondern in the same position. Blocks: A Basistraining
-  → B Vertiefung → C Sprachbausteine → D Wiederholung. Answers in
-  solutions.md.
+  Fünf Konnektoren kommen immer im Paar, ein Teil vor jedem der beiden
+  verbundenen Elemente: nicht nur … sondern auch (etwas hinzufügen),
+  sowohl … als auch (beides), entweder … oder (eine Wahl), weder … noch
+  (keins von beiden) und zwar … aber (etwas zugeben, dann widersprechen).
+  Zwischen zwei Satzteilen steht vor als auch, oder und noch kein Komma,
+  vor sondern und aber immer. Steht der erste Teil am Satzanfang, kommt
+  das Verb direkt danach (Zwar ist die Wohnung klein, aber …). Nach aber,
+  oder und sondern bleibt die Wortstellung normal; nach noch steht das
+  Verb vor dem Subjekt (Er hat weder Zeit, noch hat er Lust.). Bei
+  entweder am Satzanfang geht beides: Entweder du kommst mit … / Entweder
+  kommst du mit … sowohl … als auch als Subjekt braucht ein Verb im
+  Plural; bei entweder … oder richtet sich das Verb nach dem nächsten
+  Subjekt.
 exercises:
 
   # ── Block A — Basistraining ───────────────────────────────────────────────
@@ -22,20 +24,20 @@ exercises:
     block: A
     type: table-fill
     title: "Die fünf Konnektorenpaare"
-    instructions: "Ergänze den vollständigen Beispielsatz."
-    instructionsEn: "Fill in the whole example sentence."
-    columns: ["Konnektor", "Beispielsatz"]
+    instructions: "Ergänze den zweiten Teil jedes Paares."
+    instructionsEn: "Fill in the second half of each pair."
+    columns: ["zweiter Teil"]
     rows:
-      - label: "nicht nur … sondern auch"
-        cells: [{ gap: 1, answer: "Er ist nicht nur klug, sondern auch fleißig." }]
-      - label: "sowohl … als auch"
-        cells: [{ gap: 2, answer: "Sie spricht sowohl Deutsch als auch Englisch." }]
-      - label: "entweder … oder"
-        cells: [{ gap: 3, answer: "Wir fahren entweder mit dem Auto oder mit dem Zug." }]
-      - label: "weder … noch"
-        cells: [{ gap: 4, answer: "Er hat weder Zeit noch Lust." }]
-      - label: "zwar … aber"
-        cells: [{ gap: 5, answer: "Das Wetter ist zwar kalt, aber sonnig." }]
+      - label: "sowohl … (beides — both … and)"
+        cells: [{ gap: 1, answer: "als auch" }]
+      - label: "nicht nur … (etwas hinzufügen — not only … but also)"
+        cells: [{ gap: 2, answer: "sondern auch" }]
+      - label: "entweder … (eine Wahl — either … or)"
+        cells: [{ gap: 3, answer: "oder" }]
+      - label: "weder … (keins von beiden — neither … nor)"
+        cells: [{ gap: 4, answer: "noch" }]
+      - label: "zwar … (zugeben, dann widersprechen — admittedly … but)"
+        cells: [{ gap: 5, answer: "aber" }]
 
   - id: A2
     block: A
@@ -59,17 +61,69 @@ exercises:
       "5": aber
       "6": als
 
+  - id: A3
+    block: A
+    type: gap-text
+    listLayout: true
+    title: "Beide Teile ergänzen"
+    instructions: "Ergänze beide Teile des Konnektors. Der Rest des Satzes zeigt dir, welches Paar passt."
+    instructionsEn: "Fill in both halves of the connector. The rest of the sentence tells you which pair fits."
+    text: |
+      1. Ich mag {1} Hunde {2} auch Katzen, ich habe sogar beide.
+      2. Wir fahren {3} nach Italien {4} nach Spanien; für beides reicht das Geld nicht.
+      3. Er hat {5} Geld {6} Zeit für einen Urlaub.
+      4. Die Wohnung ist {7} klein, {8} sie liegt sehr zentral.
+      5. Sie spricht {9} nur Englisch, sondern {10} Chinesisch.
+      6. Mir gefallen {11} das Hotel {12} auch der Strand.
+    answers:
+      "1": "sowohl"
+      "2": "als"
+      "3": "entweder"
+      "4": "oder"
+      "5": "weder"
+      "6": "noch"
+      "7": "zwar"
+      "8": "aber"
+      "9": "nicht"
+      "10": "auch"
+      "11": "sowohl"
+      "12": "als"
+
+  - id: A4
+    block: A
+    type: order
+    title: "Der erste Teil am Satzanfang"
+    instructions: "Bring die Kacheln in die richtige Reihenfolge. Steht zwar, weder oder nicht nur am Anfang, kommt das Verb direkt danach."
+    instructionsEn: "Put the tiles in order. When zwar, weder or nicht nur opens the sentence, the verb comes right after it."
+    items:
+      - tiles: ["Zwar", "ist", "die Wohnung", "klein,", "aber", "sie", "ist", "sehr hell."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        note: "Zwar ist die Wohnung klein, aber sie ist sehr hell. Nach zwar: Verb zuerst; nach aber: normale Wortstellung."
+      - tiles: ["Weder", "hat", "er", "angerufen,", "noch", "hat", "er", "geschrieben."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        note: "Weder hat er angerufen, noch hat er geschrieben. Nach weder und nach noch steht das Verb vor dem Subjekt."
+      - tiles: ["Entweder", "wir", "nehmen", "den Bus,", "oder", "wir", "gehen", "zu Fuß."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        alt: [[0, 2, 1, 3, 4, 5, 6, 7]]
+        note: "Entweder wir nehmen den Bus, oder wir gehen zu Fuß. (Auch richtig: Entweder nehmen wir den Bus, …) Nach oder: wir gehen."
+      - tiles: ["Nicht nur", "die Miete", "ist", "gestiegen,", "sondern", "auch", "die Nebenkosten."]
+        answer: [0, 1, 2, 3, 4, 5, 6]
+        note: "Nicht nur die Miete ist gestiegen, sondern auch die Nebenkosten."
+      - tiles: ["Sowohl", "meine Kollegen", "als auch", "mein Chef", "waren", "begeistert."]
+        answer: [0, 1, 2, 3, 4, 5]
+        note: "Sowohl meine Kollegen als auch mein Chef waren begeistert. Zwei Subjekte → Verb im Plural."
+
   # ── Block B — Vertiefung ──────────────────────────────────────────────────
 
   - id: B1
     block: B
     type: gap-bank
     title: "Lückentext: Meine Traumreise"
-    instructions: "Fülle die 8 Lücken mit den Wörtern aus dem Kasten. Zwei Wörter sind nicht nötig."
-    instructionsEn: "Fill the 8 gaps using the words in the box. Two words are not needed."
+    instructions: "Fülle die 8 Lücken mit den Wörtern aus dem Kasten. Zwei Wörter bleiben übrig."
+    instructionsEn: "Fill the 8 gaps using the words in the box. Two words are left over."
     text: |
       Ich möchte sowohl Berge {1} auch das Meer sehen. Ich habe
-      entweder Zeit im Sommer {2} im Winter. Weder das Wetter {3} das
+      entweder im Sommer {2} im Winter Zeit. Weder das Wetter {3} das
       Budget spielen eine große Rolle. Zwar ist die Reise teuer, {4}
       sie lohnt sich. Ich möchte nicht nur reisen, {5} auch neue
       Menschen kennenlernen. Sowohl meine Freunde {6} auch meine
@@ -89,34 +143,66 @@ exercises:
   - id: B2
     block: B
     type: single-choice
-    title: "Inversion nach weder…noch"
+    title: "Inversion nach weder … noch"
     instructions: "Wähle die richtige Fortsetzung (a, b oder c)."
     instructionsEn: "Choose the correct continuation (a, b, or c)."
     items:
       - q: "Er hat weder Zeit,"
         options: [{ key: a, text: "noch hat er Lust." }, { key: b, text: "noch er hat Lust." }, { key: c, text: "noch Lust hat er." }]
         answer: a
-        why: "Nach 'noch' (zwei Sätze verbunden): Inversion, Verb vor Subjekt."
+        why: "Nach noch (zwei Sätze verbunden): Inversion, Verb vor Subjekt."
       - q: "Sie kommt zwar später,"
         options: [{ key: a, text: "aber bleibt sie lange." }, { key: b, text: "aber sie bleibt lange." }, { key: c, text: "aber lange sie bleibt." }]
         answer: b
-        why: "Nach 'aber' keine Inversion, normale Satzstellung."
+        why: "Nach aber keine Inversion, normale Satzstellung."
       - q: "Wir gehen nicht ins Kino,"
         options: [{ key: a, text: "sondern bleiben wir zu Hause." }, { key: b, text: "sondern zu Hause wir bleiben." }, { key: c, text: "sondern wir bleiben zu Hause." }]
         answer: c
-        why: "Nach 'sondern' keine Inversion."
+        why: "Nach sondern keine Inversion."
       - q: "Du kannst kommen,"
         options: [{ key: a, text: "oder du bleibst zu Hause." }, { key: b, text: "oder bleibst du zu Hause." }, { key: c, text: "oder zu Hause bleibst du." }]
         answer: a
-        why: "Nach 'oder' keine Inversion."
+        why: "Nach oder keine Inversion."
       - q: "Er spielt weder Fußball,"
         options: [{ key: a, text: "noch er spielt Tennis." }, { key: b, text: "noch spielt er Tennis." }, { key: c, text: "noch Tennis er spielt." }]
         answer: b
-        why: "Nach 'noch' (zwei Sätze verbunden): Inversion, Verb vor Subjekt."
+        why: "Nach noch (zwei Sätze verbunden): Inversion, Verb vor Subjekt."
       - q: "Sie ist nicht nur klug,"
         options: [{ key: a, text: "sondern ist sie auch fleißig." }, { key: b, text: "sondern auch fleißig sie ist." }, { key: c, text: "sondern sie ist auch fleißig." }]
         answer: c
-        why: "Nach 'sondern' keine Inversion."
+        why: "Nach sondern keine Inversion."
+
+  - id: B3
+    block: B
+    type: single-choice
+    title: "Verbform und Komma"
+    instructions: "Wähle die richtige Lösung (a, b oder c)."
+    instructionsEn: "Choose the correct option (a, b, or c)."
+    items:
+      - q: "Sowohl mein Bruder als auch meine Schwester ___ in München."
+        options: [{ key: a, text: "wohnt" }, { key: b, text: "wohnen" }, { key: c, text: "wohnst" }]
+        answer: b
+        why: "sowohl … als auch verbindet zwei Subjekte → Verb im Plural."
+      - q: "Entweder mein Vater oder meine Mutter ___ mich vom Bahnhof ab."
+        options: [{ key: a, text: "holt" }, { key: b, text: "holen" }, { key: c, text: "holst" }]
+        answer: a
+        why: "entweder … oder: nur eine Person holt ab; das Verb richtet sich nach dem nächsten Subjekt (meine Mutter) → holt."
+      - q: "Sowohl die Miete als auch der Strom ___ teurer geworden."
+        options: [{ key: a, text: "ist" }, { key: b, text: "seid" }, { key: c, text: "sind" }]
+        answer: c
+        why: "Zwei Subjekte mit sowohl … als auch → Plural: sind."
+      - q: "Entweder meine Eltern oder mein Onkel ___ mich vom Flughafen ab."
+        options: [{ key: a, text: "holen" }, { key: b, text: "holt" }, { key: c, text: "holst" }]
+        answer: b
+        why: "entweder … oder: Das Verb richtet sich nach dem nächsten Subjekt (mein Onkel) → holt."
+      - q: "Welcher Satz hat die richtigen Kommas?"
+        options: [{ key: a, text: "Sie ist sowohl freundlich, als auch hilfsbereit." }, { key: b, text: "Sie ist sowohl freundlich als auch hilfsbereit." }, { key: c, text: "Sie ist, sowohl freundlich als auch hilfsbereit." }]
+        answer: b
+        why: "Vor als auch steht kein Komma, wenn es zwei Satzteile verbindet."
+      - q: "Welcher Satz hat die richtigen Kommas?"
+        options: [{ key: a, text: "Das Hotel ist zwar alt, aber sehr sauber." }, { key: b, text: "Das Hotel ist zwar alt aber sehr sauber." }, { key: c, text: "Das Hotel ist, zwar alt, aber sehr sauber." }]
+        answer: a
+        why: "Vor aber (und vor sondern) steht immer ein Komma."
 
   # ── Block C — Sprachbausteine ─────────────────────────────────────────────
 
@@ -124,12 +210,13 @@ exercises:
     block: C
     type: single-choice
     title: "Sprachbausteine Teil 1 — Die Wohnungssuche"
-    instructions: "Choose the correct second half of the connector (a, b, or c). The sentences form one short story."
+    instructions: "Wähle den richtigen zweiten Teil des Konnektors (a, b oder c). Die Sätze erzählen eine kurze Geschichte."
+    instructionsEn: "Choose the correct second half of the connector (a, b, or c). The sentences form one short story."
     items:
-      - q: "Die Wohnung ist sowohl günstig, ___ zentral gelegen."
+      - q: "Die Wohnung ist sowohl günstig ___ zentral gelegen."
         options: [{ key: a, text: "als auch" }, { key: b, text: "sondern auch" }, { key: c, text: "oder" }]
         answer: a
-        why: "sowohl … als auch."
+        why: "sowohl … als auch (ohne Komma)."
       - q: "Sie ist nicht nur groß, ___ auch hell."
         options: [{ key: a, text: "oder" }, { key: b, text: "sondern" }, { key: c, text: "als auch" }]
         answer: b
@@ -138,10 +225,10 @@ exercises:
         options: [{ key: a, text: "noch" }, { key: b, text: "aber" }, { key: c, text: "oder" }]
         answer: c
         why: "entweder … oder."
-      - q: "Der Vermieter hat weder geantwortet, ___ zurückgerufen."
+      - q: "Der Vermieter hat weder geantwortet ___ zurückgerufen."
         options: [{ key: a, text: "noch" }, { key: b, text: "oder" }, { key: c, text: "aber" }]
         answer: a
-        why: "weder … noch."
+        why: "weder … noch (ohne Komma zwischen zwei Satzteilen)."
       - q: "Die Miete ist zwar hoch, ___ die Lage ist perfekt."
         options: [{ key: a, text: "sondern" }, { key: b, text: "aber" }, { key: c, text: "noch" }]
         answer: b
@@ -150,7 +237,7 @@ exercises:
         options: [{ key: a, text: "oder" }, { key: b, text: "noch" }, { key: c, text: "als" }]
         answer: c
         why: "sowohl … als auch."
-      - q: "Der Vertrag ist weder unterschrieben, ___ bestätigt."
+      - q: "Der Vertrag ist weder unterschrieben ___ bestätigt."
         options: [{ key: a, text: "noch" }, { key: b, text: "aber" }, { key: c, text: "sondern" }]
         answer: a
         why: "weder … noch."
@@ -162,30 +249,32 @@ exercises:
   - id: C2
     block: C
     type: gap-bank
-    title: "Sprachbausteine Teil 2 — Meine Traumreise, Teil 2 (Wortbank)"
-    instructions: "Fill the 10 gaps. Two words in the box are not needed."
+    title: "Sprachbausteine Teil 2 — Der neue Job (Wortbank)"
+    instructions: "Fülle die 10 Lücken. Zwei Wörter im Kasten bleiben übrig."
+    instructionsEn: "Fill the 10 gaps. Two words in the box are left over."
     text: |
-      Ich möchte sowohl Berge {1} auch das Meer sehen. Ich habe
-      entweder Zeit im Sommer {2} im Winter. Weder das Wetter {3} das
-      Budget spielen eine große Rolle. Zwar ist die Reise teuer, {4}
-      sie lohnt sich. Ich möchte nicht nur reisen, {5} auch neue
-      Menschen kennenlernen. Sowohl meine Freunde {6} auch meine
-      Familie unterstützen mich. Entweder buche ich einen Flug {7}
-      eine Zugfahrkarte. Weder Regen {8} Kälte können mich aufhalten.
-      Zwar bin ich aufgeregt, {9} auch ein bisschen nervös. Nicht nur
-      die Reise selbst, {10} auch die Vorbereitung macht Spaß.
-    bank: [als, als, oder, oder, noch, noch, aber, aber, sondern, sondern, und, dann]
+      Seit März arbeite ich in einer neuen Firma. Die Arbeit ist {1}
+      anstrengend, aber sie macht mir Spaß. Ich arbeite nicht nur im Büro,
+      {2} auch zwei Tage pro Woche zu Hause. Meine Kollegen sind {3}
+      hilfsbereit als auch lustig. Mittags essen wir entweder in der
+      Kantine {4} im Park. Am Anfang kannte ich {5} die Programme noch die
+      Abläufe. Zwar habe ich viele Fragen gestellt, {6} niemand war
+      genervt. Mir haben sowohl mein Team {7} auch meine Chefin geholfen.
+      Nach der Probezeit kann ich entweder bleiben, {8} ich suche mir
+      etwas Neues. Ich will {9} bleiben, sondern {10} mehr Verantwortung
+      übernehmen.
+    bank: ["zwar", "sondern", "sowohl", "oder", "oder", "weder", "aber", "als", "nicht nur", "auch", "noch", "entweder"]
     answers:
-      "1": als
-      "2": oder
-      "3": noch
-      "4": aber
-      "5": sondern
-      "6": als
-      "7": oder
-      "8": noch
-      "9": aber
-      "10": sondern
+      "1": "zwar"
+      "2": "sondern"
+      "3": "sowohl"
+      "4": "oder"
+      "5": "weder"
+      "6": "aber"
+      "7": "als"
+      "8": "oder"
+      "9": "nicht nur"
+      "10": "auch"
 
   # ── Block D — Wiederholung & Selbsttest ───────────────────────────────────
 
@@ -195,6 +284,7 @@ exercises:
     listLayout: true
     title: "Gemischte Wiederholung"
     instructions: "Ergänze den zweiten Teil des Konnektors."
+    instructionsEn: "Fill in the second half of the connector."
     text: |
       1. Sie spricht sowohl Deutsch {1} auch Französisch.
       2. Wir haben weder Zeit {2} Geld.
@@ -214,9 +304,10 @@ exercises:
     block: D
     type: single-choice
     title: "Selbsttest"
-    instructions: "Choose the correct second half (a, b, or c). This is your final check for this set."
+    instructions: "Wähle den richtigen zweiten Teil (a, b oder c). Das ist dein Abschlusstest für dieses Set."
+    instructionsEn: "Choose the correct second half (a, b, or c). This is your final check for this set."
     items:
-      - q: "Sie ist sowohl freundlich, ___ hilfsbereit."
+      - q: "Sie ist sowohl freundlich ___ hilfsbereit."
         options: [{ key: a, text: "als auch" }, { key: b, text: "sondern auch" }, { key: c, text: "oder" }]
         answer: a
         why: "sowohl … als auch."
@@ -228,7 +319,7 @@ exercises:
         options: [{ key: a, text: "noch" }, { key: b, text: "aber" }, { key: c, text: "oder" }]
         answer: c
         why: "entweder … oder."
-      - q: "Sie hat weder angerufen, ___ geschrieben."
+      - q: "Sie hat weder angerufen ___ geschrieben."
         options: [{ key: a, text: "noch" }, { key: b, text: "oder" }, { key: c, text: "aber" }]
         answer: a
         why: "weder … noch."
@@ -240,4 +331,4 @@ exercises:
         options: [{ key: a, text: "oder" }, { key: b, text: "noch" }, { key: c, text: "als" }]
         answer: c
         why: "sowohl … als auch."
-    notes: "5–6 von 6 richtig? Die fünf zweiteiligen Konnektoren (sowohl…als auch, nicht nur…sondern auch, entweder…oder, weder…noch, zwar…aber) sitzen jetzt sicher."
+    notes: "5–6 von 6 richtig? Die fünf zweiteiligen Konnektoren (sowohl … als auch, nicht nur … sondern auch, entweder … oder, weder … noch, zwar … aber) sitzen jetzt sicher. Auf B2 kommen einerseits … andererseits, zum einen … zum anderen, teils … teils, mal … mal und ob … oder dazu."

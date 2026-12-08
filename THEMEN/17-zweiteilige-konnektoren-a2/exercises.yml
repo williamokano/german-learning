@@ -1,0 +1,303 @@
+lesson: "EX/17-zweiteilige-konnektoren-a2"
+title: "entweder … oder, nicht … sondern, nicht nur … sondern auch — A2"
+topic: "Zweiteilige Konnektoren"
+level: A2
+intro: >
+  Manche Konnektoren kommen im Paar. entweder … oder = eine Wahl
+  zwischen zwei Möglichkeiten (Wir fahren entweder mit dem Bus oder mit
+  dem Rad.). nicht … sondern = der zweite Teil korrigiert den ersten
+  (Ich komme nicht aus Wien, sondern aus Graz.). Nur nach nicht oder
+  kein, wenn etwas ersetzt wird, steht sondern. aber ist ein Gegensatz
+  ohne Korrektur (Das Zimmer ist nicht groß, aber gemütlich.). nicht nur
+  … sondern auch = man fügt etwas hinzu (Sie spricht nicht nur Englisch,
+  sondern auch Arabisch.). Nach oder, sondern und aber bleibt die
+  Wortstellung normal: erst das Subjekt, dann das Verb. Die Paare
+  sowohl … als auch, weder … noch und zwar … aber kommen auf B1.
+exercises:
+
+  # ── Block A — Basistraining ───────────────────────────────────────────────
+
+  - id: A1
+    block: A
+    type: gap-text
+    listLayout: true
+    title: "Der zweite Teil: oder, sondern oder auch?"
+    instructions: "Ergänze oder, sondern oder auch."
+    instructionsEn: "Fill in oder, sondern, or auch."
+    text: |
+      1. Am Samstag gehen wir entweder schwimmen {1} ins Kino.
+      2. Mein Bruder spielt nicht nur Gitarre, {2} auch Klavier.
+      3. Du kannst entweder heute {3} morgen anrufen.
+      4. Im Urlaub war das Wetter nicht nur warm, {4} auch sonnig.
+      5. Zum Frühstück esse ich entweder Müsli {5} ein Brötchen.
+      6. Lena kann nicht nur gut kochen, sondern {6} gut backen.
+    answers:
+      "1": "oder"
+      "2": "sondern"
+      "3": "oder"
+      "4": "sondern"
+      "5": "oder"
+      "6": "auch"
+
+  - id: A2
+    block: A
+    type: single-choice
+    title: "sondern, aber oder oder?"
+    instructions: "Wähle das richtige Wort (a, b oder c). Tipp: sondern nur nach nicht/kein, wenn etwas korrigiert wird."
+    instructionsEn: "Choose the right word (a, b, or c). Tip: sondern only after nicht/kein, when something is corrected."
+    items:
+      - q: "Ich komme nicht aus Österreich, ___ aus der Schweiz."
+        options: [{ key: a, text: "sondern" }, { key: b, text: "aber" }, { key: c, text: "oder" }]
+        answer: a
+        why: "Korrektur nach nicht: nicht Österreich, richtig ist die Schweiz → sondern."
+      - q: "Die Wohnung ist nicht groß, ___ sie ist sehr hell."
+        options: [{ key: a, text: "sondern" }, { key: b, text: "oder" }, { key: c, text: "aber" }]
+        answer: c
+        why: "Nichts wird korrigiert: klein und trotzdem hell → Gegensatz mit aber."
+      - q: "Wir trinken keinen Kaffee, ___ Tee."
+        options: [{ key: a, text: "aber" }, { key: b, text: "sondern" }, { key: c, text: "oder" }]
+        answer: b
+        why: "kein Kaffee, stattdessen Tee → Korrektur mit sondern."
+      - q: "Das Essen war teuer, ___ es hat sehr gut geschmeckt."
+        options: [{ key: a, text: "aber" }, { key: b, text: "sondern" }, { key: c, text: "oder" }]
+        answer: a
+        why: "Kein nicht/kein im ersten Teil → nie sondern. Gegensatz → aber."
+      - q: "Der Kurs beginnt nicht um neun, ___ um zehn Uhr."
+        options: [{ key: a, text: "oder" }, { key: b, text: "aber" }, { key: c, text: "sondern" }]
+        answer: c
+        why: "nicht um neun, richtig ist um zehn → sondern."
+      - q: "Ich habe heute keine Zeit, ___ morgen kann ich dir helfen."
+        options: [{ key: a, text: "sondern" }, { key: b, text: "aber" }, { key: c, text: "oder" }]
+        answer: b
+        why: "Hier wird nichts ersetzt; es kommt ein neuer Gedanke → aber."
+      - q: "Möchtest du ein Wasser ___ einen Saft?"
+        options: [{ key: a, text: "oder" }, { key: b, text: "sondern" }, { key: c, text: "aber" }]
+        answer: a
+        why: "Eine Wahl zwischen zwei Dingen → oder."
+      - q: "Er fährt nicht mit dem Auto zur Arbeit, ___ mit dem Fahrrad."
+        options: [{ key: a, text: "aber" }, { key: b, text: "sondern" }, { key: c, text: "oder" }]
+        answer: b
+        why: "nicht mit dem Auto, richtig ist mit dem Fahrrad → sondern."
+
+  - id: A3
+    block: A
+    type: matching
+    title: "Satzhälften verbinden"
+    instructions: "Welche Satzhälften passen zusammen? Ein Satzende bleibt übrig."
+    instructionsEn: "Which sentence halves belong together? One ending is left over."
+    left:
+      - { key: "1", text: "Wir fahren im Sommer entweder ans Meer" }
+      - { key: "2", text: "Meine Schwester wohnt nicht in Berlin," }
+      - { key: "3", text: "Das Hotel war nicht nur sauber," }
+      - { key: "4", text: "Der Film war ziemlich lang," }
+      - { key: "5", text: "Sie können entweder bar bezahlen" }
+    right:
+      - { key: "a", text: "aber sehr spannend." }
+      - { key: "b", text: "oder in die Berge." }
+      - { key: "c", text: "oder mit Karte." }
+      - { key: "d", text: "sondern in Hamburg." }
+      - { key: "e", text: "sondern auch sehr ruhig." }
+      - { key: "f", text: "sondern auch am Abend." }
+    answers:
+      "1": "b"
+      "2": "d"
+      "3": "e"
+      "4": "a"
+      "5": "c"
+
+  # ── Block B — Vertiefung ──────────────────────────────────────────────────
+
+  - id: B1
+    block: B
+    type: order
+    title: "Satzbau mit Konnektoren-Paaren"
+    instructions: "Bring die Kacheln in die richtige Reihenfolge. Nach oder, sondern und aber bleibt die Wortstellung normal: Subjekt, dann Verb."
+    instructionsEn: "Put the tiles in order. After oder, sondern and aber the word order stays normal: subject, then verb."
+    items:
+      - tiles: ["Wir", "essen", "heute", "entweder Fisch", "oder Gemüse."]
+        answer: [0, 1, 2, 3, 4]
+        note: "Wir essen heute entweder Fisch oder Gemüse."
+      - tiles: ["Ich", "trinke", "keinen Kaffee,", "sondern", "Tee."]
+        answer: [0, 1, 2, 3, 4]
+        note: "Ich trinke keinen Kaffee, sondern Tee."
+      - tiles: ["Anna", "spricht", "nicht nur Deutsch,", "sondern", "auch Türkisch."]
+        answer: [0, 1, 2, 3, 4]
+        note: "Anna spricht nicht nur Deutsch, sondern auch Türkisch."
+      - tiles: ["Entweder", "du", "kommst", "mit,", "oder", "du", "bleibst", "hier."]
+        answer: [0, 1, 2, 3, 4, 5, 6, 7]
+        alt: [[0, 2, 1, 3, 4, 5, 6, 7]]
+        note: "Entweder du kommst mit, oder du bleibst hier. (Auch richtig: Entweder kommst du mit, …) Nach oder: du bleibst — nicht bleibst du."
+      - tiles: ["Der Zug", "kommt", "nicht um acht,", "sondern", "um halb neun."]
+        answer: [0, 1, 2, 3, 4]
+        note: "Der Zug kommt nicht um acht, sondern um halb neun."
+
+  - id: B2
+    block: B
+    type: gap-bank
+    title: "Lückentext: Ein Wochenende in Hamburg"
+    instructions: "Fülle die 8 Lücken mit den Wörtern aus dem Kasten. Zwei Wörter bleiben übrig."
+    instructionsEn: "Fill the 8 gaps with the words from the box. Two words are left over."
+    text: |
+      Am Wochenende fahre ich nach Hamburg. Ich fahre nicht mit dem Auto,
+      {1} mit dem Zug. Ich übernachte {2} bei meiner Freundin Sara oder in
+      einer Jugendherberge. Saras Wohnung ist nicht {3} sehr zentral,
+      sondern {4} sehr gemütlich. Am Samstag machen wir entweder eine
+      Hafenrundfahrt {5} einen Museumsbesuch. Das Wetter soll nicht schön
+      sein, {6} das ist mir egal. Am Abend essen wir nicht zu Hause, {7} in
+      einem Fischrestaurant. Ich freue mich nicht nur auf die Stadt,
+      sondern {8} auf Sara.
+    bank: ["sondern", "sondern", "entweder", "nur", "auch", "auch", "oder", "aber", "noch", "als"]
+    answers:
+      "1": "sondern"
+      "2": "entweder"
+      "3": "nur"
+      "4": "auch"
+      "5": "oder"
+      "6": "aber"
+      "7": "sondern"
+      "8": "auch"
+
+  # ── Block C — Sprachbausteine ─────────────────────────────────────────────
+
+  - id: C1
+    block: C
+    type: single-choice
+    title: "Sprachbausteine Teil 1 — Eine Nachricht an Tom"
+    instructions: "Wähle für jede Lücke die richtige Lösung (a, b oder c). Die Sätze sind eine Nachricht."
+    instructionsEn: "Choose the right option for each gap (a, b, or c). The sentences form one message."
+    items:
+      - q: "Hallo Tom, am Freitag komme ich leider nicht um sechs, ___ erst um sieben."
+        options: [{ key: a, text: "oder" }, { key: b, text: "sondern" }, { key: c, text: "aber" }]
+        answer: b
+        why: "nicht um sechs, richtig ist um sieben → sondern."
+      - q: "Ich bringe ___ einen Salat oder einen Kuchen mit. Was ist dir lieber?"
+        options: [{ key: a, text: "entweder" }, { key: b, text: "nicht nur" }, { key: c, text: "sondern" }]
+        answer: a
+        why: "Eine Wahl, zweiter Teil oder → entweder … oder."
+      - q: "Kommt nicht nur Lisa, sondern ___ ihr Freund?"
+        options: [{ key: a, text: "oder" }, { key: b, text: "aber" }, { key: c, text: "auch" }]
+        answer: c
+        why: "nicht nur … sondern auch."
+      - q: "Ich habe leider kein Auto, ___ ich kann den Bus nehmen."
+        options: [{ key: a, text: "aber" }, { key: b, text: "sondern" }, { key: c, text: "oder" }]
+        answer: a
+        why: "kein Auto wird nicht ersetzt; es kommt ein neuer Gedanke → aber."
+      - q: "Wir können entweder bei dir feiern ___ im Park."
+        options: [{ key: a, text: "aber" }, { key: b, text: "oder" }, { key: c, text: "sondern" }]
+        answer: b
+        why: "entweder … oder."
+      - q: "Das Wetter wird nicht nur warm, ___ auch trocken."
+        options: [{ key: a, text: "oder" }, { key: b, text: "aber" }, { key: c, text: "sondern" }]
+        answer: c
+        why: "nicht nur … sondern auch."
+      - q: "Ich esse kein Fleisch, ___ nur Gemüse."
+        options: [{ key: a, text: "sondern" }, { key: b, text: "aber" }, { key: c, text: "oder" }]
+        answer: a
+        why: "kein Fleisch, stattdessen Gemüse → sondern."
+      - q: "Die Party ist klein, ___ sie wird bestimmt lustig."
+        options: [{ key: a, text: "oder" }, { key: b, text: "aber" }, { key: c, text: "sondern" }]
+        answer: b
+        why: "Kein nicht/kein, keine Korrektur → aber."
+
+  - id: C2
+    block: C
+    type: gap-bank
+    title: "Sprachbausteine Teil 2 — Saras Reisepläne (Wortbank)"
+    instructions: "Fülle die 10 Lücken. Drei Wörter im Kasten bleiben übrig."
+    instructionsEn: "Fill the 10 gaps. Three words in the box are left over."
+    text: |
+      Hallo! Ich bin nicht mehr in Hamburg, {1} schon wieder zu Hause.
+      Die Reise war nicht {2} schön, sondern {3} billig. Nächstes Jahr
+      fahre ich {4} nach Kopenhagen {5} nach Amsterdam, das weiß ich noch
+      nicht. Ich fahre nicht allein, {6} mit meiner Schwester. Sie hat
+      {7} viel Geld, aber viel Zeit. Wir nehmen nicht das Flugzeug, {8}
+      den Nachtzug. Der ist langsam, {9} sehr bequem. Entweder buchen wir
+      bald, {10} es gibt keine Plätze mehr.
+    bank: ["sondern", "sondern", "sondern", "nur", "auch", "entweder", "oder", "oder", "nicht", "aber", "weder", "als", "kein"]
+    answers:
+      "1": "sondern"
+      "2": "nur"
+      "3": "auch"
+      "4": "entweder"
+      "5": "oder"
+      "6": "sondern"
+      "7": "nicht"
+      "8": "sondern"
+      "9": "aber"
+      "10": "oder"
+
+  # ── Block D — Wiederholung & Selbsttest ───────────────────────────────────
+
+  - id: D1
+    block: D
+    type: gap-text
+    listLayout: true
+    title: "Gemischte Wiederholung"
+    instructions: "Ergänze sondern, aber, oder, entweder oder auch."
+    instructionsEn: "Fill in sondern, aber, oder, entweder, or auch."
+    text: |
+      1. Ich wohne nicht in der Stadt, {1} auf dem Land.
+      2. Wir fahren {2} mit dem Bus oder mit der U-Bahn.
+      3. Der Pullover ist schön, {3} leider zu teuer.
+      4. Sie lernt nicht nur Deutsch, sondern {4} Französisch.
+      5. Ich habe keinen Hund, {5} eine Katze.
+      6. Nimmst du die Suppe {6} den Salat?
+    answers:
+      "1": "sondern"
+      "2": "entweder"
+      "3": "aber"
+      "4": "auch"
+      "5": "sondern"
+      "6": "oder"
+
+  - id: D2
+    block: D
+    type: single-choice
+    optionLayout: block
+    title: "Selbsttest: Welcher Satz ist richtig?"
+    instructions: "Wähle den richtigen Satz (a, b oder c)."
+    instructionsEn: "Choose the correct sentence (a, b, or c)."
+    items:
+      - q: "Herkunft korrigieren"
+        options:
+          - { key: a, text: "Ich komme nicht aus Polen, aber aus Tschechien." }
+          - { key: b, text: "Ich komme nicht aus Polen, sondern aus Tschechien." }
+          - { key: c, text: "Ich komme nicht aus Polen, oder aus Tschechien." }
+        answer: b
+        why: "nicht Polen, richtig ist Tschechien → sondern."
+      - q: "Eine Wahl mit zwei ganzen Sätzen"
+        options:
+          - { key: a, text: "Entweder wir gehen spazieren, oder wir bleiben zu Hause." }
+          - { key: b, text: "Entweder wir gehen spazieren, oder bleiben wir zu Hause." }
+          - { key: c, text: "Entweder wir gehen spazieren, sondern wir bleiben zu Hause." }
+        answer: a
+        why: "Nach oder bleibt die Wortstellung normal: wir bleiben."
+      - q: "Etwas hinzufügen"
+        options:
+          - { key: a, text: "Er spielt nicht nur Fußball, aber auch Tennis." }
+          - { key: b, text: "Er spielt nicht nur Fußball, oder auch Tennis." }
+          - { key: c, text: "Er spielt nicht nur Fußball, sondern auch Tennis." }
+        answer: c
+        why: "nicht nur … sondern auch."
+      - q: "Ein Gegensatz ohne nicht"
+        options:
+          - { key: a, text: "Das Café ist klein, sondern gemütlich." }
+          - { key: b, text: "Das Café ist klein, aber gemütlich." }
+          - { key: c, text: "Das Café ist klein, oder gemütlich." }
+        answer: b
+        why: "Ohne nicht/kein nie sondern; Gegensatz → aber."
+      - q: "Etwas ersetzen"
+        options:
+          - { key: a, text: "Ich trinke keinen Wein, sondern Wasser." }
+          - { key: b, text: "Ich trinke keinen Wein, aber Wasser." }
+          - { key: c, text: "Ich trinke keinen Wein, oder Wasser." }
+        answer: a
+        why: "kein Wein, stattdessen Wasser → sondern."
+      - q: "Bezahlen"
+        options:
+          - { key: a, text: "Wir bezahlen entweder bar sondern mit Karte." }
+          - { key: b, text: "Wir bezahlen entweder bar, aber mit Karte." }
+          - { key: c, text: "Wir bezahlen entweder bar oder mit Karte." }
+        answer: c
+        why: "entweder … oder, ohne Komma zwischen zwei Satzteilen."
+    notes: "5–6 von 6 richtig? Dann kannst du entweder … oder, nicht … sondern und nicht nur … sondern auch sicher benutzen. Weiter geht es auf B1 mit sowohl … als auch, weder … noch und zwar … aber."

@@ -103,9 +103,16 @@ spans, same A/B/C/D block workflow:
 - **16 — Reflexive Verben: Akkusativ- und Dativ-reflexiv** (A2/B1) — echte
   vs. unechte reflexive Verben, and the Akkusativ/Dativ-reflexiv contrast
   on the same verb (ich wasche MICH vs. ich wasche MIR die Hände).
-- **17 — Zweiteilige Konnektoren** (B1) — nicht nur…sondern auch, sowohl…als
-  auch, entweder…oder, weder…noch, zwar…aber, and the inversion weder…noch
-  triggers that the others don't.
+- **17 — Zweiteilige Konnektoren** (A2/B1/B2) — A2: entweder…oder,
+  nicht…sondern vs. aber (sondern only corrects after nicht/kein), nicht
+  nur…sondern auch. B1: the five classic pairs (+ sowohl…als auch,
+  weder…noch, zwar…aber), the inversion after weder/noch and a sentence-
+  initial zwar, no comma before als auch/noch/oder, plural verb after
+  sowohl…als auch, nearest-subject agreement after entweder…oder. B2:
+  einerseits…andererseits, zum einen…zum anderen, teils…teils, mal…mal
+  (adverbs → verb right after them), ob…oder (nicht) with an un-inverted
+  main clause, nicht etwa…sondern, weder…noch with full clauses. je…desto
+  lives in 22.
 - **18 — Futur I und Futur II** (A2/B1) — werden + Infinitiv for
   predictions vs. werden + Partizip II + haben/sein for completed-by-a-
   future-point actions, both against the everyday Präsens + time marker.
