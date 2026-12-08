@@ -54,6 +54,7 @@ const sorted = lessons
 
 <AppShell
   title={`${level.toUpperCase()} — Deutsch lernen`}
+  description={`Deutschkurs ${level.toUpperCase()}: ${LEVEL_BLURB[level] ?? ''} ${sorted.length} Lektionen mit Audio und interaktiven Übungen.`}
   navKey={level}
   variant="app"
   crumbs={[{ label: level.toUpperCase() }]}
