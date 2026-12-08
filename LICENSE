@@ -1,0 +1,54 @@
+This repository uses two licences: one for the course content and one for the code.
+
+Course content: CC BY-SA 4.0
+----------------------------
+
+The course content is licensed under the Creative Commons Attribution-ShareAlike
+4.0 International licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+This covers lessons, exercises, solutions, vocabulary lists, dialogues, reading
+and listening texts, and the generated audio in A1/, A2/, B1/, B2/, C1/, THEMEN/,
+SITUATIONEN/, HOEREN/, personas/ and web/public/audio/.
+
+You may share and adapt it, also in your own teaching material, as long as you
+credit "Deutsch lernen — William Okano (https://okano.dev/german-learning/)" and
+share adaptations under the same licence.
+
+The audio voices are AI-generated (ElevenLabs).
+
+Not covered: EINBUERGERUNGSTEST/ and web/public/einbuergerungstest/
+-------------------------------------------------------------
+
+The question text, options and pictures of the Einbürgerungstest come from the
+official catalogue of the Bundesamt für Migration und Flüchtlinge (BAMF) and are
+not licensed by this repository. The answer key was cross-checked against
+leben-in-deutschland/leben-in-deutschland-app (MIT). See EINBUERGERUNGSTEST/README.md.
+The English help texts (fragen.en.json) and topic and term files written for this
+repository are course content under CC BY-SA 4.0.
+
+Code: MIT
+---------
+
+Everything else (web/, build/, scripts/ and the other tooling) is licensed under
+the MIT licence:
+
+MIT License
+
+Copyright (c) 2026 William Okano
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

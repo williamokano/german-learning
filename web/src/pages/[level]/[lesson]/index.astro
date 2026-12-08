@@ -44,6 +44,9 @@ const title =
   lesson.replace(/^\d+-/, '').replace(/-/g, ' ')
         .replace(/\b\w/g, c => c.toUpperCase());
 const titleEn = entry.data.titleEn;
+const canDo = entry.data.canDo ?? [];
+const description = `Deutsch ${level.toUpperCase()}, Lektion ${title}${titleEn ? ` (${titleEn})` : ''}.`
+  + (canDo.length ? ` You learn to ${canDo.slice(0, 3).join(', ')}.` : '');
 const lessonNumber = entry.data.number;
 
 const { Content, headings } = await render(entry);
@@ -63,6 +66,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 <AppShell
   title={`${title} · ${level.toUpperCase()}`}
+  description={description}
   navKey={level}
   variant="app"
   crumbs={[
