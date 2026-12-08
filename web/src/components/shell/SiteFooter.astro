@@ -1,0 +1,39 @@
+---
+/**
+ * Site footer: licence, how the content was made (AI voices must be disclosed,
+ * EU AI Act Art. 50), and that progress never leaves the device (#507).
+ */
+const REPO = 'https://github.com/williamokano/german-learning';
+---
+
+<footer class="site-footer">
+  <p>
+    <strong>Dein Fortschritt bleibt auf diesem Gerät.</strong>
+    Keine Anmeldung, keine Cookies, kein Tracking: Alles wird nur im Speicher deines Browsers gesichert.
+  </p>
+  <p>
+    Die Stimmen der Hörtexte sind KI-generiert (ElevenLabs). Die Inhalte wurden mit KI-Unterstützung
+    erstellt und geprüft.
+  </p>
+  <p>
+    Inhalte: <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" rel="license">CC BY-SA 4.0</a>
+    · Code: MIT
+    · Fragen des Einbürgerungstests: © BAMF
+    · <a href={REPO}>Quellcode und Feedback auf GitHub</a>
+  </p>
+</footer>
+
+<style>
+  .site-footer {
+    max-width: var(--content-max);
+    margin: var(--space-8) auto 0;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--border);
+    color: var(--text-subtle);
+    font-size: var(--text-sm);
+    line-height: 1.5;
+  }
+  .site-footer p { margin: 0 0 var(--space-2); }
+  .site-footer strong { color: var(--text-muted); font-weight: 600; }
+  .site-footer a { color: inherit; text-decoration: underline; }
+</style>

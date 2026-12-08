@@ -2,6 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { ExerciseSet } from './core/content/schema';
 import { CommittedVocabSet } from './core/content/vocab';
+import { stripRepoPointersDeep } from './core/content/repo-pointers';
 import { BegriffSet, EbtHelp, EbtQuestion, EbtTopic, parseThemen } from './core/content/einbuergerung';
 
 const lessonSchema = z.object({
@@ -33,7 +34,8 @@ const lessonsShort = defineCollection({
 
 const exercises = defineCollection({
   loader: glob({ pattern: '*/*/exercises.yml', base: '../' }),
-  schema: ExerciseSet,
+  // The YAML also feeds the repo's exercises.md/solutions.md; drop its pointers to those files.
+  schema: ExerciseSet.transform(stripRepoPointersDeep),
 });
 
 const vocab = defineCollection({

@@ -144,3 +144,7 @@ A1/A2 lessons is in progress; new B1+ lessons will be authored in v2 from
 day one.
 
 **Current status:** A1 (14/14) + A2 (14/14) complete — **28 lessons total, A2 level done!** B1 is next. See `MEMORY.md` for the resume instructions.
+
+## Licence
+
+Course content (lessons, exercises, texts, audio) is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the code is MIT. The Einbürgerungstest questions come from the official BAMF catalogue and are not covered. Details in [LICENSE](LICENSE).
