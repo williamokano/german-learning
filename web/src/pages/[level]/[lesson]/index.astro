@@ -51,12 +51,17 @@ const description = `Deutsch ${level.toUpperCase()}, Lektion ${title}${titleEn ?
 const lessonNumber = entry.data.number;
 
 const { Content, headings } = await render(entry);
-const { Content: ShortContent } = shortEntry
-  ? await render(shortEntry)
-  : { Content: null };
+const short = shortEntry ? await render(shortEntry) : null;
+const ShortContent = short?.Content ?? null;
 
-// Only h2s make a useful table of contents; h3s would make it noisy.
-const toc = headings.filter(h => h.depth === 2);
+// Only h2s make a useful table of contents; h3s would make it noisy. Each view
+// gets its own list: the Kurzfassung has fewer sections, and its heading ids
+// carry a `short-` prefix (rehype-lesson-headings) so they never collide.
+const tocs = {
+  full: headings.filter(h => h.depth === 2),
+  short: (short?.headings ?? []).filter(h => h.depth === 2),
+};
+const hasToc = tocs.full.length > 0 || tocs.short.length > 0;
 
 // Learning-path node for this lesson (same id buildPathManifest assigns).
 const canonicalLessonId = `${level.toUpperCase()}/${String(lessonNumber ?? lesson.split('-')[0]).padStart(2, '0')}`;
@@ -90,38 +95,60 @@ const lessonLd = lessonJsonLd({
     <WortschatzCounter dedupKeys={wortschatzDedupKeys} client:load />
   </div>
 
-  <div class="lesson-layout" data-has-short={hasShort ? 'true' : 'false'}>
-    <article class="lesson-main">
-      <header class="lesson-head" data-level={level}>
-        <div class="lesson-head-top">
-          <span class="badge badge-level">{level.toUpperCase()}</span>
-          {lessonNumber != null && (
-            <span class="badge badge-soft">Lektion {String(lessonNumber).padStart(2, '0')}</span>
-          )}
-        </div>
-        <h1>{title}</h1>
-        {titleEn && <p class="lesson-title-en">{titleEn}</p>}
-        <div class="lesson-actions">
-          {hasExercises && (
-            <a class="btn btn-primary btn-sm" href={`${base}/${level}/${lesson}/uebungen/`}>
-              Zu den Übungen
-              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-i"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          )}
-          {hasShort && (
-            <div class="view-toggle" role="group" aria-label="Lektionsansicht wechseln" aria-describedby="view-hint">
-              <button type="button" data-view-btn="full" aria-pressed="true"
-                title="Die ganze Lektion mit allen Erklärungen, Dialogen und Beispielen">Ausführlich</button>
-              <button type="button" data-view-btn="short" aria-pressed="false"
-                title="Dieselbe Lektion als kompakte Übersicht zum Nachschlagen und Wiederholen">Kurzfassung</button>
-            </div>
-            <p class="view-hint" id="view-hint">
-              Kurzfassung: dieselbe Lektion kompakt, zum Nachschlagen und Wiederholen.
-            </p>
-          )}
-        </div>
-      </header>
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
 
+  <article class="lesson-layout" data-has-short={hasShort ? 'true' : 'false'}>
+    <header class="lesson-head" data-level={level}>
+      <div class="lesson-head-top">
+        <span class="badge badge-level">{level.toUpperCase()}</span>
+        {lessonNumber != null && (
+          <span class="badge badge-soft">Lektion {String(lessonNumber).padStart(2, '0')}</span>
+        )}
+      </div>
+      <h1>{title}</h1>
+      {titleEn && <p class="lesson-title-en">{titleEn}</p>}
+      <div class="lesson-actions">
+        {hasExercises && (
+          <a class="btn btn-primary btn-sm" href={`${base}/${level}/${lesson}/uebungen/`}>
+            Zu den Übungen
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="btn-i"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        )}
+        {hasShort && (
+          <div class="view-toggle" role="group" aria-label="Lektionsansicht wechseln" aria-describedby="view-hint">
+            <button type="button" data-view-btn="full" aria-pressed="true"
+              title="Die ganze Lektion mit allen Erklärungen, Dialogen und Beispielen">Ausführlich</button>
+            <button type="button" data-view-btn="short" aria-pressed="false"
+              title="Dieselbe Lektion als kompakte Übersicht zum Nachschlagen und Wiederholen">Kurzfassung</button>
+          </div>
+          <p class="view-hint" id="view-hint">
+            Kurzfassung: dieselbe Lektion kompakt, zum Nachschlagen und Wiederholen.
+          </p>
+        )}
+      </div>
+    </header>
+
+    {hasToc && (
+      <nav class="lesson-toc" aria-label="Inhalt der Lektion">
+        <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="lesson-toc-panel">
+          <span class="toc-toggle-label">Inhalt</span>
+          <span class="toc-current" data-toc-current></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="toc-chevron"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="toc-panel" id="lesson-toc-panel">
+          <h2 class="toc-title">Auf dieser Seite</h2>
+          {(['full', 'short'] as const).map(view => tocs[view].length > 0 && (
+            <ul data-toc={view} hidden={view === 'short'}>
+              {tocs[view].map(h => (
+                <li><a href={`#${h.slug}`}>{h.text}</a></li>
+              ))}
+            </ul>
+          ))}
+        </div>
+      </nav>
+    )}
+
+    <div class="lesson-main">
       <section class="prose" data-view="full">
         <Content />
       </section>
@@ -132,7 +159,7 @@ const lessonLd = lessonJsonLd({
         </section>
       )}
 
-      <nav class="lesson-foot">
+      <nav class="lesson-foot" aria-label="Lektion abschließen">
         {hasExercises && (
           <a class="btn btn-primary" href={`${base}/${level}/${lesson}/uebungen/`}>
             Zu den Übungen
@@ -141,79 +168,218 @@ const lessonLd = lessonJsonLd({
         )}
         <LessonDoneToggle nodeId={pathNodeId} client:idle />
       </nav>
-    </article>
+    </div>
+  </article>
 
-    {toc.length > 0 && (
-      <aside class="lesson-toc">
-        <h2 class="toc-title">Auf dieser Seite</h2>
-        <nav>
-          <ul>
-            {toc.map(h => (
-              <li><a href={`#${h.slug}`}>{h.text}</a></li>
-            ))}
-          </ul>
-        </nav>
-      </aside>
-    )}
-  </div>
+  <!-- View toggle, per-view TOC, deep links, scroll-spy, mobile menu and the
+       reading-progress bar. Inline (not deferred) so the stored view applies
+       before first paint. -->
+  <script is:inline>
+    (function () {
+      var STORAGE_KEY = 'germanLessonView';
+      var $ = function (sel) { return document.querySelector(sel); };
+      var sections = { full: $('section[data-view="full"]'), short: $('section[data-view="short"]') };
+      var lists = { full: $('[data-toc="full"]'), short: $('[data-toc="short"]') };
+      var buttons = { full: $('[data-view-btn="full"]'), short: $('[data-view-btn="short"]') };
+      var toc = $('.lesson-toc');
+      var toggle = $('.toc-toggle');
+      var currentLabel = $('[data-toc-current]');
+      var progress = $('.reading-progress > span');
+      var foot = $('.lesson-foot');
+      if (!sections.full) return;
+      var view = 'full';
 
-  {hasShort && (
-    <script is:inline>
-      (function () {
-        var STORAGE_KEY = 'germanLessonView';
-        var fullSection = document.querySelector('section[data-view="full"]');
-        var shortSection = document.querySelector('section[data-view="short"]');
-        var fullBtn = document.querySelector('[data-view-btn="full"]');
-        var shortBtn = document.querySelector('[data-view-btn="short"]');
-        if (!fullSection || !shortSection || !fullBtn || !shortBtn) return;
+      // ---- view toggle ----------------------------------------------------
+      function readView() {
+        if (!sections.short) return 'full';
+        var fromUrl = null;
+        try {
+          var v = new URLSearchParams(window.location.search).get('view');
+          if (v === 'full' || v === 'short') fromUrl = v;
+        } catch (e) { /* ignore */ }
+        var fromStorage = null;
+        try { fromStorage = localStorage.getItem(STORAGE_KEY); } catch (e) { /* ignore */ }
+        return fromUrl || (fromStorage === 'short' ? 'short' : 'full');
+      }
 
-        function readView() {
-          var fromUrl = null;
-          try {
-            var params = new URLSearchParams(window.location.search);
-            var v = params.get('view');
-            if (v === 'full' || v === 'short') fromUrl = v;
-          } catch (e) {}
-          var fromStorage = null;
-          try { fromStorage = localStorage.getItem(STORAGE_KEY); } catch (e) {}
-          return fromUrl || fromStorage || 'full';
+      function applyView(next) {
+        view = next === 'short' && sections.short ? 'short' : 'full';
+        ['full', 'short'].forEach(function (v) {
+          var on = v === view;
+          if (sections[v]) sections[v].hidden = !on;
+          if (lists[v]) lists[v].hidden = !on;
+          if (buttons[v]) buttons[v].setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        observeHeadings();
+        updateProgress();
+      }
+
+      function persistView(v) {
+        try { localStorage.setItem(STORAGE_KEY, v); } catch (e) { /* ignore */ }
+      }
+
+      ['full', 'short'].forEach(function (v) {
+        if (buttons[v]) buttons[v].addEventListener('click', function () { applyView(v); persistView(v); });
+      });
+
+      // ---- scroll-spy ------------------------------------------------------
+      // The current section is the last h2 above the line at 35 % of the
+      // viewport. At the very bottom the last sections can't scroll up to that
+      // line, so there it is the section just jumped to (TOC link or #fragment)
+      // if its heading is on screen, else the last one.
+      // An IntersectionObserver whose root box reaches from far above the page
+      // down to that line reports every crossing, even after a jump (a long
+      // jump never "intersects" a viewport-sized box); a second one reports
+      // when the page end comes into view.
+      var spy = null;
+      var endSpy = null;
+      var pinned = null;
+      function headings() { return sections[view].querySelectorAll('h2[id]'); }
+
+      function updateSpy() {
+        var heads = headings();
+        var line = window.innerHeight * 0.35;
+        var active = null;
+        for (var i = 0; i < heads.length; i++) {
+          if (heads[i].getBoundingClientRect().top <= line) active = heads[i];
+          else break;
         }
-
-        function applyView(view) {
-          var isFull = view !== 'short';
-          fullSection.hidden = !isFull;
-          shortSection.hidden = isFull;
-          fullBtn.setAttribute('aria-pressed', isFull ? 'true' : 'false');
-          shortBtn.setAttribute('aria-pressed', isFull ? 'false' : 'true');
+        var atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+        if (atEnd && heads.length) active = heads[heads.length - 1];
+        if (pinned) {
+          var top = pinned.getBoundingClientRect().top;
+          if (atEnd && sections[view].contains(pinned) && top >= 0 && top < window.innerHeight) active = pinned;
+          else if (!atEnd) pinned = null;
         }
-
-        function persistView(view) {
-          try { localStorage.setItem(STORAGE_KEY, view); } catch (e) {}
+        var list = lists[view];
+        var label = '';
+        if (list) {
+          list.querySelectorAll('a').forEach(function (a) {
+            var on = active !== null && a.getAttribute('href') === '#' + active.id;
+            if (on) { a.setAttribute('aria-current', 'location'); label = a.textContent; }
+            else a.removeAttribute('aria-current');
+          });
         }
+        if (currentLabel) currentLabel.textContent = label;
+      }
 
-        applyView(readView());
-        fullBtn.addEventListener('click', function () { applyView('full'); persistView('full'); });
-        shortBtn.addEventListener('click', function () { applyView('short'); persistView('short'); });
-      })();
-    </script>
-  )}
+      function observeHeadings() {
+        if (!('IntersectionObserver' in window)) return;
+        if (spy) spy.disconnect();
+        spy = new IntersectionObserver(updateSpy, { rootMargin: '1000000px 0px -65% 0px' });
+        headings().forEach(function (h) { spy.observe(h); });
+        if (!endSpy && foot) {
+          endSpy = new IntersectionObserver(updateSpy, { threshold: [0, 1] });
+          endSpy.observe(foot);
+        }
+        updateSpy();
+      }
+
+      // ---- reading progress -----------------------------------------------
+      var ticking = false;
+      function updateProgress() {
+        if (!progress) return;
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 1;
+        progress.style.transform = 'scaleX(' + p + ')';
+      }
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () { ticking = false; updateProgress(); });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+
+      // ---- mobile "Inhalt" menu -------------------------------------------
+      function setOpen(open) {
+        if (!toc || !toggle) return;
+        toc.toggleAttribute('data-open', open);
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      function isOpen() { return !!toc && toc.hasAttribute('data-open'); }
+      if (toc && toggle) {
+        toggle.addEventListener('click', function () { setOpen(!isOpen()); });
+        toc.addEventListener('click', function (e) {
+          var link = e.target.closest && e.target.closest('.toc-panel a');
+          if (!link) return;
+          setOpen(false);
+          pinned = document.getElementById(decodeURIComponent(link.getAttribute('href').slice(1)));
+          requestAnimationFrame(updateSpy);
+        });
+        toc.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && isOpen()) { setOpen(false); toggle.focus(); }
+        });
+        toc.addEventListener('focusout', function (e) {
+          if (isOpen() && e.relatedTarget && !toc.contains(e.relatedTarget)) setOpen(false);
+        });
+        document.addEventListener('click', function (e) {
+          if (isOpen() && !toc.contains(e.target)) setOpen(false);
+        });
+      }
+
+      // ---- deep links ------------------------------------------------------
+      // A fragment may point into the view that is hidden (a Full-view link
+      // while the stored view is Kurzfassung, or the reverse): show that view.
+      // Old Kurzfassung links (`?view=short#3-wortschatz`) predate the `short-`
+      // prefix, so in the Short view an unprefixed id falls back to `short-<id>`.
+      function hashId() {
+        try { return decodeURIComponent(window.location.hash.slice(1)); } catch (e) { return ''; }
+      }
+      function hashTarget() {
+        var id = hashId();
+        if (!id) return null;
+        var el = document.getElementById(id);
+        if (view === 'short' && sections.short && !(el && sections.short.contains(el))) {
+          el = document.getElementById('short-' + id) || el;
+        }
+        return el;
+      }
+      function followHash() {
+        var el = hashTarget();
+        if (!el) return;
+        var owner = sections.short && sections.short.contains(el) ? 'short'
+          : sections.full.contains(el) ? 'full' : null;
+        if (!owner) return;
+        var needsScroll = owner !== view || el.id !== hashId();
+        if (owner !== view) applyView(owner);
+        if (needsScroll) el.scrollIntoView();
+        if (el.tagName === 'H2') { pinned = el; requestAnimationFrame(updateSpy); }
+        return needsScroll;
+      }
+
+      applyView(readView());
+      if (followHash()) {
+        // Late layout (fonts, audio widgets) can shift the target; settle again.
+        window.addEventListener('load', function () { var el = hashTarget(); if (el) el.scrollIntoView(); }, { once: true });
+      }
+      window.addEventListener('hashchange', followHash);
+    })();
+  </script>
 </AppShell>
 
 <style>
+  /* Grid: header and lesson body in the left column, the TOC in the right one.
+     The TOC sits between header and body in the source so that, on narrow
+     screens, it becomes a sticky "Inhalt" bar right under the header. */
   .lesson-layout {
+    --toc-bar-h: 2.75rem;
     display: grid;
     grid-template-columns: minmax(0, 1fr) 15rem;
-    gap: var(--space-7);
+    grid-template-rows: auto 1fr;
+    column-gap: var(--space-7);
     align-items: start;
   }
   /* Reading measure stays comfortable even though the shell is full-width. */
-  .lesson-main { min-width: 0; max-width: 46rem; }
+  .lesson-head, .lesson-main { grid-column: 1; min-width: 0; max-width: 46rem; }
 
   .lesson-head {
+    grid-row: 1;
     padding-bottom: var(--space-4);
     margin-bottom: var(--space-5);
     border-bottom: 1px solid var(--border);
   }
+  .lesson-main { grid-row: 2; }
   .lesson-head-top {
     display: flex;
     flex-wrap: wrap;
@@ -235,10 +401,10 @@ const lessonLd = lessonJsonLd({
     stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
   }
 
-  /* The markdown repeats the title as its own h1 ("A1 · Lektion 1 — …").
-     The page header above already carries it, with the English gloss from
-     frontmatter, so the duplicate is suppressed. */
-  .lesson-main :global(.prose > h1:first-of-type) { display: none; }
+  /* Headings land below the sticky top bar, not under it. */
+  .lesson-main :global(.prose :is(h2, h3, h4)[id]) {
+    scroll-margin-top: calc(var(--topbar-h) + var(--space-4));
+  }
 
   .view-toggle {
     display: inline-flex;
@@ -277,11 +443,35 @@ const lessonLd = lessonJsonLd({
     border-top: 1px solid var(--border);
   }
 
+  /* ---- reading progress ---- */
+  .reading-progress {
+    position: fixed;
+    top: var(--topbar-h);
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 35;
+    pointer-events: none;
+  }
+  .reading-progress > span {
+    display: block;
+    height: 100%;
+    background: var(--brand-500);
+    transform: scaleX(0);
+    transform-origin: 0 50%;
+  }
+
+  /* ---- table of contents (desktop: sticky side column) ---- */
   .lesson-toc {
+    grid-column: 2;
+    grid-row: 1 / span 2;
     position: sticky;
     top: calc(var(--topbar-h) + var(--space-6));
+    max-height: calc(100vh - var(--topbar-h) - var(--space-7));
+    overflow-y: auto;
     font-size: var(--text-base);
   }
+  .toc-toggle { display: none; }
   .toc-title {
     margin: 0 0 var(--space-3);
     font-size: var(--text-xs);
@@ -291,6 +481,7 @@ const lessonLd = lessonJsonLd({
     color: var(--text-faint);
   }
   .lesson-toc ul { list-style: none; margin: 0; padding: 0; }
+  .lesson-toc ul[hidden] { display: none; }
   .lesson-toc a {
     display: block;
     padding: 0.35rem var(--space-3);
@@ -304,9 +495,92 @@ const lessonLd = lessonJsonLd({
     background: var(--surface-hover);
     text-decoration: none;
   }
+  .lesson-toc a[aria-current="location"] {
+    border-left-color: var(--brand-500);
+    color: var(--brand-600);
+    font-weight: 600;
+  }
 
+  /* ---- narrow screens: sticky "Inhalt" bar with a dropdown ---- */
   @media (max-width: 1100px) {
-    .lesson-layout { grid-template-columns: minmax(0, 1fr); }
-    .lesson-toc { display: none; }
+    .lesson-layout { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+    .lesson-head, .lesson-main, .lesson-toc { grid-column: 1; grid-row: auto; }
+    .lesson-main :global(.prose :is(h2, h3, h4)[id]) {
+      scroll-margin-top: calc(var(--topbar-h) + var(--toc-bar-h) + var(--space-3));
+    }
+
+    .lesson-toc {
+      top: var(--topbar-h);
+      z-index: 30;
+      max-height: none;
+      overflow: visible;
+      margin: 0 calc(-1 * var(--space-6)) var(--space-4);
+      padding: 0 var(--space-6);
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .toc-toggle {
+      display: flex;
+      align-items: center;
+      gap: var(--space-2);
+      width: 100%;
+      min-height: var(--toc-bar-h);
+      padding: 0;
+      border: none;
+      background: none;
+      color: var(--text);
+      font: inherit;
+      font-size: var(--text-sm);
+      text-align: left;
+      cursor: pointer;
+    }
+    .toc-toggle-label {
+      flex-shrink: 0;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-size: var(--text-xs);
+      color: var(--text-faint);
+    }
+    .toc-current {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      color: var(--text-muted);
+    }
+    .toc-chevron {
+      width: 1.1rem; height: 1.1rem; flex-shrink: 0;
+      fill: none; stroke: currentColor;
+      stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+      transition: transform var(--transition);
+    }
+    .lesson-toc[data-open] .toc-chevron { transform: rotate(180deg); }
+
+    .toc-panel {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: var(--space-4);
+      right: var(--space-4);
+      max-height: min(70vh, 32rem);
+      overflow-y: auto;
+      padding: var(--space-3);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+    }
+    .lesson-toc[data-open] .toc-panel { display: block; }
+    .toc-panel .toc-title { display: none; }
+  }
+  @media (max-width: 900px) {
+    .lesson-toc {
+      margin-inline: calc(-1 * var(--space-4));
+      padding-inline: var(--space-4);
+    }
+    .toc-panel { left: var(--space-2); right: var(--space-2); }
   }
 </style>

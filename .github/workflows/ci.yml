@@ -69,3 +69,6 @@ jobs:
 
       - name: Check lesson prose rendered cleanly (no raw markdown left)
         run: node build/check-rendered-prose.mjs
+
+      - name: Check lesson page navigation (one h1, unique ids, TOC targets)
+        run: node build/check-lesson-pages.mjs
