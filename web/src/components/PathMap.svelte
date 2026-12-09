@@ -73,6 +73,21 @@
     </div>
   </header>
 
+  <!-- Explains the markers, and that grey lessons are not locked (#489). -->
+  <div class="legend">
+    <p class="legend-title">Legende</p>
+    <ul>
+      <li><span class="status-icon legend-done" aria-hidden="true">✓</span> Abgeschlossen</li>
+      <li><span class="status-icon status-icon-current" aria-hidden="true">◉</span> Als Nächstes dran</li>
+      <li><span class="status-icon" aria-hidden="true">—</span> Noch offen (grau)</li>
+    </ul>
+    <p class="legend-note">
+      Nichts ist gesperrt: Du kannst jede Lektion jederzeit öffnen, auch die grauen.
+      Mit <span class="legend-key">✓</span> rechts markierst du eine Lektion
+      als erledigt, mit <span class="legend-key">↺</span> setzt du sie zurück.
+    </p>
+  </div>
+
   {#each grouped as [level, nodes]}
     <section class="level-section">
       <h2 class="level-title">{LEVEL_LABELS[level] ?? level}</h2>
@@ -120,6 +135,38 @@
   .header-progress progress { width: 100%; height: 0.5rem; border: none; }
   .header-progress progress::-webkit-progress-bar { background: var(--surface-3); border-radius: 999px; }
   .header-progress progress::-webkit-progress-value { background: var(--brand-600); border-radius: 999px; }
+
+  .legend {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    font-size: 0.875rem;
+    color: var(--text-muted);
+  }
+  .legend-title {
+    margin: 0 0 0.35rem;
+    font-size: var(--text-xs);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-subtle);
+  }
+  .legend ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 1.25rem; }
+  .legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .legend .legend-done { color: var(--ok-fg); }
+  .legend-note { margin: 0.5rem 0 0; }
+  .legend-key {
+    display: inline-grid;
+    place-items: center;
+    min-width: 1.4rem;
+    padding: 0 0.2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--text-subtle);
+    font-size: 0.8rem;
+  }
 
   .level-section { display: flex; flex-direction: column; gap: 0.5rem; }
   .level-title { font-size: 1.05rem; color: var(--text-muted); margin: 0; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }

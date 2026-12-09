@@ -6,6 +6,7 @@ import AppShell from '../../../layouts/AppShell.astro';
 import WortschatzCounter from '../../../components/WortschatzCounter.svelte';
 import LessonDoneToggle from '../../../components/LessonDoneToggle.svelte';
 import { isPruefungstrainingSlug, pathNodeIdFor } from '@core/content/path';
+import { lessonJsonLd } from '../../../seo.mjs';
 import '../../../styles/prose.css';
 
 export async function getStaticPaths() {
@@ -62,11 +63,22 @@ const canonicalLessonId = `${level.toUpperCase()}/${String(lessonNumber ?? lesso
 const pathNodeId = pathNodeIdFor(canonicalLessonId, isPruefungstrainingSlug(lesson) ? 'checkpoint-quiz' : 'lesson-pill');
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+const lessonLd = lessonJsonLd({
+  name: title,
+  alternateName: titleEn,
+  description,
+  pageUrl: new URL(Astro.url.pathname, Astro.site).href,
+  homeUrl: new URL(`${base}/`, Astro.site).href,
+  level: level.toUpperCase(),
+  teaches: canDo,
+});
 ---
 
 <AppShell
   title={`${title} · ${level.toUpperCase()}`}
   description={description}
+  jsonLd={[lessonLd]}
   navKey={level}
   variant="app"
   crumbs={[
@@ -97,10 +109,15 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
             </a>
           )}
           {hasShort && (
-            <div class="view-toggle" role="group" aria-label="Lektionsansicht wechseln">
-              <button type="button" data-view-btn="full" aria-pressed="true">Ausführlich</button>
-              <button type="button" data-view-btn="short" aria-pressed="false">Kurzfassung</button>
+            <div class="view-toggle" role="group" aria-label="Lektionsansicht wechseln" aria-describedby="view-hint">
+              <button type="button" data-view-btn="full" aria-pressed="true"
+                title="Die ganze Lektion mit allen Erklärungen, Dialogen und Beispielen">Ausführlich</button>
+              <button type="button" data-view-btn="short" aria-pressed="false"
+                title="Dieselbe Lektion als kompakte Übersicht zum Nachschlagen und Wiederholen">Kurzfassung</button>
             </div>
+            <p class="view-hint" id="view-hint">
+              Kurzfassung: dieselbe Lektion kompakt, zum Nachschlagen und Wiederholen.
+            </p>
           )}
         </div>
       </header>
@@ -248,6 +265,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     box-shadow: var(--shadow-xs);
   }
   .view-toggle button:hover:not([aria-pressed="true"]) { color: var(--text); }
+  .view-hint { margin: 0; font-size: var(--text-sm); color: var(--text-subtle); }
 
   .lesson-foot {
     display: flex;

@@ -159,3 +159,26 @@ describe('FlashcardSessionService.startDeepReview', () => {
     expect(restarted.position).toBe(0);
   });
 });
+
+describe('FlashcardSessionService.deepReviewCounts (#489)', () => {
+  const words = entries.map(e => `${e.de.toLowerCase()} ${e.pos} ${e.article ?? ''}`);
+
+  it('is zero for a new learner', () => {
+    const storage = fakeStorage();
+    const svc = new FlashcardSessionService(storage, new SrsService(storage));
+    expect(svc.deepReviewCounts(words)).toEqual({ reviewed: 0, due: 0 });
+  });
+
+  it('counts rated course cards and which of them are due, ignoring other SRS keys', () => {
+    const storage = fakeStorage();
+    const srs = new SrsService(storage);
+    const svc = new FlashcardSessionService(storage, srs);
+    const rated = new Date(2026, 0, 10, 12, 0);
+    srs.recordRating(vocabCardKey(apfel, 'meaning-de-en'), 'good', rated);   // due in 1 day
+    srs.recordRating(vocabCardKey(banane, 'meaning-en-de'), 'good', rated);
+    srs.recordRating('fehlerbuch:A1/03:A2:1', 'again', rated);               // not a flashcard
+    srs.recordRating('unbekannt noun der|meaning-de-en', 'good', rated);      // not in the course
+    expect(svc.deepReviewCounts(words, rated)).toEqual({ reviewed: 2, due: 0 });
+    expect(svc.deepReviewCounts(words, new Date(2026, 0, 20))).toEqual({ reviewed: 2, due: 2 });
+  });
+});

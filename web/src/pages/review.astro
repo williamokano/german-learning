@@ -1,11 +1,20 @@
 ---
+import { getCollection } from 'astro:content';
+import { lessonRoute } from '@core/content/lessons';
 import FehlerbuchReview from '../components/FehlerbuchReview.svelte';
 import AppShell from '../layouts/AppShell.astro';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// A learner who has never had an exercise checked is sent to the first lesson's
+// exercises rather than congratulated on an empty mistake log (#489).
+const lessons = await getCollection('lessons');
+const first = lessons.map(e => lessonRoute(e.id)).sort((a, b) =>
+  a.level.localeCompare(b.level) || a.slug.localeCompare(b.slug))[0];
+const firstLessonHref = first ? `${base}/${first.level}/${first.slug}/` : `${base}/path/`;
 ---
 
-<AppShell title="Fehlerbuch — Deutsch lernen" navKey="review" variant="app">
+<AppShell title="Fehlerbuch — Deutsch lernen" navKey="review" variant="app" crumbs={[{ label: 'Fehlerbuch' }]}>
   <header class="page-head">
     <h1>Fehlerbuch</h1>
     <p class="lead">
@@ -14,5 +23,5 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     </p>
   </header>
 
-  <FehlerbuchReview client:load />
+  <FehlerbuchReview {base} {firstLessonHref} client:load />
 </AppShell>

@@ -70,6 +70,23 @@ export class FlashcardSessionService {
     return session;
   }
 
+  /** What the deep-review deck would draw from, without building it: cards already
+   *  rated (`reviewed`) and how many of those are due now (`due`). Takes word dedup
+   *  keys instead of full entries, so a page can ship just those strings (#489). */
+  deepReviewCounts(dedupKeys: Iterable<string>, now: Date = new Date()): { reviewed: number; due: number } {
+    if (!this.srs) return { reviewed: 0, due: 0 };
+    const words = new Set(dedupKeys);
+    let reviewed = 0;
+    let due = 0;
+    for (const cardKey of Object.keys(this.srs.getAllCardStates())) {
+      const sep = cardKey.lastIndexOf('|');
+      if (sep < 0 || !words.has(cardKey.slice(0, sep))) continue; // not a course vocab card
+      reviewed++;
+      if (this.srs.isDue(cardKey, now)) due++;
+    }
+    return { reviewed, due };
+  }
+
   rate(session: FlashcardSession, cardKey: string, rating: Rating): FlashcardSession {
     const next: FlashcardSession = {
       ...session,

@@ -23,7 +23,7 @@ const manifest = buildPathManifest({ lessons: lessonsProjected, vocabSets: vocab
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Lernpfad · Deutsch lernen" navKey="path" variant="app">
+<AppShell title="Lernpfad · Deutsch lernen" navKey="path" variant="app" crumbs={[{ label: 'Lernpfad' }]}>
   <header class="page-head">
     <h1>Lernpfad</h1>
     <p class="lead">
