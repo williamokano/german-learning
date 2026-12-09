@@ -175,3 +175,30 @@ describe('isolation regression — Fehlerbuch cards must not contaminate F2/F3/F
     expect(wortschatz.mastered).toBe(0);
   });
 });
+
+describe('FehlerbuchService.hasGradedAny (#489)', () => {
+  it('is false for a new learner', () => {
+    const svc = new FehlerbuchService(fakeStorage(), new SrsService(fakeStorage()));
+    expect(svc.hasGradedAny()).toBe(false);
+  });
+
+  it('stays false when only blanks were checked', () => {
+    const svc = new FehlerbuchService(fakeStorage(), new SrsService(fakeStorage()));
+    svc.captureExerciseResults('A1/03', gapTextExercise, [result({ given: '  ' })], NOW);
+    expect(svc.hasGradedAny()).toBe(false);
+  });
+
+  it('turns true after an all-correct check, with no mistake logged', () => {
+    const svc = new FehlerbuchService(fakeStorage(), new SrsService(fakeStorage()));
+    svc.captureExerciseResults('A1/03', gapTextExercise, [result({ correct: true, given: 'bin', expected: 'bin' })], NOW);
+    expect(Object.keys(svc.getAll())).toHaveLength(0);
+    expect(svc.hasGradedAny()).toBe(true);
+  });
+
+  it('is true when mistakes were logged before the flag existed', () => {
+    const storage = fakeStorage();
+    storage.set('gl:v1:fehlerbuch:entries', { 'A1/03:A2:1': { key: 'A1/03:A2:1' } });
+    const svc = new FehlerbuchService(storage, new SrsService(fakeStorage()));
+    expect(svc.hasGradedAny()).toBe(true);
+  });
+});

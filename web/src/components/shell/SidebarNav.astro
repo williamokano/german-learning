@@ -90,10 +90,12 @@ const groups: { title: string; items: Item[] }[] = [
 ---
 
 <nav class="sidenav" aria-label="Hauptnavigation">
-  {groups.map(group => (
+  {groups.map((group, gi) => (
     <div class="sidenav-group">
-      <h2 class="sidenav-title">{group.title}</h2>
-      <ul>
+      {/* Not a heading: the sidebar precedes the page's <h1>, so <h2>s here would
+          break the document outline (#506). The label still names the list. */}
+      <p class="sidenav-title" id={`sidenav-group-${gi}`}>{group.title}</p>
+      <ul aria-labelledby={`sidenav-group-${gi}`}>
         {group.items.map(item => (
           <li>
             <a
@@ -125,6 +127,7 @@ const groups: { title: string; items: Item[] }[] = [
     padding: 0 var(--space-3);
     font-size: var(--text-xs);
     font-weight: 700;
+    line-height: var(--leading-tight);
     letter-spacing: 0.07em;
     text-transform: uppercase;
     color: var(--text-faint);

@@ -4,6 +4,7 @@ import { coreDedupKeys } from '@core/content/vocab';
 import AppShell from '../layouts/AppShell.astro';
 import WortschatzCounter from '../components/WortschatzCounter.svelte';
 import DailyGoalPicker from '../components/DailyGoalPicker.svelte';
+import { courseJsonLd } from '../seo.mjs';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -28,6 +29,11 @@ const levelCards = levelIds.map(id => ({
   count: lessons.filter(l => l.id.startsWith(`${id}/`)).length,
 }));
 
+const courseLd = courseJsonLd({
+  homeUrl: new URL(`${base}/`, Astro.site).href,
+  levels: levelIds.map(id => id.toUpperCase()),
+});
+
 const themenCount = exercises.filter(e => e.id.startsWith('themen/')).length;
 const situationenCount = exercises.filter(e => e.id.startsWith('situationen/')).length;
 
@@ -40,7 +46,7 @@ const practice = [
 ];
 ---
 
-<AppShell title="Deutsch lernen" variant="app">
+<AppShell title="Deutsch lernen" variant="app" jsonLd={[courseLd]}>
   <div slot="topbar-extra">
     <WortschatzCounter dedupKeys={wortschatzDedupKeys} client:load />
   </div>
