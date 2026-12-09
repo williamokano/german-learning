@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { audioPlayAttrs } from '@core/engine/audio-player';
   import InlineText from '../InlineText.svelte';
   import { onMount } from 'svelte';
   import type { ItemResult } from '@core/content/types';
@@ -11,12 +12,15 @@
     results,
     lessonId,
     audioDir = '',
+    exam = false,
   }: {
     exercise: SingleChoiceExercise;
     graded: boolean;
     results: ItemResult[];
     lessonId: string;
     audioDir?: string;
+    /** Exam conditions for item audio (see ExerciseShell). */
+    exam?: boolean;
   } = $props();
 
   // answers: { [itemIndex]: selectedKey | null }
@@ -76,7 +80,7 @@
     <div class="item" class:graded-item={graded}>
       {#if item.audio}
         <div class="item-audio">
-          <audio-play data-src="{audioDir}{item.audio}" data-enable-replay="1" data-replay-limit="2"></audio-play>
+          <audio-play data-src="{audioDir}{item.audio}" {...audioPlayAttrs(exam)}></audio-play>
         </div>
       {/if}
       <p class="question" id="{exercise.id}-{i}-q"><strong>{i + 1}.</strong> <InlineText text={item.q} /></p>

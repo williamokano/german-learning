@@ -5,6 +5,7 @@ import AppShell from '../../../layouts/AppShell.astro';
 import WortschatzCounter from '../../../components/WortschatzCounter.svelte';
 import BlockRunner from '../../../components/BlockRunner.svelte';
 import ExamSimulator from '../../../components/ExamSimulator.svelte';
+import { exerciseHelpText } from '@core/content/help-text';
 
 export async function getStaticPaths() {
   const [all, allVocab] = await Promise.all([
@@ -38,6 +39,7 @@ const STANDALONE: Record<string, { label: string; href: string }> = {
   hoeren:      { label: 'Hörverstehen',       href: 'hoeren' },
 };
 const standalone = STANDALONE[level];
+const help = exerciseHelpText(data.exercises, Boolean(data.exam));
 const displayLevel = (data.level ?? level).toUpperCase();
 
 const BLOCK_NAMES: Record<string, string> = {
@@ -127,11 +129,8 @@ const crumbs = standalone
 
       <div class="aside-card card aside-tip">
         <h2 class="aside-title">So funktioniert's</h2>
-        <p>
-          Fülle die Lücken aus und klicke auf <strong>Auswerten</strong>.
-          Du bekommst sofort pro Aufgabe eine Rückmeldung und am Ende eine
-          Prozentzahl.
-        </p>
+        <p>{help.task} {help.check}</p>
+        {help.audio && <p>{help.audio}</p>}
       </div>
     </aside>
   </div>
@@ -222,6 +221,7 @@ const crumbs = standalone
     font-size: var(--text-sm);
     color: var(--text-subtle);
   }
+  .aside-tip p + p { margin-top: var(--space-2); }
   .aside-tip p { margin: 0; font-size: var(--text-base); color: var(--text-muted); }
 
   @media (max-width: 1100px) {
