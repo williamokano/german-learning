@@ -33,6 +33,22 @@
   margin: var(--space-4) 0 var(--space-2);
 }
 
+/* "#" link after each h2–h4 (rehype-lesson-headings) — copy or share a section. */
+.prose .heading-anchor {
+  margin-left: 0.4em;
+  color: var(--text-faint);
+  font-weight: 500;
+  opacity: 0.6;
+  text-decoration: none;
+  transition: opacity var(--transition), color var(--transition);
+}
+.prose .heading-anchor::before { content: "#"; }
+.prose :is(h2, h3, h4):hover .heading-anchor,
+.prose .heading-anchor:focus-visible {
+  opacity: 1;
+  color: var(--brand-600);
+}
+
 .prose p { margin: var(--space-3) 0; }
 .prose ul, .prose ol { margin: var(--space-3) 0; padding-left: 1.4rem; }
 .prose li { margin: var(--space-1) 0; }
