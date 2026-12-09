@@ -34,7 +34,7 @@ const exerciseEntries = drillSourceEntries(exercises.map(e => ({ id: e.id, data:
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Daily Mix · Deutsch lernen" navKey="today" variant="app">
+<AppShell title="Daily Mix · Deutsch lernen" navKey="today" variant="app" crumbs={[{ label: 'Daily Mix' }]}>
   <header class="page-head">
     <h1>Daily Mix</h1>
     <p class="lead">

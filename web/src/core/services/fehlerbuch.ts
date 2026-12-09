@@ -21,6 +21,9 @@ import { detectConfusionPairs } from '@core/engine/confusion-pairs';
 import type { ConfusionPair } from '@core/engine/confusion-pairs';
 
 const KEY = 'gl:v1:fehlerbuch:entries';
+/** Set once the learner has had any exercise graded, right or wrong, so the review
+ *  page can tell "no mistakes yet" from "hasn't practised yet" (#489). */
+const GRADED_KEY = 'gl:v1:fehlerbuch:graded';
 
 export const DEFAULT_FEHLERBUCH_REVIEW_SIZE = 20;
 
@@ -36,6 +39,9 @@ export class FehlerbuchService {
    *  mistake into SrsService with an 'again' rating — the "extra weight": the item
    *  starts already scheduled to resurface tomorrow, not as an unscheduled card. */
   captureExerciseResults(lessonId: string, exercise: ExerciseUnion, results: ItemResult[], now: Date = new Date()): void {
+    if (results.some(r => r.given.trim() !== '') && !this.storage.get<boolean>(GRADED_KEY)) {
+      this.storage.set(GRADED_KEY, true);
+    }
     // Unanswered items are not mistakes — skipping a gap must not flood the log (#470).
     const wrong = results.filter(r => !r.correct && r.given.trim() !== '');
     if (wrong.length === 0) return;
@@ -49,6 +55,12 @@ export class FehlerbuchService {
       this.srs.recordRating(fehlerbuchCardKey(key), 'again', now);
     }
     this.storage.set(KEY, all);
+  }
+
+  /** True once any exercise has been graded (or a mistake is already logged —
+   *  covers progress saved before the flag existed). */
+  hasGradedAny(): boolean {
+    return this.storage.get<boolean>(GRADED_KEY) === true || Object.keys(this.getAll()).length > 0;
   }
 
   startReview(size: number = DEFAULT_FEHLERBUCH_REVIEW_SIZE, now: Date = new Date()): FehlerbuchEntry[] {

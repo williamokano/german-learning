@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
+import { vocabDedupKey } from '@core/content/vocab';
 import AppShell from '../../layouts/AppShell.astro';
+import FlashcardDueStatus from '../../components/FlashcardDueStatus.svelte';
 
 const all = await getCollection('vocab');
 const levelIds = [...new Set(all.map(e => e.id.split('/')[0]))].sort();
@@ -14,6 +16,9 @@ const LABELS: Record<string, string> = {
 };
 
 const levels = levelIds.map(id => ({ id, label: LABELS[id] ?? id.toUpperCase() }));
+// Word identities of every course card: the due count only looks at cards the
+// "Fälliges wiederholen" deck can actually draw.
+const dedupKeys = [...new Set(all.flatMap(e => e.data.entries.map(vocabDedupKey)))];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
@@ -23,14 +28,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <p class="lead">Wähle ein Level, um Vokabeln zu wiederholen.</p>
   </header>
 
-  <p class="due-row">
-    <a class="btn btn-primary" href={`${base}/flashcards/review/`}>
-      Fälliges wiederholen →
-    </a>
+  <div class="due-row">
+    <FlashcardDueStatus {dedupKeys} {base} client:load />
     <a class="btn btn-secondary" href={`${base}/flashcards/einbuergerung/`}>
       Meine Wörter (Einbürgerungstest)
     </a>
-  </p>
+  </div>
 
   <ul class="link-list">
     {levels.map(l => (

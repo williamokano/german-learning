@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { fehlerbuch } from '@core/index';
+  import { fehlerbuch, progress } from '@core/index';
   import type { FehlerbuchEntry, ConfusionPair } from '@core/index';
   import type { Rating } from '@core/engine/sm2';
 
@@ -14,18 +14,28 @@
   // `onItemRated` fires after each rate() so an outer orchestrator (Daily Mix) can
   // advance its own position counter — without this the orchestrator would wait
   // forever since FehlerbuchReview manages its own internal position.
-  let { externalEntries = null, onItemRated = null }:
-    { externalEntries?: FehlerbuchEntry[] | null; onItemRated?: ((rating: Rating) => void) | null } = $props();
+  //
+  // `base` / `firstLessonHref` — links for the empty state of a learner who has never
+  // had an exercise checked (#489): they get pointed at a first lesson, not praised.
+  let { externalEntries = null, onItemRated = null, base = '', firstLessonHref = '' }:
+    {
+      externalEntries?: FehlerbuchEntry[] | null;
+      onItemRated?: ((rating: Rating) => void) | null;
+      base?: string;
+      firstLessonHref?: string;
+    } = $props();
 
   let mounted = $state(false);
   let entries: FehlerbuchEntry[] = $state([]);
   let confusionPairs: ConfusionPair[] = $state([]);
   let position = $state(0);
   let flipped = $state(false);
+  let hasPractised = $state(false);
 
   function load(): void {
     entries = externalEntries ?? fehlerbuch.startReview();
     confusionPairs = fehlerbuch.getConfusionPairs();
+    hasPractised = fehlerbuch.hasGradedAny() || Object.keys(progress.getProgress()).length > 0;
     position = 0;
     flipped = false;
   }
@@ -52,8 +62,22 @@
   <div class="deck">
     {#if !mounted}
       <p class="status">Lade …</p>
-    {:else if total === 0}
+    {:else if total === 0 && hasPractised}
       <p class="status">Keine Fehler zum Wiederholen — weiter so! 🎉</p>
+    {:else if total === 0}
+      <div class="empty">
+        <p class="empty-title">Noch nichts gesammelt</p>
+        <p class="empty-text">
+          Sobald du Übungen kontrollieren lässt, landen deine falschen Antworten hier,
+          und du kannst sie gezielt wiederholen.
+        </p>
+        <div class="empty-actions">
+          {#if firstLessonHref}
+            <a class="btn btn-primary" href={firstLessonHref}>Mit der ersten Lektion anfangen</a>
+          {/if}
+          <a class="btn btn-secondary" href={`${base}/einstufungstest/`}>Einstufungstest machen</a>
+        </div>
+      </div>
     {:else if finished}
       <div class="summary">
         <h2>Fertig! 🎉</h2>
@@ -106,6 +130,11 @@
   .fehlerbuch-review { display: flex; flex-direction: column; gap: 2rem; padding: 1rem 0 2rem; }
   .deck { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
   .status { color: var(--text-subtle); }
+
+  .empty { max-width: 32rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+  .empty-title { margin: 0; font-weight: 650; font-size: 1.1rem; }
+  .empty-text { margin: 0; color: var(--text-muted); }
+  .empty-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin-top: 0.75rem; }
   .progress { color: var(--text-subtle); font-size: 0.875rem; margin: 0; }
   .context { color: var(--text-faint); font-size: 0.8rem; margin: 0; }
 

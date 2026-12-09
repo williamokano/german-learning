@@ -106,7 +106,12 @@
   {#if !mounted}
     <p class="status">Lade …</p>
   {:else if total === 0}
-    <p class="status">Für dieses Deck gibt es keine Karten.</p>
+    {#if allEntries.length > 0}
+      <!-- Deep review only draws from cards already rated (#489). -->
+      <p class="status">Du hast noch keine Karten geübt. Starte mit einem Level unter „Karteikarten“, dann erscheinen hier deine fälligen Wörter.</p>
+    {:else}
+      <p class="status">Für dieses Deck gibt es keine Karten.</p>
+    {/if}
   {:else if finished}
     <div class="summary">
       <h2>Fertig! 🎉</h2>

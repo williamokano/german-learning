@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Share image (og:image / twitter:image). Rendered to web/public/og-image.png
+       by build/gen-og-image.mjs; edit here, then re-run that script. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c2d8a"/>
+      <stop offset="0.55" stop-color="#2043eb"/>
+      <stop offset="1" stop-color="#3562f6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g font-family="Ubuntu Sans, Noto Sans, Liberation Sans, system-ui, sans-serif">
+    <!-- wordmark -->
+    <rect x="80" y="80" width="88" height="88" rx="20" fill="#ffffff"/>
+    <text x="124" y="138" text-anchor="middle" font-weight="800" font-size="40" fill="#2043eb">DE</text>
+    <text x="196" y="138" font-weight="700" font-size="40" fill="#ffffff">Deutsch lernen</text>
+
+    <!-- headline -->
+    <text x="80" y="300" font-weight="800" font-size="76" fill="#ffffff" letter-spacing="-1.5">Kostenloser Deutschkurs</text>
+    <text x="80" y="388" font-weight="800" font-size="76" fill="#ffffff" letter-spacing="-1.5">von A1 bis C1</text>
+    <text x="80" y="446" font-weight="500" font-size="30" fill="#dae5ff">Lektionen mit Audio · interaktive Übungen · Karteikarten</text>
+
+    <!-- level chips -->
+    <g font-weight="800" font-size="30" text-anchor="middle" fill="#ffffff">
+      <rect x="80"  y="500" width="92" height="56" rx="14" fill="#0d9488"/><text x="126" y="539">A1</text>
+      <rect x="188" y="500" width="92" height="56" rx="14" fill="#0891b2"/><text x="234" y="539">A2</text>
+      <rect x="296" y="500" width="92" height="56" rx="14" fill="#5985fc"/><text x="342" y="539">B1</text>
+      <rect x="404" y="500" width="92" height="56" rx="14" fill="#7c3aed"/><text x="450" y="539">B2</text>
+      <rect x="512" y="500" width="92" height="56" rx="14" fill="#c026d3"/><text x="558" y="539">C1</text>
+    </g>
+
+    <text x="1120" y="539" text-anchor="end" font-weight="500" font-size="28" fill="#bcd0ff">okano.dev/german-learning</text>
+  </g>
+</svg>

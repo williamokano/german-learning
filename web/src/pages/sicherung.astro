@@ -10,7 +10,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // localStorage, so this page is the learner's way to keep it safe or move it.
 ---
 
-<AppShell title="Fortschritt sichern · Deutsch lernen" navKey="sicherung" variant="app">
+<AppShell title="Fortschritt sichern · Deutsch lernen" navKey="sicherung" variant="app" crumbs={[{ label: 'Fortschritt sichern' }]}>
   <header class="page-head">
     <h1>Fortschritt sichern</h1>
     <p class="lead">
