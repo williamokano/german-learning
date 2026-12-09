@@ -844,6 +844,7 @@ exercises:
       > Im Deutschkurs sprechen Anna und Bruno oft über das Thema Medien. Die Kursleiterin fragt manchmal nach den Lieblingsprogrammen der Studierenden. Anna empfiehlt immer Dokumentationen — sie findet sie interessanter als Spielfilme. Bruno interessiert sich mehr für Sport im Fernsehen, vor allem für Fußball. Darüber streiten sie freundlich — und lachen am Ende.
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Anna interessiert sich für deutsche Serien.", answer: true, why: "Anna interessiert sich sehr für deutsche Serien." }
       - { q: "Bruno ärgert sich über das schlechte Internet in seiner Wohnung.", answer: false, why: "It is Anna who is annoyed about the slow connection in her flat." }
@@ -860,6 +861,7 @@ exercises:
       > Meine Familie fragt oft nach meinem Leben hier. Ich antworte immer mit langen Videobotschaften, weil ich so viel erzählen möchte. Ich denke oft an zu Hause — vor allem wenn ich japanisches Essen koche. Ich freue mich auf meinen nächsten Besuch in Japan im Dezember!
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Kenji interessiert sich vor allem für …"
         options:

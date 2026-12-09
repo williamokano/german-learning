@@ -10,6 +10,7 @@
 import '../styles/theme.css';
 import '../styles/audio-play.css';
 import ThemeToggle from '../components/shell/ThemeToggle.astro';
+import EnglishHelpToggle from '../components/shell/EnglishHelpToggle.astro';
 import SidebarNav from '../components/shell/SidebarNav.astro';
 import SiteFooter from '../components/shell/SiteFooter.astro';
 import { SITE_NAME, SITE_DESCRIPTION, OG_IMAGE, isPrivatePath, breadcrumbJsonLd, jsonLdScript } from '../seo.mjs';
@@ -105,6 +106,12 @@ const structuredData = [
           if (localStorage.getItem('sidebarCollapsed') === '1') {
             document.documentElement.setAttribute('data-sidebar', 'collapsed');
           }
+          // "Englische Hilfe" (#484): explicit on/off; absent = automatic per level.
+          // Mirrors core/services/english-help.ts (StorageService stores JSON).
+          var en = JSON.parse(localStorage.getItem('gl:v1:english-help') || 'null');
+          if (en === 'on' || en === 'off') {
+            document.documentElement.setAttribute('data-english-help', en);
+          }
         } catch (e) { /* private mode / blocked storage — fall back to defaults */ }
       })();
     </script>
@@ -146,6 +153,7 @@ const structuredData = [
 
         <div class="topbar-right">
           <slot name="topbar-extra" />
+          <EnglishHelpToggle />
           <ThemeToggle />
         </div>
       </header>
@@ -386,6 +394,10 @@ const structuredData = [
         :root[data-drawer="open"] { overflow: hidden; }
 
         .content { padding: var(--space-5) var(--space-4) var(--space-8); }
+      }
+      /* Small phones: room for the counter, EN and theme buttons (#484). */
+      @media (max-width: 400px) {
+        .topbar { gap: var(--space-2); padding: 0 var(--space-3); }
       }
     </style>
 

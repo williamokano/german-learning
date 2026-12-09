@@ -11,6 +11,7 @@ import remarkRepoPointers from './src/plugins/remark-repo-pointers.mjs';
 import rehypeMerkasten  from './src/plugins/rehype-merkasten.mjs';
 import rehypeTableScroll from './src/plugins/rehype-table-scroll.mjs';
 import rehypeChunkMarks from './src/plugins/rehype-chunk-marks.mjs';
+import rehypeEnglishHelp from './src/plugins/rehype-english-help.mjs';
 import { isPrivatePath } from './src/seo.mjs';
 
 const BASE = '/german-learning';
@@ -31,7 +32,7 @@ export default defineConfig({
     // Apply to ALL markdown (both .md lesson files and .mdx if any).
     // remark plugins transform MDAST; rehype plugin transforms HAST.
     remarkPlugins: [remarkAudioLinks, remarkHoerzu, remarkRepoPointers],
-    rehypePlugins: [rehypeMerkasten, rehypeTableScroll, rehypeChunkMarks],
+    rehypePlugins: [rehypeMerkasten, rehypeTableScroll, rehypeChunkMarks, rehypeEnglishHelp],
     // Allow raw HTML in markdown (needed for <details>, <audio-play>, etc.)
     remarkRehype:  { allowDangerousHtml: true },
   },

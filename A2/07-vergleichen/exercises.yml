@@ -812,6 +812,7 @@ exercises:
       > Was ist besser — Berlin oder München? Das kommt darauf an! Für Kultur und Nachtleben ist Berlin am besten. Für Natur und höhere Gehälter ist München die bessere Wahl.
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Berlin hat mehr Einwohner als München.", answer: true, why: "Berlin ~3,7 Mio. > München ~1,5 Mio." }
       - { q: "Die Gehälter sind in Berlin am höchsten.", answer: false, why: "Die Gehälter sind in München am höchsten." }
@@ -827,6 +828,7 @@ exercises:
       > Laut einer neuen Studie ist der öffentliche Nahverkehr in Wien besser als in den meisten anderen europäischen Städten. Die Wiener U-Bahn fährt alle zwei Minuten und ist günstiger als die U-Bahnen in London oder Paris. London hat zwar das älteste U-Bahn-Netz Europas (seit 1863!), aber Wien hat das modernste und sauberste System. Interessant: In Wien nutzen mehr Menschen öffentliche Verkehrsmittel als in Berlin, obwohl Berlin größer ist. Die Zufriedenheit der Wiener mit ihrem Nahverkehr ist am höchsten in Europa.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Wie oft fährt die Wiener U-Bahn?"
         options:

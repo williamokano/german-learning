@@ -20,6 +20,7 @@
   import { progress, fehlerbuch } from '@core/index';
   import type { ExerciseScore } from '@core/engine/scoring';
   import type { Block } from '@core/content/types';
+  import { cefrLevelOf, englishHelpDefault } from '@core/services/english-help';
 
   let {
     exercise,
@@ -41,6 +42,10 @@
     standalone?: boolean;
     onChecked?: (score: ExerciseScore | null) => void;
   } = $props();
+
+  // English help (#484): shown or hidden by the site-wide setting; on automatic
+  // it follows the content's level (on for A1/A2, off from B1).
+  const enDefault = $derived(englishHelpDefault(cefrLevelOf(level, lessonId)) ? 'on' : 'off');
 
   let widgetRef: { check(): ItemResult[]; reset(): void } | null = $state(null);
   let results: ItemResult[] = $state([]);
@@ -125,7 +130,7 @@
     <div class="exercise-instructions">
       <InstructionBlocks source={exercise.instructions} />
       {#if exercise.instructionsEn}
-        <div class="exercise-instructions-en">
+        <div class="exercise-instructions-en en-help" data-en-default={enDefault} lang="en">
           <InstructionBlocks source={exercise.instructionsEn} />
         </div>
       {/if}
@@ -214,10 +219,11 @@
     font-size: 0.925rem;
     color: var(--text-muted, #475569);
   }
+  /* --text-subtle: 6.2:1 on the light surface, 6.9:1 on the dark one (#484). */
   .exercise-instructions-en {
     display: block;
-    font-size: 0.8rem;
-    color: var(--text-faint, #94a3b8);
+    font-size: var(--text-sm);
+    color: var(--text-subtle);
     margin-top: 0.2rem;
   }
   .exercise-audio { margin-bottom: 0.75rem; }

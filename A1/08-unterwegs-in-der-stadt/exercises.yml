@@ -724,6 +724,7 @@ exercises:
       Bruno
 
       Wähle die richtige Option (a, b oder c) für jede Lücke.
+    instructionsEn: "Choose the correct option (a, b, or c) for each gap."
     items:
       - q: "{1} Bahnhof — directly at the station"
         options:
@@ -830,6 +831,7 @@ exercises:
       > Stadt — man kann überall mit dem Fahrrad fahren!"
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Herr Yilmaz fährt mit dem Bus zur Arbeit. — Mr. Yilmaz goes to work by bus."
         answer: false
@@ -861,6 +863,7 @@ exercises:
       Taxis: rechts vom Bahnhof.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Die S-Bahn zum Flughafen fährt … — The S-Bahn to the airport runs …"
         options:

@@ -826,6 +826,7 @@ exercises:
       > gefallen mir noch!" Anna lacht: „Typisch Bruno!"
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Anna sucht ein Outfit für eine Hochzeit. — Anna is looking for an outfit for a wedding."
         answer: false
@@ -859,6 +860,7 @@ exercises:
       > Geöffnet: Mo–Sa 9:00–20:00 Uhr
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Eine Damen-Bluse kostet mindestens … — A women's blouse costs at least …"
         options:

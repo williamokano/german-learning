@@ -795,6 +795,7 @@ exercises:
       Text: Ich heiße Daniel Brandt und wohne in Leipzig. Meine Familie ist groß: Ich habe drei Geschwister — zwei Schwestern und einen Bruder. Meine Schwestern heißen Nina und Paula. Nina ist verheiratet und hat eine Tochter. Mein Bruder Jan ist ledig und wohnt in Dresden. Unsere Eltern heißen Rolf und Heike. Mein Vater ist dreiundsechzig, meine Mutter ist einundsechzig. Und ich? Ich bin dreißig und nicht verheiratet.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Daniel hat zwei Brüder. — Daniel has two brothers.", answer: false, why: "Er hat einen Bruder (Jan) und zwei Schwestern (Nina und Paula)." }
       - { q: "Nina hat ein Kind. — Nina has a child.", answer: true, why: "Nina ist verheiratet und hat eine Tochter." }
@@ -810,6 +811,7 @@ exercises:
       Text: Familie Yilmaz: Akin Yilmaz (34) und Elif Yilmaz (31) kommen aus der Türkei, aus Izmir. Sie wohnen jetzt in Köln. Sie haben zwei Kinder: Deniz (6) und Lale (3). Akins Eltern wohnen in Izmir. Elifs Mutter wohnt auch in Köln. Sie ist verwitwet.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Familie Yilmaz wohnt in … — The Yilmaz family lives in …"
         options:

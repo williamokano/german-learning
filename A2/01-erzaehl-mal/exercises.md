@@ -365,7 +365,7 @@ São Paulo (3) ______. Dann (4) ______ ich mit dem Bus weiter. Meine Großeltern
 (5) ______ mich am Busbahnhof abgeholt — das war eine große Überraschung! Am
 Ende (6) ______ wir alle zusammen gefeiert."
 
-Choose the correct option (a, b, or c) for each gap.
+Wähle die richtige Option (a, b oder c) für jede Lücke.
 
 1. Letzte Woche (1) ______ ich meine Großeltern in Blumenau besucht.  a) bin  b) habe  c) hat
 2. Zuerst (2) ______ ich mit dem Flugzeug …  a) bin  b) war  c) habe
@@ -421,7 +421,7 @@ Richtig (R) oder Falsch (F)?
 > Am Ende bin ich wirklich froh, dass ich nach Wien gezogen bin. Habt ihr auch
 > ähnliche Erfahrungen gemacht?
 
-Choose a, b, or c.
+Wähle a, b oder c.
 
 1. Mia kommt aus …  a) Japan  b) Südkorea  c) China
 2. Was war zuerst schwer für Mia?  a) Die Wohnung finden  b) Einen Job bekommen  c) Deutsch lernen und Leute kennenlernen

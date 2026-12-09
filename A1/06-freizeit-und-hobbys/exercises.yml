@@ -299,6 +299,7 @@ exercises:
     listLayout: true
     title: "gern, lieber, am liebsten"
     instructions: "(+) = gern · (++) = lieber · (+++) = am liebsten"
+    instructionsEn: "(+) = gern (like) · (++) = lieber (prefer) · (+++) = am liebsten (like most)"
     text: |
       1. Ich spiele {1} Fußball. (+)
       2. Ich schwimme {2}. (++)
@@ -794,6 +795,7 @@ exercises:
       > Hobby!
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Anna liest am liebsten Krimis. — Anna likes reading crime novels most of all."
         answer: true
@@ -828,6 +830,7 @@ exercises:
       > * der Erwachsene = adult · der Anfänger = beginner
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Das Schwimmbad ist am Samstag … — The swimming pool on Saturday is …"
         options:

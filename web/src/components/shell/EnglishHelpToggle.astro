@@ -1,0 +1,60 @@
+---
+/**
+ * EnglishHelpToggle — "Englische Hilfe: an/aus" in the top bar (#484).
+ * Switches the English support text (exercise instructionsEn, lesson glosses)
+ * site-wide and stores the choice. Starting from automatic, a click flips what
+ * the current page shows. "Automatisch" (back to the per-level default) lives in
+ * the settings on /sicherung/. AppShell's pre-paint script applies the stored
+ * value, so this only handles clicks and keeps its own state in sync.
+ */
+---
+
+<button
+  type="button"
+  class="icon-btn en-toggle"
+  data-english-help-toggle
+  aria-pressed="true"
+  aria-label="Englische Hilfe"
+  title="Englische Hilfe: an/aus"
+>
+  <span class="en-toggle-label" aria-hidden="true">EN</span>
+</button>
+
+<style>
+  .en-toggle-label {
+    font-size: var(--text-xs);
+    font-weight: 750;
+    letter-spacing: 0.04em;
+    padding: 0.1rem 0.25rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid currentColor;
+  }
+  .en-toggle[aria-pressed="true"] { color: var(--brand-600); }
+  .en-toggle[aria-pressed="false"] .en-toggle-label { text-decoration: line-through; }
+</style>
+
+<script>
+  import { englishHelp } from '@core/index';
+  import { applyEnglishHelp, pageShowsEnglishHelp, ENGLISH_HELP_EVENT, ENGLISH_HELP_KEY } from '@core/services/english-help';
+
+  const btn = document.querySelector<HTMLButtonElement>('[data-english-help-toggle]');
+  if (btn) {
+    const sync = () => {
+      const on = pageShowsEnglishHelp(document);
+      const auto = !document.documentElement.hasAttribute('data-english-help');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.title = `Englische Hilfe: ${on ? 'an' : 'aus'}${auto ? ' (automatisch nach Niveau)' : ''} — klicken zum Umschalten`;
+    };
+    btn.addEventListener('click', () => {
+      const next = pageShowsEnglishHelp(document) ? 'off' : 'on';
+      try { englishHelp.set(next); } catch { /* storage blocked — applies to this page only */ }
+      applyEnglishHelp(document, next);
+    });
+    document.addEventListener(ENGLISH_HELP_EVENT, sync);
+    // Another tab changed the setting.
+    window.addEventListener('storage', e => {
+      if (e.key === ENGLISH_HELP_KEY) applyEnglishHelp(document, englishHelp.get());
+    });
+    sync();
+  }
+</script>

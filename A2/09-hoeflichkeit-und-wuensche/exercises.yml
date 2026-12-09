@@ -775,6 +775,7 @@ exercises:
       > Bruno suchte sofort nach Restaurants in der Nähe der Philharmonie. Er fand ein kleines italienisches Restaurant. „Das wäre perfekt", schrieb er. „Ich würde einen Tisch für halb zehn reservieren. Würde das passen?" — „Ja, das wäre ideal!", antwortete Anna. „Ich freue mich schon!"
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Anna möchte Bruno zu einem Konzert einladen.", answer: true, why: "Anna möchte Bruno zu einem Konzert einladen." }
       - { q: "Die Karten sind für ein deutsches Orchester.", answer: false, why: "Es ist ein russisches Kammerorchester (nicht ein deutsches)." }
@@ -793,6 +794,7 @@ exercises:
       > Mit freundlichen Grüßen, Herr Steinmeyer
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Herr Steinmeyer schreibt, weil …"
         options:

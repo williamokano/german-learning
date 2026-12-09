@@ -464,6 +464,15 @@ code {
   border-color: var(--border);
 }
 
+/* English help (#484): the "Englische Hilfe" setting hides every .en-help
+   element when switched off; on automatic (no attribute) each element follows
+   its own level default (data-en-default — on for A1/A2, off from B1).
+   See core/services/english-help.ts. */
+:root[data-english-help="off"] .en-help,
+:root:not([data-english-help]) .en-help[data-en-default="off"] {
+  display: none !important;
+}
+
 /* Utility */
 .visually-hidden {
   position: absolute;

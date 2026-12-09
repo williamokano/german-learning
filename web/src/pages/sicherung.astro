@@ -2,6 +2,7 @@
 import AppShell from '../layouts/AppShell.astro';
 import ProgressBackup from '../components/ProgressBackup.svelte';
 import OfflineStatus from '../components/OfflineStatus.svelte';
+import EnglishHelpSetting from '../components/EnglishHelpSetting.svelte';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
@@ -20,4 +21,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
   <ProgressBackup client:load />
   <OfflineStatus {base} client:load />
+
+  <h2 class="settings-head">Einstellungen</h2>
+  <EnglishHelpSetting client:load />
 </AppShell>
+
+<style>
+  .settings-head { margin: var(--space-6) 0 var(--space-3); font-size: var(--text-xl); }
+</style>

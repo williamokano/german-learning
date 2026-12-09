@@ -828,6 +828,7 @@ exercises:
       > bisschen seltsam, aber sie essen gern das deutsche Abendbrot.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Die Deutschen essen zum Frühstück oft Brot oder Brötchen. — Germans often eat bread or rolls for breakfast.", answer: true, why: "Brot und Brötchen sind klassisches deutsches Frühstück." }
       - { q: "Müsli ist nicht populär. — Muesli is not popular.", answer: false, why: "Müsli ist populär." }
@@ -847,6 +848,7 @@ exercises:
       > Getränke: Kaffee 2,80 € · Tee 2,50 € · Orangensaft (Glas) 3,00 €
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: 'Das Frühstück „Fit" kostet … — The "Fit" breakfast costs …'
         options:

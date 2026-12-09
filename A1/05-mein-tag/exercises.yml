@@ -768,6 +768,7 @@ exercises:
       Deine Anna
 
       Wähle die richtige Option (a, b oder c) für jede Lücke.
+    instructionsEn: "Choose the correct option (a, b, or c) for each gap."
     items:
       - q: "Ich arbeite (1) ____ Montag bis Freitag — I work (1) ____ Monday to Friday"
         options:
@@ -867,6 +868,7 @@ exercises:
       > Tom sagt: „Sonntag ist mein bester Tag."
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Tom steht um drei Uhr auf. — Tom gets up at three o'clock."
         answer: true
@@ -897,6 +899,7 @@ exercises:
       (das Schwimmbad = swimming pool · geschlossen = closed · offen = open)
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Das Schwimmbad ist am Montag … — The swimming pool is on Monday …"
         options:

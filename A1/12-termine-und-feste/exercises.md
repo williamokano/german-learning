@@ -395,7 +395,7 @@ Richtig (R) oder falsch (F)?
 > Herzliche Grüße,
 > Mia & Jonas
 
-Choose a, b, or c.
+Wähle a, b oder c.
 
 
 1. Was wird am 5. August gefeiert? — What is being celebrated on August 5th?  a) Eine Hochzeit  b) Ein Geburtstag  c) Ostern

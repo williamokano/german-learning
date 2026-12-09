@@ -131,6 +131,7 @@ exercises:
     title: "Tabelle ausfüllen: Dialog B (Wohnung Steinmeyers)"
     audio: dialog1_b.mp3
     instructions: "Hör den Dialog einmal und fülle die Tabelle. In jeder Zeile fehlt **eine** Information — die Hinweise in den anderen Zellen helfen dir."
+    instructionsEn: "Listen to the dialog once and fill in the table. In each row, **one** piece of information is missing — the clues in the other cells will help you."
     columns: ["Was (Möbel)", "Wo (Lage)", "Verb"]
     rows:
       - label: "Sofa"
@@ -624,6 +625,7 @@ exercises:
       *Anna's room:* Bett — an der linken Wand · Schreibtisch — am Fenster · Bücherregal — neben der Tür · Lampe — über dem Schreibtisch · Kissen (2 Stück) — auf dem Bett · Bücher — im Regal
       
       Schau dir die Beschreibung an und beantworte die Fragen in vollständigen Sätzen.
+    instructionsEn: "Look at the description and answer the questions in full sentences."
     prompt: "Answer each question about Anna's room in a complete sentence."
     stimulus: |
       1. Wo steht das Bett?
@@ -879,6 +881,7 @@ exercises:
       > Anna findet ihre Mitbewohner sehr nett. Lukas kocht manchmal für alle — sein Essen ist immer lecker. Sofia ist oft leise und lernt viel. Kemal spielt Gitarre, aber immer vor 22 Uhr! Die WG gefällt Anna sehr. Nächste Woche will sie alle zum gemeinsamen Abendessen einladen. Sie hat schon eine Idee: Borschtsch aus Russland. Lukas und Kemal kennen das Gericht noch nicht — Anna ist gespannt auf ihre Reaktion.
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Anna wohnt jetzt mit vier anderen Studenten zusammen.", answer: false, why: '„Ich und drei andere Studenten" = 4 total; mit vier anderen would be 5.' }
       - { q: "Das Bett steht neben dem Fenster.", answer: false, why: 'The text says „direkt unter dem Fenster" (under), not next to it.' }
@@ -901,7 +904,8 @@ exercises:
       > putzen reihum. Haustiere leider nicht möglich. Wir sind zwei Studentinnen
       > (23 und 25 Jahre alt). Melde dich gerne!
       
-      Choose a, b, or c:
+      Wähle a, b oder c:
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Die WG hat …"
         options:
