@@ -790,6 +790,7 @@ exercises:
       > Im Herbst möchte sie einen Deutschkurs für Kinder geben. Wenn alles klappt, wird sie im Oktober damit anfangen. „Ich habe große Pläne", lacht Anna. „Aber ich weiß: Pläne sind Pläne — und das wird das Leben zeigen!"
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Anna lebt seit einem Jahr in Berlin."
         answer: false
@@ -822,6 +823,7 @@ exercises:
       > Temperaturen bis zu 22 Grad.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Wie wird das Wetter am Montag?"
         options:

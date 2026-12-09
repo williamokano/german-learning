@@ -474,7 +474,7 @@ Richtig (R) oder Falsch (F)?
 > putzen reihum. Haustiere leider nicht möglich. Wir sind zwei Studentinnen
 > (23 und 25 Jahre alt). Melde dich gerne!
 
-Choose a, b, or c:
+Wähle a, b oder c:
 
 
 1. Die WG hat …  a) zwei Zimmer  b) drei Zimmer  c) vier Zimmer

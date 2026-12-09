@@ -13,6 +13,7 @@ import { PathService } from '@core/services/path-service';
 import { PillSettingsService } from '@core/services/pill-settings-service';
 import { StudyPlanService } from '@core/services/study-plan-service';
 import { EinbuergerungService } from '@core/services/einbuergerung-service';
+import { EnglishHelpService } from '@core/services/english-help';
 
 const storage  = new LocalStorageStorage();
 const progress = new ProgressService(storage);
@@ -25,8 +26,9 @@ const path              = new PathService(storage, () => progress.passedLessonId
 const pillSettings      = new PillSettingsService(storage);
 const studyPlan          = new StudyPlanService(storage);
 const einbuergerung      = new EinbuergerungService(storage);
+const englishHelp        = new EnglishHelpService(storage);
 
-export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan, einbuergerung };
+export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan, einbuergerung, englishHelp };
 export type { StorageService }   from '@core/services/storage';
 export type { CourseProgress }   from '@core/services/progress';
 export type { AudioServiceInterface } from '@core/services/audio';
@@ -39,4 +41,5 @@ export type { MixItem, DailyGoal } from '@core/engine/daily-mix';
 export type { PillSettings } from '@core/services/pill-settings-service';
 export type { StudyPlan, StudyPlanDay } from '@core/engine/study-plan';
 export type { StudyPlanTarget } from '@core/services/study-plan-service';
+export type { EnglishHelpPref } from '@core/services/english-help';
 export type { Attempt, EbtPrefs, FeedbackMode, ExamKind, Selection } from '@core/services/einbuergerung-service';

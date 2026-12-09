@@ -818,6 +818,7 @@ exercises:
       > gefahren. Ich war müde, aber sehr glücklich. Wien war toll!
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Die Person ist mit einem Freund nach Wien gefahren. — The person went to Vienna with a (male) friend."
         answer: false
@@ -849,7 +850,8 @@ exercises:
       > Ich war sehr müde nach der Reise, aber auch sehr glücklich. Hamburg ist wirklich
       > toll!
 
-      Choose a, b, or c.
+      Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Die Person ist … — The person …"
         options:

@@ -831,6 +831,7 @@ exercises:
       > Am Sonntag bringt Anna das Geschenk zu Lisa. Lisa öffnet das Paket und freut sich riesig: „Oh, das ist ja genau das, was ich wollte! Vielen Dank, Anna!" Anna lächelt: „Gern geschehen! Ich schenke dir gern etwas Schönes."
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Anna möchte ihrer Schwester ein Geschenk kaufen."
         answer: false
@@ -862,6 +863,7 @@ exercises:
       > allen von Herzen."
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Wessen Geburtstag war letztes Wochenende?"
         options:

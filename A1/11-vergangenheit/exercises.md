@@ -392,7 +392,7 @@ Richtig (R) oder falsch (F)?
 > Ich war sehr müde nach der Reise, aber auch sehr glücklich. Hamburg ist wirklich
 > toll!
 
-Choose a, b, or c.
+Wähle a, b oder c.
 
 
 1. Die Person ist … — The person …  a) alleine gefahren  b) mit der Schwester gefahren  c) mit dem Bruder gefahren

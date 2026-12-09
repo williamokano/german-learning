@@ -834,6 +834,7 @@ exercises:
       > Am Ende trinken sie noch einen Kaffee. Bruno sagt, dass er das Gespräch sehr interessant fand — darum möchte er morgen weiterdiskutieren. Anna lacht: „Klar! Aber dann sprechen wir auf Deutsch — kein Englisch erlaubt."
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Anna lernt Deutsch, weil sie in Berlin studieren möchte.", answer: true, why: "Anna lernt Deutsch, weil sie in Berlin studieren möchte." }
       - { q: "Anna übt nur im Kurs, nicht zu Hause.", answer: false, why: "Anna übt auch zu Hause — mit Apps, Podcasts und im Kurs." }
@@ -849,6 +850,7 @@ exercises:
       > Hallo, ich heiße Tomas und komme aus Polen. Ich lebe seit zwei Jahren in Hamburg, weil ich hier einen Job als Ingenieur gefunden habe. Am Anfang war es schwierig, weil ich kaum Deutsch gesprochen habe. Darum habe ich sofort einen Kurs belegt. Ich glaube, dass ein Sprachkurs der schnellste Weg ist. Meine Kolleginnen und Kollegen sind sehr nett — deswegen fühle ich mich schon wie zu Hause. Ich denke, dass ich in zwei Jahren die B2-Prüfung machen möchte.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Warum lebt Tomas in Hamburg?"
         options:

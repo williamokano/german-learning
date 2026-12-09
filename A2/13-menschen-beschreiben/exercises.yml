@@ -702,6 +702,7 @@ exercises:
       > Am Wochenende geht Marko gern ins Kino. Er liebt die Filme, die lustig und ein bisschen verrückt sind. Marko hat eine kleine Schwester, die noch in seiner Heimatstadt studiert. Ich mag Marko sehr — er ist genau der Mensch, den ich in meinem Team brauche.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Marko arbeitet seit einem Jahr im Team."
         answer: false
@@ -735,6 +736,7 @@ exercises:
       > Viele Grüße, Anna
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Woher kommt Laura?"
         options:

@@ -782,6 +782,7 @@ exercises:
       > Am Wochenende ruhen sie sich gemeinsam aus. Sie kochen zusammen, stellen sich vor, dass sie in einem schönen Restaurant sitzen, und lachen viel. Stress können sie sich dann kaum noch vorstellen. Gesund leben bedeutet für sie: nicht nur den Körper pflegen, sondern auch die Seele.
 
       Richtig (R) oder Falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Anna geht einmal pro Woche zum Yogakurs.", answer: false, why: "Sie geht zweimal pro Woche, nicht einmal." }
       - { q: "Bruno geht jeden Morgen eine halbe Stunde joggen.", answer: true, why: "Er zieht sich jeden Morgen Sportschuhe an und geht eine halbe Stunde joggen." }
@@ -797,6 +798,7 @@ exercises:
       > Hallo! Ich bin Katja, 30 Jahre alt, und ich lebe seit zwei Jahren in Hamburg. Früher habe ich mich nie um meine Gesundheit gekümmert — ich habe mich immer gestresst gefühlt und wenig geschlafen. Dann habe ich angefangen, mich regelmäßig zu bewegen. Ich gehe jetzt dreimal pro Woche schwimmen. Ich fühle mich seitdem viel besser und ärgere mich weniger über Kleinigkeiten. Ich ernähre mich auch bewusster: Ich kaufe mir frische Lebensmittel auf dem Markt und koche selbst. Ich wünsche mir, dass ich das noch lange so mache. Habt ihr ähnliche Erfahrungen gemacht?
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Katja wohnt in …"
         options:

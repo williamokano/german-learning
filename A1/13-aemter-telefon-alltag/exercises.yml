@@ -815,6 +815,7 @@ exercises:
       > offiziell in Berlin angemeldet.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Bruno wohnt in Mitte. — Bruno lives in Mitte.", answer: false, why: "Bruno wohnt in Friedrichshain, not Mitte." }
       - { q: "Sein Vermieter heißt Herr Koch. — His landlord's name is Mr. Koch.", answer: true, why: "Sein Vermieter heißt Herr Koch." }
@@ -835,6 +836,7 @@ exercises:
       > **Wie lange dauert ein Termin?** Ein Termin dauert ungefähr 15–20 Minuten.
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Den Wohnungsgebernachweis bekommt man von … — You get the landlord's confirmation of tenancy from …"
         options:

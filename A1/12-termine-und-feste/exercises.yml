@@ -782,6 +782,7 @@ exercises:
       > Anna
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Anna hat am Samstag, dem siebzehnten Juni, Geburtstag. — Anna has her birthday on Saturday, the seventeenth of June."
         answer: true
@@ -817,7 +818,8 @@ exercises:
       > Herzliche Grüße,
       > Mia & Jonas
 
-      Choose a, b, or c.
+      Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Was wird am 5. August gefeiert? — What is being celebrated on August 5th?"
         options:

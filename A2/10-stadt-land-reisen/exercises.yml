@@ -820,6 +820,7 @@ exercises:
       > Am Abend haben sie in einem Restaurant in der Nähe des Bahnhofs gegessen. Das Essen war lecker und nicht zu teuer. Schließlich sind sie am Sonntag mit dem Zug zurück nach Berlin gefahren. Bruno würde Hamburg sofort wieder besuchen — er empfiehlt die Stadt wärmstens.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - { q: "Bruno ist mit dem Auto nach Hamburg gefahren.", answer: false, why: "Er ist mit dem Zug gefahren." }
       - q: "Das Hotel lag am Hafen, zwischen dem Fischmarkt und einem Park."
@@ -851,6 +852,7 @@ exercises:
       > wieder!
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Das Hotel liegt …"
         options:

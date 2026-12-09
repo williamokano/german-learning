@@ -752,6 +752,7 @@ exercises:
       > machen.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Sofia arbeitet im Büro. — Sofia works in an office."
         answer: false
@@ -790,6 +791,7 @@ exercises:
       > Bitte bewerben Sie sich per E-Mail: jobs@lingua-schule.de
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Die Sprachschule sucht … — The language school is looking for …"
         options:

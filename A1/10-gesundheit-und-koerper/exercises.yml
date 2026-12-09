@@ -853,6 +853,7 @@ exercises:
       > Nacht!" „Gute Besserung!", sagt Anna und macht die Tür zu.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Bruno hat Kopfschmerzen und Fieber. — Bruno has a headache and a fever."
         answer: false
@@ -880,6 +881,7 @@ exercises:
       > Hallo! Ich bin Lisa, 28 Jahre alt, aus Wien. Letzte Woche war ich sehr krank — Fieber (39 Grad!), Halsschmerzen und starke Kopfschmerzen. Ich bin zur Ärztin gegangen. Sie hat gesagt: „Bleib zu Hause, trink viel Tee und nimm diese Tabletten." Ich habe auch eine Woche nicht gearbeitet. Meine Mutter hat mir Suppe gebracht — das war super! Heute geht es mir wieder gut. Mein Tipp für euch: Beim ersten Zeichen einer Erkältung sofort viel trinken und schlafen!
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Lisa hatte … — Lisa had …"
         options:

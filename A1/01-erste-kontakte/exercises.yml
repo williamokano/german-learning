@@ -867,6 +867,7 @@ exercises:
       > Wer bist du, woher kommst du und welche Sprachen sprichst du?
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Yuki kommt aus China. — Yuki comes from China."
         answer: false
@@ -895,6 +896,7 @@ exercises:
       > Wir wohnen jetzt in Basel. Carmen lernt Deutsch. Der Deutschkurs ist gut!
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Lukas kommt aus … — Lukas comes from …"
         options:

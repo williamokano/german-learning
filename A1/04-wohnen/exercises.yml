@@ -842,6 +842,7 @@ exercises:
       > ist sie perfekt. Sie ist mein Zuhause.
 
       Richtig (R) oder falsch (F)?
+    instructionsEn: "Read the text. True (R) or false (F)?"
     items:
       - q: "Die Wohnung von Jonas hat zwei Zimmer. — Jonas's flat has two rooms."
         answer: false
@@ -871,6 +872,7 @@ exercises:
       sehr ruhig. Miete: 950 Euro. Telefon: 030 555 98 76
 
       Wähle a, b oder c.
+    instructionsEn: "Read the text. Choose a, b, or c."
     items:
       - q: "Anzeige 1: Die Wohnung hat … — Ad 1: The flat has …"
         options:
