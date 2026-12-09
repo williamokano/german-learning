@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import AppShell from '../../layouts/AppShell.astro';
+import { levelSortKey } from '@core/content/levels';
 
 // Situation sets (SITUATIONEN/, see SITUATIONEN/README.md). Unlike /themen/,
 // which groups by grammar point, these group by `data.category` — the shelf a
@@ -9,7 +10,6 @@ import AppShell from '../../layouts/AppShell.astro';
 const all = await getCollection('exercises');
 const sets = all.filter(e => e.id.startsWith('situationen/'));
 
-const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
 
 // Fixed order: everyday-and-easy first, officialdom and big-ticket decisions
 // last. A category with no sets yet simply doesn't render.
@@ -50,7 +50,7 @@ const categories = [...byCategory.entries()]
   .map(([name, items]) => ({
     name,
     items: items.sort((a, b) =>
-      (LEVEL_ORDER[a.level] ?? 99) - (LEVEL_ORDER[b.level] ?? 99) ||
+      levelSortKey(a.level) - levelSortKey(b.level) ||
       a.topic.localeCompare(b.topic, 'de')),
   }))
   .sort((a, b) => {
@@ -63,7 +63,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <AppShell
-  title="Alltagssituationen — Deutsch lernen"
+  title="Alltagssituationen"
   navKey="situationen"
   variant="app"
   crumbs={[{ label: 'Alltagssituationen' }]}

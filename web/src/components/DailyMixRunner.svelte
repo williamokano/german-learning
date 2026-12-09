@@ -2,6 +2,7 @@
   import { onMount } from 'svelte';
   import { srs, fehlerbuch, path, pillSettings } from '@core/index';
   import type { Rating, FehlerbuchEntry } from '@core/index';
+  import { RATING_LABELS } from '@core/engine/sm2';
   import { buildPathManifest, type PathNode, type PathManifestLessonInput, type PathManifestVocabSetInput } from '@core/content/path';
   import { buildDailyMix, type MixItem, type DailyGoal, type CardStateLike } from '@core/engine/daily-mix';
   import type { VocabSetType } from '@core/content/vocab';
@@ -140,10 +141,10 @@
         <div class="tally-block">
           <h3>Vokabeln</h3>
           <div class="chips">
-            <span class="chip chip-again">Again {tally.vocab.again}</span>
-            <span class="chip chip-hard">Hard {tally.vocab.hard}</span>
-            <span class="chip chip-good">Good {tally.vocab.good}</span>
-            <span class="chip chip-easy">Easy {tally.vocab.easy}</span>
+            <span class="chip chip-again">{RATING_LABELS.again} {tally.vocab.again}</span>
+            <span class="chip chip-hard">{RATING_LABELS.hard} {tally.vocab.hard}</span>
+            <span class="chip chip-good">{RATING_LABELS.good} {tally.vocab.good}</span>
+            <span class="chip chip-easy">{RATING_LABELS.easy} {tally.vocab.easy}</span>
           </div>
         </div>
         <div class="tally-block">
@@ -153,10 +154,10 @@
         <div class="tally-block">
           <h3>Fehlerbuch</h3>
           <div class="chips">
-            <span class="chip chip-again">Again {tally.fehlerbuch.again}</span>
-            <span class="chip chip-hard">Hard {tally.fehlerbuch.hard}</span>
-            <span class="chip chip-good">Good {tally.fehlerbuch.good}</span>
-            <span class="chip chip-easy">Easy {tally.fehlerbuch.easy}</span>
+            <span class="chip chip-again">{RATING_LABELS.again} {tally.fehlerbuch.again}</span>
+            <span class="chip chip-hard">{RATING_LABELS.hard} {tally.fehlerbuch.hard}</span>
+            <span class="chip chip-good">{RATING_LABELS.good} {tally.fehlerbuch.good}</span>
+            <span class="chip chip-easy">{RATING_LABELS.easy} {tally.fehlerbuch.easy}</span>
           </div>
         </div>
       </div>

@@ -9,6 +9,7 @@
 // can cover the whole module directly, mirroring `vocab.ts` and `drills.ts`.
 
 import { lessonRank } from './vocab';
+import { isLevel, type Level } from './levels';
 
 export type PathNodeId = string;
 
@@ -30,7 +31,7 @@ export interface LessonPillNode {
   lessonId: string;   // canonical "A1/03"
   slug: string;       // folder slug, e.g. "03-essen-und-trinken"
   title: string;
-  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+  level: Level;
   number: number;
   vocabEntryCount: number;
 }
@@ -41,7 +42,7 @@ export interface CheckpointQuizNode {
   lessonId: string;
   slug: string;
   title: string;
-  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+  level: Level;
   number: number;
 }
 
@@ -86,15 +87,15 @@ export function pathNodeIdFor(lessonId: string, kind: PathNodeKind): PathNodeId 
   return `${kind}:${lessonId}`;
 }
 
-function projectLesson(lesson: PathManifestLessonInput): { lessonId: string; slug: string; title: string; level: 'A1'|'A2'|'B1'|'B2'|'C1'; number: number } | null {
+function projectLesson(lesson: PathManifestLessonInput): { lessonId: string; slug: string; title: string; level: Level; number: number } | null {
   const data = lesson.data;
   if (!data.lesson || !data.slug || !data.title || !data.level || data.number == null) return null;
-  if (!/^[A-C][12]$/.test(data.level)) return null; // unknown level (e.g. C2 stub lessons)
+  if (!isLevel(data.level)) return null; // unknown level (e.g. C2 stub lessons)
   return {
     lessonId: data.lesson,
     slug: data.slug,
     title: data.title,
-    level: data.level as 'A1'|'A2'|'B1'|'B2'|'C1',
+    level: data.level,
     number: data.number,
   };
 }

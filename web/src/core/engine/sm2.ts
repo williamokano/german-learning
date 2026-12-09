@@ -6,6 +6,14 @@
 
 export type Rating = 'again' | 'hard' | 'good' | 'easy';
 
+/** German button / chip text for each rating. The stored values stay English. */
+export const RATING_LABELS: Readonly<Record<Rating, string>> = {
+  again: 'Nochmal',
+  hard: 'Schwer',
+  good: 'Gut',
+  easy: 'Leicht',
+};
+
 export interface Sm2Schedule {
   reps: number;
   intervalDays: number;

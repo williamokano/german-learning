@@ -8,6 +8,27 @@ import { shuffle } from './flashcards';
 
 // Mirrors Astro's CollectionEntry<'exercises'> shape minimally (id + data), so this
 // module stays pure/testable without importing 'astro:content'.
+/** German display name of each drill skill — the index list, detail H1, breadcrumb and title. */
+export const DRILL_SKILL_LABELS: Readonly<Record<DrillSkillType, string>> = {
+  'article-gender': 'Artikel & Genus (der/die/das)',
+  'plural': 'Plural',
+  'conjugation': 'Konjugation',
+  'word-order': 'Satzbau',
+  'case-endings': 'Fallendungen',
+  'cloze-in-context': 'Lückentext im Kontext',
+  'numbers-time-date': 'Zahlen, Uhrzeit & Datum',
+  'redemittel': 'Redemittel',
+};
+
+/** German display name of each Grammatik-Gym track. */
+export const GRAMMAR_TRACK_LABELS: Readonly<Record<GrammarTrackType, string>> = {
+  'adjektivdeklination': 'Adjektivdeklination (der-/ein-/Nullartikel)',
+  'akkusativ': 'Akkusativ',
+  'dativ': 'Dativ',
+  'praepositionen': 'Präpositionen (Wechsel- & feste Präpositionen)',
+  'vergangenheit': 'Vergangenheit (Perfekt & Präteritum)',
+};
+
 export interface ExerciseSetEntry {
   id: string;
   data: ExerciseSetType;

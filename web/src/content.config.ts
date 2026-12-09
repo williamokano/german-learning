@@ -1,12 +1,13 @@
 import { defineCollection, z } from 'astro:content';
 import { file, glob } from 'astro/loaders';
 import { ExerciseSet } from './core/content/schema';
+import { LEVELS } from './core/content/levels';
 import { CommittedVocabSet } from './core/content/vocab';
 import { stripRepoPointersDeep } from './core/content/repo-pointers';
 import { BegriffSet, EbtHelp, EbtQuestion, EbtTopic, parseThemen } from './core/content/einbuergerung';
 
 const lessonSchema = z.object({
-  level:    z.enum(['A1','A2','B1','B2','C1']).optional(),
+  level:    z.enum(LEVELS).optional(),
   number:   z.number().int().positive().optional(),
   slug:     z.string().optional(),
   title:    z.string().optional(),

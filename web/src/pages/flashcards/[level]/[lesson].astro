@@ -3,29 +3,31 @@ import { getCollection } from 'astro:content';
 import { unlockedVocab } from '@core/content/vocab';
 import FlashcardDeck from '../../../components/FlashcardDeck.svelte';
 import AppShell from '../../../layouts/AppShell.astro';
+import { lessonTitle } from '@core/content/lessons';
 
 export async function getStaticPaths() {
-  const all = await getCollection('vocab');
+  const [all, lessons] = await Promise.all([getCollection('vocab'), getCollection('lessons')]);
   return all.map(entry => {
-    const parts = entry.id.split('/');
+    const [level = '', lesson = ''] = entry.id.split('/');
+    const lessonEntry = lessons.find(l => l.id === `${level}/${lesson}/lesson`);
     return {
-      params: { level: parts[0], lesson: parts[1] },
-      props: { entry, all },
+      params: { level, lesson },
+      props: { entry, all, title: lessonTitle(lessonEntry?.data.title, lesson) },
     };
   });
 }
 
 const { level, lesson } = Astro.params;
-const { entry, all } = Astro.props;
+const { entry, all, title } = Astro.props;
 const data = entry.data;
 
 const cumulativeEntries = unlockedVocab(all.map(e => e.data), data.lesson);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title={`${data.lesson} — Karteikarten`} navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten', href: `${base}/flashcards/` }, { label: level.toUpperCase(), href: `${base}/flashcards/${level}/` }, { label: data.lesson }]}>
+<AppShell title={title} context="Karteikarten" navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten', href: `${base}/flashcards/` }, { label: level.toUpperCase(), href: `${base}/flashcards/${level}/` }, { label: title }]}>
   <header class="page-head">
-    <h1>{data.lesson} — Karteikarten</h1>
+    <h1>Karteikarten: {title}</h1>
     <p class="lead">
       <a href={`${base}/${level}/${lesson}/`}>Zur Lektion →</a>
     </p>

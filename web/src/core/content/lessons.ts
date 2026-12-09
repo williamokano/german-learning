@@ -21,6 +21,14 @@ export function lessonRoute(entryId: string): LessonRoute {
   return { level: level.toLowerCase(), slug };
 }
 
+/**
+ * Display title of a lesson: its frontmatter `title` (with umlauts, e.g. "Gegensätze"),
+ * or — only if that is missing — the folder slug made readable ("04-wohnen" → "Wohnen").
+ */
+export function lessonTitle(title: string | undefined, slug: string): string {
+  return title ?? slug.replace(/^\d+-/, '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+}
+
 export interface LessonEntryLike {
   id: string;
   data: { number?: number; title?: string };

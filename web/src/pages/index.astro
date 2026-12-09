@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { coreDedupKeys } from '@core/content/vocab';
+import { levelMeta } from '@core/content/levels';
 import AppShell from '../layouts/AppShell.astro';
 import WortschatzCounter from '../components/WortschatzCounter.svelte';
 import DailyGoalPicker from '../components/DailyGoalPicker.svelte';
@@ -14,18 +15,11 @@ const exercises = await getCollection('exercises');
 const wortschatzDedupKeys = coreDedupKeys(vocab.flatMap(e => e.data.entries));
 
 const levelIds = [...new Set(lessons.map(e => e.id.split('/')[0]))].sort();
-const LEVELS: Record<string, { label: string; blurb: string }> = {
-  a1: { label: 'A1', blurb: 'Erste Kontakte, Familie, Alltag' },
-  a2: { label: 'A2', blurb: 'Erzählen, vergleichen, begründen' },
-  b1: { label: 'B1', blurb: 'Passiv, Konjunktiv, Relativsätze' },
-  b2: { label: 'B2', blurb: 'Nominalstil, indirekte Rede, Argumentation' },
-  c1: { label: 'C1', blurb: 'Register, Idiomatik, Wissenschaftssprache' },
-};
-
 const levelCards = levelIds.map(id => ({
   id,
-  label: LEVELS[id]?.label ?? id.toUpperCase(),
-  blurb: LEVELS[id]?.blurb ?? '',
+  code: id.toUpperCase(),
+  name: levelMeta(id)?.name ?? '',
+  blurb: levelMeta(id)?.blurb ?? '',
   count: lessons.filter(l => l.id.startsWith(`${id}/`)).length,
 }));
 
@@ -46,7 +40,7 @@ const practice = [
 ];
 ---
 
-<AppShell title="Deutsch lernen" variant="app" jsonLd={[courseLd]}>
+<AppShell variant="app" jsonLd={[courseLd]}>
   <div slot="topbar-extra">
     <WortschatzCounter dedupKeys={wortschatzDedupKeys} client:load />
   </div>
@@ -103,7 +97,8 @@ const practice = [
     <div class="level-grid">
       {levelCards.map(l => (
         <a class="level-card card" href={`${base}/${l.id}/`} data-level={l.id}>
-          <span class="level-chip">{l.label}</span>
+          <span class="level-chip" aria-hidden="true">{l.code}</span>
+          <span class="level-name">{l.code} · {l.name}</span>
           <span class="level-blurb">{l.blurb}</span>
           <span class="level-meta">{l.count} Lektionen</span>
         </a>
@@ -235,6 +230,7 @@ const practice = [
     font-weight: 800;
     font-size: var(--text-md);
   }
+  .level-name { font-weight: 700; font-size: var(--text-md); }
   .level-blurb { color: var(--text-muted); font-size: var(--text-base); }
   .level-meta {
     margin-top: auto;

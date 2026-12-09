@@ -1,13 +1,13 @@
 ---
 import { getCollection } from 'astro:content';
 import AppShell from '../../layouts/AppShell.astro';
+import { levelSortKey } from '@core/content/levels';
 
 // Standalone listening-comprehension sets (HOEREN/, see HOEREN/README.md) — not
 // part of the A1–C1 roadmap, grouped by `data.topic` same as /themen/.
 const all = await getCollection('exercises');
 const hoerenSets = all.filter(e => e.id.startsWith('hoeren/'));
 
-const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
 
 interface TopicGroup {
   topic: string;
@@ -28,13 +28,13 @@ for (const entry of hoerenSets) {
 
 const topicGroups = [...groups.values()].map(g => ({
   ...g,
-  variants: g.variants.sort((a, b) => (LEVEL_ORDER[a.level] ?? 99) - (LEVEL_ORDER[b.level] ?? 99)),
+  variants: g.variants.sort((a, b) => levelSortKey(a.level) - levelSortKey(b.level)),
 })).sort((a, b) => a.topic.localeCompare(b.topic, 'de'));
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Hörverstehen — Deutsch lernen" navKey="hoeren" variant="app" crumbs={[{ label: 'Hörverstehen' }]}>
+<AppShell title="Hörverstehen" navKey="hoeren" variant="app" crumbs={[{ label: 'Hörverstehen' }]}>
   <header class="page-head">
     <span class="badge badge-level" data-level="hoeren">HÖREN</span>
     <h1>Hörverstehen</h1>

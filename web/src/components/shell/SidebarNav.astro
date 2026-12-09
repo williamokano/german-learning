@@ -11,6 +11,7 @@
  * stays self-contained: no icon font, no external requests.
  */
 import { getCollection } from 'astro:content';
+import { levelLabel } from '@core/content/levels';
 
 interface Props { navKey?: string }
 const { navKey = '' } = Astro.props;
@@ -37,14 +38,6 @@ const icon = (name: string) => ICONS[name] ?? '';
 const lessons = await getCollection('lessons');
 const levelIds = [...new Set(lessons.map(e => e.id.split('/')[0]))].sort();
 
-const LEVEL_LABEL: Record<string, string> = {
-  a1: 'A1 · Anfänger',
-  a2: 'A2 · Grundlagen',
-  b1: 'B1 · Mittelstufe',
-  b2: 'B2 · Selbstständig',
-  c1: 'C1 · Fachkundig',
-};
-
 type Item = { key: string; label: string; href: string; icon: string; level?: string };
 
 const groups: { title: string; items: Item[] }[] = [
@@ -62,7 +55,7 @@ const groups: { title: string; items: Item[] }[] = [
     title: 'Kurs',
     items: levelIds.map(id => ({
       key: id,
-      label: LEVEL_LABEL[id] ?? id.toUpperCase(),
+      label: levelLabel(id),
       href: `${base}/${id}/`,
       icon: 'book',
       level: id,

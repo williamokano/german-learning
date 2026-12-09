@@ -13,10 +13,13 @@ import ThemeToggle from '../components/shell/ThemeToggle.astro';
 import EnglishHelpToggle from '../components/shell/EnglishHelpToggle.astro';
 import SidebarNav from '../components/shell/SidebarNav.astro';
 import SiteFooter from '../components/shell/SiteFooter.astro';
-import { SITE_NAME, SITE_DESCRIPTION, OG_IMAGE, isPrivatePath, breadcrumbJsonLd, jsonLdScript } from '../seo.mjs';
+import { SITE_NAME, SITE_DESCRIPTION, OG_IMAGE, isPrivatePath, breadcrumbJsonLd, jsonLdScript, pageTitle } from '../seo.mjs';
 
 interface Props {
-  title: string;
+  /** The page's own name; the tab title becomes `{title} · {context} · Deutsch lernen`. */
+  title?: string;
+  /** Optional middle part of the tab title, e.g. the level ("A1") or section ("Karteikarten"). */
+  context?: string;
   /** Key of the active sidebar entry, e.g. "today" | "a1" | "themen". */
   navKey?: string;
   /** Content width. */
@@ -31,7 +34,8 @@ interface Props {
   jsonLd?: Record<string, unknown>[];
 }
 
-const { title, navKey = '', variant = 'app', crumbs = [], description = SITE_DESCRIPTION, jsonLd = [] } = Astro.props;
+const { title: page, context, navKey = '', variant = 'app', crumbs = [], description = SITE_DESCRIPTION, jsonLd = [] } = Astro.props;
+const title = pageTitle(page, context);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const noindex = Astro.props.noindex ?? isPrivatePath(Astro.url.pathname, base);
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
