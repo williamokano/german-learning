@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { DrillSkill } from '@core/content/schema';
-import { drillBank } from '@core/content/drills';
+import { drillBank, DRILL_SKILL_LABELS } from '@core/content/drills';
 import DrillRunner from '../../components/DrillRunner.svelte';
 import AppShell from '../../layouts/AppShell.astro';
 
@@ -9,16 +9,17 @@ export async function getStaticPaths() {
   return DrillSkill.options.map(skill => ({ params: { skill } }));
 }
 
-const { skill } = Astro.params;
+const skill = Astro.params.skill as (typeof DrillSkill.options)[number];
+const label = DRILL_SKILL_LABELS[skill];
 const all = await getCollection('exercises');
-const items = drillBank(all, skill as (typeof DrillSkill.options)[number]);
+const items = drillBank(all, skill);
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title={`${skill} — Drill-Modus`} navKey="drills" variant="app" crumbs={[{ label: 'Drill-Modus', href: `${base}/drills/` }, { label: skill }]}>
+<AppShell title={label} context="Drill-Modus" navKey="drills" variant="app" crumbs={[{ label: 'Drill-Modus', href: `${base}/drills/` }, { label }]}>
   <header class="page-head">
-    <h1>{skill}</h1>
+    <h1>{label}</h1>
   </header>
 
   <DrillRunner items={items} sessionSize={10} client:load />

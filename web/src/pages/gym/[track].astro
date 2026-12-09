@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { GrammarTrack } from '@core/content/schema';
-import { trackBank } from '@core/content/drills';
+import { trackBank, GRAMMAR_TRACK_LABELS } from '@core/content/drills';
 import DrillRunner from '../../components/DrillRunner.svelte';
 import AppShell from '../../layouts/AppShell.astro';
 
@@ -9,16 +9,17 @@ export async function getStaticPaths() {
   return GrammarTrack.options.map(track => ({ params: { track } }));
 }
 
-const { track } = Astro.params;
+const track = Astro.params.track as (typeof GrammarTrack.options)[number];
+const label = GRAMMAR_TRACK_LABELS[track];
 const all = await getCollection('exercises');
-const items = trackBank(all, track as (typeof GrammarTrack.options)[number]);
+const items = trackBank(all, track);
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title={`${track} — Grammatik-Gym`} navKey="gym" variant="app" crumbs={[{ label: 'Grammatik-Gym', href: `${base}/gym/` }, { label: track }]}>
+<AppShell title={label} context="Grammatik-Gym" navKey="gym" variant="app" crumbs={[{ label: 'Grammatik-Gym', href: `${base}/gym/` }, { label }]}>
   <header class="page-head">
-    <h1>{track}</h1>
+    <h1>{label}</h1>
   </header>
 
   <DrillRunner items={items} sessionSize={10} client:load />

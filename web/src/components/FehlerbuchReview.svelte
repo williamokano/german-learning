@@ -3,6 +3,7 @@
   import { fehlerbuch, progress } from '@core/index';
   import type { FehlerbuchEntry, ConfusionPair } from '@core/index';
   import type { Rating } from '@core/engine/sm2';
+  import { RATING_LABELS } from '@core/engine/sm2';
 
   // No FlashcardSessionService / resume here — mirrors the "deep review always
   // rebuilds fresh" precedent already established for flashcards' deep-review deck.
@@ -103,10 +104,10 @@
 
       {#if flipped}
         <div class="rating-buttons">
-          <button type="button" class="btn-rate btn-again" onclick={() => rate('again')}>Again</button>
-          <button type="button" class="btn-rate btn-hard" onclick={() => rate('hard')}>Hard</button>
-          <button type="button" class="btn-rate btn-good" onclick={() => rate('good')}>Good</button>
-          <button type="button" class="btn-rate btn-easy" onclick={() => rate('easy')}>Easy</button>
+          <button type="button" class="btn-rate btn-again" onclick={() => rate('again')}>{RATING_LABELS.again}</button>
+          <button type="button" class="btn-rate btn-hard" onclick={() => rate('hard')}>{RATING_LABELS.hard}</button>
+          <button type="button" class="btn-rate btn-good" onclick={() => rate('good')}>{RATING_LABELS.good}</button>
+          <button type="button" class="btn-rate btn-easy" onclick={() => rate('easy')}>{RATING_LABELS.easy}</button>
         </div>
       {:else}
         <p class="flip-hint">Klicke die Karte, um die richtige Antwort zu sehen.</p>

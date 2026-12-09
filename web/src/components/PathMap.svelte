@@ -4,6 +4,7 @@
   import type { CourseProgress } from '@core/services/progress';
   import type { PathNode, PathNodeId } from '@core/content/path';
   import { getProgressStats } from '@core/content/path';
+  import { levelLabel } from '@core/content/levels';
 
   // F9 Path Map (issue #344). Static render of the manifest grouped by level,
   // with a client-overlay of completion status (done ✓ / current ◉ / locked —).
@@ -55,14 +56,6 @@
     if (stats.current && stats.current.id === node.id) return 'current';
     return 'future';
   }
-
-  const LEVEL_LABELS: Record<string, string> = {
-    A1: 'A1 — Anfänger',
-    A2: 'A2 — Grundlegende Kenntnisse',
-    B1: 'B1 — Fortgeschrittene Grundkenntnisse',
-    B2: 'B2 — Selbstständige Sprachverwendung',
-    C1: 'C1 — Fachkundige Sprachverwendung',
-  };
 </script>
 
 <div class="path-map">
@@ -90,7 +83,7 @@
 
   {#each grouped as [level, nodes]}
     <section class="level-section">
-      <h2 class="level-title">{LEVEL_LABELS[level] ?? level}</h2>
+      <h2 class="level-title">{levelLabel(level)}</h2>
       <ol class="nodes">
         {#each nodes as node}
           {@const s = status(node)}

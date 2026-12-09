@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import { coreDedupKeysUpTo } from '@core/content/vocab';
-import { lessonRoute } from '@core/content/lessons';
+import { lessonRoute, lessonTitle } from '@core/content/lessons';
 import AppShell from '../../../layouts/AppShell.astro';
 import WortschatzCounter from '../../../components/WortschatzCounter.svelte';
 import LessonDoneToggle from '../../../components/LessonDoneToggle.svelte';
@@ -40,10 +40,7 @@ export async function getStaticPaths() {
 const { entry, hasExercises, hasShort, shortEntry, wortschatzDedupKeys } = Astro.props;
 const { level, lesson } = Astro.params;
 
-const title =
-  entry.data.title ??
-  lesson.replace(/^\d+-/, '').replace(/-/g, ' ')
-        .replace(/\b\w/g, c => c.toUpperCase());
+const title = lessonTitle(entry.data.title, lesson);
 const titleEn = entry.data.titleEn;
 const canDo = entry.data.canDo ?? [];
 const description = `Deutsch ${level.toUpperCase()}, Lektion ${title}${titleEn ? ` (${titleEn})` : ''}.`
@@ -81,7 +78,8 @@ const lessonLd = lessonJsonLd({
 ---
 
 <AppShell
-  title={`${title} · ${level.toUpperCase()}`}
+  title={title}
+  context={level.toUpperCase()}
   description={description}
   jsonLd={[lessonLd]}
   navKey={level}

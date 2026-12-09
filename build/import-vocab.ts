@@ -25,11 +25,11 @@ import { fileURLToPath } from 'node:url';
 import { parse as parseYaml, stringify as stringifyYaml } from '../web/node_modules/yaml/dist/index.js';
 import { CommittedVocabSet } from '../web/src/core/content/vocab.ts';
 import { parseWortschatz } from '../web/src/core/content/wortschatz-parser.ts';
+import { LEVELS } from '../web/src/core/content/levels.ts';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const REPO_ROOT = resolve(__dirname, '..');
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 function main() {
   const argv = process.argv.slice(2);

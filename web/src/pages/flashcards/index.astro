@@ -3,26 +3,19 @@ import { getCollection } from 'astro:content';
 import { vocabDedupKey } from '@core/content/vocab';
 import AppShell from '../../layouts/AppShell.astro';
 import FlashcardDueStatus from '../../components/FlashcardDueStatus.svelte';
+import { levelLabel } from '@core/content/levels';
 
 const all = await getCollection('vocab');
 const levelIds = [...new Set(all.map(e => e.id.split('/')[0]))].sort();
 
-const LABELS: Record<string, string> = {
-  a1: 'A1 — Anfänger',
-  a2: 'A2 — Grundlegende Kenntnisse',
-  b1: 'B1 — Fortgeschrittene Grundkenntnisse',
-  b2: 'B2 — Selbstständige Sprachverwendung',
-  c1: 'C1 — Fachkundige Sprachkenntnisse',
-};
-
-const levels = levelIds.map(id => ({ id, label: LABELS[id] ?? id.toUpperCase() }));
+const levels = levelIds.map(id => ({ id, label: levelLabel(id) }));
 // Word identities of every course card: the due count only looks at cards the
 // "Fälliges wiederholen" deck can actually draw.
 const dedupKeys = [...new Set(all.flatMap(e => e.data.entries.map(vocabDedupKey)))];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Karteikarten — Deutsch lernen" navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten' }]}>
+<AppShell title="Karteikarten" navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten' }]}>
   <header class="page-head">
     <h1>Karteikarten</h1>
     <p class="lead">Wähle ein Level, um Vokabeln zu wiederholen.</p>

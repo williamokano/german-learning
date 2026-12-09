@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import AppShell from '../../layouts/AppShell.astro';
+import { levelSortKey } from '@core/content/levels';
 
 // Standalone grammar-drill sets (THEMEN/, see THEMEN/README.md) — not part of
 // the A1–C1 roadmap, so unlike the level index pages this groups by `data.topic`
@@ -8,7 +9,6 @@ import AppShell from '../../layouts/AppShell.astro';
 const all = await getCollection('exercises');
 const themenSets = all.filter(e => e.id.startsWith('themen/'));
 
-const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
 
 interface TopicGroup {
   topic: string;
@@ -33,13 +33,13 @@ for (const entry of themenSets) {
 
 const topicGroups = [...groups.values()].map(g => ({
   ...g,
-  variants: g.variants.sort((a, b) => (LEVEL_ORDER[a.level] ?? 99) - (LEVEL_ORDER[b.level] ?? 99)),
+  variants: g.variants.sort((a, b) => levelSortKey(a.level) - levelSortKey(b.level)),
 })).sort((a, b) => a.topic.localeCompare(b.topic, 'de'));
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Grammatikthemen — Deutsch lernen" navKey="themen" variant="app" crumbs={[{ label: 'Grammatikthemen' }]}>
+<AppShell title="Grammatikthemen" navKey="themen" variant="app" crumbs={[{ label: 'Grammatikthemen' }]}>
   <header class="page-head">
     <span class="badge badge-level" data-level="themen">THEMEN</span>
     <h1>Grammatikthemen</h1>

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { BLOCKS, LEVELS } from './levels';
 
 // ---- shared ----
 const Answer = z.union([z.string(), z.array(z.string()).min(1)]);
@@ -24,7 +25,7 @@ export type GrammarTrackType = z.infer<typeof GrammarTrack>;
 
 const Base = z.object({
   id: z.string().regex(/^[HABCD]\d+[a-z]?$|^exam-/),
-  block: z.enum(['H', 'A', 'B', 'C', 'D', 'exam']),
+  block: z.enum(BLOCKS),
   title: z.string(),
   instructions: z.string().optional(),
   instructionsEn: z.string().optional(),
@@ -214,7 +215,7 @@ export const ExerciseSet = z.object({
   // situation sits on ("Behörden", "Einkaufen", …), used only by /situationen/.
   // All three unused/omitted for curriculum lessons.
   topic: z.string().optional(),
-  level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1']).optional(),
+  level: z.enum(LEVELS).optional(),
   category: z.string().optional(),
   // One line of what this set gets you through, for the /situationen/ card.
   // `title` there is only "<topic> — <level>", which the card already shows.

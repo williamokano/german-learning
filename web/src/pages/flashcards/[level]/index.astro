@@ -1,28 +1,36 @@
 ---
 import { getCollection } from 'astro:content';
 import AppShell from '../../../layouts/AppShell.astro';
+import { levelLabel } from '@core/content/levels';
+import { lessonTitle } from '@core/content/lessons';
 
 export async function getStaticPaths() {
-  const all = await getCollection('vocab');
+  const [all, lessons] = await Promise.all([getCollection('vocab'), getCollection('lessons')]);
+  // Lesson titles keyed by "<level>/<folder>", e.g. "a2/04-gegensaetze" → "Gegensätze".
+  const titles = new Map(lessons.map(l => [l.id.split('/').slice(0, 2).join('/'), l.data.title]));
   const levels = [...new Set(all.map(e => e.id.split('/')[0]))];
   return levels.map(level => ({
     params: { level },
-    props:  { entries: all.filter(e => e.id.startsWith(level + '/')) },
+    props: {
+      decks: all
+        .filter(e => e.id.startsWith(level + '/'))
+        .map(e => {
+          const slug = e.id.split('/')[1];
+          return { slug, number: slug.split('-')[0], title: lessonTitle(titles.get(`${level}/${slug}`), slug) };
+        })
+        .sort((a, b) => a.slug.localeCompare(b.slug)),
+    },
   }));
 }
 
-const { level }   = Astro.params;
-const { entries } = Astro.props;
+const { level } = Astro.params;
+const { decks } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-
-const sorted = entries
-  .map(e => ({ entry: e, slug: e.id.split('/')[1] }))
-  .sort((a, b) => a.slug.localeCompare(b.slug));
 ---
 
-<AppShell title={`${level.toUpperCase()} — Karteikarten`} navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten', href: `${base}/flashcards/` }, { label: level.toUpperCase() }]}>
+<AppShell title={level.toUpperCase()} context="Karteikarten" navKey="flashcards" variant="app" crumbs={[{ label: 'Karteikarten', href: `${base}/flashcards/` }, { label: level.toUpperCase() }]}>
   <header class="page-head">
-    <h1>{level.toUpperCase()} — Karteikarten</h1>
+    <h1>Karteikarten: {levelLabel(level)}</h1>
     <p class="lead">
       „Nur diese Lektion" übt den neuen Wortschatz. „+ Wiederholung" mischt
       frühere Lektionen mit dazu.
@@ -30,10 +38,10 @@ const sorted = entries
   </header>
 
   <ul class="deck-list">
-    {sorted.map(({ slug }) => (
+    {decks.map(({ slug, number, title }) => (
       <li class="deck-row card">
         <a class="deck-name" href={`${base}/flashcards/${level}/${slug}/`}>
-          {(([num, ...rest]) => `${num} — ${rest.join('-').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())}`)(slug.split('-'))}
+          <span class="deck-num">{number}</span> {title}
         </a>
         <span class="deck-actions">
           <a class="btn btn-ghost btn-sm" href={`${base}/flashcards/${level}/${slug}/`}>Nur diese Lektion</a>
@@ -63,6 +71,7 @@ const sorted = entries
   .deck-row:hover { border-color: var(--brand-300); box-shadow: var(--shadow-sm); }
   .deck-name { flex: 1; min-width: 0; color: inherit; font-weight: 600; }
   .deck-name:hover { text-decoration: none; color: var(--brand-600); }
+  .deck-num { color: var(--text-faint); font-variant-numeric: tabular-nums; margin-right: var(--space-1); }
   .deck-actions { display: flex; gap: var(--space-2); flex-shrink: 0; }
 
   @media (max-width: 700px) {

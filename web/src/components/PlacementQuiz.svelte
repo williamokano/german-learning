@@ -1,13 +1,14 @@
 <script lang="ts">
   import type { PathNode } from '@core/content/path';
   import { path } from '@core/index';
+  import { LEVEL_META, type Level as CourseLevel } from '@core/content/levels';
 
   let { manifest, base }: {
     manifest: PathNode[];
     base: string;
   } = $props();
 
-  type Level = 'A1' | 'A2' | 'B1' | 'B2';
+  type Level = Exclude<CourseLevel, 'C1'>; // the quiz tests up to B2; C1 is only a recommendation
   type Stage = Level; // the level currently being tested
 
   interface Question {
@@ -39,9 +40,6 @@
     ],
   };
 
-  const LEVEL_LABEL: Record<Level | 'C1', string> = {
-    A1: 'A1 · Anfänger', A2: 'A2 · Grundlagen', B1: 'B1 · Mittelstufe', B2: 'B2 · Selbstständig', C1: 'C1 · Fachkundig',
-  };
 
   type Phase = 'intro' | 'quiz' | 'result';
   let phase: Phase = $state('intro');
@@ -162,7 +160,7 @@
     <div class="result">
       {#if !jumped}
         <p class="result-lead">Empfehlung:</p>
-        <p class="result-level">{LEVEL_LABEL[recommendation ?? 'A1']}</p>
+        <p class="result-level">{LEVEL_META[recommendation ?? 'A1'].label}</p>
         {#if targetNode}
           <p class="result-detail">Start bei: <strong>{targetNode.title}</strong> ({targetNode.lessonId})</p>
         {/if}

@@ -10,6 +10,17 @@ export const SITE_DESCRIPTION =
   'Kostenloser Deutschkurs von A1 bis C1: Lektionen mit Audio, interaktive Übungen, ' +
   'Karteikarten mit Wiederholung, Hörverstehen und Einbürgerungstest. Ohne Anmeldung.';
 
+/**
+ * Browser-tab title, one template for every page: `{page} · {context} · Deutsch lernen`.
+ * `context` (e.g. "A1", "Karteikarten") is optional; with no page the brand stands alone.
+ * @param {string | undefined} page
+ * @param {string | undefined} [context]
+ * @returns {string}
+ */
+export function pageTitle(page, context) {
+  return [page, context].filter(p => p && p !== SITE_NAME).concat(SITE_NAME).join(' · ');
+}
+
 export const PRIVATE_PATHS = ['/today/', '/path/', '/review/', '/plan/', '/flashcards/review/', '/sicherung/', '/404/'];
 
 /** True when `pathname` (with or without the base path) is a private page. */

@@ -1,25 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import { GrammarTrack } from '@core/content/schema';
-import { trackCounts } from '@core/content/drills';
+import { trackCounts, GRAMMAR_TRACK_LABELS } from '@core/content/drills';
 import AppShell from '../../layouts/AppShell.astro';
 
 const all = await getCollection('exercises');
 const counts = trackCounts(all);
 
-const LABELS: Record<string, string> = {
-  'adjektivdeklination': 'Adjektivdeklination (der-/ein-/Nullartikel)',
-  'akkusativ': 'Akkusativ',
-  'dativ': 'Dativ',
-  'praepositionen': 'Präpositionen (Wechsel- & feste Präpositionen)',
-  'vergangenheit': 'Vergangenheit (Perfekt & Präteritum)',
-};
-
-const tracks = GrammarTrack.options.map(track => ({ track, label: LABELS[track] ?? track, count: counts[track] }));
+const tracks = GrammarTrack.options.map(track => ({ track, label: GRAMMAR_TRACK_LABELS[track], count: counts[track] }));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
-<AppShell title="Grammatik-Gym — Deutsch lernen" navKey="gym" variant="app" crumbs={[{ label: 'Grammatik-Gym' }]}>
+<AppShell title="Grammatik-Gym" navKey="gym" variant="app" crumbs={[{ label: 'Grammatik-Gym' }]}>
   <header class="page-head">
     <h1>Grammatik-Gym</h1>
     <p class="lead">

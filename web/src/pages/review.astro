@@ -14,7 +14,7 @@ const first = lessons.map(e => lessonRoute(e.id)).sort((a, b) =>
 const firstLessonHref = first ? `${base}/${first.level}/${first.slug}/` : `${base}/path/`;
 ---
 
-<AppShell title="Fehlerbuch — Deutsch lernen" navKey="review" variant="app" crumbs={[{ label: 'Fehlerbuch' }]}>
+<AppShell title="Fehlerbuch" navKey="review" variant="app" crumbs={[{ label: 'Fehlerbuch' }]}>
   <header class="page-head">
     <h1>Fehlerbuch</h1>
     <p class="lead">

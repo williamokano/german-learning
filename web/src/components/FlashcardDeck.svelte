@@ -3,6 +3,7 @@
   import type { VocabEntryType } from '@core/content/vocab';
   import { possibleCards, deckKey, type FlashCard } from '@core/content/flashcards';
   import { srs, flashcardSession, DEEP_REVIEW_DECK_KEY, type Rating, type FlashcardSession } from '@core/index';
+  import { RATING_LABELS } from '@core/engine/sm2';
 
   let {
     lessonEntries = [],
@@ -117,10 +118,10 @@
       <h2>Fertig! 🎉</h2>
       <p class="summary-count">{total} Karten wiederholt</p>
       <div class="summary-tally">
-        <span class="tally-chip tally-again">Again {tally.again}</span>
-        <span class="tally-chip tally-hard">Hard {tally.hard}</span>
-        <span class="tally-chip tally-good">Good {tally.good}</span>
-        <span class="tally-chip tally-easy">Easy {tally.easy}</span>
+        <span class="tally-chip tally-again">{RATING_LABELS.again} {tally.again}</span>
+        <span class="tally-chip tally-hard">{RATING_LABELS.hard} {tally.hard}</span>
+        <span class="tally-chip tally-good">{RATING_LABELS.good} {tally.good}</span>
+        <span class="tally-chip tally-easy">{RATING_LABELS.easy} {tally.easy}</span>
       </div>
       <button type="button" class="btn-restart" onclick={restart}>Nochmal</button>
     </div>
@@ -146,10 +147,10 @@
 
     {#if flipped}
       <div class="rating-buttons">
-        <button type="button" class="btn-rate btn-again" onclick={() => rate('again')}>Again</button>
-        <button type="button" class="btn-rate btn-hard" onclick={() => rate('hard')}>Hard</button>
-        <button type="button" class="btn-rate btn-good" onclick={() => rate('good')}>Good</button>
-        <button type="button" class="btn-rate btn-easy" onclick={() => rate('easy')}>Easy</button>
+        <button type="button" class="btn-rate btn-again" onclick={() => rate('again')}>{RATING_LABELS.again}</button>
+        <button type="button" class="btn-rate btn-hard" onclick={() => rate('hard')}>{RATING_LABELS.hard}</button>
+        <button type="button" class="btn-rate btn-good" onclick={() => rate('good')}>{RATING_LABELS.good}</button>
+        <button type="button" class="btn-rate btn-easy" onclick={() => rate('easy')}>{RATING_LABELS.easy}</button>
       </div>
     {:else}
       <p class="flip-hint">Klicke die Karte, um die Antwort zu sehen.</p>

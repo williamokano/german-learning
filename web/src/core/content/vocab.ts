@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { LEVELS, levelRank } from './levels';
 
 // ---- vocab.yml schema ----
 // Structured, per-lesson vocabulary. The keystone data layer (issue #337) that
@@ -43,8 +44,8 @@ export function vocabDedupKey(entry: VocabEntryType): string {
 }
 
 export const VocabSet = z.object({
-  // Levels A1–C1 only — kept in lockstep with LEVEL_ORDER below (used by lessonRank).
-  lesson: z.string().regex(/^(A1|A2|B1|B2|C1)\/\d{2}$/),
+  // Course levels only (A1–C1, from ./levels), e.g. "A1/03".
+  lesson: z.string().regex(new RegExp(`^(${LEVELS.join('|')})/\\d{2}$`)),
   entries: z.array(VocabEntry),
 }).superRefine((set, ctx) => {
   const seen = new Set<string>();
@@ -92,15 +93,14 @@ export type VocabSetType        = z.infer<typeof VocabSet>;
 export type CommittedVocabSetType = z.infer<typeof CommittedVocabSet>;
 
 // ---- loader helpers ----
-// Lesson ids sort by level (A1 < A2 < B1 < B2 < C1), then by lesson number.
-const LEVEL_ORDER: Record<string, number> = { A1: 0, A2: 1, B1: 2, B2: 3, C1: 4 };
+// Lesson ids sort by level (A1 < A2 < B1 < B2 < C1, see ./levels), then by lesson number.
 
 /** Map a lesson id ("A1/03") to a comparable integer; -1 for a malformed id. */
 export function lessonRank(lesson: string): number {
   const m = lesson.match(/^([A-C][12])\/(\d{2})$/);
   if (!m) return -1;
-  const level = LEVEL_ORDER[m[1]];
-  if (level === undefined) return -1;
+  const level = levelRank(m[1]);
+  if (level < 0) return -1;
   return level * 100 + Number(m[2]);
 }
 
@@ -111,7 +111,7 @@ export function lessonRank(lesson: string): number {
  */
 export function cefrLevelRank(id: string): number {
   const m = id.match(/^([A-C][12])\/\d{2}$/) ?? id.match(/-([abc][12])$/);
-  return m ? (LEVEL_ORDER[m[1].toUpperCase()] ?? -1) : -1;
+  return m ? levelRank(m[1]) : -1;
 }
 
 /**

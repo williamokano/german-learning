@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 // a root-level node_modules. yaml and zod both live in web/node_modules.
 import { parse as parseYaml } from '../web/node_modules/yaml/dist/index.js';
 import { ExerciseSet } from '../web/src/core/content/schema.ts';
+import { BLOCKS, BLOCK_NAMES, LEVELS } from '../web/src/core/content/levels.ts';
 import type {
   ExerciseSetType,
   ExerciseUnion,
@@ -39,15 +40,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const REPO_ROOT = resolve(__dirname, '..');
 
-const BLOCK_NAMES: Record<string, string> = {
-  H: 'Hören',
-  A: 'Basistraining',
-  B: 'Vertiefung',
-  C: 'Prüfungstraining',
-  D: 'Wiederholung & Selbsttest',
-};
-
-const BLOCK_ORDER = ['H', 'A', 'B', 'C', 'D'];
+// Regular (non-exam) blocks in page order; the names come from the shared module.
+const BLOCK_ORDER = BLOCKS.filter(b => b !== 'exam');
 
 // ─── main ────────────────────────────────────────────────────────────────────
 
@@ -83,7 +77,7 @@ function main() {
 
 function findAllLessonDirs(): string[] {
   const dirs: string[] = [];
-  const levels = ['A1', 'A2', 'B1', 'B2', 'C1', 'THEMEN', 'SITUATIONEN', 'HOEREN'];
+  const levels = [...LEVELS, 'THEMEN', 'SITUATIONEN', 'HOEREN'];
   for (const level of levels) {
     const levelDir = join(REPO_ROOT, level);
     if (!existsSync(levelDir)) continue;

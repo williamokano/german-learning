@@ -1,6 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import { coreDedupKeysUpTo } from '@core/content/vocab';
+import { BLOCKS, BLOCK_NAMES } from '@core/content/levels';
+import { lessonTitle } from '@core/content/lessons';
 import AppShell from '../../../layouts/AppShell.astro';
 import WortschatzCounter from '../../../components/WortschatzCounter.svelte';
 import BlockRunner from '../../../components/BlockRunner.svelte';
@@ -8,23 +10,30 @@ import ExamSimulator from '../../../components/ExamSimulator.svelte';
 import { exerciseHelpText } from '@core/content/help-text';
 
 export async function getStaticPaths() {
-  const [all, allVocab] = await Promise.all([
+  const [all, allVocab, lessons] = await Promise.all([
     getCollection('exercises'),
     getCollection('vocab'),
+    getCollection('lessons'),
   ]);
   const vocabSets = allVocab.map(e => e.data);
 
   return all.map(entry => {
-    const parts = entry.id.split('/');
+    const [level = '', lesson = ''] = entry.id.split('/');
+    const lessonEntry = lessons.find(l => l.id === `${level}/${lesson}/lesson`);
     return {
-      params: { level: parts[0], lesson: parts[1] },
-      props: { entry, wortschatzDedupKeys: coreDedupKeysUpTo(vocabSets, entry.data.lesson) },
+      params: { level, lesson },
+      props: {
+        entry,
+        // The lesson's own title ("Erste Kontakte") for the breadcrumb; null for standalone sets.
+        lessonName: lessonEntry ? lessonTitle(lessonEntry.data.title, lesson) : null,
+        wortschatzDedupKeys: coreDedupKeysUpTo(vocabSets, entry.data.lesson),
+      },
     };
   });
 }
 
 const { level, lesson } = Astro.params;
-const { entry, wortschatzDedupKeys } = Astro.props;
+const { entry, lessonName, wortschatzDedupKeys } = Astro.props;
 const data = entry.data;
 
 // Build the audio directory path matching web/public/audio/<LEVEL>/<slug>/
@@ -42,15 +51,7 @@ const standalone = STANDALONE[level];
 const help = exerciseHelpText(data.exercises, Boolean(data.exam));
 const displayLevel = (data.level ?? level).toUpperCase();
 
-const BLOCK_NAMES: Record<string, string> = {
-  H: 'Hören',
-  A: 'Basistraining',
-  B: 'Vertiefung',
-  C: 'Prüfungstraining',
-  D: 'Wiederholung',
-  exam: 'Prüfung',
-};
-const blocks = ['H', 'A', 'B', 'C', 'D', 'exam']
+const blocks = BLOCKS
   .map(b => ({
     key: b === 'exam' ? 'P' : b,
     name: BLOCK_NAMES[b],
@@ -62,13 +63,14 @@ const crumbs = standalone
   ? [{ label: standalone.label, href: `${base}/${standalone.href}/` }, { label: data.title }]
   : [
       { label: displayLevel, href: `${base}/${level}/` },
-      { label: data.title, href: `${base}/${level}/${lesson}/` },
+      { label: lessonName ?? data.title, href: `${base}/${level}/${lesson}/` },
       { label: 'Übungen' },
     ];
 ---
 
 <AppShell
-  title={`${data.title} · Übungen`}
+  title={standalone ? data.title : 'Übungen'}
+  context={standalone ? standalone.label : (lessonName ?? data.title)}
   description={`Interaktive Übungen: ${data.title}. Antworten direkt prüfen, mit Erklärungen.`}
   navKey={level}
   variant="app"
