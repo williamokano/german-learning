@@ -164,7 +164,8 @@
       {/if}
     </div>
   {:else}
-    {#if card.note}<p class="note"><strong>Merke:</strong> {card.note}</p>{/if}
+    {#if card.note}<!-- eslint-disable-next-line svelte/no-at-html-tags -- explanationHtml escapes everything first -->
+      <p class="note"><strong>Merke:</strong> {@html explanationHtml(card.note)}</p>{/if}
     <div class="actions">
       <button bind:this={nextBtn} type="button" class="btn btn-primary" onclick={onNext}>Weiter →</button>
       {#if canSpeak()}

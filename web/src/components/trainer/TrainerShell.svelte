@@ -191,10 +191,10 @@
         {#each TRAINER_LEVELS as l (l)}<option value={l}>bis {l}</option>{/each}
       </select>
     </label>
-    {#if canType}<label>Letzter Schritt
+    {#if canType}<label>Formen
       <select value={prefs.input} onchange={e => setPref({ input: e.currentTarget.value as TrainerPrefs['input'] })}>
-        <option value="choice">Form auswählen</option>
-        <option value="type">Form tippen (schwerer)</option>
+        <option value="choice">auswählen</option>
+        <option value="type">selbst tippen (schwerer)</option>
       </select>
     </label>{/if}
     <label>Tagesziel

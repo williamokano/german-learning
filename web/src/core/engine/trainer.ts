@@ -123,7 +123,7 @@ export const MIN_NEW = 3;
 
 /**
  * One session: due patterns first (lowest box, most overdue), topped up with new ones,
- * easiest level first. Mixed at the end so the types alternate.
+ * mostly the easiest. Mixed at the end so the types alternate.
  */
 export function buildSession(
   pool: readonly TrainerPattern[],
@@ -136,7 +136,12 @@ export function buildSession(
   const fresh = shuffle(unseenIds(ids, stats), rng).sort((a, b) => levelOf.get(a)! - levelOf.get(b)!);
   const due = dueIds(ids, stats, now, rng);
   const reviews = due.slice(0, SESSION_SIZE - Math.min(MIN_NEW, fresh.length));
-  return shuffle([...reviews, ...fresh.slice(0, SESSION_SIZE - reviews.length)], rng);
+  // Two thirds easiest first, the rest from any level: otherwise a trainer with many A1
+  // patterns (der/die/das) would show its B1 rules only after weeks.
+  const room = SESSION_SIZE - reviews.length;
+  const easy = fresh.slice(0, Math.ceil((room * 2) / 3));
+  const others = shuffle(fresh.slice(easy.length), rng).slice(0, room - easy.length);
+  return shuffle([...reviews, ...easy, ...others], rng);
 }
 
 function buildProblems(s: TrainerStep, b: TrainerBuild): string[] {
@@ -172,7 +177,7 @@ export function cardProblems(c: TrainerCard): string[] {
   }
   for (const t of [c.solved, ...c.prompts, ...c.steps.map(s => s.why)]) {
     if ((t.match(/\*\*/g) ?? []).length % 2) out.push(`unbalanced **: ${t}`);
-    if (/undefined|null|\s{2,}|\s[.,!?]/.test(t)) out.push(`odd text: ${t}`);
+    if (/undefined|\bNaN\b|\s{2,}|\s[.,!?]/.test(t)) out.push(`odd text: ${t}`);
   }
   return out.map(p => `${c.patternId}: ${p}`);
 }
