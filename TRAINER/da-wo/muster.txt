@@ -1,0 +1,522 @@
+// Format: see README.md
+//   # Wort | Präposition | Kasus | Niveau | English | falsche Präpositionen
+//   F Frage · A Antwort · S + Nebensatz · O kein Kompositum · E Ersatzform · L Lage · R Redewendung · W dort · D damit
+//   [] = Lücke · {m:Der Bus} = worauf sie sich bezieht (klein = Sache, GROSS = Person, i = Idee/Satz)
+
+// ───────────── Verben & Co. ─────────────
+
+# warten | auf | akk | A2 | to wait for | für an über
+F [] wartest du? – {m:Der Bus} hat schon wieder Verspätung. = What are you waiting for? – The bus is late again.
+F [] wartet ihr denn noch? – {M:Paul} sucht noch seine Jacke. = Who are you still waiting for? – Paul is still looking for his jacket.
+F Weißt du, [] Mia so lange wartet? – {F:Ihre Freundin} ist noch im Bad. = Do you know who Mia is waiting for? – Her friend is still in the bathroom.
+F Entschuldigung, [] warten die Leute hier? – Gleich beginnt {m:der Verkauf} der Tickets. = Excuse me, what are the people here waiting for? – The ticket sale is about to start.
+A {n:Das Paket} ist immer noch nicht da. Ich warte schon seit Montag []. = The parcel still isn't here. I've been waiting for it since Monday.
+A {M:Unser Kollege} steht noch im Stau. Wir warten mit dem Essen []. = Our colleague is still stuck in traffic. We're waiting for him with the food.
+A {F:Die Ärztin} hat gerade einen Notfall. Wir müssen leider noch etwas [] warten. = The doctor has an emergency. Unfortunately we still have to wait for her a bit.
+A {f:Die Antwort} vom Amt kommt hoffentlich bald. Ich warte schon seit Wochen []. = I hope the reply from the authorities comes soon. I've been waiting for it for weeks.
+S Ich warte nur [], <dass> du endlich fertig bist. = I'm just waiting for you to be ready at last.
+S Wir warten [], <dass> es endlich aufhört zu regnen. = We're waiting for it to finally stop raining.
+S Alle warten [], <dass> der Film endlich anfängt. = Everyone is waiting for the film to finally start.
+
+# denken | an | akk | A2 | to think of, remember | auf für in
+F [] denkst du gerade? – {m:Der Urlaub} war einfach zu schön. = What are you thinking of? – The holiday was just too nice.
+F [] denkst du, wenn du dieses Lied hörst? – {M:Mein Opa} hat es immer gesungen. = Who do you think of when you hear this song? – My grandpa always used to sing it.
+F Ich möchte wissen, [] du gerade denkst. – {f:Die Prüfung} morgen macht mich nervös. = I'd like to know what you're thinking of. – Tomorrow's exam is making me nervous.
+A {f:Die Milch} ist fast leer. Denk bitte beim Einkaufen []! = The milk is almost gone. Please remember it when you go shopping!
+A {F:Meine Oma} lebt jetzt allein. Ich denke oft []. = My grandma lives alone now. I often think of her.
+A {i:Du hast morgen einen Termin beim Zahnarzt.} Denkst du []? = You have a dentist's appointment tomorrow. Will you remember that?
+A {P:Meine alten Kollegen} fehlen mir. Ich denke oft []. = I miss my old colleagues. I often think of them.
+S Denk bitte [], <dass> du um drei einen Termin hast! = Please remember that you have an appointment at three!
+S Hast du [] gedacht, die Fenster zuzumachen? = Did you remember to close the windows?
+S Er denkt nie [], <dass> andere auch müde sind. = He never thinks about the fact that others are tired too.
+
+# sich freuen | auf | akk | A2 | to look forward to | für an mit
+! auf = es kommt noch (Zukunft) · über = es ist schon da
+F [] freust du dich am meisten? – In zwei Wochen beginnen endlich {p:die Ferien}. = What are you looking forward to most? – The holidays finally start in two weeks.
+F [] freut ihr euch so? – Am Samstag kommt {F:unsere Tante} aus Brasilien. = Who are you looking forward to seeing so much? – Our aunt from Brazil is coming on Saturday.
+F Erzähl mal, [] du dich diese Woche freust! – Am Freitag ist {n:das Konzert}. = Tell me what you're looking forward to this week! – The concert is on Friday.
+F [] freuen sich die Kinder so? – Morgen kommt {M:ihr Cousin} zu Besuch. = Who are the children looking forward to seeing? – Their cousin is visiting tomorrow.
+A {n:Das Wochenende} ist nicht mehr weit. Ich freue mich schon []. = The weekend isn't far off. I'm already looking forward to it.
+A {F:Meine Schwester} kommt morgen aus Spanien zurück. Ich freue mich sehr []. = My sister is coming back from Spain tomorrow. I'm really looking forward to seeing her.
+A {i:Nächste Woche ziehen wir in die neue Wohnung.} Wir freuen uns sehr []. = We're moving into the new flat next week. We're really looking forward to it.
+A {P:Unsere Freunde} kommen am Samstag. Wir freuen uns schon []. = Our friends are coming on Saturday. We're already looking forward to seeing them.
+S Ich freue mich [], <dass> wir uns am Samstag endlich sehen. = I'm looking forward to us finally seeing each other on Saturday.
+S Die Kinder freuen sich [], bald ans Meer zu fahren. = The children are looking forward to going to the seaside soon.
+S Freust du dich auch [], <dass> nächste Woche die Ferien anfangen? = Are you also looking forward to the holidays starting next week?
+
+# sich freuen | über | akk | A2 | to be happy about | für an mit
+! über = es ist schon da · auf = es kommt noch (Zukunft)
+F [] hast du dich an deinem Geburtstag gefreut? – {n:Das Fahrrad} von meinen Eltern war super! = What were you happy about on your birthday? – The bicycle from my parents was great!
+F [] hast du dich gestern so gefreut? – {F:Meine alte Lehrerin} hat mich überraschend besucht. = Who were you so happy to see yesterday? – My old teacher paid me a surprise visit.
+F Weißt du, [] sich Oma so freut? – {m:Dein Brief} ist heute angekommen. = Do you know what Grandma is so happy about? – Your letter arrived today.
+S Ich freue mich [], <dass> du die Stelle bekommen hast. = I'm happy that you got the job.
+S Sie hat sich [] gefreut, <dass> alle gekommen sind. = She was happy that everyone came.
+S Wir freuen uns sehr [], <dass> es dir wieder besser geht. = We're very happy that you're feeling better again.
+
+# sich ärgern | über | akk | A2 | to be annoyed about | auf für um
+F [] ärgerst du dich so? – {m:Mein Computer} ist schon wieder abgestürzt. = What are you so annoyed about? – My computer has crashed again.
+F [] hat sich Papa gestern geärgert? – {M:Der Nachbar} hat bis nachts laut Musik gehört. = Who was Dad annoyed with yesterday? – The neighbour played loud music until late at night.
+F Weißt du, [] sich die Chefin ärgert? – {p:Die Zahlen} vom letzten Monat sind falsch. = Do you know what the boss is annoyed about? – Last month's figures are wrong.
+F [] ärgert ihr euch? – {F:Unsere Vermieterin} ruft nie zurück. = Who are you annoyed with? – Our landlady never calls back.
+A {i:Der Zug ist schon wieder ausgefallen.} Viele Fahrgäste ärgern sich []. = The train has been cancelled again. Many passengers are annoyed about it.
+A {M:Mein Mitbewohner} ist einfach unmöglich. Ich ärgere mich jeden Tag []. = My flatmate is simply impossible. I get annoyed with him every day.
+A {n:Das schlechte Wetter} kann man nicht ändern. Ärgere dich nicht []! = You can't change the bad weather. Don't get annoyed about it!
+A {P:Die neuen Nachbarn} sind rücksichtslos. Das ganze Haus ärgert sich []. = The new neighbours are inconsiderate. The whole building is annoyed with them.
+S Ich ärgere mich [], <dass> ich den Schlüssel vergessen habe. = I'm annoyed that I forgot the key.
+S Er ärgert sich [], <dass> niemand die Tür zumacht. = He's annoyed that nobody closes the door.
+S Sie hat sich [] geärgert, so viel Geld bezahlt zu haben. = She was annoyed at having paid so much money.
+
+# sprechen | über | akk | A2 | to talk about | auf an um
+F [] habt ihr in der Pause gesprochen? – {m:Der neue Film} im Kino soll toll sein. = What did you talk about during the break? – The new film at the cinema is supposed to be great.
+F [] sprechen die Kollegen so oft? – {F:Die neue Chefin} ist im Moment das Thema Nummer eins. = Who do the colleagues talk about so often? – The new boss is topic number one right now.
+F Ich weiß nicht, [] die beiden gerade sprechen. – Ich glaube, {f:die Hochzeit} ist das Thema. = I don't know what the two of them are talking about. – I think the wedding is the topic.
+A {f:Die Miete} steigt schon wieder. Wir müssen heute Abend [] sprechen. = The rent is going up again. We have to talk about it tonight.
+A {M:Der Trainer} ist neu im Verein. Alle sprechen []. = The coach is new to the club. Everyone is talking about him.
+A {i:Wir haben zu wenig Personal.} Ich habe schon mit dem Chef [] gesprochen. = We have too few staff. I've already talked to the boss about it.
+S Wir müssen [] sprechen, <dass> du schon dreimal zu spät gekommen bist. = We have to talk about the fact that you've already been late three times.
+S Wir haben [] gesprochen, <ob> wir zusammenziehen oder noch warten. = We talked about whether we should move in together or wait.
+S Die Eltern sprechen [], <ob> ihr Kind Klavier oder Gitarre lernen soll. = The parents are talking about whether their child should learn the piano or the guitar.
+
+# sich interessieren | für | akk | A2 | to be interested in | an in über
+F [] interessierst du dich in deiner Freizeit? – {f:Fotografie} macht mir am meisten Spaß. = What are you interested in in your free time? – I enjoy photography most.
+F [] interessiert sich Tom? – {F:Die Frau} aus dem Sprachkurs gefällt ihm sehr. = Who is Tom interested in? – He really likes the woman from the language course.
+F Darf ich fragen, [] Sie sich interessieren? – {m:Der blaue Mantel} im Fenster gefällt mir. = May I ask what you're interested in? – I like the blue coat in the window.
+A {p:Alte Autos} findet mein Vater toll. Er interessiert sich schon immer []. = My father loves old cars. He has always been interested in them.
+A {F:Diese Sängerin} ist sehr beliebt. Viele Jugendliche interessieren sich []. = This singer is very popular. Many young people are interested in her.
+A {f:Politik} ist im Kurs ein wichtiges Thema, aber Jan interessiert sich nicht []. = Politics is an important topic in class, but Jan isn't interested in it.
+S Sie interessiert sich [], wie alte Häuser gebaut wurden. = She's interested in how old houses were built.
+S Er interessiert sich [], was in der Welt passiert. = He's interested in what's happening in the world.
+S Interessiert ihr euch [], woher euer Essen kommt? = Are you interested in where your food comes from?
+
+# sich kümmern | um | akk | A2 | to take care of | für über an
+F [] kümmerst du dich am Wochenende? – {F:Meine Oma} ist krank und braucht Hilfe. = Who are you looking after at the weekend? – My grandma is ill and needs help.
+F [] kümmert sich Herr Weber in der Firma? – {p:Die Computer} sind sein Job. = What does Mr Weber take care of in the company? – The computers are his job.
+F Wissen Sie, [] ich mich zuerst kümmern soll? – {p:Die Rechnungen} sind dringend. = Do you know what I should take care of first? – The invoices are urgent.
+A {M:Der kleine Junge} weint. Kümmerst du dich bitte []? = The little boy is crying. Will you look after him, please?
+A {p:Die Getränke} fehlen noch. Kannst du dich [] kümmern? = We still need the drinks. Can you take care of them?
+A {i:Die Heizung ist kaputt.} Der Hausmeister kümmert sich morgen []. = The heating is broken. The caretaker will see to it tomorrow.
+A {P:Die neuen Gäste} sind angekommen. Wer kümmert sich []? = The new guests have arrived. Who is looking after them?
+S Kannst du dich [] kümmern, <dass> genug Stühle da sind? = Can you make sure that there are enough chairs?
+S Ich kümmere mich [], <dass> alle eine Einladung bekommen. = I'll make sure that everyone gets an invitation.
+S Wer kümmert sich [], die Getränke zu bestellen? = Who is taking care of ordering the drinks?
+
+# lachen | über | akk | A2 | to laugh about | auf für an
+F [] lacht ihr denn so laut? – {n:Das Video} von Lukas ist einfach zu komisch. = What are you laughing about so loudly? – The video from Lukas is just too funny.
+F [] lachen die Kinder? – {M:Der Clown} ist gerade in einen Eimer getreten. = Who are the children laughing at? – The clown has just stepped in a bucket.
+F Keiner versteht, [] Ben gerade lacht. – {m:Sein eigener Witz} war wohl sehr lustig. = Nobody understands what Ben is laughing about. – His own joke must have been very funny.
+A {F:Die Komikerin} ist großartig. Das ganze Publikum lacht []. = The comedian is brilliant. The whole audience is laughing at her.
+A {i:Ich hatte zwei verschiedene Schuhe an.} Meine Kollegen haben den ganzen Tag [] gelacht. = I was wearing two different shoes. My colleagues laughed about it all day.
+A {p:Opas Witze} sind uralt, aber wir lachen immer noch []. = Grandpa's jokes are ancient, but we still laugh about them.
+
+# Angst haben | vor | dat | A2 | to be afraid of | von für über
+F [] hast du am meisten Angst? – {f:Die mündliche Prüfung} ist für mich das Schlimmste. = What are you most afraid of? – The oral exam is the worst thing for me.
+F [] haben die Schüler Angst? – {M:Der neue Direktor} ist sehr streng. = Who are the pupils afraid of? – The new headmaster is very strict.
+F Weißt du, [] Emma Angst hat? – {n:Das Fliegen} findet sie furchtbar. = Do you know what Emma is afraid of? – She finds flying terrible.
+A Am Montag habe ich {f:eine Operation}. Ich habe große Angst []. = I'm having an operation on Monday. I'm very afraid of it.
+A {M:Unser Nachbar} schreit immer. Die Kinder haben Angst []. = Our neighbour is always shouting. The children are afraid of him.
+A {p:Spritzen} findet Leo schrecklich. Er hat schon immer Angst []. = Leo finds injections awful. He has always been afraid of them.
+S Ich habe Angst [], meinen Job zu verlieren. = I'm afraid of losing my job.
+S Viele haben Angst [], <dass> alles noch teurer wird. = Many people are afraid that everything will get even more expensive.
+S Hast du auch Angst [], <dass> dich niemand versteht? = Are you also afraid that nobody will understand you?
+
+# erzählen | von | dat | A2 | to tell about | an für auf
+F [] hat Julia so lange erzählt? – {f:Ihre Reise} nach Peru war offenbar toll. = What did Julia talk about for so long? – Her trip to Peru was obviously great.
+F [] hast du deinen Eltern noch nichts erzählt? – {M:Mein neuer Freund} soll erst mal ein Geheimnis bleiben. = Who haven't you told your parents about yet? – My new boyfriend is to stay a secret for now.
+F Ich weiß nicht mehr, [] er gestern erzählt hat. – {m:Sein neuer Job} war das Thema. = I can't remember what he talked about yesterday. – His new job was the topic.
+A {F:Meine Tante} hat auf einem Schiff gearbeitet. Ich habe dir schon mal [] erzählt. = My aunt worked on a ship. I've told you about her before.
+A {m:Euer Ausflug} war bestimmt schön. Erzählt doch mal []! = Your outing must have been nice. Tell us about it!
+A {i:Ich ziehe bald um.} Habe ich dir schon [] erzählt? = I'm moving soon. Have I told you about it yet?
+S Er hat [] erzählt, <dass> er früher Musiker war. = He told us about having been a musician in the past.
+S Sie erzählt oft [], wie sie ihren Mann kennengelernt hat. = She often tells the story of how she met her husband.
+S Hat er dir [] erzählt, <dass> er geheiratet hat? = Has he told you about having got married?
+
+# zufrieden sein | mit | dat | A2 | to be satisfied with | für an auf
+F [] bist du nicht zufrieden? – {n:Das Hotelzimmer} ist viel zu klein. = What aren't you satisfied with? – The hotel room is much too small.
+F [] ist der Chef besonders zufrieden? – {F:Die neue Praktikantin} arbeitet sehr gut. = Who is the boss particularly satisfied with? – The new intern works very well.
+F Schreiben Sie uns, [] Sie zufrieden waren! – {m:Der Service} war ausgezeichnet. = Write and tell us what you were satisfied with! – The service was excellent.
+A {n:Das neue Handy} ist super. Ich bin [] sehr zufrieden. = The new phone is great. I'm very satisfied with it.
+A {P:Unsere Handwerker} arbeiten schnell und sauber. Wir sind [] sehr zufrieden. = Our workmen work quickly and neatly. We're very satisfied with them.
+A {M:Mein Zahnarzt} nimmt sich viel Zeit. Ich bin [] sehr zufrieden. = My dentist takes a lot of time. I'm very satisfied with him.
+A {i:Ich habe eine Zwei in der Prüfung.} Ich bin ganz zufrieden []. = I got a B in the exam. I'm quite satisfied with that.
+S Sind Sie [] zufrieden, wie das Projekt läuft? = Are you satisfied with how the project is going?
+S Wir sind [] zufrieden, <dass> alles pünktlich fertig ist. = We're satisfied that everything is finished on time.
+S Sie ist nicht [] zufrieden, nur im Büro zu sitzen. = She isn't satisfied with just sitting in the office.
+
+# aufpassen | auf | akk | A2 | to look after, watch | für um an
+F [] soll ich heute Abend aufpassen? – {P:Die Zwillinge} sind allein zu Hause. = Who should I look after tonight? – The twins are home alone.
+F [] muss man am Bahnhof besonders aufpassen? – {n:Das Gepäck} wird dort oft gestohlen. = What do you have to watch particularly carefully at the station? – Luggage is often stolen there.
+F Sag mir bitte, [] ich aufpassen soll. – {f:Die Suppe} darf nicht kochen. = Please tell me what I should watch. – The soup mustn't boil.
+A {P:Die Kinder} spielen draußen. Kannst du kurz [] aufpassen? = The children are playing outside. Can you watch them for a moment?
+A {n:Mein Gepäck} steht hier. Können Sie bitte kurz [] aufpassen? = My luggage is here. Could you watch it for a moment, please?
+A {M:Mein kleiner Bruder} ist erst drei. Ich passe heute [] auf. = My little brother is only three. I'm looking after him today.
+S Pass bitte [] auf, <dass> die Milch nicht überkocht! = Please make sure that the milk doesn't boil over!
+S Wir müssen [] aufpassen, <dass> niemand verloren geht. = We have to make sure that nobody gets lost.
+S Passen Sie [] auf, <dass> Sie nichts vergessen! = Make sure that you don't forget anything!
+
+# Geld ausgeben | für | akk | A2 | to spend money on | auf über um
+F [] gibst du das meiste Geld aus? – {f:Die Miete} ist bei mir am teuersten. = What do you spend the most money on? – Rent is my biggest expense.
+F [] gibst du an Weihnachten viel Geld aus? – {P:Meine Enkel} bekommen immer große Geschenke. = Who do you spend a lot of money on at Christmas? – My grandchildren always get big presents.
+F Schreib mal auf, [] du jede Woche Geld ausgibst! – {m:Kaffee} kostet mich bestimmt zwanzig Euro. = Write down what you spend money on every week! – Coffee must cost me twenty euros.
+A {p:Konzertkarten} sind teuer, aber ich gebe gern Geld [] aus. = Concert tickets are expensive, but I like spending money on them.
+A {P:Ihre Enkelkinder} sind ihr sehr wichtig. Sie gibt viel Geld [] aus. = Her grandchildren are very important to her. She spends a lot of money on them.
+A {n:Fast Food} mag ich nicht. Ich gebe kein Geld [] aus. = I don't like fast food. I don't spend any money on it.
+
+# fragen | nach | dat | A2 | to ask about, ask for | für um auf
+F [] hat der Mann gefragt? – Er wollte {m:den Weg} zum Bahnhof wissen. = What did the man ask about? – He wanted to know the way to the station.
+F [] hat die Frau am Telefon gefragt? – Sie wollte {M:Herrn Krause} sprechen. = Who did the woman on the phone ask for? – She wanted to speak to Mr Krause.
+F Weißt du noch, [] sie im Gespräch gefragt haben? – Ja, {n:mein Gehalt} wollten sie wissen. = Do you remember what they asked about in the interview? – Yes, they wanted to know my salary.
+A {m:Der Preis} steht nirgends. Ich frage mal schnell []. = The price isn't written anywhere. I'll just ask about it.
+A {F:Deine Schwester} war heute nicht da. Alle haben [] gefragt. = Your sister wasn't there today. Everyone asked about her.
+A {p:Die Öffnungszeiten} stehen nicht im Internet. Hast du schon [] gefragt? = The opening hours aren't on the internet. Have you asked about them yet?
+S Er hat [] gefragt, <ob> noch ein Zimmer frei ist. = He asked whether there was still a room free.
+S Viele Kunden fragen [], wann das Geschäft öffnet. = Many customers ask when the shop opens.
+S Sie haben [] gefragt, <ob> ich schon Erfahrung habe. = They asked whether I already had experience.
+
+# passen | zu | dat | A2 | to go with, suit | an auf von
+A {f:Die Hose} ist dunkelblau. Welches Hemd passt []? = The trousers are dark blue. Which shirt goes with them?
+A {F:Lena} ist ruhig und freundlich. Ihr neuer Freund passt gut []. = Lena is calm and friendly. Her new boyfriend suits her well.
+A {p:Die Stühle} sind aus hellem Holz. Der Tisch passt gut []. = The chairs are made of light wood. The table goes well with them.
+
+# gehören | zu | dat | B1 | to belong to, go with | an bei für
+! gehören zu = ein Teil davon sein · gehören + Dativ = der Besitzer sein: „Das Auto gehört mir.“
+F [] gehört dieser Deckel? – {m:Der große Topf} hat so einen. = What does this lid belong to? – The big pot has one like that.
+F [] gehört das Kind da? – {F:Die Frau} am Fenster ist seine Mutter. = Who does that child belong with? – The woman at the window is its mother.
+F Weißt du, [] dieses Kabel gehört? – {m:Der alte Drucker} hatte so eins. = Do you know what this cable belongs to? – The old printer had one like that.
+
+# träumen | von | dat | B1 | to dream of | über an für
+F [] hast du letzte Nacht geträumt? – {F:Meine Grundschullehrerin} stand plötzlich in meiner Küche. = Who did you dream of last night? – My primary school teacher was suddenly standing in my kitchen.
+F [] träumt ihr schon lange? – {n:Ein Haus} am Meer wäre perfekt für uns. = What have you been dreaming of for a long time? – A house by the sea would be perfect for us.
+F Weißt du noch, [] du geträumt hast? – Ja, {f:die Prüfung} war wieder da und ich wusste nichts. = Do you remember what you dreamt of? – Yes, the exam was back and I didn't know anything.
+A Irgendwann hätte ich gern {m:einen eigenen Garten}. Ich träume schon lange []. = Someday I'd like to have my own garden. I've been dreaming of it for a long time.
+A {M:Mein Ex-Freund} wohnt jetzt in Wien. Letzte Nacht habe ich wieder [] geträumt. = My ex-boyfriend lives in Vienna now. Last night I dreamt of him again.
+A {f:Eine Weltreise} ist teuer, aber wir träumen trotzdem []. = A trip around the world is expensive, but we dream of it anyway.
+S Sie träumt [], eines Tages ein Café zu eröffnen. = She dreams of opening a café one day.
+S Er träumt [], <dass> seine Familie wieder zusammenlebt. = He dreams of his family living together again.
+S Viele träumen [], weniger zu arbeiten. = Many people dream of working less.
+
+# sich erinnern | an | akk | B1 | to remember | auf von über
+F [] erinnerst du dich gern? – {f:Die Schulzeit} war für mich wunderbar. = What do you like to remember? – My school days were wonderful.
+F [] kannst du dich noch erinnern? – {M:Unser Mathelehrer} hatte immer eine rote Krawatte. = Who can you still remember? – Our maths teacher always wore a red tie.
+F Können Sie mir sagen, [] Sie sich nach dem Unfall erinnern? – Nur {n:ein lautes Geräusch} habe ich noch im Kopf. = Can you tell me what you remember after the accident? – I only have a loud noise in my head.
+A {F:Frau Berger} war meine erste Lehrerin. Ich erinnere mich gut []. = Mrs Berger was my first teacher. I remember her well.
+A {m:Unser erster Urlaub} war toll. Erinnerst du dich noch []? = Our first holiday was great. Do you still remember it?
+A {i:Wir wollten heute essen gehen.} Erinnerst du dich nicht []? = We wanted to go out for dinner today. Don't you remember that?
+A {P:Meine Urgroßeltern} sind früh gestorben. Ich kann mich kaum [] erinnern. = My great-grandparents died early. I can hardly remember them.
+S Ich erinnere mich [], <dass> es damals stark geregnet hat. = I remember that it was raining heavily then.
+S Erinnerst du dich [], wie wir uns kennengelernt haben? = Do you remember how we met?
+S Sie kann sich nicht [] erinnern, die Tür abgeschlossen zu haben. = She can't remember locking the door.
+
+# sich verlassen | auf | akk | B1 | to rely on | an für über
+F [] kannst du dich immer verlassen? – {F:Meine beste Freundin} hilft mir in jeder Situation. = Who can you always rely on? – My best friend helps me in every situation.
+F [] verlässt du dich beim Autofahren? – {n:Das Navi} kennt fast jede Straße. = What do you rely on when driving? – The sat nav knows almost every road.
+F Überleg dir gut, [] du dich verlässt! – Stimmt, {p:Informationen} aus dem Internet sind nicht immer richtig. = Think carefully about what you rely on! – True, information from the internet isn't always correct.
+A {M:Mein Kollege} macht immer, was er verspricht. Man kann sich [] verlassen. = My colleague always does what he promises. You can rely on him.
+A {i:Ich bin um acht da.} Du kannst dich [] verlassen! = I'll be there at eight. You can count on it!
+A {m:Der Wetterbericht} stimmt oft nicht. Verlass dich lieber nicht []! = The weather report is often wrong. Better not rely on it!
+A {P:Meine Geschwister} sind immer für mich da. Ich kann mich [] verlassen. = My brothers and sisters are always there for me. I can rely on them.
+S Du kannst dich [] verlassen, <dass> ich niemandem etwas sage. = You can rely on me not telling anyone.
+S Ich verlasse mich [], <dass> Sie pünktlich liefern. = I'm relying on you to deliver on time.
+S Verlass dich nicht [], <dass> der Zug pünktlich kommt! = Don't rely on the train arriving on time!
+
+# abhängen | von | dat | B1 | to depend on | an auf über
+F [] hängt der Preis ab? – {f:Die Größe} der Wohnung spielt die wichtigste Rolle. = What does the price depend on? – The size of the flat plays the most important role.
+F [] hängt die Entscheidung ab? – {M:Der Chef} hat das letzte Wort. = Who does the decision depend on? – The boss has the final say.
+F Können Sie mir erklären, [] die Höhe der Steuer abhängt? – {n:Das Einkommen} ist entscheidend. = Can you explain to me what the amount of tax depends on? – Income is the deciding factor.
+A {n:Das Wetter} ist noch unsicher. Unser Ausflug hängt [] ab. = The weather is still uncertain. Our outing depends on it.
+A {F:Die Direktorin} entscheidet alles allein. Auch mein Vertrag hängt [] ab. = The director decides everything alone. My contract depends on her too.
+A {i:Vielleicht bekomme ich mehr Gehalt.} Unser Urlaub hängt [] ab. = Maybe I'll get a pay rise. Our holiday depends on it.
+S Es hängt [] ab, <ob> es regnet oder nicht. = It depends on whether it rains or not.
+S Der Preis hängt [] ab, wie lange Sie bleiben. = The price depends on how long you stay.
+S Die Gebühr hängt [] ab, <ob> Sie bar oder mit Karte zahlen. = The fee depends on whether you pay in cash or by card.
+
+# sich beschäftigen | mit | dat | B1 | to deal with, spend time on | über an für
+F [] beschäftigst du dich gerade im Studium? – {n:Das deutsche Rechtssystem} ist im Moment unser Thema. = What are you dealing with at university right now? – The German legal system is our topic at the moment.
+F [] beschäftigt sich die Erzieherin den ganzen Tag? – {P:Die Kinder} brauchen viel Aufmerksamkeit. = Who does the nursery teacher spend time with all day? – The children need a lot of attention.
+F Man hat mich gefragt, [] ich mich in der Freizeit beschäftige. – Bei mir ist {f:Musik} das Wichtigste. = They asked me what I spend my free time on. – For me, music is the most important thing.
+A {m:Der Klimawandel} betrifft uns alle. Wir beschäftigen uns im Kurs gerade []. = Climate change affects us all. We're dealing with it in class right now.
+A {M:Mein Opa} ist oft allein. Wir sollten uns mehr [] beschäftigen. = My grandpa is often alone. We should spend more time with him.
+A {p:Steuern} findet kaum jemand spannend, aber man muss sich [] beschäftigen. = Hardly anyone finds taxes exciting, but you have to deal with them.
+S Die Studie beschäftigt sich [], wie Kinder Sprachen lernen. = The study deals with how children learn languages.
+S Er beschäftigt sich gerade [], eine neue Stelle zu suchen. = He's currently busy looking for a new job.
+S Das Buch beschäftigt sich [], warum wir träumen. = The book deals with why we dream.
+
+# stolz sein | auf | akk | B1 | to be proud of | über an für
+F [] bist du besonders stolz? – {F:Meine Tochter} hat ihr Studium geschafft. = Who are you particularly proud of? – My daughter has completed her degree.
+F [] ist dein Vater so stolz? – {n:Das Gartenhaus} hat er ganz allein gebaut. = What is your father so proud of? – He built the garden shed all by himself.
+F Erzählen Sie uns, [] Sie in Ihrem Beruf stolz sind! – {p:Meine Projekte} mit jungen Leuten sind alle gut gelaufen. = Tell us what you're proud of in your job! – My projects with young people have all gone well.
+A {i:Du hast den Einbürgerungstest geschafft!} [] kannst du wirklich stolz sein. = You passed the citizenship test! You can really be proud of that.
+A {M:Mein Sohn} hat heute sein erstes Tor geschossen. Ich bin richtig stolz []. = My son scored his first goal today. I'm really proud of him.
+A {P:Meine Eltern} haben immer hart gearbeitet. Ich bin sehr stolz []. = My parents have always worked hard. I'm very proud of them.
+A {n:Ihr erstes Buch} ist gerade erschienen. Sie ist sehr stolz []. = Her first book has just come out. She's very proud of it.
+S Ich bin stolz [], <dass> ich nicht aufgegeben habe. = I'm proud that I didn't give up.
+S Sie ist stolz [], ihr Studium selbst bezahlt zu haben. = She's proud of having paid for her studies herself.
+S Wir sind stolz [], <dass> unsere Firma so viele junge Leute ausbildet. = We're proud that our company trains so many young people.
+
+# sich gewöhnen | an | akk | B1 | to get used to | auf mit zu
+F [] musstest du dich in Deutschland gewöhnen? – {n:Das kalte Wetter} war für mich neu. = What did you have to get used to in Germany? – The cold weather was new to me.
+F [] muss sich das Baby erst gewöhnen? – {F:Die neue Babysitterin} kommt heute zum ersten Mal. = Who does the baby have to get used to first? – The new babysitter is coming for the first time today.
+F Viele fragen mich, [] ich mich hier nur schwer gewöhnt habe. – {f:Die frühe Dunkelheit} im Winter war schwierig. = Many people ask me what I found hard to get used to here. – The early darkness in winter was difficult.
+A {i:Im Büro duzen sich alle.} Ich musste mich erst [] gewöhnen. = Everyone in the office uses "du". I had to get used to it first.
+A {M:Der neue Lehrer} spricht sehr schnell. Wir gewöhnen uns langsam []. = The new teacher speaks very fast. We're slowly getting used to him.
+A {n:Das frühe Aufstehen} war am Anfang hart. Jetzt habe ich mich [] gewöhnt. = Getting up early was hard at first. Now I've got used to it.
+S Ich habe mich [] gewöhnt, früh aufzustehen. = I've got used to getting up early.
+S Man gewöhnt sich [], <dass> am Sonntag fast alle Geschäfte geschlossen sind. = You get used to almost all shops being closed on Sundays.
+S Sie kann sich nicht [] gewöhnen, allein zu wohnen. = She can't get used to living alone.
+
+# nachdenken | über | akk | B1 | to think about, reflect on | an auf um
+F [] denkst du nach? – {n:Das Angebot} von der anderen Firma ist interessant. = What are you thinking about? – The offer from the other company is interesting.
+F [] hast du so lange nachgedacht? – {F:Meine Schwester} hat sich in letzter Zeit sehr verändert. = Who were you thinking about for so long? – My sister has changed a lot recently.
+F Verrätst du mir, [] du gerade nachdenkst? – {f:Eine wichtige Entscheidung} lässt mich nicht schlafen. = Will you tell me what you're thinking about? – An important decision is keeping me awake.
+A {n:Ihr Angebot} klingt interessant. Ich denke gern [] nach. = Your offer sounds interesting. I'll be happy to think about it.
+A {M:Mein Vater} war ein schwieriger Mensch. Ich denke oft [] nach. = My father was a difficult person. I often think about him.
+A {i:Wollen wir zusammenziehen?} – Ich muss erst [] nachdenken. = Shall we move in together? – I have to think about it first.
+S Ich denke [] nach, den Beruf zu wechseln. = I'm thinking about changing my profession.
+S Wir denken [] nach, <ob> wir ein Auto kaufen oder eins leihen. = We're thinking about whether to buy a car or hire one.
+S Hast du schon [] nachgedacht, <ob> du mitkommst oder zu Hause bleibst? = Have you thought about whether you're coming along or staying at home?
+
+# sich beschweren | über | akk | B1 | to complain about | für auf an
+! sich beschweren über + Grund · sich beschweren bei + Person (bei wem?)
+F [] beschweren sich die Gäste? – {n:Das Essen} war kalt. = What are the guests complaining about? – The food was cold.
+F [] haben Sie sich beschwert? – {M:Der Kellner} war sehr unfreundlich. = Who did you complain about? – The waiter was very unfriendly.
+F Notieren Sie bitte, [] sich der Kunde beschwert! – {f:Die Lieferung} kam zwei Wochen zu spät. = Please note down what the customer is complaining about! – The delivery came two weeks late.
+A {m:Der Lärm} auf der Baustelle ist unerträglich. Viele Anwohner beschweren sich []. = The noise on the building site is unbearable. Many residents complain about it.
+A {M:Unser Hausmeister} ist unfreundlich und faul. Alle beschweren sich []. = Our caretaker is unfriendly and lazy. Everyone complains about him.
+A {i:Es gibt seit Tagen kein warmes Wasser.} Wir haben uns schon [] beschwert. = There hasn't been any hot water for days. We've already complained about it.
+S Die Nachbarn beschweren sich [], <dass> wir zu laut sind. = The neighbours are complaining that we're too loud.
+S Er hat sich [] beschwert, <dass> die Suppe kalt war. = He complained that the soup was cold.
+S Sie beschwert sich [], zu wenig Gehalt zu bekommen. = She complains about getting too little pay.
+
+# verantwortlich sein | für | akk | B1 | to be responsible for | über an um
+F [] sind Sie in der Firma verantwortlich? – {f:Die Buchhaltung} ist mein Bereich. = What are you responsible for in the company? – Accounting is my area.
+F [] ist eine Klassenlehrerin verantwortlich? – {P:Die Schüler} in ihrer Klasse kommen mit allen Problemen zu ihr. = Who is a class teacher responsible for? – The pupils in her class come to her with all their problems.
+F Können Sie mir sagen, [] Herr Yilmaz verantwortlich ist? – {n:Das Marketing} ist seine Aufgabe. = Can you tell me what Mr Yilmaz is responsible for? – Marketing is his job.
+A {p:Die Schlüssel} dürfen nicht verloren gehen. Du bist ab heute [] verantwortlich. = The keys mustn't get lost. You're responsible for them from today.
+A {P:Die neuen Azubis} fangen heute an. Frau Schulz ist [] verantwortlich. = The new trainees start today. Mrs Schulz is responsible for them.
+A {i:Das Büro muss abends abgeschlossen werden.} Wer ist [] verantwortlich? = The office has to be locked in the evening. Who is responsible for that?
+S Ich bin [] verantwortlich, <dass> die Ware pünktlich ankommt. = I'm responsible for making sure the goods arrive on time.
+S Wer ist [] verantwortlich, die Gäste zu begrüßen? = Who is responsible for welcoming the guests?
+S Der Trainer ist [] verantwortlich, <dass> sich niemand verletzt. = The coach is responsible for making sure that nobody gets hurt.
+
+# sich entscheiden | für | akk | B1 | to decide on, choose | auf um an
+F [] hast du dich entschieden? – {n:Das rote Kleid} steht mir am besten. = What did you decide on? – The red dress suits me best.
+F [] haben Sie sich entschieden? – {F:Die Bewerberin} aus Leipzig hat uns überzeugt. = Who did you choose? – The applicant from Leipzig convinced us.
+F Ich bin gespannt, [] du dich entscheidest. – {m:Der Kurs} am Abend passt mir besser. = I'm curious what you'll decide on. – The evening course suits me better.
+A {n:Das Zimmer} mit Balkon ist heller. Ich habe mich [] entschieden. = The room with the balcony is brighter. I've decided on it.
+A {M:Der erste Bewerber} war am besten. Wir haben uns [] entschieden. = The first applicant was the best. We decided on him.
+A {n:Ein Studium} dauert lange. Trotzdem hat sie sich [] entschieden. = A degree takes a long time. She decided on it anyway.
+S Sie hat sich [] entschieden, in Köln zu bleiben. = She decided to stay in Cologne.
+S Wir haben uns [] entschieden, kein Auto mehr zu kaufen. = We decided not to buy a car any more.
+S Er hat sich [] entschieden, seinen Job zu kündigen. = He decided to quit his job.
+
+# verzichten | auf | akk | B1 | to do without | ohne über von
+F [] könntest du nicht verzichten? – {m:Kaffee} am Morgen brauche ich einfach. = What couldn't you do without? – I simply need coffee in the morning.
+F [] muss der Trainer am Samstag verzichten? – {M:Der Torwart} ist verletzt. = Who will the coach have to do without on Saturday? – The goalkeeper is injured.
+F Überlegen Sie, [] Sie im Alltag verzichten können! – {n:Das Auto} brauche ich eigentlich nicht jeden Tag. = Think about what you can do without in everyday life! – I don't actually need the car every day.
+A {m:Zucker} ist nicht gesund. Ich verzichte seit einem Monat []. = Sugar isn't healthy. I've been doing without it for a month.
+A {F:Unsere beste Spielerin} ist krank. Wir müssen heute [] verzichten. = Our best player is ill. We have to do without her today.
+A {n:Fleisch} esse ich nur noch selten, aber ganz [] verzichten möchte ich nicht. = I rarely eat meat now, but I don't want to give it up completely.
+S Wir verzichten dieses Jahr [], in den Urlaub zu fliegen. = This year we're doing without flying on holiday.
+S Er hat [] verzichtet, einen Anwalt zu nehmen. = He chose not to hire a lawyer.
+S Sie verzichtet [], ihren Namen zu nennen. = She refrains from giving her name.
+
+# protestieren | gegen | akk | B1 | to protest against | an auf zu
+F [] protestieren die Studierenden? – {p:Die hohen Gebühren} will niemand bezahlen. = What are the students protesting against? – Nobody wants to pay the high fees.
+F [] protestieren die Leute vor dem Rathaus? – {M:Der Bürgermeister} soll zurücktreten. = Who are the people outside the town hall protesting against? – They want the mayor to resign.
+F Weißt du, [] hier protestiert wird? – {m:Der Bau} der neuen Autobahn stört viele. = Do you know what is being protested against here? – The construction of the new motorway bothers many people.
+A {m:Der Bau} des Parkhauses ist sehr umstritten. Viele Anwohner protestieren []. = The construction of the car park is very controversial. Many residents are protesting against it.
+A {F:Die Ministerin} hat viel Vertrauen verloren. Tausende protestieren []. = The minister has lost a lot of trust. Thousands are protesting against her.
+A {i:Das Schwimmbad soll geschlossen werden.} Viele Familien protestieren []. = The swimming pool is to be closed. Many families are protesting against it.
+
+# leiden | unter | dat | B2 | to suffer from (a situation) | von über für
+F [] leiden viele Menschen im Sommer? – {f:Die Hitze} in den Städten ist extrem. = What do many people suffer from in summer? – The heat in the cities is extreme.
+F [] haben die Angestellten jahrelang gelitten? – {M:Ihr früherer Chef} war ein Tyrann. = Who did the employees suffer under for years? – Their former boss was a tyrant.
+F Die Ärztin möchte wissen, [] ich am meisten leide. – {p:Die Schlafprobleme} sind am schlimmsten. = The doctor wants to know what I suffer from most. – The sleeping problems are the worst.
+A {m:Der Stress} im Büro wird immer größer. Viele leiden []. = The stress in the office keeps growing. Many people suffer from it.
+A {F:Die strenge Großmutter} bestimmte alles. Alle im Haus litten []. = The strict grandmother decided everything. Everyone in the house suffered under her.
+A {i:Sie sieht ihre Kinder nur selten.} Sie leidet sehr []. = She rarely sees her children. She suffers a lot because of it.
+S Er leidet [], <dass> er so selten zu Hause ist. = He suffers from being at home so rarely.
+S Viele ältere Menschen leiden [], allein zu sein. = Many older people suffer from being alone.
+S Sie leidet [], <dass> ihr Chef sie nie lobt. = She suffers from the fact that her boss never praises her.
+
+// ───────────── nur mit Nebensatz ─────────────
+
+# danken | für | akk | A2 | to thank for | über um auf
+S Ich danke Ihnen [], <dass> Sie so schnell geantwortet haben. = Thank you for replying so quickly.
+S Er dankt seinen Eltern [], <dass> sie ihn immer unterstützt haben. = He thanks his parents for always having supported him.
+S Wir danken allen Nachbarn [], <dass> sie uns geholfen haben. = We thank all our neighbours for helping us.
+
+# bitten | um | akk | B1 | to ask for (request) | für nach auf
+S Ich möchte Sie [] bitten, etwas leiser zu sein. = I'd like to ask you to be a bit quieter.
+S Sie hat [] gebeten, <dass> man sie nicht stört. = She asked not to be disturbed.
+S Der Arzt hat mich [] gebeten, vor dem Termin nichts zu essen. = The doctor asked me not to eat anything before the appointment.
+
+# es geht | um | akk | B1 | it's about | an auf für
+S In dem Film geht es [], <dass> zwei Brüder ihr Erbe verlieren. = The film is about two brothers losing their inheritance.
+S Bei dem Streit geht es [], wer die Küche putzt. = The argument is about who cleans the kitchen.
+S Im Kurs geht es vor allem [], frei zu sprechen. = The course is mainly about speaking freely.
+
+# rechnen | mit | dat | B1 | to expect, reckon with | auf an über
+S Ich habe nicht [] gerechnet, <dass> so viele Leute kommen. = I didn't expect so many people to come.
+S Wir rechnen [], <dass> die Reparatur teuer wird. = We expect the repair to be expensive.
+S Niemand hat [] gerechnet, heute noch nach Hause zu kommen. = Nobody expected to get home today.
+
+# einverstanden sein | mit | dat | B1 | to agree with | für über an
+S Sind Sie [] einverstanden, <dass> wir das Fenster öffnen? = Is it all right with you if we open the window?
+S Der Chef ist [] einverstanden, <dass> ich früher gehe. = The boss agrees to my leaving early.
+S Sind alle [] einverstanden, später anzufangen? = Does everyone agree to start later?
+
+# liegen (Grund) | an | dat | B1 | to be due to | von für über
+S Das liegt [], <dass> zu wenige Züge fahren. = That's due to there being too few trains.
+S Vielleicht liegt es [], <dass> du zu wenig schläfst. = Maybe it's because you don't sleep enough.
+S Meine schlechte Laune liegt nur [], <dass> ich müde bin. = My bad mood is only due to me being tired.
+
+# sich vorbereiten | auf | akk | B1 | to prepare for | von über an
+S Bereiten Sie sich [] vor, <dass> die Prüfung lange dauert! = Prepare for the exam to take a long time!
+S Ich bereite mich [] vor, eine Rede zu halten. = I'm preparing to give a speech.
+S Wir müssen uns [] vorbereiten, <dass> es viele Fragen gibt. = We have to prepare for there being a lot of questions.
+
+# überzeugt sein | von | dat | B2 | to be convinced of | über an für
+S Ich bin [] überzeugt, <dass> wir es schaffen. = I'm convinced that we'll make it.
+S Sie ist [] überzeugt, recht zu haben. = She's convinced that she's right.
+S Die Ärzte sind [] überzeugt, <dass> die Therapie hilft. = The doctors are convinced that the therapy helps.
+
+# bestehen (darauf beharren) | auf | dat | B2 | to insist on | über für an
+S Er besteht [], die Rechnung selbst zu bezahlen. = He insists on paying the bill himself.
+S Die Kundin besteht [], <dass> der Chef persönlich kommt. = The customer insists that the boss come in person.
+S Ich bestehe [], <dass> wir einen schriftlichen Vertrag machen. = I insist that we make a written contract.
+
+// ───────────── Präpositionen ohne da-/wo-Form ─────────────
+
+# ohne | ohne | akk | A2 | without | mit für gegen
+O {M:Paul} ist krank. Wir fahren am Wochenende [] in die Berge. = Paul is ill. We're going to the mountains without him at the weekend.
+O {m:Mein Führerschein} ist weg. [] darf ich nicht Auto fahren. = My driving licence is gone. Without it, I'm not allowed to drive.
+O {F:Meine Kollegin} weiß alles. [] läuft im Büro nichts. = My colleague knows everything. Without her, nothing works in the office.
+O {f:Deine Hilfe} war super. [] hätte ich das nie geschafft. = Your help was great. Without it, I'd never have managed.
+
+# außer | außer | dat | B1 | except | für bei wegen
+O {F:Lena} war krank. [] waren alle beim Ausflug dabei. = Lena was ill. Except for her, everyone was on the outing.
+O {M:Mein Bruder} kann nicht schwimmen. [] können es alle in der Familie. = My brother can't swim. Except for him, everyone in the family can.
+O {P:Meine Eltern} wissen es schon. [] weiß noch niemand etwas. = My parents already know. Except for them, nobody knows anything yet.
+
+# gegenüber | gegenüber | dat | B1 | opposite | neben hinter vor
+! Pronomen stehen vor „gegenüber“: mir gegenüber, ihm gegenüber.
+O {M:Herr Blum} sitzt in der Kantine immer am Fenster. Heute sitze ich []. = Mr Blum always sits by the window in the canteen. Today I'm sitting opposite him.
+O {F:Meine Chefin} wollte mit mir reden. Jetzt sitze ich []. = My boss wanted to talk to me. Now I'm sitting opposite her.
+O {P:Zwei ältere Damen} sind in Köln eingestiegen. Ich saß die ganze Fahrt []. = Two elderly ladies got on in Cologne. I sat opposite them for the whole journey.
+
+# seit | seit | dat | A2 | since then | wegen trotz statt
+E Vor zwei Jahren bin ich umgezogen. [] habe ich einen kurzen Arbeitsweg. = I moved two years ago. Since then I've had a short commute.
+E Im Mai habe ich mit dem Rauchen aufgehört. [] geht es mir viel besser. = I stopped smoking in May. Since then I've been feeling much better.
+E Letzten Sommer haben sie sich gestritten. Sie haben [] nicht mehr miteinander gesprochen. = They had an argument last summer. They haven't spoken to each other since then.
+
+# wegen | wegen | gen | A2 | because of that | seit trotz statt
+E Der Zug ist ausgefallen. [] komme ich eine Stunde später. = The train was cancelled. Because of that, I'm coming an hour later.
+E Meine Tochter hat Fieber. [] bleibe ich heute zu Hause. = My daughter has a fever. Because of that, I'm staying at home today.
+E Das Restaurant war voll. Wir haben [] zu Hause gekocht. = The restaurant was full. Because of that, we cooked at home.
+
+# trotz | trotz | gen | A2 | despite that | seit wegen statt
+E Es regnet stark. [] geht er joggen. = It's raining hard. Despite that, he's going jogging.
+E Die Wohnung ist sehr klein. Wir fühlen uns [] wohl. = The flat is very small. Despite that, we feel comfortable.
+E Ich habe zehn Stunden geschlafen. [] bin ich müde. = I slept for ten hours. Despite that, I'm tired.
+
+# statt | statt | gen | B1 | instead of that | seit wegen trotz
+E Wir fahren nicht ans Meer. [] machen wir Urlaub in den Bergen. = We're not going to the seaside. Instead, we're having a holiday in the mountains.
+E Er hat nicht gelernt. Er hat [] den ganzen Abend gespielt. = He didn't study. Instead, he played games all evening.
+E Heute koche ich nicht. Wir bestellen [] eine Pizza. = I'm not cooking today. We're ordering a pizza instead.
+
+// ───────────── Orte ─────────────
+
+# darin | in | dat | A2 | in it | unter neben hinter
+L Im Flur steht {m:ein alter Schrank}. [] hängen unsere Winterjacken. = There's an old wardrobe in the hall. Our winter jackets hang in it.
+L {f:Die blaue Kiste} ist schwer. [] sind alte Bücher. = The blue box is heavy. There are old books in it.
+L Siehst du {m:den Umschlag}? [] liegen zwei Konzertkarten. = Do you see the envelope? There are two concert tickets in it.
+
+# darauf | auf | dat | A2 | on it | unter in neben
+L In der Ecke steht {m:ein kleiner Tisch}. [] steht eine Lampe. = There's a small table in the corner. There's a lamp on it.
+L {n:Das Regal} ist fast leer. [] steht nur eine Pflanze. = The shelf is almost empty. There's only a plant on it.
+L {f:Die Bank} ist frisch gestrichen. Setz dich nicht []! = The bench has just been painted. Don't sit on it!
+
+# darunter | unter | dat | A2 | under it | auf neben in
+L Am See steht {f:eine große Eiche}. [] sitzt man schön im Schatten. = There's a big oak tree by the lake. It's nice to sit in the shade under it.
+L Ich habe {m:den Teppich} hochgehoben. [] lag mein Ring. = I lifted the carpet. My ring was lying under it.
+L Oben steht {m:Ihr Name}. [] unterschreiben Sie bitte. = Your name is at the top. Please sign below it.
+
+# daneben | neben | dat | A2 | next to it | auf unter in
+L Da vorne ist {f:die Post}. [] ist eine Bäckerei. = The post office is over there. There's a bakery next to it.
+L {n:Das Kino} kennst du ja. Wir wohnen direkt []. = You know the cinema. We live right next to it.
+L Auf dem Foto siehst du {n:unser altes Haus}. [] steht noch Opas Auto. = In the photo you can see our old house. Grandpa's car is still standing next to it.
+
+# dahinter | hinter | dat | A2 | behind it | auf in zwischen
+L Dort ist {f:die Schule}. [] liegt ein großer Sportplatz. = There's the school. There's a big sports field behind it.
+L {n:Das Sofa} steht an der Wand. Mein Handy ist [] gefallen. = The sofa is against the wall. My phone has fallen behind it.
+L {m:Der Vorhang} bewegt sich. Versteckt sich jemand []? = The curtain is moving. Is somebody hiding behind it?
+
+# dazwischen | zwischen | dat | A2 | between them | auf in unter
+L {i:Links ist die Bank, rechts die Apotheke.} [] ist ein kleiner Weg. = The bank is on the left, the pharmacy on the right. There's a small path between them.
+L {i:Ich habe um zehn und um zwölf einen Termin.} [] trinke ich einen Kaffee. = I have appointments at ten and at twelve. I'll have a coffee between them.
+L Auf dem Bild stehen {p:zwei Häuser}. [] sieht man das Meer. = There are two houses in the picture. You can see the sea between them.
+
+# dort oder dorthin | - | - | A2 | there |
+! Bei Städten, Ländern und Orten allgemein: dort (wo?) oder dorthin (wohin?), nicht „darin“.
+W Hamburg ist wunderschön. Letztes Jahr war ich drei Tage [dort]. = Hamburg is beautiful. Last year I was there for three days.
+W Im Sommer machen wir Urlaub in Portugal. Wir fliegen mit Freunden [dorthin]. = We're going on holiday to Portugal in the summer. We're flying there with friends.
+W Meine Eltern leben in Izmir. Ich besuche sie [dort] jeden Sommer. = My parents live in Izmir. I visit them there every summer.
+W Das neue Schwimmbad ist toll. Am Samstag gehen wir wieder [dorthin]. = The new swimming pool is great. We're going there again on Saturday.
+W Ich arbeite in Frankfurt, aber ich wohne nicht [dort]. = I work in Frankfurt, but I don't live there.
+
+// ───────────── Feste Wendungen ─────────────
+
+# etwas dagegen haben | gegen | akk | A2 | to mind | für über mit
+R Ich mache das Fenster auf. Hast du etwas []? = I'm opening the window. Do you mind?
+R Komm ruhig mit! Niemand hat etwas []. = Do come along! Nobody minds.
+R Wir können gern später essen. Ich habe nichts []. = We can eat later if you like. I don't mind.
+
+# dafür sein | für | akk | A2 | to be in favour | gegen über mit
+R Wollen wir heute grillen? – Gute Idee, ich bin []! = Shall we have a barbecue today? – Good idea, I'm in favour!
+R Fast alle sind [], nur zwei Leute stimmen mit Nein. = Almost everyone is in favour, only two people vote no.
+R Ich bin [], dass wir heute früher Schluss machen. = I'm in favour of us finishing earlier today.
+
+# etwas davon halten | von | dat | A2 | to think of something (opinion) | über für an
+R Wir könnten ans Meer fahren. Was hältst du []? = We could go to the seaside. What do you think of that?
+R Jeden Tag Homeoffice? [] halte ich nicht viel. = Working from home every day? I don't think much of that.
+R Meine Kollegin möchte die Sitzung verschieben. Was halten Sie []? = My colleague would like to postpone the meeting. What do you think of that?
+
+# nichts dafür können | für | akk | B1 | not to be somebody's fault | gegen von über
+R Sei bitte nicht böse! Ich kann nichts []. = Please don't be angry! It's not my fault.
+R Der Bus war zu spät. Die Kinder können nichts []. = The bus was late. It's not the children's fault.
+R Schimpf nicht mit ihm! Er kann wirklich nichts []. = Don't tell him off! It's really not his fault.
+
+# darauf ankommen | auf | akk | B1 | to depend; to matter | über für mit
+R Kommst du morgen mit? – Das kommt [] an. = Are you coming along tomorrow? – That depends.
+R Es kommt nicht [] an, wer gewinnt. = It doesn't matter who wins.
+R Wie lange dauert der Umzug? – Es kommt [] an, wie viele Leute helfen. = How long will the move take? – It depends on how many people help.
+
+# genau darum geht es | um | akk | B1 | that's the point | für von über
+R Du verstehst mich falsch. [] geht es gar nicht! = You misunderstand me. That's not the point at all!
+R Wir brauchen mehr Zeit. – Genau [] geht es mir! = We need more time. – That's exactly my point!
+R Der Preis ist hoch, aber [] geht es jetzt nicht. = The price is high, but that's not the point now.
+
+# nicht dazu kommen | zu | dat | B1 | not to get round to it | für an mit
+R Ich wollte dich anrufen, aber ich bin nicht [] gekommen. = I wanted to call you, but I didn't get round to it.
+R Das Buch liegt hier seit Wochen. Ich komme einfach nicht []. = The book has been lying here for weeks. I just don't get round to it.
+R Hast du die Rechnung bezahlt? – Nein, ich bin noch nicht [] gekommen. = Have you paid the bill? – No, I haven't got round to it yet.
+
+# genug davon haben | von | dat | A2 | to have had enough of it | für über mit
+R Immer dieser Streit! Ich habe genug []. = Always this arguing! I've had enough of it.
+R Seit Jahren macht er Überstunden. Jetzt hat er genug []. = He's been doing overtime for years. Now he's had enough of it.
+R Jeden Tag Nudeln? Langsam habe ich genug []. = Pasta every day? I'm starting to have had enough of it.
+
+// ───────────── damit: Konnektor oder „mit + Sache“? ─────────────
+// D Satzanfang, damit [richtige Fortsetzung | falsche Fortsetzung].
+
+# damit (Ziel) | mit | - | B1 | so that |
+D Ich schreibe mir alles auf, damit [ich nichts vergesse | vergesse ich nichts]. = I write everything down so that I don't forget anything.
+D Sprich bitte lauter, damit [dich alle hören | hören dich alle]. = Please speak louder so that everyone can hear you.
+D Wir sind leise, damit [das Baby nicht aufwacht | wacht das Baby nicht auf]. = We're being quiet so that the baby doesn't wake up.
+D Er lernt jeden Tag, damit [er die Prüfung besteht | besteht er die Prüfung]. = He studies every day so that he passes the exam.
+
+# damit (Sache) | mit | - | B1 | with it |
+D Hier ist der Schlüssel. Damit [kannst du die Haustür öffnen | du die Haustür öffnen kannst]. = Here's the key. You can open the front door with it.
+D Ich habe eine neue App. Damit [lerne ich jeden Tag Vokabeln | ich jeden Tag Vokabeln lerne]. = I have a new app. I learn vocabulary with it every day.
+D Das ist ein besonderes Messer. Damit [schneidet man Brot | man Brot schneidet]. = This is a special knife. You cut bread with it.
+D Oma hat mir Geld geschenkt. Damit [kaufe ich mir ein Fahrrad | ich mir ein Fahrrad kaufe]. = Grandma gave me some money. I'm going to buy myself a bicycle with it.
