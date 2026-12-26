@@ -1,0 +1,256 @@
+== t2-geburtstag | A2 | privat | Einladung zum Geburtstag
+Hallo Nadia,
+
+nächste Woche habe ich Geburtstag, und ich möchte {1} mit dir und ein paar Freunden feiern. Ich lade dich herzlich {2} meiner Party am Samstag ein. Wir fangen um 19 Uhr an. Ich mache Pizza, und {3} Nachtisch gibt es Eis. Meine Schwester kommt auch. Du {4} sie schon: Sie war im Sommer mit uns am See.
+
+Leider habe ich {5} Balkon. Aber hinter dem Haus ist ein kleiner Garten, und wenn das Wetter schön {6}, können wir draußen sitzen. Meine Nachbarn haben ein Baby, {7} dürfen wir nach 22 Uhr nicht mehr laut Musik hören.
+
+Kannst du bitte zwei Stühle {8}? Ich habe leider nicht genug für alle. Dein Auto kannst du direkt {9} dem Haus parken. Die Bushaltestelle ist auch nicht weit, nur zwei Minuten {10} meinem Haus entfernt.
+
+Ich freue mich auf dich!
+
+Deine Elif
+
+1 pronomen | ihn | Man feiert den Geburtstag, also ein maskulines Akkusativobjekt: **ihn**.
+2 praeposition | zu | Es heißt **einladen zu** + Dativ: zu meiner Party.
+3 praeposition | zum | Bei Mahlzeiten sagt man **zum** + Nomen: zum Nachtisch, zum Frühstück.
+4 wortschatz | kennst | Personen **kennt** man; „wissen“ steht nicht mit einer Person.
+5 artikel | keinen | **haben** steht mit Akkusativ: der Balkon → **keinen** Balkon.
+6 verbform | ist | Im Nebensatz mit **wenn** steht das konjugierte Verb am Ende, und „das Wetter“ ist Singular.
+7 konnektor | deshalb | Das Baby ist der Grund, und nach **deshalb** steht direkt das Verb: deshalb **dürfen** wir.
+8 verbform | mitbringen | Nach dem Modalverb **können** steht der Infinitiv am Satzende.
+9 praeposition | neben | Bei „Wo?“ steht **neben** mit Dativ: neben dem Haus.
+10 praeposition | von | Der Ausdruck heißt **entfernt von** + Dativ.
++ weißt, mitgebracht, keine, weil, mir
+
+== t2-zimmer | A2 | halbformell | Antwort auf eine Zimmeranzeige
+Guten Tag Frau Winter,
+
+ich habe im Internet Ihre Anzeige {1}. Sie vermieten ein Zimmer, {2} ich suche gerade eins. Das Zimmer gefällt {3} sehr gut. Es ist hell, und das Haus liegt direkt {4} Park.
+
+Ich heiße Diego, bin 23 Jahre {5} und komme aus Chile. Ich studiere {6} einem Jahr in Deutschland. Im Moment wohne ich {7} meinem Onkel. Das ist sehr schön, aber ich brauche jeden Morgen über eine Stunde bis zur Universität. Ihr Zimmer ist nur zehn Minuten entfernt.
+
+Ich {8} nicht und bin ein ruhiger Mensch. In meiner Freizeit koche ich gern und fahre Fahrrad. Haustiere habe ich nicht.
+
+Können Sie mir bitte noch sagen, {9} hoch die Miete ist? Und ab {10} ist das Zimmer frei? Ich möchte es gern bald sehen und habe jeden Nachmittag Zeit.
+
+Viele Grüße
+Diego Fuentes
+
+1 verbform | gelesen | Das Perfekt braucht das Partizip II am Satzende: ich habe … **gelesen**.
+2 konnektor | und | Zwei Hauptsätze, die einfach zusammengehören, verbindet **und**; das Verb bleibt auf Position 2.
+3 pronomen | mir | **gefallen** steht mit Dativ: Das Zimmer gefällt **mir**.
+4 praeposition | am | Bei Orten direkt daneben sagt man **an** + Dativ: an dem Park → **am** Park.
+5 wortschatz | alt | Das Alter nennt man mit **… Jahre alt sein**.
+6 praeposition | seit | Etwas hat früher begonnen und dauert noch an: **seit** + Dativ mit Präsens.
+7 praeposition | bei | Man wohnt **bei** einer Person: bei + Dativ.
+8 verbform | rauche | Zu **ich** gehört die Endung **-e**: ich rauche nicht.
+9 pronomen | wie | Nach einem Maß mit Adjektiv fragt man mit **wie**: wie hoch, wie lang, wie teuer.
+10 adverb | wann | Nach einem Zeitpunkt fragt man mit **wann**: Ab wann ist es frei?
++ mich, lesen, vor, ob, dem
+
+== t2-hochzeit | B1 | privat | Leider nicht zur Hochzeit
+Liebe Katrin,
+
+vielen Dank {1} deine Einladung zur Hochzeit! Ich habe mich riesig gefreut, {2} ich die Karte im Briefkasten gefunden habe.
+
+Leider kann ich an diesem Wochenende nicht kommen. Meine Firma schickt mich {3} einer Messe nach Wien, und dort muss ich drei Tage lang unsere neuen Produkte vorstellen. Ich habe meinen Chef gefragt, {4} ein Kollege für mich fahren kann. Das war aber nicht {5}, denn alle anderen haben in dieser Zeit Urlaub. Ich bin wirklich traurig, weil wir {6} so lange nicht gesehen haben.
+
+Natürlich möchte ich euch {7} etwas schenken. {8} wünscht ihr euch? Vielleicht etwas für die Küche {9} einen Gutschein für ein schönes Wochenende?
+
+Im Juni habe ich zwei Wochen frei. Dann {10} ich euch besuchen, und wir feiern einfach noch einmal zusammen. Ich wünsche euch ein wunderbares Fest!
+
+Liebe Grüße
+deine Hanna
+
+1 praeposition | für | Es heißt **Dank für** + Akkusativ.
+2 konnektor | als | Ein einmaliges Ereignis in der Vergangenheit steht mit **als**.
+3 praeposition | zu | Bei einer Veranstaltung als Ziel steht **zu** + Dativ: zu einer Messe.
+4 konnektor | ob | Eine indirekte Ja/Nein-Frage beginnt mit **ob**: Kann ein Kollege fahren?
+5 wortschatz | möglich | Nach „Das war nicht“ fehlt ein Adjektiv: Etwas ist **möglich**, wenn es geht.
+6 pronomen | uns | Das Pronomen passt zum Subjekt „wir“ und bedeutet „einander“: wir haben **uns** gesehen.
+7 konnektor | trotzdem | Hanna kommt nicht und schenkt doch etwas: Das Adverb **trotzdem** steht mitten im Hauptsatz.
+8 pronomen | was | Nach einer Sache fragt man mit **was**: Was wünscht ihr euch?
+9 konnektor | oder | Zwei Möglichkeiten zur Wahl verbindet **oder**.
+10 verbform | könnte | Ein Vorschlag steht mit **könnte** + Infinitiv: Ich **könnte** euch **besuchen**.
++ hätte, mir, über, denn, weder
+
+== t2-kaution | B1 | formell | Rückzahlung der Kaution
+Sehr geehrte Frau Albrecht,
+
+bis zum 31. August habe ich in Ihrer Wohnung in der Gartenstraße gewohnt. Beim Einzug habe ich 900 Euro Kaution bezahlt. {1} seit meinem Auszug schon drei Monate vergangen sind, habe ich das Geld noch nicht zurückbekommen.
+
+Bei der Übergabe waren Sie {2} dem Zustand der Wohnung zufrieden. Alle Zimmer waren frisch {3}, und es gab keine Schäden. Das steht auch im Protokoll, {4} Sie selbst geschrieben haben.
+
+Ich habe schon zweimal versucht, Sie telefonisch {5} erreichen. Leider ist {6} ans Telefon gegangen. Ich bitte Sie deshalb auf diesem Weg, {7} die Kaution innerhalb von zwei Wochen zu überweisen. Meine Kontonummer hat sich nicht {8}.
+
+Wenn Sie das Geld in den letzten Tagen schon überwiesen haben, {9} Sie auf diesen Brief natürlich nicht antworten. Wenn ich aber nichts {10} Ihnen höre, gehe ich zum Mieterverein.
+
+Mit freundlichen Grüßen
+Milan Petrović
+
+1 konnektor | obwohl | Drei Monate sind vorbei, aber das Geld fehlt: Ein Gegensatz im Nebensatz steht mit **obwohl**.
+2 praeposition | mit | Es heißt **zufrieden mit** + Dativ.
+3 wortschatz | gestrichen | Wände und Zimmer mit neuer Farbe sind **frisch gestrichen** (streichen).
+4 pronomen | das | Das Relativpronomen bezieht sich auf „das Protokoll“ und ist Akkusativobjekt: **das** Sie geschrieben haben.
+5 verbform | zu | Nach **versuchen** steht der Infinitiv mit **zu**.
+6 pronomen | niemand | **niemand** bedeutet „kein Mensch“ und ist hier das Subjekt.
+7 pronomen | mir | **überweisen** hat die Person im Dativ: jemandem Geld überweisen.
+8 wortschatz | geändert | **sich ändern** bedeutet „anders werden“: Die Nummer ist noch dieselbe.
+9 verbform | müssen | **nicht müssen** bedeutet „es ist nicht nötig“, und zu „Sie“ gehört die Pluralform.
+10 praeposition | von | Es heißt **von jemandem hören**: eine Nachricht bekommen.
++ kann, an, gestellt, als, deshalb
+
+== t2-praktikum | B1 | formell | Praktikum in der Tischlerei
+Sehr geehrter Herr Lorenz,
+
+von einer Bekannten habe ich erfahren, {1} Sie in Ihrer Tischlerei jedes Jahr Praktikanten nehmen. Ich würde {2} im Frühjahr vier Wochen bei Ihnen arbeiten.
+
+Zurzeit besuche ich die zehnte Klasse {3} Gesamtschule in Kassel. Nach dem Abschluss möchte ich eine Ausbildung {4}. Ich weiß aber noch nicht genau, {5} Beruf wirklich zu mir passt. Ein Praktikum kann mir bei der Entscheidung sicher helfen.
+
+In meiner Freizeit baue ich viele Dinge selbst, und mit Holz arbeite ich {6} liebsten. Zusammen mit meinem Großvater habe ich zum Beispiel zwei Regale und {7} Tisch für den Garten gebaut. Mein Lehrer sagt, dass ich geduldig bin und Fehler schnell {8}.
+
+{9} Sie noch einen Platz frei haben, komme ich gern zu einem Gespräch vorbei. Nachmittags habe ich ab 15 Uhr Zeit. Über eine positive Antwort würde ich {10} sehr freuen.
+
+Mit freundlichen Grüßen
+Jannis Becker
+
+1 konnektor | dass | Nach **erfahren** nennt ein Nebensatz mit **dass** den Inhalt.
+2 adverb | gern | Ein höflicher Wunsch heißt **ich würde gern** + Infinitiv.
+3 artikel | einer | „Die Klasse von einer Schule“ steht im Genitiv: die Klasse ein**er** Gesamtschule.
+4 wortschatz | machen | Der feste Ausdruck heißt **eine Ausbildung machen**, nach „möchte“ im Infinitiv.
+5 pronomen | welcher | Vor einem Nomen fragt man mit **welch-**: der Beruf → **welcher** Beruf (Nominativ).
+6 adverb | am | Der Superlativ von „gern“ heißt **am liebsten**.
+7 artikel | einen | **bauen** hat ein Akkusativobjekt: der Tisch → **einen** Tisch.
+8 verbform | bemerke | Das Subjekt des Nebensatzes ist „ich“: dass ich Fehler **bemerke**.
+9 konnektor | falls | Eine mögliche Bedingung beginnt mit **falls** (oder „wenn“).
+10 pronomen | mich | **sich freuen** hat ein Reflexivpronomen im Akkusativ: ich freue **mich**.
++ bemerkt, gemacht, deren, mir, denn
+
+== t2-umzug | B1 | privat | Hilfe beim Umzug
+Lieber Tobias,
+
+wie geht es dir? Ich habe lange nichts von dir {1}. Bei mir hat sich viel verändert: Seit April arbeite ich in Leipzig, und {2} Glück habe ich jetzt auch eine Wohnung gefunden. Sie ist klein, aber gemütlich, und die Nachbarn, {3} denen ich schon zum Kaffee war, sind sehr nett.
+
+Nun brauche ich deine Hilfe. Am übernächsten Samstag will ich {4}, aber ich kann die schweren Möbel nicht allein tragen. Hättest du an diesem Tag Zeit? {5} du mir hilfst, lade ich dich danach zum Essen ein. Ein Auto brauchst du nicht, {6} mein Bruder leiht mir seinen Transporter. Wir fangen {7} neun Uhr an und sind hoffentlich schon mittags {8}.
+
+Du kannst gern bis Sonntag bleiben. Dann zeige ich dir die Stadt, {9} mir jeden Tag besser gefällt. Es gibt hier viele Cafés und {10} wunderschönen Park am Fluss.
+
+Schreib mir bitte bald!
+
+Viele Grüße
+Florian
+
+1 wortschatz | gehört | Man **hört** etwas **von** jemandem: Man bekommt eine Nachricht von ihm.
+2 praeposition | zum | Der feste Ausdruck heißt **zum Glück**.
+3 praeposition | bei | Man ist **bei** einer Person zu Besuch; die Präposition steht vor dem Relativpronomen: **bei denen**.
+4 wortschatz | umziehen | Wer die Wohnung wechselt, muss **umziehen**; nach „will“ steht der Infinitiv.
+5 konnektor | wenn | Eine Bedingung beginnt mit **wenn**, das Verb „hilfst“ steht am Ende.
+6 konnektor | denn | Es folgt ein Grund, und das Verb „leiht“ steht auf Position 2: **denn**.
+7 praeposition | gegen | **gegen** neun Uhr bedeutet „ungefähr um neun Uhr“.
+8 adverb | fertig | **fertig sein** bedeutet: Die Arbeit ist zu Ende.
+9 pronomen | die | Das Relativpronomen ist Subjekt und bezieht sich auf „die Stadt“: **die** mir gefällt.
+10 artikel | einen | Nach **es gibt** steht der Akkusativ: der Park → **einen** Park.
++ deswegen, welches, euch, dessen, umzieht
+
+== t2-kochkurs | B1 | halbformell | Kritik am Kochkurs
+Sehr geehrte Damen und Herren,
+
+seit September nehme ich {1} Ihrem Kochkurs am Dienstagabend teil. Das Programm gefällt mir, und {2} Kursleiter, Herr Falk, erklärt alles sehr gut. Trotzdem bin ich nicht zufrieden.
+
+In den letzten zwei Monaten {3} der Kurs viermal ausgefallen. Einmal habe ich erst vor der Tür erfahren, dass der Unterricht nicht {4}. Das war besonders ärgerlich, {5} ich zu Ihnen eine Stunde mit dem Bus fahren muss. Könnten Sie die Teilnehmer in Zukunft bitte früher {6}? Eine kurze Nachricht {7} SMS oder E-Mail reicht schon.
+
+Ich möchte auch wissen, was mit den vier Abenden passiert, {8} die ich bezahlt habe. Holen Sie die Stunden nach, {9} bekomme ich einen Teil des Geldes zurück?
+
+Das Kochen macht mir viel Freude. Ich würde {10} deshalb gern auch für den nächsten Kurs anmelden und hoffe, dass er besser organisiert ist.
+
+Mit freundlichen Grüßen
+Birgit Sommer
+
+1 praeposition | an | Es heißt **teilnehmen an** + Dativ: an Ihrem Kurs.
+2 artikel | der | „Kursleiter“ ist maskulin und hier Subjekt (Nominativ): **der** Kursleiter.
+3 verbform | ist | **ausfallen** bildet das Perfekt mit **sein**: Der Kurs **ist** ausgefallen.
+4 wortschatz | stattfindet | Ein Kurs oder Termin **findet statt**; im Nebensatz steht das Verb zusammen am Ende.
+5 konnektor | weil | Es folgt der Grund, und das Verb „muss“ steht am Ende: **weil**.
+6 wortschatz | informieren | Jemanden **informieren** heißt: ihm etwas Wichtiges sagen; nach „könnten“ steht der Infinitiv.
+7 praeposition | per | Den Weg einer Nachricht nennt man mit **per** ohne Artikel: per SMS, per E-Mail, per Post.
+8 praeposition | für | Es heißt **bezahlen für** + Akkusativ; die Präposition steht vor dem Relativpronomen: **für die**.
+9 konnektor | oder | Zwei Möglichkeiten zur Wahl verbindet **oder**.
+10 pronomen | mich | **sich anmelden** hat ein Reflexivpronomen im Akkusativ: ich melde **mich** an.
++ hat, mir, dem, sondern, trotz
+
+== t2-hoffest | B1 | halbformell | Sommerfest im Hof
+Liebe Nachbarinnen und Nachbarn,
+
+auch in diesem Jahr möchten wir mit Ihnen allen ein Sommerfest {1}. Es {2} am 6. Juli im Hof statt und beginnt um 15 Uhr. Für die Kinder gibt es Spiele, und am Abend {3} gegrillt.
+
+Im letzten Jahr waren wir {4} als fünfzig Personen, und die Stimmung war wunderbar. {5} es wieder so schön wird, brauchen wir Ihre Unterstützung. Wir freuen uns über Kuchen und Salate und über Hilfe beim Aufbau. Um die Getränke müssen Sie sich nicht kümmern: Familie Özdemir hat {6}, sie mitzubringen. {7} ein Instrument spielt, darf am Abend gern Musik machen.
+
+Bitte schreiben Sie Ihren Namen auf die Liste, die {8} der Haustür hängt. Bei Regen feiern wir nicht draußen, {9} im großen Keller.
+
+Möchten Sie noch etwas wissen? Dann fragen Sie {10} einfach, ich wohne im dritten Stock.
+
+Herzliche Grüße
+Ihre Nachbarin Petra Voss
+
+1 wortschatz | feiern | Ein Fest **feiert** man; nach „möchten“ steht der Infinitiv.
+2 wortschatz | findet | Das trennbare Verb heißt **stattfinden**: Das Fest **findet** … **statt**.
+3 verbform | wird | Das Passiv ohne Subjekt steht im Singular: Am Abend **wird** gegrillt.
+4 adverb | mehr | **mehr als** + Zahl bedeutet „über“: mehr als fünfzig.
+5 konnektor | damit | Ein Ziel steht im Nebensatz mit **damit**: Das Fest soll wieder schön werden.
+6 wortschatz | versprochen | Wer etwas ganz sicher tun will, **verspricht** es; nach „hat“ steht das Partizip II **versprochen**.
+7 pronomen | wer | **Wer** …, darf … bedeutet: jede Person, die ein Instrument spielt.
+8 praeposition | neben | Bei „Wo?“ steht **neben** mit Dativ: neben der Haustür.
+9 konnektor | sondern | Nach einer Verneinung korrigiert **sondern**: nicht draußen, **sondern** im Keller.
+10 pronomen | mich | **fragen** steht mit Akkusativ: Fragen Sie **mich**.
++ mir, werden, zwischen, wem, gefeiert
+
+== t2-strickjacke | B1 | formell | Im Hotel vergessen
+Sehr geehrte Damen und Herren,
+
+vom 10. bis zum 13. Oktober war ich Gast in {1} Hotel. Der Aufenthalt war sehr angenehm. {2} ich wieder zu Hause war und meinen Koffer ausgepackt habe, habe ich aber gemerkt, dass meine graue Strickjacke fehlt.
+
+Wahrscheinlich habe ich sie in Zimmer 214 im Schrank hängen {3}. Am letzten Morgen hatte ich es nämlich sehr eilig, denn mein Zug ist schon um sieben Uhr {4}.
+
+Die Jacke war nicht teuer, {5} sie bedeutet mir sehr viel. Sie ist ein Geschenk {6} meiner Großmutter. Könnten Sie bitte {7}, ob jemand die Jacke gefunden hat? Sie hat große Knöpfe aus Holz und {8} weichen Kragen.
+
+Falls sie bei Ihnen ist, schicken Sie sie bitte {9} meine Adresse, die unten in dieser E-Mail steht. Das Porto {10} ich selbstverständlich. Vielen Dank für Ihre Mühe!
+
+Mit freundlichen Grüßen
+Olga Schreiber
+
+1 artikel | Ihrem | Bei „Wo?“ steht **in** mit Dativ: das Hotel → in Ihr**em** Hotel.
+2 konnektor | als | Ein einmaliges Ereignis in der Vergangenheit steht mit **als**.
+3 wortschatz | gelassen | Etwas **hängen lassen** heißt: Man nimmt es nicht mit; das Perfekt bildet man mit **gelassen**.
+4 wortschatz | abgefahren | Ein Zug **fährt ab**; das Perfekt steht mit „sein“ und dem Partizip **abgefahren**.
+5 konnektor | aber | Der zweite Hauptsatz nennt einen Gegensatz: nicht teuer, **aber** wichtig.
+6 praeposition | von | Die Person, die etwas schenkt, steht mit **von** + Dativ: ein Geschenk von meiner Großmutter.
+7 wortschatz | nachsehen | **nachsehen, ob …** heißt: prüfen, ob etwas so ist.
+8 artikel | einen | **haben** steht mit Akkusativ: der Kragen → **einen** weichen Kragen.
+9 praeposition | an | Man schickt etwas **an** eine Adresse oder Person: an + Akkusativ.
+10 verbform | bezahle | Das Subjekt „ich“ steht nach dem Verb: Das Porto **bezahle** ich.
++ Ihrer, bezahlt, bei, wann, worden
+
+== t2-ausflug | B1 | halbformell | Ausflug mit dem Team
+Liebe Kolleginnen und Kollegen,
+
+am 17. September ist es wieder so weit: Unser Team {1} einen Ausflug! Dieses Jahr fahren wir {2} Konstanz am Bodensee. Der Bus fährt um acht Uhr vor dem Büro ab. Seid bitte pünktlich, {3} müssen wir ohne euch losfahren!
+
+Vormittags machen wir eine Schifffahrt, {4} zwei Stunden dauert. Danach essen wir in einem Restaurant direkt am Wasser. Dort gibt es nicht nur Fisch, sondern {5} vegetarische Gerichte. Am Nachmittag {6} ihr selbst entscheiden, was ihr machen wollt. Die Altstadt ist sehr schön, und wer Lust {7} Baden hat, geht einfach zum Strand. Gegen 20 Uhr sind wir wieder zurück.
+
+Die Kosten übernimmt die Firma, nur die Getränke {8} wir selbst bezahlen. Freut {9} auf einen schönen Tag! Sagt mir bitte bis Ende August Bescheid, {10} ich rechtzeitig einen Bus reservieren kann.
+
+Viele Grüße
+Yusuf Demir
+
+1 wortschatz | macht | Der feste Ausdruck heißt **einen Ausflug machen**; „das Team“ ist Singular.
+2 praeposition | nach | Vor Städten steht bei „Wohin?“ **nach**.
+3 konnektor | sonst | **sonst** bedeutet „wenn nicht“, und danach steht direkt das Verb: sonst **müssen** wir.
+4 pronomen | die | Das Relativpronomen ist Subjekt und bezieht sich auf „die Schifffahrt“: **die** … dauert.
+5 konnektor | auch | Der Doppelkonnektor heißt **nicht nur …, sondern auch**.
+6 verbform | könnt | Zu **ihr** gehört die Endung **-t**: ihr könnt entscheiden.
+7 praeposition | auf | Es heißt **Lust haben auf** + Akkusativ.
+8 verbform | müssen | Das Subjekt ist **wir**: wir **müssen** selbst bezahlen.
+9 pronomen | euch | **sich freuen** ist reflexiv, und zum Imperativ „Freut“ (ihr) gehört **euch**.
+10 konnektor | damit | Ein Ziel mit eigenem Subjekt steht mit **damit**: Yusuf will den Bus reservieren.
++ sich, welcher, kann, deren, um

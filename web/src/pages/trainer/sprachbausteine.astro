@@ -1,0 +1,30 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import Sprachbausteine from '../../components/trainer/sprachbausteine/Sprachbausteine.svelte';
+import { readTrainerFile } from '@core/content/trainer-files';
+import { parseTexts } from '@core/engine/trainers/sprachbausteine';
+
+const texts = [
+  ...parseTexts(readTrainerFile('sprachbausteine/teil1.txt'), 1),
+  ...parseTexts(readTrainerFile('sprachbausteine/teil2.txt'), 2),
+];
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<AppShell title="Sprachbausteine" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>Sprachbausteine</h1>
+    <p class="lead">
+      Briefe und E-Mails mit zehn Lücken, wie in der Prüfung telc Deutsch B1. Nach dem Auswerten
+      steht bei jeder Lücke die Regel, und du siehst, was dich Punkte kostet.
+    </p>
+  </header>
+
+  <Sprachbausteine {texts} {base} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>
