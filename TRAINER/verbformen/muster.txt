@@ -1,0 +1,346 @@
+// Format: see README.md
+//   # id | Titel | Niveau | Art
+//   Satz mit [Verb …] und optional {} (Platz für den zweiten Verbteil) = English
+//   ! Merke-Zeile (optional)
+
+// ═════════════ KONJUNKTIV II ═════════════
+
+// ───────────── Höfliche Bitten ─────────────
+
+# bitte-koennte | höfliche Bitte: könnte | A2 | bitte
+[können Sie] Sie mir bitte sagen, wo der Bahnhof ist? = Could you please tell me where the station is?
+[können du] du mir bitte kurz helfen? = Could you help me for a moment, please?
+Entschuldigung, [können ihr] ihr bitte etwas leiser sein? = Excuse me, could you be a bit quieter, please?
+[können Sie] Sie das bitte noch einmal erklären? = Could you explain that once more, please?
+
+# bitte-wuerde | höfliche Bitte: würde + Infinitiv | A2 | bitte
+[öffnen Sie] Sie bitte das Fenster {}? = Would you open the window, please?
+[aufräumen du] du bitte dein Zimmer {}? = Would you tidy up your room, please?
+[warten ihr] ihr bitte einen Moment {}? = Would you wait a moment, please?
+Guten Tag, ich [sprechen ich] gern mit Frau Keller {}. = Hello, I'd like to speak to Ms Keller.
+
+# bitte-haette | höflich bestellen: hätte gern | A2 | bitte
+Guten Tag, ich [haben ich] gern ein Kilo Tomaten. = Hello, I'd like a kilo of tomatoes.
+Wir [haben wir] gern einen Tisch für vier Personen. = We'd like a table for four, please.
+Guten Morgen, ich [haben ich] gern einen Termin bei Frau Doktor Wolf. = Good morning, I'd like an appointment with Dr Wolf.
+[haben Sie] Sie vielleicht einen Stift für mich? = Would you happen to have a pen for me?
+
+# bitte-duerfte | sehr höflich fragen: dürfte | B1 | bitte
+[dürfen ich] ich Sie kurz stören? = Might I disturb you for a moment?
+[dürfen ich] ich bitte mal Ihr Telefon benutzen? = Might I use your phone, please?
+Entschuldigung, [dürfen wir] wir uns zu Ihnen setzen? = Excuse me, might we sit with you?
+[dürfen ich] ich Sie um einen Gefallen bitten? = Might I ask you a favour?
+
+// ───────────── Wünsche ─────────────
+
+# wunsch-haette | Wunsch: hätte gern | A2 | wunsch
+Ich arbeite zu viel. Ich [haben ich] gern mehr Freizeit. = I work too much. I'd like to have more free time.
+Meine Kinder [haben sie] so gern einen Hund, aber unsere Wohnung ist zu klein. = My children would so love to have a dog, but our flat is too small.
+Unsere Wohnung ist dunkel. Wir [haben wir] lieber eine mit Balkon. = Our flat is dark. We'd rather have one with a balcony.
+Mein Sohn [haben er] gern ein eigenes Zimmer, aber wir haben nicht genug Platz. = My son would like to have his own room, but we don't have enough space.
+
+# wunsch-waere | Wunsch: wäre gern | A2 | wunsch
+Es ist so kalt hier. Ich [sein ich] ~jetzt~ gern am Meer. = It's so cold here. I'd like to be by the sea now.
+Lukas [sein er] gern Arzt, aber er kann kein Blut sehen. = Lukas would like to be a doctor, but he can't stand the sight of blood.
+Die Party ist langweilig. Wir [sein wir] ~jetzt~ lieber zu Hause. = The party is boring. We'd rather be at home now.
+Mein Bruder ist nur 1,60 Meter groß. Er [sein er] gern größer. = My brother is only 1.60 metres tall. He'd like to be taller.
+
+# wunsch-wuerde | Wunsch: würde gern + Infinitiv | A2 | wunsch
+Ich [reisen ich] gern einmal nach Japan {}, aber der Flug ist so teuer. = I'd love to travel to Japan one day, but the flight is so expensive.
+Meine Frau [arbeiten er] gern weniger {}, aber ihr Chef ist dagegen. = My wife would like to work less, but her boss is against it.
+Unsere Nachbarn sind so laut. Wir [umziehen wir] am liebsten ~sofort~ {}. = Our neighbours are so loud. We'd love to move out right away.
+Die Kinder [spielen sie] ~jetzt~ lieber draußen {}, aber es regnet. = The children would rather play outside now, but it's raining.
+
+# wunsch-wenn-doch | Wunsch: Wenn … doch nur …! | B1 | wunsch
+! Der Wunsch mit „wenn“ steht allein, das Verb steht am Ende und „doch“ oder „nur“ gehört dazu.
+Immer diese Hektik! Wenn ich doch nur mehr Zeit [haben ich]! = Always this rush! If only I had more time!
+Mir ist so kalt. Wenn es doch endlich Sommer [sein er]! = I'm so cold. If only it were summer at last!
+Wir warten schon eine halbe Stunde. Wenn der Bus doch endlich [kommen er]! = We've been waiting for half an hour. If only the bus would finally come!
+Du hörst nie zu! Wenn du dich doch ~jetzt~ mal [konzentrieren du]! = You never listen! If only you would concentrate now!
+Die Prüfung läuft noch. Wenn ich doch nur die Antwort auf Frage drei [wissen ich]! = The exam is still going on. If only I knew the answer to question three!
+
+# wunsch-wuenschte | Ich wünschte, … | B1 | wunsch
+! Nach „Ich wünschte, …“ steht ein Hauptsatz im Konjunktiv II, ohne „dass“.
+Ich wünschte, ich [können ich] besser kochen. = I wish I could cook better.
+Ich vermisse dich. Ich wünschte, du [sein du] ~jetzt~ hier. = I miss you. I wish you were here now.
+Ich wünschte, wir [haben wir] einen Garten. = I wish we had a garden.
+Ich wünschte, ich [müssen ich] ~morgen~ nicht arbeiten. = I wish I didn't have to work tomorrow.
+
+// ───────────── Rat ─────────────
+
+# rat-sollte | Rat geben: sollte | A2 | rat
+! du solltest = mein Rat · du sollst = jemand will das von dir
+Du hast Fieber. Du [sollen du] zum Arzt gehen. = You have a temperature. You should go to the doctor.
+Herr Krause, Sie [sollen Sie] weniger Kaffee trinken. = Mr Krause, you should drink less coffee.
+Ihr [sollen ihr] früher losfahren, sonst steht ihr im Stau. = You should leave earlier, otherwise you'll be stuck in traffic.
+Man [sollen er] jeden Tag genug Wasser trinken. = One should drink enough water every day.
+
+# rat-stelle | An deiner Stelle würde ich … | B1 | rat
+An deiner Stelle [nehmen ich] ich den früheren Zug {}. = If I were you, I'd take the earlier train.
+An Ihrer Stelle [fragen ich] ich zuerst den Vermieter {}. = If I were you, I'd ask the landlord first.
+An deiner Stelle [sein ich] ich lieber vorsichtig. = If I were you, I'd be careful.
+Ich an eurer Stelle [kaufen ich] das alte Auto nicht {}. = If I were you, I wouldn't buy the old car.
+
+// ───────────── Irreale Bedingungen (jetzt) ─────────────
+
+# irreal-haette | irreale Bedingung: hätte | B1 | irreal
+Ich habe leider kein Geld. Wenn ich Geld [haben ich], würde ich eine Weltreise machen. = Unfortunately I have no money. If I had money, I'd travel round the world.
+Wenn wir ein Auto [haben wir], würden wir nicht immer mit dem Bus fahren. = If we had a car, we wouldn't always take the bus.
+Wenn Lena mehr Zeit [haben er], würde sie Klavier lernen. = If Lena had more time, she'd learn the piano.
+Ich [haben ich] weniger Stress, wenn mein Chef netter wäre. = I'd have less stress if my boss were nicer.
+
+# irreal-waere | irreale Bedingung: wäre | B1 | irreal
+Wenn das Wetter ~heute~ besser [sein er], würden wir grillen. = If the weather were better today, we'd have a barbecue.
+Wenn ich du [sein ich], würde ich das Angebot annehmen. = If I were you, I'd accept the offer.
+Wenn die Miete nicht so hoch [sein er], würden wir die Wohnung nehmen. = If the rent weren't so high, we'd take the flat.
+Wenn ich mein Handy nicht hätte, [sein ich] ich ~jetzt~ völlig verloren. = If I didn't have my phone, I'd be completely lost now.
+
+# irreal-modal | irreale Bedingung: könnte, müsste, dürfte | B1 | irreal
+Wenn ich besser schwimmen [können ich], würde ich mitkommen. = If I could swim better, I'd come along.
+Wenn wir ~heute~ nicht arbeiten [müssen wir], würden wir ans Meer fahren. = If we didn't have to work today, we'd go to the seaside.
+Wenn man hier parken [dürfen er], wäre vieles einfacher. = If you were allowed to park here, a lot of things would be easier.
+Wenn der Kurs billiger wäre, [können wir] wir uns beide anmelden. = If the course were cheaper, we could both sign up.
+
+# irreal-wuerde | irreale Bedingung: würde + Infinitiv | B1 | irreal
+Wenn ich reich wäre, [kaufen ich] ich mir ~sofort~ ein Haus am See {}. = If I were rich, I'd buy a house by the lake straight away.
+Wenn wir mehr Platz hätten, [einladen wir] wir euch ~nächsten Samstag~ alle {}. = If we had more space, we'd invite you all next Saturday.
+Wenn du ~ab jetzt~ weniger [rauchen du], wärst du bald wieder fit. = If you smoked less from now on, you'd soon be fit again.
+Wenn mein Handy nicht kaputt wäre, [anrufen ich] ich dich ~heute Abend~ {}. = If my phone weren't broken, I'd call you this evening.
+
+# irreal-wuesste | eigene Form: wüsste | B1 | irreal
+Wenn ich die Antwort [wissen ich], würde ich sie dir sagen. = If I knew the answer, I'd tell you.
+Wenn ich seine Adresse [wissen ich], könnte ich ihm schreiben. = If I knew his address, I could write to him.
+Wenn die Kollegen davon [wissen sie], wären sie sicher sauer. = If my colleagues knew about it, they'd certainly be angry.
+
+# irreal-kaeme-ginge | eigene Form: käme, ginge | B1 | irreal
+Wenn der Bus öfter [kommen er], würden wir kein Auto brauchen. = If the bus came more often, we wouldn't need a car.
+Wenn Oma in der Nähe wohnen würde, [kommen er] sie ~jeden Sonntag~ zum Essen. = If Grandma lived nearby, she'd come for dinner every Sunday.
+Wenn es mir besser [gehen er], würde ich ~heute~ arbeiten. = If I felt better, I'd work today.
+Wenn ich nicht so müde wäre, [gehen ich] ich ~jetzt~ noch mit euch ins Kino. = If I weren't so tired, I'd still go to the cinema with you now.
+
+# irreal-gaebe | eigene Form: gäbe | B1 | irreal
+Wenn es keine Handys [geben er], würden wir mehr miteinander reden. = If there were no mobile phones, we'd talk to each other more.
+Wenn es hier einen Supermarkt [geben er], müssten wir nicht so weit fahren. = If there were a supermarket here, we wouldn't have to drive so far.
+Wenn alle Menschen gleich wären, [geben er] es weniger Streit. = If all people were the same, there would be fewer arguments.
+
+# irreal-faende | eigene Form: fände, bliebe, ließe, bräuchte | B2 | irreal
+Wenn du öfter aufräumen würdest, [finden du] du deine Sachen schneller. = If you tidied up more often, you'd find your things faster.
+Wenn ich nicht arbeiten müsste, [bleiben ich] ich ~heute~ im Bett. = If I didn't have to work, I'd stay in bed today.
+Wenn wir im Zentrum wohnen würden, [brauchen wir] wir kein Auto. = If we lived in the centre, we wouldn't need a car.
+Wenn es nicht regnen würde, [lassen ich] ich das Auto ~heute~ stehen. = If it weren't raining, I'd leave the car at home today.
+
+# real-wenn | echte Bedingung: Wenn es regnet, … | A2 | real
+Wenn es morgen [regnen er], bleiben wir zu Hause. = If it rains tomorrow, we'll stay at home.
+Wenn du Hunger [haben du], mache ich dir ein Brot. = If you're hungry, I'll make you a sandwich.
+Wenn Sie Fragen [haben Sie], rufen Sie mich bitte an. = If you have any questions, please call me.
+Wenn das Wetter am Sonntag schön [sein er], gehen wir schwimmen. = If the weather is nice on Sunday, we'll go swimming.
+
+# real-haupt | echte Bedingung: Hauptsatz | A2 | real
+Wenn du mir hilfst, [sein wir] wir schneller fertig. = If you help me, we'll be finished faster.
+Wenn du willst, [kommen ich] ich heute Abend vorbei. = If you like, I'll come round this evening.
+Wenn wir jetzt losgehen, [kommen wir] wir noch pünktlich. = If we leave now, we'll still be on time.
+Wenn der Kurs zu teuer ist, [bleiben ich] ich bei meinem alten Kurs. = If the course is too expensive, I'll stay with my old one.
+
+// ───────────── als ob ─────────────
+
+# alsob-jetzt | als ob: gleichzeitig | B2 | gleichzeitig
+! Auch „als wäre er krank“ ist richtig: ohne „ob“ steht das Verb direkt nach „als“.
+Er tut immer so, als ob er alles besser [wissen er]. = He always acts as if he knew everything better.
+Sie spricht so gut Deutsch, als ob es ihre Muttersprache [sein er]. = She speaks German so well, as if it were her native language.
+Du tust so, als ob du ~gerade~ keine Zeit [haben du]. = You're acting as if you had no time right now.
+Mein Kollege spielt am Handy und tut so, als ob er ~im Moment~ [arbeiten er]. = My colleague is playing on his phone and acting as if he were working at the moment.
+
+# alsob-vorher | als ob: vorher passiert | B2 | vorher
+Du siehst aus, als ob du ~letzte Nacht~ nicht [schlafen du]. = You look as if you hadn't slept last night.
+Die Straße ist ganz nass, als ob es ~vor fünf Minuten~ [regnen er]. = The road is all wet, as if it had rained five minutes ago.
+Sie ist heute so still, als ob ~gestern~ etwas Schlimmes [passieren er]. = She's so quiet today, as if something bad had happened yesterday.
+Er schaut mich an, als ob wir uns ~noch nie~ [sehen wir]. = He looks at me as if we had never seen each other before.
+
+// ───────────── Vergangenheit ─────────────
+
+# damals-haette | irreal früher: hätte + Partizip II | B2 | damals
+Wenn du mich ~gestern~ [fragen du], hätte ich dir geholfen. = If you had asked me yesterday, I would have helped you.
+Mit dem Taxi [verpassen wir] wir den Flug ~gestern~ nicht {}. = By taxi, we wouldn't have missed the flight yesterday.
+Wenn ich das ~gestern~ [wissen ich], hätte ich dich sofort angerufen. = If I had known that yesterday, I would have called you straight away.
+Ich [kaufen ich] die Karten ~letzte Woche~ sofort {}, aber ich hatte kein Geld dabei. = I would have bought the tickets straight away last week, but I didn't have any money on me.
+
+# damals-waere | irreal früher: wäre + Partizip II | B2 | damals
+Wenn der Wecker geklingelt hätte, [aufstehen ich] ich ~heute Morgen~ pünktlich {}. = If the alarm had gone off, I would have got up on time this morning.
+Wenn du ~gestern~ langsamer [fahren du], hätte es keinen Unfall gegeben. = If you had driven more slowly yesterday, there wouldn't have been an accident.
+Ohne den Stau [kommen wir] wir ~gestern~ nicht so spät {}. = Without the traffic jam we wouldn't have come so late yesterday.
+Der Film war so langweilig! Fast [einschlafen ich] ich ~gestern~ im Kino {}. = The film was so boring! I almost fell asleep in the cinema yesterday.
+
+# damals-gehabt-gewesen | irreal früher: gehabt hätte, gewesen wäre | B2 | damals
+Wenn ich ~damals~ mehr Zeit [haben ich], hätte ich den Kurs gemacht. = If I had had more time back then, I would have taken the course.
+Wenn das Hotel ~letztes Jahr~ nicht so teuer [sein er], wären wir länger geblieben. = If the hotel hadn't been so expensive last year, we would have stayed longer.
+Mit deiner Hilfe [sein er] ~gestern~ alles viel einfacher {}. = With your help, everything would have been much easier yesterday.
+Ohne euch [haben wir] wir ~im letzten Urlaub~ viel weniger Spaß {}. = Without you we would have had much less fun on our last holiday.
+
+# damals-wunsch | verpasst: Wenn … doch nur … hätte / wäre! | B2 | damals
+Ich bin durchgefallen. Wenn ich doch nur ~letzten Monat~ mit dem Lernen [anfangen ich]! = I failed. If only I had started studying last month!
+Das Konzert ist ausverkauft. Wenn wir doch nur ~letzte Woche~ Karten [kaufen wir]! = The concert is sold out. If only we had bought tickets last week!
+Der Zug ist weg. Wenn wir doch nur ~vorhin~ schneller [laufen wir]! = The train has gone. If only we had run faster earlier!
+Ich wünschte, ich [sagen ich] das ~gestern~ nicht {}. = I wish I hadn't said that yesterday.
+
+# damals-modal | Vorwurf: hätte … sollen / können | B2 | damals
+! Mit Modalverb steht kein Partizip, sondern zwei Infinitive am Ende: hätte … sagen sollen. Immer mit „hätte“.
+Warum hast du ~gestern~ nichts gesagt? Du [anrufen+können du] mich doch {}! = Why didn't you say anything yesterday? You could have called me!
+Jetzt ist der Zug weg. Wir [losgehen+müssen wir] ~vorhin~ früher {}. = Now the train's gone. We should have left earlier.
+Jetzt bin ich krank. Ich [anziehen+sollen ich] ~gestern~ eine Jacke {}. = Now I'm ill. I should have worn a jacket yesterday.
+Der Unfall war seine Schuld. Er [fahren+dürfen er] ~gestern~ nicht so schnell {}. = The accident was his fault. He shouldn't have driven so fast yesterday.
+
+// ═════════════ PASSIV ═════════════
+
+// ───────────── Zeiten ─────────────
+
+# passiv-praesens | Passiv Präsens: wird gemacht | B1 | zeit
+~Jeden Morgen~ [backen präs er] hier frisches Brot {}. = Fresh bread is baked here every morning.
+Die Fenster [putzen präs sie] ~einmal im Monat~ {}. = The windows are cleaned once a month.
+In der Schweiz [sprechen präs sie] ~bis heute~ vier Sprachen {}. = Four languages are spoken in Switzerland to this day.
+Mein Auto [reparieren präs er] ~im Moment~ in der Werkstatt {}. = My car is being repaired at the garage at the moment.
+
+# passiv-praeteritum | Passiv Präteritum: wurde gemacht | B1 | zeit
+Dieses Haus [bauen prät er] ~1920~ {}. = This house was built in 1920.
+~Gestern Abend~ [stehlen prät sie] im Zentrum zwei Fahrräder {}. = Two bicycles were stolen in the centre yesterday evening.
+Das Telefon [erfinden prät er] ~im 19. Jahrhundert~ {}. = The telephone was invented in the 19th century.
+~Letzte Woche~ [einstellen prät sie] in unserer Firma drei neue Kollegen {}. = Three new colleagues were hired at our company last week.
+
+# passiv-perfekt | Passiv Perfekt: ist gemacht worden | B1 | zeit
+! Im Passiv heißt es „worden“. „Geworden“ gehört zum Vollverb: Er ist Arzt geworden.
+Mein Fahrrad [stehlen perf er] gestern {}. = My bicycle was stolen yesterday.
+Die Rechnungen [bezahlen perf sie] schon {}. = The bills have already been paid.
+Der Termin [verschieben perf er] auf Montag {}. = The appointment has been moved to Monday.
+Die Nachbarn [informieren perf sie] schon letzte Woche {}. = The neighbours were already informed last week.
+
+# passiv-personen | Passiv mit ich, du, wir, ihr | B1 | zeit
+Ich [einladen prät ich] ~gestern~ zu einer Hochzeit {}. = I was invited to a wedding yesterday.
+Wir [wecken präs wir] ~jeden Morgen~ von den Vögeln {}. = We are woken by the birds every morning.
+Du [abholen präs du] ~morgen~ um acht Uhr von meinem Bruder {}. = You'll be picked up by my brother at eight tomorrow.
+[informieren perf ihr] ihr schon über die neuen Regeln {}? = Have you been informed about the new rules yet?
+
+# passiv-nebensatz | Passiv im Nebensatz | B2 | zeit
+! Im Nebensatz steht die Form von werden oder sein ganz am Ende: …, weil es repariert wird.
+Ich nehme den Bus, weil mein Auto ~im Moment~ [reparieren präs er]. = I'm taking the bus because my car is being repaired at the moment.
+Weißt du, dass dieses Schloss ~im 18. Jahrhundert~ [bauen prät er]? = Do you know that this castle was built in the 18th century?
+Er ist sauer, weil sein Fahrrad [stehlen perf er]. = He's angry because his bike has been stolen.
+Sie freut sich, weil ihre Bilder ~letzte Woche~ [verkaufen prät sie]. = She's happy because her pictures were sold last week.
+
+// ───────────── Zustand ─────────────
+
+# zustand-ist | Zustandspassiv: ist geschlossen | B1 | zeit
+! Vorgang: Die Tür wird geschlossen (jemand macht es gerade). Zustand: Die Tür ist geschlossen (das Ergebnis).
+Der Supermarkt [schließen zust er] ~seit gestern Abend~ {}. = The supermarket has been closed since yesterday evening.
+Ich komme nicht rein. Die Tür [abschließen zust er] ~seit einer Stunde~ {}. = I can't get in. The door has been locked for an hour.
+Mein Handy [ausschalten zust er] ~seit heute Morgen~ {}. = My phone has been switched off since this morning.
+Diese Straßen [sperren zust sie] ~schon seit drei Tagen~ {}. = These roads have been closed for three days now.
+
+# zustand-war | Zustand früher: war geschlossen | B1 | zeit
+Als wir ankamen, [schließen zustprät er] das Restaurant ~schon seit einer Stunde~ {}. = When we arrived, the restaurant had been closed for an hour.
+Ich konnte nicht bezahlen, denn meine Karte [sperren zustprät er] ~schon seit Tagen~ {}. = I couldn't pay because my card had been blocked for days.
+Als ich ins Büro kam, [ausschalten zustprät sie] alle Computer ~schon seit Stunden~ {}. = When I got to the office, all the computers had been switched off for hours.
+
+// ───────────── mit Modalverb ─────────────
+
+# passiv-modal | Passiv mit Modalverb: muss gemacht werden | B1 | modal
+Das Dach [reparieren müssen präs er] dringend {}. = The roof urgently needs to be repaired.
+Die Tabletten [einnehmen müssen präs sie] dreimal täglich {}. = The tablets must be taken three times a day.
+Ihr Paket [abholen können präs er] ab morgen {}. = Your parcel can be collected from tomorrow.
+Hunde [mitbringen dürfen präs sie] leider nicht {}. = Unfortunately, dogs may not be brought along.
+
+# passiv-modal-praet | Passiv mit Modalverb: musste gemacht werden | B1 | modal
+Das Konzert [absagen müssen prät er] ~gestern~ {}. = The concert had to be cancelled yesterday.
+Zum Glück [retten können prät sie] ~gestern~ alle Passagiere {}. = Luckily, all the passengers could be rescued yesterday.
+~Früher~ [benutzen dürfen prät sie] Handys im Unterricht nicht {}. = Mobile phones weren't allowed to be used in class in the past.
+Der alte Drucker [reparieren können prät er] ~letzte Woche~ nicht mehr {}. = The old printer could no longer be repaired last week.
+
+// ───────────── Aktiv oder Passiv? ─────────────
+
+# wahl-passiv | Aktiv oder Passiv? Jemand macht es | B1 | wahl
+Die Firma [gründen prät er] 1998 in Köln {}. = The company was founded in Cologne in 1998.
+Die Verletzten [bringen prät sie] sofort ins Krankenhaus {}. = The injured were taken to hospital immediately.
+Die Pakete [liefern präs sie] meistens am Vormittag {}. = The parcels are usually delivered in the morning.
+Der Film [drehen prät er] vor zwei Jahren in Berlin {}. = The film was shot in Berlin two years ago.
+
+# kein-passiv-haben | kein Passiv: bekommen, kosten, gehören | B1 | kein
+! Verben wie bekommen, haben, kosten, gehören, enthalten und kennen haben kein Passiv.
+Ich [bekommen perf ich] zum Geburtstag ein Fahrrad {}. = I got a bicycle for my birthday.
+Die Tickets [kosten perf sie] zusammen achtzig Euro {}. = The tickets cost eighty euros altogether.
+Dieses Haus [gehören prät er] früher meinem Opa. = This house used to belong to my grandpa.
+Dieser Saft [enthalten präs er] sehr viel Zucker. = This juice contains a lot of sugar.
+
+# kein-passiv-sein | kein Passiv: passieren, entstehen, steigen | B1 | kein
+! Verben mit Perfekt mit „sein“ (passieren, entstehen, verschwinden, steigen) haben kein Passiv.
+Was [passieren perf er] gestern {}? = What happened yesterday?
+Diese Stadt [entstehen perf er] im Mittelalter {}. = This town came into being in the Middle Ages.
+Mein Schlüssel [verschwinden perf er] schon wieder {}. = My key has disappeared again.
+Die Preise [steigen perf sie] letztes Jahr stark {}. = Prices rose sharply last year.
+
+// ───────────── Aktiv → Passiv ─────────────
+
+# umform-praesens | Aktiv → Passiv, Präsens | B1 | umform
+Der Mechaniker repariert den Wagen. → <m der Wagen> [reparieren präs er] {}. = The mechanic repairs the car. → The car is repaired.
+Man trinkt den Tee ohne Zucker. → <m der Tee> [trinken präs er] ohne Zucker {}. = People drink the tea without sugar. → The tea is drunk without sugar.
+Die Nachbarin füttert die Katzen. → <p die Katzen> [füttern präs sie] {}. = The neighbour feeds the cats. → The cats are fed.
+Die Ärztin untersucht meinen kleinen Sohn. → <m mein klein Sohn> [untersuchen präs er] {}. = The doctor examines my little son. → My little son is examined.
+
+# umform-praeteritum | Aktiv → Passiv, Präteritum | B1 | umform
+Die Polizei fand den Schlüssel im Park. → <m der Schlüssel> [finden prät er] im Park {}. = The police found the key in the park. → The key was found in the park.
+Meine Chefin bezahlte die Rechnungen sofort. → <p die Rechnungen> [bezahlen prät sie] sofort {}. = My boss paid the bills immediately. → The bills were paid immediately.
+Eine Freundin übersetzte den langen Brief. → <m der lang Brief> [übersetzen prät er] {}. = A friend translated the long letter. → The long letter was translated.
+Der Lehrer lobte die Schüler. → <p die Schüler/Schülern> [loben prät sie] {}. = The teacher praised the pupils. → The pupils were praised.
+
+# umform-perfekt | Aktiv → Passiv, Perfekt | B1 | umform
+! Perfekt im Passiv: ist/sind + Partizip II + worden (nie „geworden“).
+Jemand hat meinen Koffer gestohlen. → <m mein Koffer> [stehlen perf er] {}. = Someone has stolen my suitcase. → My suitcase has been stolen.
+Man hat die Straßen gesperrt. → <p die Straßen> [sperren perf sie] {}. = They have closed the roads. → The roads have been closed.
+Die Firma hat den Termin verschoben. → <m der Termin> [verschieben perf er] {}. = The company has postponed the appointment. → The appointment has been postponed.
+Der Kellner hat den falschen Wein gebracht. → <m der falsch Wein> [bringen perf er] {}. = The waiter has brought the wrong wine. → The wrong wine has been brought.
+
+# umform-modal | Aktiv → Passiv mit Modalverb | B1 | umform
+Man muss den Müll trennen. → <m der Müll> [trennen müssen präs er] {}. = You have to separate the rubbish. → The rubbish has to be separated.
+Man kann die Karten online kaufen. → <p die Karten> [kaufen können präs sie] online {}. = You can buy the tickets online. → The tickets can be bought online.
+Man darf den Hund nicht mitbringen. → <m der Hund> [mitbringen dürfen präs er] nicht {}. = You may not bring the dog. → The dog may not be brought along.
+Die Firma musste den alten Plan ändern. → <m der alt Plan> [ändern müssen prät er] {}. = The company had to change the old plan. → The old plan had to be changed.
+
+# umform-dativ-akk | Dem Kind wird ein Ball geschenkt | B2 | umform
+! Nur das Akkusativ-Objekt wird Subjekt. Das Dativ-Objekt bleibt im Dativ, auch am Satzanfang.
+Man hat dem Kind einen Ball geschenkt. → <dat n das Kind> [schenken perf er] ein Ball {}. = They gave the child a ball. → The child was given a ball.
+Der Bote brachte der Nachbarin zwei Pakete. → <dat f die Nachbarin> [bringen prät sie] zwei Pakete {}. = The courier brought the neighbour two parcels. → The neighbour was brought two parcels.
+Die Bank schickt den Kunden einen Brief. → <dat p die Kunden> [schicken präs er] ein Brief {}. = The bank sends the customers a letter. → The customers are sent a letter.
+Man hat mir den Weg erklärt. → <dat x ich> [erklären perf er] der Weg {}. = They explained the way to me. → The way was explained to me.
+
+# umform-dativ | Mir wird geholfen | B2 | umform
+! helfen, danken, antworten, zuhören, kündigen + Dativ: Es gibt kein Subjekt, das Verb steht immer in der 3. Person Singular.
+Der Nachbar hilft mir. → <dat x ich> [helfen präs -] {}. = The neighbour helps me. → I am helped.
+Der Kellner antwortete dem Gast nicht. → <dat m der Gast> [antworten prät -] nicht {}. = The waiter didn't answer the guest. → The guest was not answered.
+Man hört den Kindern nie zu. → <dat p die Kinder/Kindern> [zuhören präs -] nie {}. = Nobody ever listens to the children. → The children are never listened to.
+Der Vermieter hat uns gekündigt. → <dat x wir> [kündigen perf -] {}. = The landlord has given us notice. → We have been given notice.
+
+# umform-ohne-subjekt | Hier wird getanzt | B2 | umform
+! Ohne Subjekt steht das Verb immer in der 3. Person Singular. Ist Platz 1 leer, kommt „es“: Es wird getanzt.
+Auf der Party tanzen alle. → Auf der Party [tanzen präs -] {}. = Everybody dances at the party. → There is dancing at the party.
+Man arbeitet hier auch sonntags. → Hier [arbeiten präs -] auch sonntags {}. = People work here on Sundays too. → Work is done here on Sundays too.
+Die Gäste lachten viel. → Es [lachen prät -] viel {}. = The guests laughed a lot. → There was a lot of laughter.
+Man darf hier nicht rauchen. → Hier [rauchen dürfen präs -] nicht {}. = You're not allowed to smoke here. → Smoking is not allowed here.
+
+# man-aktiv | man statt Passiv | B1 | man
+! „man“ macht aus dem Passiv wieder einen Aktivsatz: Das Subjekt wird zum Akkusativ-Objekt.
+Der Müll wird getrennt. → Man [trennen präs er] <m der Müll>. = The rubbish is separated. → People separate the rubbish.
+Der alte Bahnhof wurde abgerissen. → Man [abreißen prät er] <m der alt Bahnhof> {}. = The old station was demolished. → They demolished the old station.
+Mein Antrag ist abgelehnt worden. → Man [ablehnen perf er] <m mein Antrag> {}. = My application has been rejected. → They have rejected my application.
+Der Schlüssel kann hier abgegeben werden. → Man [abgeben können präs er] <m der Schlüssel> hier {}. = The key can be handed in here. → You can hand in the key here.
+
+// ───────────── von oder durch ─────────────
+
+# agens-von | von + Dativ: Wer macht es? | B1 | agens
+! Bei Naturkräften geht beides: vom Sturm oder durch den Sturm zerstört.
+Der Kuchen wurde <von f meine Oma> gebacken. = The cake was baked by my grandma.
+Das Buch wurde <von m ein jung Autor> geschrieben. = The book was written by a young author.
+Der Dieb wurde <von m ein Polizist/Polizisten> festgenommen. = The thief was arrested by a police officer.
+Die Kinder werden heute <von p ihre Großeltern> abgeholt. = The children are being picked up by their grandparents today.
+
+# agens-durch | durch + Akkusativ: Wodurch? | B2 | agens
+Das Problem wurde <durch m ein einfach Neustart> gelöst. = The problem was solved by a simple restart.
+Der Fehler wurde <durch m ein Zufall> entdeckt. = The mistake was discovered by chance.
+Der Patient wurde <durch f eine schnell Operation> gerettet. = The patient was saved by a quick operation.
+Der Umsatz wurde <durch f gut Werbung> gesteigert. = Sales were increased through good advertising.
