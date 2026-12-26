@@ -1,0 +1,839 @@
+// Format: see README.md
+//   # Wort | Präposition | Kasus | Niveau | Art | English | falsche Präpositionen
+//   Satz mit [Genus Artikel Adjektivstamm Nomen/gebeugte Form] = English
+//   ! Hinweis (optional)
+
+// ───────────── Verben + Akkusativ ─────────────
+
+# warten | auf | akk | A2 | verb | to wait for | für an über
+Ich warte [m der Bus] schon seit zehn Minuten. = I've been waiting for the bus for ten minutes.
+Wir warten noch [f deine Antwort]. = We're still waiting for your answer.
+Sie wartet vor dem Kino [m ihr neu Freund]. = She's waiting for her new boyfriend outside the cinema.
+Warte bitte [x ich]! = Please wait for me!
+
+# sich freuen (Zukunft) | auf | akk | A2 | verb | to look forward to | über für an
+! auf = es kommt noch (Zukunft) · über = es ist schon da
+Die Kinder freuen sich schon [p die Ferien]. = The children are already looking forward to the holidays.
+Ich freue mich [n das nächst Wochenende]. = I'm looking forward to next weekend.
+Freust du dich [m dein erst Arbeitstag] morgen? = Are you looking forward to your first day at work tomorrow?
+
+# sich freuen (jetzt/Vergangenheit) | über | akk | A2 | verb | to be happy about | auf für an
+! über = es ist schon da · auf = es kommt noch (Zukunft)
+Danke! Ich freue mich sehr [n das schön Geschenk]. = Thank you! I'm very happy about the lovely present.
+Sie hat sich gestern [m dein Anruf] gefreut. = She was happy about your call yesterday.
+Er freut sich [f die gut Note], die er bekommen hat. = He's happy about the good grade he got.
+
+# denken | an | akk | A2 | verb | to think of | auf für in
+Ich denke oft [f meine Familie] in Brasilien. = I often think of my family in Brazil.
+Denk bitte [m der Schlüssel]! = Please remember the key!
+Er denkt immer nur [n sein eigen Geld]. = He only ever thinks of his own money.
+Denkst du manchmal [x ich]? = Do you sometimes think of me?
+
+# sprechen (Thema) | über | akk | A2 | verb | to talk about | an auf für
+Wir sprechen heute [f die neu Wohnung]. = Today we're talking about the new flat.
+Mein Chef spricht nicht gern [n das Problem]. = My boss doesn't like talking about the problem.
+Habt ihr [m der Urlaub] gesprochen? = Did you talk about the holiday?
+
+# sich interessieren | für | akk | A2 | verb | to be interested in | an in über
+Ich interessiere mich [f die deutsch Geschichte]. = I'm interested in German history.
+Interessierst du dich [m dieser Kurs]? = Are you interested in this course?
+Meine Tochter interessiert sich nicht [n mein alt Auto]. = My daughter isn't interested in my old car.
+
+# sich kümmern | um | akk | A2 | verb | to take care of | für über an
+Wer kümmert sich [m der Hund]? = Who takes care of the dog?
+Am Wochenende kümmert sie sich [f ihre krank Mutter]. = At the weekend she looks after her sick mother.
+Ich kümmere mich [p die Kinder]. = I'll take care of the children.
+
+# sich bewerben | um | akk | B1 | verb | to apply for | für zu nach
+! sich bewerben um + Stelle · sich bewerben bei + Firma. Man hört auch „auf eine Stelle“.
+Sie bewirbt sich [f eine neu Stelle]. = She's applying for a new job.
+Ich habe mich [m ein Praktikumsplatz] beworben. = I applied for an internship place.
+Er bewirbt sich [n ein Stipendium]. = He's applying for a scholarship.
+
+# bitten | um | akk | A2 | verb | to ask for (request) | für nach auf
+! bitten um = etwas haben wollen · fragen nach = eine Information wollen
+Darf ich Sie [m ein klein Gefallen] bitten? = May I ask you for a small favour?
+Sie bittet ihren Bruder [f seine Hilfe]. = She asks her brother for his help.
+Wir bitten Sie [n Ihr Verständnis]. = We ask for your understanding.
+
+# sich ärgern | über | akk | A2 | verb | to be annoyed about | auf für um
+Ich ärgere mich [m der laut Nachbar/Nachbarn]. = I'm annoyed about the noisy neighbour.
+Sie ärgert sich [f die Verspätung]. = She's annoyed about the delay.
+Wir haben uns [n das schlecht Essen] geärgert. = We were annoyed about the bad food.
+
+# sich erinnern | an | akk | B1 | verb | to remember | auf von über
+Erinnerst du dich [m unser erst Urlaub]? = Do you remember our first holiday?
+Ich erinnere mich gern [f die Schulzeit]. = I like remembering my school days.
+Er erinnert sich nicht mehr [x ich]. = He doesn't remember me any more.
+Sie erinnert sich noch gut [n das alt Haus]. = She still remembers the old house well.
+
+# sich gewöhnen | an | akk | B1 | verb | to get used to | auf mit zu
+Ich habe mich [n das kalt Wetter] gewöhnt. = I've got used to the cold weather.
+Man gewöhnt sich langsam [m der Lärm]. = You slowly get used to the noise.
+Sie muss sich erst [f die neu Arbeit] gewöhnen. = She still has to get used to the new job.
+
+# glauben | an | akk | B1 | verb | to believe in | auf in für
+Die Kinder glauben noch [m der Weihnachtsmann]. = The children still believe in Father Christmas.
+Ich glaube [x du]! = I believe in you!
+Viele Menschen glauben [f die groß Liebe]. = Many people believe in true love.
+
+# schreiben (E-Mail, Brief) | an | akk | A2 | verb | to write to | auf zu nach
+Ich schreibe eine E-Mail [m mein Chef]. = I'm writing an email to my boss.
+Sie schreibt einen Brief [f ihre Oma]. = She's writing a letter to her grandma.
+Schreib bitte eine Nachricht [n das ganz Team]. = Please write a message to the whole team.
+
+# achten | auf | akk | B1 | verb | to pay attention to | an für über
+Achten Sie bitte [m der Verkehr]! = Please pay attention to the traffic!
+Beim Schreiben achte ich [f die Grammatik]. = When writing, I pay attention to the grammar.
+Er achtet sehr [n sein Gewicht]. = He watches his weight closely.
+
+# aufpassen | auf | akk | A2 | verb | to look after, watch | für um an
+Kannst du kurz [m mein Koffer] aufpassen? = Can you watch my suitcase for a moment?
+Die Oma passt heute [p die Kinder] auf. = Grandma is looking after the children today.
+Pass gut [x du] auf! = Take good care of yourself!
+
+# antworten | auf | akk | A2 | verb | to answer, reply to | an zu für
+! antworten auf + Sache, aber: antworten + Dativ (Person): „Ich antworte dir.“
+Bitte antworten Sie [f diese E-Mail]. = Please reply to this email.
+Er antwortet nicht [m mein Brief]. = He doesn't reply to my letter.
+Ich habe schon [n das Schreiben] vom Amt geantwortet. = I've already replied to the letter from the authorities.
+
+# verzichten | auf | akk | B1 | verb | to do without | ohne über von
+Sie verzichtet [m der Nachtisch]. = She's skipping dessert.
+Ich kann nicht [n mein Handy] verzichten. = I can't do without my mobile.
+Seit Januar verzichten wir [f die täglich Cola]. = We've been doing without our daily cola since January.
+
+# sich vorbereiten | auf | akk | B1 | verb | to prepare for | zu über an
+Ich bereite mich [f die Prüfung] vor. = I'm preparing for the exam.
+Sie bereitet sich [m der Einbürgerungstest] vor. = She's preparing for the citizenship test.
+Wir bereiten uns [n ein wichtig Gespräch] vor. = We're preparing for an important conversation.
+
+# sich konzentrieren | auf | akk | B1 | verb | to concentrate on | an für über
+Ich kann mich nicht [m der Text] konzentrieren. = I can't concentrate on the text.
+Konzentrier dich [f deine Aufgabe]! = Concentrate on your task!
+Er konzentriert sich ganz [n das Spiel]. = He's concentrating fully on the game.
+
+# sich verlassen | auf | akk | B1 | verb | to rely on | an für über
+Du kannst dich immer [x ich] verlassen. = You can always rely on me.
+Ich verlasse mich [m mein best Freund]. = I rely on my best friend.
+Verlass dich nicht [f die Wettervorhersage]! = Don't rely on the weather forecast!
+
+# hoffen | auf | akk | B1 | verb | to hope for | für an nach
+Alle hoffen [n ein gut Ergebnis]. = Everyone is hoping for a good result.
+Wir hoffen [m ein warm Sommer]. = We're hoping for a warm summer.
+Er hofft [f eine schnell Antwort]. = He's hoping for a quick answer.
+
+# reagieren | auf | akk | B1 | verb | to react to | an über für
+Wie hat sie [f die Nachricht] reagiert? = How did she react to the news?
+Der Chef reagiert nicht [m mein Vorschlag]. = The boss isn't reacting to my suggestion.
+Er reagiert allergisch [n dieses Medikament]. = He has an allergic reaction to this medicine.
+
+# sich beschweren (Grund) | über | akk | B1 | verb | to complain about | für auf an
+! sich beschweren bei + Person, über + Grund
+Die Nachbarin beschwert sich [f die laut Musik]. = The neighbour is complaining about the loud music.
+Der Gast beschwert sich [m der unfreundlich Kellner]. = The guest is complaining about the unfriendly waiter.
+Ich möchte mich [n das Zimmer] beschweren. = I'd like to complain about the room.
+
+# lachen | über | akk | A2 | verb | to laugh about | an auf für
+Alle lachen [m der gut Witz]. = Everyone is laughing at the good joke.
+Wir haben [f die lustig Geschichte] gelacht. = We laughed about the funny story.
+Lachst du [x ich]? = Are you laughing at me?
+
+# nachdenken | über | akk | B1 | verb | to think about, reflect on | an auf um
+! nachdenken über, aber: denken an
+Ich muss noch [n das Angebot] nachdenken. = I still have to think about the offer.
+Sie denkt [f ihre Zukunft] nach. = She's thinking about her future.
+Hast du [m mein Vorschlag] nachgedacht? = Have you thought about my suggestion?
+
+# diskutieren | über | akk | B1 | verb | to discuss | an auf für
+Wir diskutieren [m der neu Plan]. = We're discussing the new plan.
+Sie diskutieren stundenlang [f die Politik] der Regierung. = They discuss the government's policies for hours.
+Im Kurs haben wir [n ein aktuell Thema] diskutiert. = We discussed a current topic in class.
+
+# sich informieren | über | akk | B1 | verb | to find out about | an auf für
+Ich informiere mich [m der Sprachkurs]. = I'm finding out about the language course.
+Informieren Sie sich [f unsere neu App]! = Find out about our new app!
+Er informiert sich im Internet [n das Studium] in Berlin. = He's finding out online about studying in Berlin.
+
+# danken | für | akk | A2 | verb | to thank for | über um auf
+! danken + Dativ (Person) + für + Akkusativ (Sache)
+Ich danke dir [f deine Hilfe]. = I thank you for your help.
+Wir danken Ihnen [m der nett Abend]. = We thank you for the lovely evening.
+Sie dankt ihm [n das Geschenk]. = She thanks him for the present.
+
+# sich entschuldigen (Grund) | für | akk | A2 | verb | to apologise for | über um auf
+! sich entschuldigen bei + Person, für + Grund
+Ich entschuldige mich [f die Verspätung]. = I apologise for the delay.
+Er entschuldigt sich [m sein Fehler]. = He apologises for his mistake.
+Sie hat sich [n ihr Verhalten] entschuldigt. = She apologised for her behaviour.
+
+# sich entscheiden | für | akk | B1 | verb | to decide on, choose | auf um an
+Ich habe mich [m der blau Pullover] entschieden. = I decided on the blue jumper.
+Sie entscheidet sich [f die klein Wohnung]. = She's choosing the small flat.
+Wir haben uns [n das günstig Angebot] entschieden. = We went for the cheap offer.
+
+# sorgen | für | akk | B1 | verb | to provide for, ensure | über auf an
+Der DJ sorgt [f eine gut Stimmung]. = The DJ makes sure there's a good atmosphere.
+Sie sorgt allein [m ihr klein Sohn]. = She provides for her little son on her own.
+Ich sorge [n das Essen]. = I'll take care of the food.
+
+# ausgeben (Geld) | für | akk | A2 | verb | to spend on | auf über um
+Er gibt viel Geld [n sein Auto] aus. = He spends a lot of money on his car.
+Wie viel gibst du [f die Miete] aus? = How much do you spend on rent?
+Sie hat 50 Euro [m ein neu Rucksack] ausgegeben. = She spent 50 euros on a new backpack.
+
+# kämpfen (Ziel) | für | akk | B1 | verb | to fight for | auf an zu
+Sie kämpft [f eine besser Zukunft]. = She's fighting for a better future.
+Die Gewerkschaft kämpft [m ein höher Lohn]. = The union is fighting for a higher wage.
+Er kämpft [n sein Recht]. = He's fighting for his right.
+
+# protestieren | gegen | akk | B1 | verb | to protest against | an auf mit
+Tausende protestieren [m der Krieg]. = Thousands are protesting against the war.
+Die Studenten protestieren [f die neu Regel]. = The students are protesting against the new rule.
+Viele haben [n das Gesetz] protestiert. = Many protested against the law.
+
+# sich verlieben | in | akk | B1 | verb | to fall in love with | an mit für
+! In wen? → Akkusativ. Nicht „mit“!
+Er hat sich [f seine Kollegin] verliebt. = He has fallen in love with his colleague.
+Ich habe mich sofort [m dieser schön Ort] verliebt. = I fell in love with this beautiful place straight away.
+Sie hat sich [x er] verliebt. = She has fallen in love with him.
+
+# es geht (Thema) | um | akk | B1 | verb | to be about | über an für
+In dem Film geht es [m ein jung Mann]. = The film is about a young man.
+Worum geht es? – Es geht [n dein Geld]. = What's it about? – It's about your money.
+Es geht [f die Gesundheit]. = It's about health.
+
+# grenzen | an | akk | B2 | verb | to border on | zu mit auf
+Der Garten grenzt [m ein groß Wald]. = The garden borders on a large forest.
+Das Grundstück grenzt [f die Straße]. = The plot borders on the road.
+Unser Haus grenzt [n das Feld]. = Our house borders on the field.
+
+# verweisen | auf | akk | B2 | verb | to refer to | über an für
+Der Autor verweist [f eine neu Studie]. = The author refers to a new study.
+Sie verweist [m der erst Absatz]. = She refers to the first paragraph.
+Der Beamte verweist [n das Gesetz]. = The official refers to the law.
+
+# verfügen | über | akk | B2 | verb | to have at one's disposal | auf mit an
+Das Hotel verfügt [m ein groß Pool]. = The hotel has a large pool.
+Sie verfügt [f eine gut Ausbildung]. = She has a good professional training.
+Die Firma verfügt [n ein eigen Labor]. = The company has its own laboratory.
+
+# sich einstellen | auf | akk | B2 | verb | to adjust to, prepare for | an über für
+Wir müssen uns [m ein hart Winter] einstellen. = We have to prepare for a hard winter.
+Stell dich [f eine lang Wartezeit] ein! = Be prepared for a long wait!
+Die Schule stellt sich [n das neu System] ein. = The school is adjusting to the new system.
+
+# bestehen (darauf beharren) | auf | dat | B2 | verb | to insist on | über für an
+! bestehen auf + Dativ = darauf beharren · bestehen aus + Dativ = zusammengesetzt sein aus
+Ich bestehe [f eine schriftlich Antwort]. = I insist on a written answer.
+Der Kunde besteht [m sein Rabatt]. = The customer insists on his discount.
+Sie besteht [n ihr Recht]. = She insists on her right.
+
+// ───────────── Verben + Dativ ─────────────
+
+# teilnehmen | an | dat | B1 | verb | to take part in | bei in mit
+Ich nehme [m der Deutschkurs] teil. = I'm taking part in the German course.
+Nehmen Sie auch [f die Besprechung] teil? = Are you also taking part in the meeting?
+Zwanzig Leute haben [n das Seminar] teilgenommen. = Twenty people took part in the seminar.
+
+# arbeiten (Projekt) | an | dat | B1 | verb | to work on | auf um von
+Sie arbeitet [n ein neu Projekt]. = She's working on a new project.
+Ich arbeite gerade [f meine Präsentation]. = I'm working on my presentation right now.
+Er arbeitet seit Jahren [m sein erst Roman]. = He's been working on his first novel for years.
+
+# leiden (Krankheit) | an | dat | B2 | verb | to suffer from (illness) | von mit für
+! leiden an + Krankheit · leiden unter + Situation (Stress, Lärm)
+Er leidet [f eine schwer Krankheit]. = He suffers from a serious illness.
+Mein Opa leidet [f eine chronisch Bronchitis]. = My grandpa suffers from chronic bronchitis.
+Sie leidet [n ein selten Syndrom]. = She suffers from a rare syndrome.
+
+# leiden (Situation) | unter | dat | B1 | verb | to suffer from (a situation) | von über für
+! leiden unter + Situation · leiden an + Krankheit
+Viele leiden [m der groß Stress] im Büro. = Many suffer from the great stress at the office.
+Wir leiden [f die Hitze]. = We're suffering from the heat.
+Sie leidet [n das schlecht Klima] im Team. = She suffers from the bad atmosphere in the team.
+
+# zweifeln | an | dat | B2 | verb | to doubt | über auf von
+Ich zweifle [f seine Ehrlichkeit]. = I doubt his honesty.
+Sie zweifelt [m der Erfolg] des Projekts. = She doubts the success of the project.
+Zweifelst du [x ich]? = Do you doubt me?
+
+# liegen (Grund) | an | dat | B1 | verb | to be due to | von für über
+Das liegt [n das schlecht Wetter]. = That's due to the bad weather.
+Es liegt nicht [x du]. = It's not because of you.
+Die Verspätung liegt [f eine technisch Störung]. = The delay is due to a technical fault.
+
+# sterben | an | dat | B2 | verb | to die of | von über mit
+Er starb [m ein Herzinfarkt]. = He died of a heart attack.
+Sie ist [f eine schwer Grippe] gestorben. = She died of a severe flu.
+Niemand stirbt [n ein gebrochen Herz]. = Nobody dies of a broken heart.
+
+# Angst haben | vor | dat | A2 | nomen | to be afraid of | von für über
+! „Angst um“ + Akkusativ = man macht sich Sorgen um jemanden
+Das Kind hat Angst [m der groß Hund]. = The child is afraid of the big dog.
+Ich habe Angst [f die Prüfung]. = I'm afraid of the exam.
+Hast du Angst [x ich]? = Are you afraid of me?
+Meine Schwester hat Angst [p groß Spinnen]. = My sister is afraid of big spiders.
+
+# warnen | vor | dat | B1 | verb | to warn about | von über für
+Die Polizei warnt [m ein stark Sturm]. = The police are warning of a strong storm.
+Ich habe dich [f diese Firma] gewarnt! = I warned you about this company!
+Das Schild warnt [n das glatt Eis]. = The sign warns about the slippery ice.
+
+# schützen | vor | dat | B1 | verb | to protect from | von mit für
+Die Creme schützt [f die stark Sonne]. = The cream protects from the strong sun.
+Eine Mütze schützt [m der kalt Wind]. = A hat protects from the cold wind.
+Impfen schützt [p viele Krankheiten]. = Vaccination protects from many illnesses.
+
+# fliehen | vor | dat | B2 | verb | to flee from | bei über für
+Die Familie floh [m der Krieg]. = The family fled from the war.
+Tausende fliehen [f die Gewalt]. = Thousands are fleeing from the violence.
+Die Leute fliehen [n das Hochwasser]. = People are fleeing from the flood.
+
+# träumen | von | dat | B1 | verb | to dream of | über an für
+Ich träume [n ein eigen Haus]. = I dream of a house of my own.
+Er träumt [f eine lang Reise]. = He dreams of a long journey.
+Ich habe heute Nacht [x du] geträumt. = I dreamt about you last night.
+
+# erzählen | von | dat | A2 | verb | to tell about | an für auf
+! „erzählen über“ + Akkusativ ist auch möglich
+Erzähl mir [m dein Urlaub]! = Tell me about your holiday!
+Sie erzählt oft [f ihre Heimat]. = She often talks about her home country.
+Er hat uns [n sein neu Leben] erzählt. = He told us about his new life.
+
+# abhängen | von | dat | B1 | verb | to depend on | an auf über
+Das hängt [n das Wetter] ab. = That depends on the weather.
+Der Preis hängt [f die Größe] ab. = The price depends on the size.
+Alles hängt [m der Chef] ab. = Everything depends on the boss.
+
+# sich verabschieden | von | dat | B1 | verb | to say goodbye to | an zu mit
+Ich möchte mich [x Sie] verabschieden. = I'd like to say goodbye to you.
+Sie verabschiedet sich [m ihr Kollege/Kollegen]. = She says goodbye to her colleague.
+Wir verabschieden uns [f die ganz Familie]. = We're saying goodbye to the whole family.
+
+# sich erholen | von | dat | B1 | verb | to recover from | über an für
+Ich erhole mich [f die anstrengend Woche]. = I'm recovering from the exhausting week.
+Er hat sich gut [m der Unfall] erholt. = He has recovered well from the accident.
+Wir müssen uns erst [n das lang Training] erholen. = We first have to recover from the long training session.
+
+# überzeugen | von | dat | B2 | verb | to convince of | über an für
+Sie hat mich [f ihre Idee] überzeugt. = She convinced me of her idea.
+Er überzeugt die Chefin [m sein Plan]. = He convinces the boss of his plan.
+Ich will dich [n das Gegenteil] überzeugen. = I want to convince you of the opposite.
+
+# sich trennen | von | dat | B1 | verb | to split up with, part with | mit aus für
+! Nicht „mit“: sich trennen VON jemandem
+Sie hat sich [m ihr Mann] getrennt. = She has separated from her husband.
+Er trennt sich [f seine Freundin]. = He's splitting up with his girlfriend.
+Ich kann mich nicht [n mein alt Sofa] trennen. = I can't part with my old sofa.
+
+# anfangen | mit | dat | A2 | verb | to begin with, start | an für auf
+Wir fangen jetzt [m der Unterricht] an. = We're starting the lesson now.
+Wann fängst du [f die neu Arbeit] an? = When do you start the new job?
+Ich fange [n das Kochen] an. = I'm starting the cooking.
+
+# aufhören | mit | dat | A2 | verb | to stop | von an für
+Hör bitte [m der Lärm] auf! = Please stop the noise!
+Ich höre um fünf [f die Arbeit] auf. = I stop work at five.
+Er hat [n das Rauchen] aufgehört. = He has stopped smoking.
+
+# telefonieren | mit | dat | A2 | verb | to talk on the phone with | zu an für
+! telefonieren mit + Dativ, aber: anrufen + Akkusativ ohne Präposition
+Ich telefoniere jeden Tag [f meine Mutter]. = I talk to my mother on the phone every day.
+Sie telefoniert gerade [m ein wichtig Kunde/Kunden]. = She's on the phone with an important customer.
+Hast du [x er] telefoniert? = Did you talk to him on the phone?
+
+# sich treffen | mit | dat | A2 | verb | to meet up with | zu an für
+Ich treffe mich heute [p meine Freunde/Freunden]. = I'm meeting up with my friends today.
+Sie trifft sich [m ihr alt Lehrer]. = She's meeting up with her old teacher.
+Wir treffen uns am Samstag [x sie]. = We're meeting up with her on Saturday.
+
+# sich beschäftigen | mit | dat | B1 | verb | to deal with, occupy oneself with | über an für
+Ich beschäftige mich gern [f modern Kunst]. = I like spending time on modern art.
+Das Buch beschäftigt sich [n ein schwierig Thema]. = The book deals with a difficult topic.
+Sie beschäftigt sich [m der Umweltschutz]. = She's involved with environmental protection.
+
+# rechnen | mit | dat | B1 | verb | to expect, reckon with | auf an über
+Wir rechnen [m ein lang Stau]. = We're expecting a long traffic jam.
+Ich habe nicht [f deine Hilfe] gerechnet. = I didn't expect your help.
+Rechnen Sie [n ein schlecht Ergebnis]? = Are you expecting a bad result?
+
+# vergleichen | mit | dat | B1 | verb | to compare with | an für auf
+Vergleich dich nicht [p die ander Leute/Leuten]! = Don't compare yourself with other people!
+Er vergleicht das neue Handy [n das alt Modell]. = He compares the new mobile with the old model.
+Man kann Berlin nicht [f meine Heimatstadt] vergleichen. = You can't compare Berlin with my home town.
+
+# sich verstehen | mit | dat | B1 | verb | to get along with | zu an für
+Verstehst du dich gut [p deine Kollegen]? = Do you get along well with your colleagues?
+Ich verstehe mich super [f meine Chefin]. = I get along great with my boss.
+Er versteht sich nicht [m sein Bruder]. = He doesn't get along with his brother.
+
+# einverstanden sein | mit | dat | B1 | adjektiv | to agree with | für über an
+Ich bin [m dein Plan] einverstanden. = I agree with your plan.
+Sind Sie [f diese Lösung] einverstanden? = Do you agree with this solution?
+Sie ist nicht [n das Ergebnis] einverstanden. = She doesn't agree with the result.
+
+# fragen | nach | dat | A2 | verb | to ask about, ask for | für um auf
+! fragen nach = Information · bitten um = etwas haben wollen
+Ein Tourist fragt [m der Weg]. = A tourist is asking the way.
+Sie fragt [f die Uhrzeit]. = She's asking the time.
+Der Kunde fragt [n ein ander Modell]. = The customer is asking about another model.
+Hat jemand [x ich] gefragt? = Did anyone ask for me?
+
+# suchen | nach | dat | B1 | verb | to search for | auf über an
+Die Polizei sucht [m der Täter]. = The police are searching for the culprit.
+Wir suchen [f eine besser Lösung]. = We're searching for a better solution.
+Sie sucht [n ihr Handy]. = She's searching for her mobile.
+
+# riechen | nach | dat | B1 | verb | to smell of | von mit an
+Hier riecht es [m frisch Kaffee]. = It smells of fresh coffee here.
+Die Küche riecht [f heiß Suppe]. = The kitchen smells of hot soup.
+Der Garten riecht [n nass Gras]. = The garden smells of wet grass.
+
+# sich sehnen | nach | dat | B2 | verb | to long for | auf an für
+Ich sehne mich [f meine alt Heimat]. = I long for my old home.
+Er sehnt sich [m ein ruhig Abend]. = He longs for a quiet evening.
+Sie sehnt sich [n das Meer]. = She longs for the sea.
+
+# sich erkundigen | nach | dat | B1 | verb | to enquire about | um auf für
+Ich möchte mich [m der Preis] erkundigen. = I'd like to enquire about the price.
+Sie erkundigt sich [f die nächst Verbindung]. = She's enquiring about the next connection.
+Er hat sich [n dein Befinden] erkundigt. = He asked how you were feeling.
+
+# gehören | zu | dat | B1 | verb | to belong to, be part of | an bei für
+! gehören zu = Teil einer Gruppe · gehören + Dativ (ohne zu) = Besitz: „Das gehört mir.“
+Sie gehört [f unsere Gruppe]. = She's part of our group.
+Ein Computer gehört [m jeder modern Arbeitsplatz]. = A computer is part of every modern workplace.
+Er gehört seit Mai [n das Team]. = He's been part of the team since May.
+
+# einladen | zu | dat | A2 | verb | to invite to | für an nach
+! Einladen zu + Feier, Essen, Kaffee …
+Ich lade dich [f meine Party] ein. = I'm inviting you to my party.
+Sie hat uns [m ihr Geburtstag] eingeladen. = She invited us to her birthday.
+Darf ich Sie [n ein klein Essen] einladen? = May I invite you to a small meal?
+
+# gratulieren | zu | dat | A2 | verb | to congratulate on | für auf an
+Ich gratuliere dir [m der Geburtstag]. = Happy birthday to you.
+Wir gratulieren euch [f die Hochzeit]. = We congratulate you on your wedding.
+Er gratuliert ihr [n das bestanden Examen]. = He congratulates her on passing the exam.
+
+# passen | zu | dat | B1 | verb | to go with, suit | mit an auf
+Die Schuhe passen gut [n das rot Kleid]. = The shoes go well with the red dress.
+Der Wein passt nicht [m der Fisch]. = The wine doesn't go with the fish.
+Du passt [x ich]. = You and I are a good match.
+
+# führen | zu | dat | B2 | verb | to lead to | an auf für
+Der Fehler führt [n ein groß Problem]. = The mistake leads to a big problem.
+Stress führt oft [m schlecht Schlaf]. = Stress often leads to poor sleep.
+Das führte [f eine heftig Diskussion]. = That led to a heated discussion.
+
+# bestehen (Material, Teile) | aus | dat | B1 | verb | to consist of | von in für
+! bestehen aus = zusammengesetzt sein aus · bestehen auf = darauf beharren
+Die Prüfung besteht [m ein schriftlich Teil] und einem Gespräch. = The exam consists of a written part and an interview.
+Der Tisch besteht [n hart Holz]. = The table is made of hard wood.
+Das Team besteht [f eine klein Gruppe]. = The team consists of a small group.
+
+# sich beschweren (Person) | bei | dat | B1 | verb | to complain to | zu an für
+! sich beschweren bei + Person, über + Grund
+Ich beschwere mich [m der Vermieter]. = I'm complaining to the landlord.
+Sie hat sich [f die Chefin] beschwert. = She complained to the boss.
+Beschweren Sie sich bitte [n das zuständig Amt]! = Please complain to the office in charge!
+
+# sich entschuldigen (Person) | bei | dat | A2 | verb | to apologise to | zu an für
+! sich entschuldigen bei + Person, für + Grund
+Du musst dich [f deine Schwester] entschuldigen. = You have to apologise to your sister.
+Er entschuldigt sich [m sein Lehrer]. = He apologises to his teacher.
+Ich möchte mich [x du] entschuldigen. = I'd like to apologise to you.
+
+# helfen | bei | dat | A2 | verb | to help with | für an zu
+! helfen + Dativ (Person) + bei + Dativ (Sache); umgangssprachlich auch „mit“
+Kannst du mir [m der Umzug] helfen? = Can you help me with the move?
+Ich helfe dir [f die Hausaufgabe]. = I'll help you with the homework.
+Er hilft seiner Frau [n das Kochen]. = He's helping his wife with the cooking.
+
+// ───────────── Nomen + Präposition ─────────────
+
+# Lust haben | auf | akk | A2 | nomen | to feel like (having) | für an über
+Hast du Lust [n ein kalt Bier]? = Do you feel like a cold beer?
+Ich habe Lust [f eine warm Suppe]. = I feel like a warm soup.
+Wir haben Lust [m ein lang Spaziergang]. = We feel like a long walk.
+
+# Interesse haben | an | dat | B1 | nomen | to have an interest in | über auf in
+! Interesse AN + Dativ, aber: sich interessieren FÜR + Akkusativ
+Ich habe Interesse [f die Wohnung]. = I'm interested in the flat.
+Er hat kein Interesse [m der Job]. = He has no interest in the job.
+Haben Sie Interesse [n unser neu Angebot]? = Are you interested in our new offer?
+
+# Einfluss haben | auf | akk | B2 | nomen | to have an influence on | über an für
+Das Wetter hat Einfluss [f meine Laune]. = The weather influences my mood.
+Er hat großen Einfluss [m sein Sohn]. = He has a great influence on his son.
+Die Medien haben Einfluss [n unser Denken]. = The media influence our thinking.
+
+# Antwort | auf | akk | A2 | nomen | answer to | zu für an
+Ich kenne die Antwort [f deine Frage]. = I know the answer to your question.
+Das ist die Antwort [m mein Brief]. = That's the answer to my letter.
+Es gibt keine einfache Antwort [n dieses Problem]. = There's no simple answer to this problem.
+
+# Kontakt haben | zu | dat | B1 | nomen | to have contact with | an für bei
+! „Kontakt mit“ ist auch richtig
+Hast du noch Kontakt [f deine alt Schule]? = Are you still in contact with your old school?
+Ich habe wenig Kontakt [m mein Nachbar/Nachbarn]. = I have little contact with my neighbour.
+Wir haben guten Kontakt [n das ganz Team]. = We have good contact with the whole team.
+
+# Bescheid wissen | über | akk | B1 | nomen | to know about | an für auf
+Weißt du [m der neu Termin] Bescheid? = Do you know about the new appointment?
+Sie weiß [f die Situation] Bescheid. = She knows about the situation.
+Er weiß gut [n das Thema] Bescheid. = He knows the topic well.
+
+# Erfahrung haben | mit | dat | B1 | nomen | to have experience with | an für zu
+Haben Sie Erfahrung [m dieser Computer]? = Do you have experience with this computer?
+Ich habe viel Erfahrung [p klein Kinder/Kindern]. = I have a lot of experience with small children.
+Sie hat keine Erfahrung [f diese Arbeit]. = She has no experience with this work.
+
+# Teil sein | von | dat | B1 | nomen | to be part of | aus an zu
+Musik ist Teil [n mein Leben]. = Music is part of my life.
+Du bist Teil [f unsere Familie]. = You're part of our family.
+Das ist nur ein Teil [m der Plan]. = That's only part of the plan.
+
+# sich Sorgen machen | um | akk | B1 | nomen | to worry about | für auf an
+! auch möglich: sich Sorgen machen über
+Ich mache mir Sorgen [m mein Vater]. = I'm worried about my father.
+Sie macht sich Sorgen [f ihre Gesundheit]. = She's worried about her health.
+Mach dir keine Sorgen [x ich]! = Don't worry about me!
+
+# Unterschied | zwischen | dat | B1 | nomen | difference between | von unter mit
+Was ist der Unterschied [p diese beid Wörter/Wörtern]? = What's the difference between these two words?
+Es gibt keinen Unterschied [p die neu Modelle/Modellen]. = There's no difference between the new models.
+Ich sehe den Unterschied [p die Farben] nicht. = I can't see the difference between the colours.
+
+// ───────────── Adjektiv + Präposition ─────────────
+
+# stolz | auf | akk | B1 | adjektiv | proud of | über an für
+Die Eltern sind stolz [f ihre Tochter]. = The parents are proud of their daughter.
+Ich bin stolz [x du]. = I'm proud of you.
+Er ist stolz [m sein groß Erfolg]. = He's proud of his great success.
+
+# zufrieden | mit | dat | A2 | adjektiv | satisfied with | für an auf
+Bist du [f deine Arbeit] zufrieden? = Are you happy with your job?
+Ich bin [m mein neu Laptop] zufrieden. = I'm happy with my new laptop.
+Der Gast ist [n das Zimmer] zufrieden. = The guest is satisfied with the room.
+
+# verheiratet | mit | dat | A2 | adjektiv | married to | zu an bei
+! Nicht „zu“ wie im Englischen „married to“
+Sie ist [m ein Arzt] verheiratet. = She's married to a doctor.
+Er ist [f meine Schwester] verheiratet. = He's married to my sister.
+Bist du noch [x sie] verheiratet? = Are you still married to her?
+
+# fertig | mit | dat | A2 | adjektiv | finished with | an von über
+Bist du [f die Hausaufgabe] fertig? = Have you finished the homework?
+Ich bin [m der Bericht] fertig. = I've finished the report.
+Seid ihr [n das Essen] fertig? = Have you finished eating?
+
+# böse, wütend | auf | akk | B1 | adjektiv | angry with | für an zu
+! wütend auf + Person · wütend über + Sache
+Bist du wütend [x ich]? = Are you angry with me?
+Sie ist wütend [m ihr klein Bruder]. = She's angry with her little brother.
+Er ist noch böse [f seine Freundin]. = He's still angry with his girlfriend.
+
+# neugierig | auf | akk | B1 | adjektiv | curious about | für an von
+Ich bin neugierig [f die neu Kollegin]. = I'm curious about the new colleague.
+Wir sind neugierig [m der Film]. = We're curious about the film.
+Bist du neugierig [n das Ergebnis]? = Are you curious about the result?
+
+# verantwortlich | für | akk | B1 | adjektiv | responsible for | über an um
+Wer ist [m dieser Fehler] verantwortlich? = Who is responsible for this mistake?
+Sie ist [f die ganz Abteilung] verantwortlich. = She's responsible for the whole department.
+Ich bin [n das Projekt] verantwortlich. = I'm responsible for the project.
+
+# abhängig | von | dat | B1 | adjektiv | dependent on | an auf über
+Viele sind [n ihr Handy] abhängig. = Many people are dependent on their mobile.
+Er ist finanziell [f seine Frau] abhängig. = He's financially dependent on his wife.
+Der Bauer ist [m der Regen] abhängig. = The farmer depends on the rain.
+
+# begeistert | von | dat | B1 | adjektiv | enthusiastic about | zu mit an
+Ich bin [m dieser Film] begeistert. = I'm thrilled by this film.
+Alle waren [f die Idee] begeistert. = Everyone loved the idea.
+Sie ist [n das Konzert] begeistert. = She's thrilled by the concert.
+
+# freundlich, nett | zu | dat | A2 | adjektiv | friendly, nice to | für auf an
+Sei bitte nett [f deine klein Schwester]! = Please be nice to your little sister!
+Der Arzt war sehr freundlich [x ich]. = The doctor was very friendly to me.
+Sie ist freundlich [m jeder Gast]. = She's friendly to every guest.
+
+# interessiert | an | dat | B2 | adjektiv | interested in | über auf mit
+! interessiert sein AN + Dativ, aber: sich interessieren FÜR + Akkusativ
+Wir sind [f eine langfristig Lösung] interessiert. = We're interested in a long-term solution.
+Der Käufer ist [n das Haus] interessiert. = The buyer is interested in the house.
+Er ist [m dieser Posten] interessiert. = He's interested in this position.
+
+# reich | an | dat | B2 | adjektiv | rich in | mit von auf
+Orangen sind reich [n wertvoll Vitamin C]. = Oranges are rich in valuable vitamin C.
+Das Land ist reich [p viele Rohstoffe/Rohstoffen]. = The country is rich in many raw materials.
+Nüsse sind reich [n gesund Fett]. = Nuts are rich in healthy fat.
+
+# allergisch | gegen | akk | B1 | adjektiv | allergic to | zu für an
+! allergisch sein gegen, aber: allergisch reagieren auf
+Ich bin allergisch [m dieser Käse]. = I'm allergic to this cheese.
+Er ist allergisch [f unsere Katze]. = He's allergic to our cat.
+Bist du allergisch [n dieses Medikament]? = Are you allergic to this medicine?
+
+# bekannt | für | akk | B1 | adjektiv | known for | mit an von
+Die Stadt ist [m ihr alt Dom] bekannt. = The city is known for its old cathedral.
+Italien ist [f seine gut Küche] bekannt. = Italy is known for its good food.
+Bayern ist [n sein Bier] bekannt. = Bavaria is known for its beer.
+
+// ───────────── Feste Präpositionen: immer Dativ ─────────────
+
+# mit | mit | dat | A1 | fest | with, by (transport) | für aus durch
+Ich fahre [m der Zug] nach Köln. = I'm going to Cologne by train.
+Sie wohnt [f ihre best Freundin] zusammen. = She lives together with her best friend.
+Er schneidet das Brot [n ein scharf Messer]. = He cuts the bread with a sharp knife.
+Kommst du [x wir] ins Kino? = Are you coming to the cinema with us?
+
+# bei | bei | dat | A2 | fest | at (person, company), near | zu mit nach
+! bei = Wo? (Person, Firma) · zu = Wohin?
+Ich war gestern [m der Arzt]. = I was at the doctor's yesterday.
+Sie arbeitet [f eine groß Bank]. = She works at a large bank.
+Er wohnt noch [p seine Eltern]. = He still lives with his parents.
+
+# zu | zu | dat | A1 | fest | to (person, place) | nach aus bei
+! zu = Wohin? (Person, Ort) · nach = Stadt/Land ohne Artikel · bei = Wo?
+Ich muss heute [m der Arzt]. = I have to go to the doctor's today.
+Wie komme ich [f die Post]? = How do I get to the post office?
+Wir gehen [n das Rathaus]. = We're going to the town hall.
+
+# nach (Zeit) | nach | dat | A2 | fest | after | seit zu aus
+Wir gehen [f die Arbeit] schwimmen. = We're going swimming after work.
+Was machst du [m der Kurs]? = What are you doing after the course?
+Ich schlafe [n das Essen] immer ein bisschen. = I always sleep a little after the meal.
+
+# seit | seit | dat | A2 | fest | since, for (time until now) | vor für von
+! seit = es dauert noch an (Präsens) · vor = ein Zeitpunkt in der Vergangenheit
+Ich lerne [m ein Monat] Deutsch. = I've been learning German for a month.
+Sie wohnt [f eine Woche] in Berlin. = She's been living in Berlin for a week.
+Er arbeitet [n ein halb Jahr] hier. = He's been working here for half a year.
+
+# von | von | dat | A2 | fest | from (person), of | aus bei nach
+Das Geschenk ist [m mein Bruder]. = The present is from my brother.
+Ich habe eine E-Mail [f meine Lehrerin] bekommen. = I got an email from my teacher.
+Das ist das Auto [p unsere neu Nachbarn]. = That's our new neighbours' car.
+
+# aus | aus | dat | A2 | fest | out of, from (origin) | von bei mit
+! aus = von innen nach außen, Herkunft · von = von einer Person, einem Punkt
+Er nimmt die Milch [m der Kühlschrank]. = He takes the milk out of the fridge.
+Sie kommt [f die Türkei]. = She comes from Turkey.
+Die Katze springt [n das Fenster]. = The cat jumps out of the window.
+
+# außer | außer | dat | B1 | fest | except | ohne für gegen
+Alle [x ich] sind müde. = Everyone except me is tired.
+Alle Gäste sind da, [m mein Onkel]. = All the guests are here except my uncle.
+Ich esse alles [n rot Fleisch]. = I eat everything except red meat.
+
+// ───────────── Feste Präpositionen: immer Akkusativ ─────────────
+
+# für | für | akk | A1 | fest | for | mit zu von
+Das Geschenk ist [m mein Vater]. = The present is for my father.
+Ich kaufe Blumen [f meine Mutter]. = I'm buying flowers for my mother.
+Ist der Brief [x ich]? = Is the letter for me?
+Wir brauchen einen Tisch [n das neu Büro]. = We need a table for the new office.
+
+# ohne | ohne | akk | A2 | fest | without | außer aus gegen
+Er geht nie [m sein Hund] spazieren. = He never goes for a walk without his dog.
+Ich kann [f meine Brille] nichts sehen. = I can't see anything without my glasses.
+Geh nicht [x ich]! = Don't go without me!
+Sie fährt [n ihr Handy] in den Urlaub. = She's going on holiday without her mobile.
+
+# gegen | gegen | akk | A2 | fest | against | mit für zu
+Das Auto ist [m ein Baum] gefahren. = The car drove into a tree.
+Hast du etwas [f die Erkältung]? = Do you have anything for the cold?
+Wir spielen morgen [n das best Team]. = We're playing against the best team tomorrow.
+
+# um | um | akk | A2 | fest | around | an gegen mit
+Wir sitzen [m der Tisch] herum. = We're sitting around the table.
+Die Bank ist gleich [f die Ecke]. = The bank is just around the corner.
+Sie laufen [n das Haus]. = They're running around the house.
+
+# durch | durch | akk | A2 | fest | through | mit um zu
+Wir gehen [m der Park]. = We're walking through the park.
+Er reist [f die ganz Welt]. = He's travelling all over the world.
+Sie schaut [n das Fenster]. = She's looking through the window.
+
+// ───────────── Feste Präpositionen: Genitiv ─────────────
+
+# wegen | wegen | gen | B1 | fest | because of | trotz während statt
+! Umgangssprachlich auch mit Dativ („wegen dem Regen“), in der Prüfung: Genitiv
+Wir bleiben [m der stark Regen/Regens] zu Hause. = We're staying at home because of the heavy rain.
+Sie ist [f ihre krank Tochter] nicht gekommen. = She didn't come because of her sick daughter.
+Das Fest fällt [n das schlecht Wetter/Wetters] aus. = The party is cancelled because of the bad weather.
+
+# trotz | trotz | gen | B1 | fest | despite | wegen während statt
+Er geht [m der stark Schnee/Schnees] joggen. = He's going jogging despite the heavy snow.
+Sie arbeitet [f ihre Erkältung]. = She's working despite her cold.
+Wir baden [n das kalt Wasser/Wassers]. = We're swimming despite the cold water.
+
+# während | während | gen | B1 | fest | during | wegen trotz statt
+Man darf [m der Unterricht/Unterrichts] nicht telefonieren. = You're not allowed to phone during the lesson.
+Wir haben uns [f die Pause] unterhalten. = We chatted during the break.
+Er ist [n das Konzert/Konzerts] eingeschlafen. = He fell asleep during the concert.
+
+# statt | statt | gen | B1 | fest | instead of | wegen trotz während
+! statt = anstatt
+Ich nehme [m der Bus/Busses] das Fahrrad. = I'm taking the bike instead of the bus.
+Sie kauft [f eine neu Lampe] eine Pflanze. = She's buying a plant instead of a new lamp.
+Er trinkt [n sein täglich Bier/Bieres] jetzt Tee. = He now drinks tea instead of his daily beer.
+
+// ───────────── Wechselpräpositionen: Paare Zustand/Bewegung ─────────────
+
+# liegen | - | dat | A2 | wechsel | to lie, be lying | wo
+! liegen (lag, gelegen) = Zustand → Wo? · legen (legte, gelegt) = Bewegung → Wohin?
+Das Buch liegt [auf m der Tisch]. = The book is lying on the table.
+Die Katze liegt [unter n das alt Sofa]. = The cat is lying under the old sofa.
+Dein Handy liegt [in f die Küche]. = Your mobile is in the kitchen.
+
+# legen | - | akk | A2 | wechsel | to lay, put (flat) | wohin
+! legen (legte, gelegt) = Bewegung → Wohin? · liegen (lag, gelegen) = Zustand → Wo?
+Ich lege das Buch [auf m der Tisch]. = I'm putting the book on the table.
+Leg die Jacke bitte [auf n das Bett]! = Please put the jacket on the bed!
+Er legt den Brief [in f die ober Schublade]. = He puts the letter in the top drawer.
+
+# stehen | - | dat | A2 | wechsel | to stand, be standing | wo
+! stehen (stand, gestanden) = Zustand → Wo? · stellen (stellte, gestellt) = Bewegung → Wohin?
+Das Auto steht [vor n das Haus]. = The car is outside the house.
+Die Flasche steht [in m der Kühlschrank]. = The bottle is in the fridge.
+Ein Mann steht [an f die Tür]. = A man is standing at the door.
+
+# stellen | - | akk | A2 | wechsel | to put (upright) | wohin
+! stellen (stellte, gestellt) = Bewegung → Wohin? · stehen (stand, gestanden) = Zustand → Wo?
+Stell die Flasche [in m der Kühlschrank]! = Put the bottle in the fridge!
+Ich stelle die Lampe [neben n das Bett]. = I'm putting the lamp next to the bed.
+Wir stellen den Schrank [an f die weiß Wand]. = We're putting the wardrobe against the white wall.
+
+# sitzen | - | dat | A2 | wechsel | to sit, be sitting | wo
+! sitzen (saß, gesessen) = Zustand → Wo? · sich setzen (setzte, gesetzt) = Bewegung → Wohin?
+Die Kinder sitzen [auf m der Boden]. = The children are sitting on the floor.
+Wir sitzen [in n ein klein Café]. = We're sitting in a little café.
+Sie sitzt [neben f ihre Freundin]. = She's sitting next to her friend.
+
+# sich setzen | - | akk | A2 | wechsel | to sit down | wohin
+! sich setzen (setzte, gesetzt) = Bewegung → Wohin? · sitzen (saß, gesessen) = Zustand → Wo?
+Setz dich bitte [auf m der Stuhl]! = Please sit down on the chair!
+Er setzt sich [neben x ich]. = He sits down next to me.
+Wir setzen uns [in f die Sonne]. = We're sitting down in the sun.
+
+# hängen (Zustand) | - | dat | A2 | wechsel | to hang, be hanging | wo
+! Wo hängt es? (hing, gehangen) → Dativ · Wohin hänge ich es? (hängte, gehängt) → Akkusativ
+Das Bild hängt [an f die Wand]. = The picture is hanging on the wall.
+Die Jacke hängt [in m der Schrank]. = The jacket is hanging in the wardrobe.
+Eine Lampe hängt [über m der groß Tisch]. = A lamp is hanging over the big table.
+
+# hängen (Bewegung) | - | akk | A2 | wechsel | to hang (something up) | wohin
+! Wohin hänge ich es? (hängte, gehängt) → Akkusativ · Wo hängt es? (hing, gehangen) → Dativ
+Ich hänge das Bild [an f die Wand]. = I'm hanging the picture on the wall.
+Häng den Mantel bitte [in m der Schrank]! = Please hang the coat in the wardrobe!
+Wir hängen die Lampe [über n das Sofa]. = We're hanging the lamp over the sofa.
+
+# stecken | - | akk | B1 | wechsel | to put, stick into | wohin
+! „stecken“ geht auch als Zustand: „Der Schlüssel steckt im Schloss.“ → Wo? → Dativ
+Sie steckt den Schlüssel [in n das Schloss]. = She puts the key into the lock.
+Er steckt das Geld [in f seine Tasche]. = He puts the money into his pocket.
+Ich stecke den Brief [in m ein groß Umschlag]. = I put the letter into a big envelope.
+
+// ───────────── Wechselpräpositionen: je Präposition ─────────────
+
+# in (Wo?) | - | dat | A2 | wechsel | in | wo
+Wir sind heute [in m der Park]. = We're in the park today.
+Sie arbeitet [in f eine Schule]. = She works in a school.
+Die Kinder schwimmen [in n das warm Wasser]. = The children are swimming in the warm water.
+
+# in (Wohin?) | - | akk | A2 | wechsel | into, to | wohin
+Wir gehen heute [in m der Park]. = We're going to the park today.
+Ich bringe die Kinder [in f die Schule]. = I'm taking the children to school.
+Kommst du mit [in n das Kino]? = Are you coming along to the cinema?
+Im Sommer fliegen wir [in f die Türkei]. = We're flying to Turkey in the summer.
+
+# an (Wo?) | - | dat | A2 | wechsel | at, on (edge, wall, water) | wo
+Ich warte [an f die Haltestelle] auf dich. = I'm waiting for you at the stop.
+Er sitzt [an m der Computer]. = He's sitting at the computer.
+Wir machen Urlaub [an n das Meer]. = We're on holiday at the seaside.
+
+# an (Wohin?) | - | akk | A2 | wechsel | to, onto (edge, wall, water) | wohin
+Wir fahren am Wochenende [an m der See]. = We're going to the lake at the weekend.
+Sie geht [an n das Fenster]. = She goes to the window.
+Der Lehrer schreibt das Wort [an f die Tafel]. = The teacher writes the word on the board.
+
+# auf (Wo?) | - | dat | A2 | wechsel | on (top of) | wo
+Die Kinder spielen [auf m der Spielplatz]. = The children are playing in the playground.
+Ein Vogel sitzt [auf n das Dach]. = A bird is sitting on the roof.
+Wir haben uns [auf f eine Party] kennengelernt. = We met at a party.
+
+# auf (Wohin?) | - | akk | A2 | wechsel | onto, to | wohin
+Die Katze springt [auf m der Tisch]. = The cat jumps onto the table.
+Er klettert [auf n das hoh Dach]. = He climbs onto the high roof.
+Gehst du heute [auf f die Party]? = Are you going to the party today?
+
+# über (Wo?) | - | dat | B1 | wechsel | above, over | wo
+Das Flugzeug kreist [über f die Stadt]. = The plane is circling over the city.
+Sie wohnen [über m ein laut Club]. = They live above a noisy club.
+Der Spiegel hängt [über n das Waschbecken]. = The mirror hangs above the washbasin.
+
+# über (Wohin?) | - | akk | B1 | wechsel | over, across | wohin
+Geh nicht bei Rot [über f die Straße]! = Don't cross the road on red!
+Der Hund springt [über m der Zaun]. = The dog jumps over the fence.
+Wir fahren [über f die alt Brücke]. = We're driving across the old bridge.
+
+# unter (Wo?) | - | dat | A2 | wechsel | under | wo
+Der Ball liegt [unter n das Auto]. = The ball is under the car.
+Wir sitzen [unter m ein groß Baum]. = We're sitting under a big tree.
+Es ist kühl [unter f die Brücke]. = It's cool under the bridge.
+
+# unter (Wohin?) | - | akk | A2 | wechsel | under (movement) | wohin
+Der Ball rollt [unter n das Auto]. = The ball is rolling under the car.
+Die Maus läuft schnell [unter m der Schrank]. = The mouse quickly runs under the wardrobe.
+Kriech [unter f die warm Decke]! = Crawl under the warm blanket!
+
+# vor (Wo?) | - | dat | A2 | wechsel | in front of | wo
+Wir treffen uns [vor n das Kino]. = We're meeting outside the cinema.
+Er wartet [vor f die Tür]. = He's waiting outside the door.
+Ein Taxi steht [vor m der Bahnhof]. = A taxi is outside the station.
+
+# vor (Wohin?) | - | akk | A2 | wechsel | to the front of | wohin
+Stell die Schuhe bitte [vor f die Tür]! = Please put the shoes outside the door!
+Er fährt das Auto [vor n das Haus]. = He drives the car to the front of the house.
+Sie stellt sich [vor m der Spiegel]. = She goes and stands in front of the mirror.
+
+# hinter (Wo?) | - | dat | A2 | wechsel | behind | wo
+Der Garten ist [hinter n das Haus]. = The garden is behind the house.
+Wer steht [hinter x du]? = Who is standing behind you?
+Das Kind versteckt sich [hinter m ein dick Baum]. = The child is hiding behind a thick tree.
+
+# hinter (Wohin?) | - | akk | A2 | wechsel | behind (movement) | wohin
+Stell das Fahrrad [hinter n das Haus]! = Put the bike behind the house!
+Der Schlüssel ist [hinter m der Schrank] gefallen. = The key has fallen behind the wardrobe.
+Der Hund läuft [hinter f die Garage]. = The dog runs behind the garage.
+
+# neben (Wo?) | - | dat | A2 | wechsel | next to | wo
+Die Apotheke ist [neben m der Supermarkt]. = The pharmacy is next to the supermarket.
+Im Bus sitzt sie [neben x er]. = She's sitting next to him on the bus.
+Das Bad ist [neben n das klein Schlafzimmer]. = The bathroom is next to the small bedroom.
+
+# neben (Wohin?) | - | akk | A2 | wechsel | next to (movement) | wohin
+Leg das Messer [neben m der Teller]! = Put the knife next to the plate!
+Sie stellt den Stuhl [neben f die Lampe]. = She puts the chair next to the lamp.
+Ich setze mich [neben n das Kind]. = I sit down next to the child.
+
+# zwischen (Wo?) | - | dat | B1 | wechsel | between | wo
+Das Café liegt [zwischen p die beid Häuser/Häusern]. = The café is between the two houses.
+Der Hund schläft [zwischen p die Kissen]. = The dog is sleeping between the cushions.
+Ich sitze [zwischen p meine Kollegen]. = I'm sitting between my colleagues.
+
+# zwischen (Wohin?) | - | akk | B1 | wechsel | between (movement) | wohin
+Er stellt das Regal [zwischen p die beid Fenster]. = He's putting the shelf between the two windows.
+Die Katze legt sich [zwischen p die Kissen]. = The cat lies down between the cushions.
+Setz dich [zwischen p deine Schwestern]! = Sit down between your sisters!
+
+# in, vor, an (Wann?) | - | dat | A2 | wechsel | time: in, ago, on | wann
+! Zeit (Wann?) mit an, in, vor, zwischen → immer Dativ
+Der Kurs beginnt [in f eine Woche]. = The course starts in a week.
+Ich war [vor m ein Monat] in Wien. = I was in Vienna a month ago.
+Wir treffen uns [an m der nächst Montag]. = We're meeting next Monday.
+Sie hat [vor n ein halb Jahr] geheiratet. = She got married half a year ago.

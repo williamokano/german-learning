@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import AppShell from '../layouts/AppShell.astro';
+import PraepositionenTrainer from '../components/PraepositionenTrainer.svelte';
+
+// Präpositionen trainer — patterns from PRAEPOSITIONEN/muster.txt.
+const patterns = (await getCollection('praepositionen')).map(e => e.data);
+---
+
+<AppShell title="Präpositionen" navKey="praepositionen" variant="app">
+  <header class="page-head">
+    <h1>Präpositionen</h1>
+    <p class="lead">
+      Drei Fragen pro Satz: Welche Präposition? Welcher Kasus? Welche Form? So siehst du genau,
+      wo es hakt. Was du falsch machst, kommt bald wieder; was sitzt, erst nach Tagen oder Wochen.
+    </p>
+  </header>
+
+  <PraepositionenTrainer {patterns} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>

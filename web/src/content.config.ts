@@ -4,6 +4,7 @@ import { ExerciseSet } from './core/content/schema';
 import { LEVELS } from './core/content/levels';
 import { CommittedVocabSet } from './core/content/vocab';
 import { stripRepoPointersDeep } from './core/content/repo-pointers';
+import { PraepPattern, parseMuster } from './core/content/praepositionen';
 import { BegriffSet, EbtHelp, EbtQuestion, EbtTopic, parseThemen } from './core/content/einbuergerung';
 
 const lessonSchema = z.object({
@@ -66,7 +67,14 @@ const einbuergerungBegriffe = defineCollection({
   schema: BegriffSet,
 });
 
+// Präpositionen trainer patterns, one entry per pattern (PRAEPOSITIONEN/muster.txt).
+const praepositionen = defineCollection({
+  loader: file('../PRAEPOSITIONEN/muster.txt', { parser: text => parseMuster(text) }),
+  schema: PraepPattern,
+});
+
 export const collections = {
   lessons, 'lessons-short': lessonsShort, exercises, vocab,
   einbuergerung, einbuergerungEn, einbuergerungThemen, einbuergerungBegriffe,
+  praepositionen,
 };
