@@ -1,27 +1,19 @@
 // Präpositionen trainer — turns a pattern + sentence into its steps (preposition or
-// Wo/Wohin → Kasus → Form) and picks what to practise. Pure functions; scheduling is the
-// Karteikasten from the Einbürgerungstest, keyed by pattern id instead of question id.
+// Wo/Wohin → Kasus → Form). Sessions, storage and UI come from the shared step trainer.
 
 import { shuffle } from '@core/content/flashcards';
-import { PRAEP_LEVELS, type Frage, type PatternKind, type PraepLevel, type PraepPattern, type PraepSentence } from '@core/content/praepositionen';
+import type { Frage, PatternKind, PraepPattern, PraepSentence } from '@core/content/praepositionen';
 import {
   GENUS_NAME, KASUS_NAME, PRONOUNS, adjectiveEnding, contract, declineDeterminer, declinePhrase,
   type Genus, type Kasus, type PronounCase,
 } from '@core/engine/deklination';
-import { dueIds, unseenIds, type QuestionStat } from '@core/engine/einbuergerung-learn';
 import { normalize } from '@core/engine/grading';
+import { rotate, type TrainerCard, type TrainerStep } from '@core/engine/trainer';
 
 export type StepKind = 'prep' | 'frage' | 'kasus' | 'form';
 export const STEP_NAME: Record<StepKind, string> = { prep: 'Präposition', frage: 'Wo / Wohin / Wann', kasus: 'Kasus', form: 'Deklination' };
 
-export interface Step {
-  kind: StepKind;
-  question: string;
-  options: string[];
-  answer: string;
-  /** Why the answer is right; `**x**` marks emphasis. */
-  why: string;
-}
+type Step = TrainerStep & { kind: StepKind };
 
 const FRAGE_LABEL: Record<Frage, string> = { wo: 'Wo?', wohin: 'Wohin?', wann: 'Wann?' };
 const FRAGE_WHY: Record<Frage, string> = {
@@ -66,7 +58,7 @@ function formOptions(s: PraepSentence, k: Kasus, rng: () => number): string[] {
     // Fill up with the same case in another gender. jede/ein- have no plural.
     pool.push(...shuffle(['m', 'f', 'n'] as Genus[], rng).flatMap(o => (['akk', 'dat'] as const).map(c => declinePhrase(s.det, s.adj, o, c))));
   }
-  const wrong = [...new Set(pool)].filter(o => o !== answer);
+  const wrong = [...new Set(pool)].filter(o => o.toLowerCase() !== answer.toLowerCase()); // Ihnen/ihnen
   return shuffle([answer, ...wrong.slice(0, 3)], rng);
 }
 
@@ -100,7 +92,8 @@ function kasusWhy(p: PraepPattern): string {
 export function buildSteps(p: PraepPattern, s: PraepSentence, opts: { formOnly?: boolean; rng?: () => number } = {}): Step[] {
   const rng = opts.rng ?? Math.random;
   const form: Step = {
-    kind: 'form', question: 'Welche Form?', options: formOptions(s, p.kasus, rng), answer: formOf(s, p.kasus), why: formWhy(s, p.kasus),
+    kind: 'form', question: 'Welche Form?', hint: `${baseForm(s)} → ${KASUS_NAME[p.kasus]}`, options: formOptions(s, p.kasus, rng), answer: formOf(s, p.kasus), why: formWhy(s, p.kasus),
+    accept: given => checkTypedForm(s, p.kasus, given),
   };
   if (opts.formOnly) return [form];
   const first: Step = p.frage
@@ -122,47 +115,36 @@ export function checkTypedForm(s: PraepSentence, k: Kasus, given: string): boole
   return accepted.some(a => normalize(a) === normalize(given));
 }
 
-// ── choosing what to practise ────────────────────────────────────────────────
+// ── cards for the shared trainer shell ───────────────────────────────────────
 
-export const TRACKS = ['alle', 'verben', 'wechsel', 'fest'] as const;
-export type Track = (typeof TRACKS)[number];
+export type Track = 'verben' | 'wechsel' | 'fest';
 const TRACK_KINDS: Record<Track, readonly PatternKind[]> = {
-  alle: ['verb', 'nomen', 'adjektiv', 'fest', 'wechsel'],
   verben: ['verb', 'nomen', 'adjektiv'],
   wechsel: ['wechsel'],
   fest: ['fest'],
 };
+export const inTrack = (track: Track) => (p: PraepPattern) => TRACK_KINDS[track].includes(p.kind);
 
-export function poolFor(patterns: readonly PraepPattern[], track: Track, maxLevel: PraepLevel): PraepPattern[] {
-  const max = PRAEP_LEVELS.indexOf(maxLevel);
-  return patterns.filter(p => TRACK_KINDS[track].includes(p.kind) && PRAEP_LEVELS.indexOf(p.level) <= max);
-}
-
-export const SESSION_SIZE = 12;
-/** New patterns every session reserves room for, so a pile of reviews never blocks progress. */
-export const MIN_NEW = 3;
-
-/**
- * One session: due patterns first (lowest box, most overdue), topped up with new ones,
- * easiest level first. Mixed at the end so the types alternate.
- */
-export function buildSession(
-  pool: readonly PraepPattern[],
-  stats: Record<string, QuestionStat>,
-  rng: () => number = Math.random,
-  now: Date = new Date(),
-): string[] {
-  const ids = pool.map(p => p.id);
-  const levelOf = new Map(pool.map(p => [p.id, PRAEP_LEVELS.indexOf(p.level)]));
-  const fresh = shuffle(unseenIds(ids, stats), rng).sort((a, b) => levelOf.get(a)! - levelOf.get(b)!);
-  const due = dueIds(ids, stats, now, rng);
-  const reviews = due.slice(0, SESSION_SIZE - Math.min(MIN_NEW, fresh.length));
-  return shuffle([...reviews, ...fresh.slice(0, SESSION_SIZE - reviews.length)], rng);
-}
-
-/** Every review shows the pattern's next sentence, so the combination is learned, not the line. */
-export function sentenceFor(p: PraepPattern, stat: QuestionStat | undefined): PraepSentence {
-  return p.sentences[(stat?.seen ?? 0) % p.sentences.length]!;
+/** The card for a pattern's next sentence. `formOnly` = declension practice. */
+export function buildCard(p: PraepPattern, seen: number, opts: { formOnly?: boolean; rng?: () => number } = {}): TrainerCard {
+  const s = rotate(p.sentences, seen);
+  const steps = buildSteps(p, s, opts);
+  const noun = nounAfterGap(s);
+  const tail = `${noun && ` ${noun}`}${s.after}`;
+  const fixedCombo = p.kind !== 'fest' && p.kind !== 'wechsel';
+  return {
+    patternId: p.id,
+    level: p.level,
+    ...(fixedCombo ? { label: p.word, labelEn: p.en } : {}),
+    prompts: steps.map(st => `${s.before} ${st.kind === 'prep' ? '___' : `**${s.prep}**`} _____${tail}`),
+    solved: `${s.before} **${solvedPhrase(s, p.kasus)}**${s.after}`,
+    en: s.en,
+    // Only the meaning tells "mit" from "ohne".
+    enAlways: p.kind === 'fest',
+    ...(p.note ? { note: p.note } : {}),
+    summary: `${fixedCombo ? `${p.word} ${p.prep}` : p.word} + ${KASUS_NAME[p.kasus]}`,
+    steps,
+  };
 }
 
 // ── Spickzettel ──────────────────────────────────────────────────────────────

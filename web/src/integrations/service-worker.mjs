@@ -10,6 +10,8 @@ import { fileURLToPath } from 'node:url';
 export const PRECACHE_PAGES = ['', 'today/', 'einbuergerungstest/', 'praepositionen/', 'flashcards/einbuergerung/', 'sicherung/'];
 /** Folders precached completely. */
 const PRECACHE_DIRS = ['_astro', 'einbuergerungstest', 'icons'];
+/** Folders whose pages are all precached (each subfolder has an index.html). */
+const PRECACHE_PAGE_DIRS = ['trainer'];
 const PRECACHE_FILES = ['manifest.webmanifest', 'favicon.svg', 'favicon.ico'];
 
 function walk(dir) {
@@ -29,10 +31,16 @@ export default function serviceWorker() {
       },
       'astro:build:done': ({ dir, logger }) => {
         const out = fileURLToPath(dir);
+        const pages = [
+          ...PRECACHE_PAGES,
+          ...PRECACHE_PAGE_DIRS.flatMap(d => walk(join(out, d)))
+            .filter(f => f.endsWith('index.html'))
+            .map(f => relative(out, f).split('\\').join('/').replace(/index\.html$/, '')),
+        ];
         const files = [
           ...PRECACHE_DIRS.flatMap(d => walk(join(out, d))).filter(f => !f.endsWith('.html')),
           ...PRECACHE_FILES.map(f => join(out, f)),
-          ...PRECACHE_PAGES.map(p => join(out, p, 'index.html')),
+          ...pages.map(p => join(out, p, 'index.html')),
         ];
         const template = readFileSync(new URL('../sw/sw-template.js', import.meta.url), 'utf8');
         const hash = createHash('sha256').update(template);
@@ -40,7 +48,7 @@ export default function serviceWorker() {
         const version = hash.digest('hex').slice(0, 12);
         const urls = [
           ...files.filter(f => !f.endsWith('index.html')).map(f => `${base}/${relative(out, f).split('\\').join('/')}`),
-          ...PRECACHE_PAGES.map(p => `${base}/${p}`),
+          ...pages.map(p => `${base}/${p}`),
         ];
         const fill = { VERSION: version, BASE: base, PRECACHE: urls };
         let sw = template;

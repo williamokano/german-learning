@@ -1,0 +1,35 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import type { TrainerMeta } from '@core/engine/trainer';
+
+// Overview of the step trainers — one card per file in src/trainers/.
+const files = import.meta.glob<{ default: TrainerMeta }>('../../trainers/*.ts', { eager: true });
+const trainers = Object.values(files).map(m => m.default).sort((a, b) => a.order - b.order);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<AppShell title="Trainer" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>Trainer</h1>
+    <p class="lead">
+      Jeder Trainer zerlegt einen Satz in kleine Entscheidungen und zeigt dir, bei welcher es hakt.
+      Fehler kommen bald wieder, Gelerntes erst nach Tagen oder Wochen.
+    </p>
+  </header>
+  <ul class="list">
+    {trainers.map(t => <li><a href={`${base}/${t.href}`}><strong>{t.title}</strong><span>{t.desc}</span></a></li>)}
+  </ul>
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+  .list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: var(--space-3); }
+  .list a {
+    height: 100%; display: flex; flex-direction: column; gap: 0.2rem; padding: var(--space-4); text-decoration: none;
+    border-radius: var(--radius); border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text);
+  }
+  .list a:hover { border-color: var(--brand-400); background: var(--surface-hover); }
+  .list span { font-size: var(--text-sm); color: var(--text-muted); }
+</style>
