@@ -1,0 +1,28 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import PerfektTrainer from '../../components/trainer/perfekt/PerfektTrainer.svelte';
+import { readTrainerFile } from '@core/content/trainer-files';
+import { parsePraeteritum, parseVerben } from '@core/engine/trainers/perfekt';
+
+// Perfekt & Vergangenheit trainer — verbs from TRAINER/perfekt/.
+const verben = parseVerben(readTrainerFile('perfekt/verben.txt'));
+const patterns = [...verben, ...parsePraeteritum(readTrainerFile('perfekt/praeteritum.txt'), verben)];
+---
+
+<AppShell title="Perfekt & Vergangenheit" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>Perfekt &amp; Vergangenheit</h1>
+    <p class="lead">
+      Haben oder sein? Wie bildet man das Partizip? Und wie heißt es genau? Du übst jeden Schritt
+      einzeln, dazu die wichtigsten Verben im Präteritum. Was du falsch machst, kommt bald wieder.
+    </p>
+  </header>
+
+  <PerfektTrainer {patterns} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>

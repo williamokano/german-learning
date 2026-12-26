@@ -1,0 +1,244 @@
+// Format: see README.md
+//   # Infinitiv | Präteritum (ich) | Niveau | English
+//   Satz mit [ich] [du] [wir] [ihr] = Person der Lücke (ich = auch er/sie/es, wir = auch sie/Sie) = English
+
+# sein | war | A1 | to be
+~ seinte warete gewesen
+Gestern [ich] ich den ganzen Tag müde. = I was tired all day yesterday.
+Wo [du] du letzte Woche? = Where were you last week?
+Wir [wir] im Sommer in Portugal. = We were in Portugal in summer.
+[ihr] ihr schon einmal in Berlin? = Have you ever been to Berlin?
+
+# haben | hatte | A1 | to have
+~ habte hattete gehabt
+Ich [ich] gestern leider keine Zeit. = Unfortunately I had no time yesterday.
+[du] du als Kind ein Haustier? = Did you have a pet as a child?
+Letztes Jahr [wir] wir noch kein Auto. = We didn't have a car yet last year.
+
+# werden | wurde | B1 | to become, to get
+~ werdete wurdte geworden
+Nach dem Essen [ich] mir plötzlich schlecht. = After the meal I suddenly felt sick.
+Im Herbst [wir] die Tage kürzer. = The days got shorter in autumn.
+Mit 30 [ich] sie Direktorin der Schule. = She became head of the school at 30.
+
+# können | konnte | A2 | can, to be able to
+~ kannte konntete gekonnt
+Gestern [ich] ich nicht zur Arbeit gehen. = I couldn't go to work yesterday.
+Mit vier Jahren [ich] sie schon schwimmen. = She could already swim at the age of four.
+Warum [du] du letzte Nacht nicht schlafen? = Why couldn't you sleep last night?
+Früher [wir] wir uns keinen Urlaub leisten. = We couldn't afford a holiday in the past.
+
+# müssen | musste | A2 | must, to have to
+~ mussete musstete gemusst
+Am Samstag [ich] ich leider arbeiten. = Unfortunately I had to work on Saturday.
+Warum [ihr] ihr gestern so früh gehen? = Why did you have to leave so early yesterday?
+Damals [wir] die Kinder zu Fuß zur Schule gehen. = The children had to walk to school in those days.
+
+# wollen | wollte | A2 | to want to
+~ willte wolltete gewollt
+Als Kind [ich] ich Pilotin werden. = I wanted to be a pilot as a child.
+Gestern [wir] wir eigentlich ins Kino gehen. = We actually wanted to go to the cinema yesterday.
+Was [du] du mir vorhin sagen? = What did you want to tell me earlier?
+
+# dürfen | durfte | A2 | may, to be allowed to
+~ darfte durftete gedurft
+Früher [ich] man im Zug rauchen. = You used to be allowed to smoke on trains.
+Als Kind [ich] ich nur eine Stunde fernsehen. = As a child I was only allowed to watch one hour of TV.
+[ihr] ihr in der Schule damals Handys benutzen? = Were you allowed to use mobiles at school back then?
+
+# sollen | sollte | A2 | to be supposed to
+~ sollete solltete gesollt
+Der Zug [ich] eigentlich schon vor einer Stunde ankommen. = The train was supposed to arrive an hour ago.
+Gestern [ich] ich meinen Chef anrufen, aber ich habe es vergessen. = I was supposed to call my boss yesterday, but I forgot.
+Die Handwerker [wir] letzte Woche kommen. = The workmen were supposed to come last week.
+
+# mögen | mochte | B1 | to like
+~ mögte mochtete gemocht
+Als Kind [ich] ich keinen Spinat. = I didn't like spinach as a child.
+Früher [wir] wir unseren Mathelehrer nicht. = We didn't use to like our maths teacher.
+Meine Oma [ich] am liebsten klassische Musik. = My grandma liked classical music best.
+
+# wissen | wusste | A2 | to know (a fact)
+Das [ich] ich bis gestern nicht. = I didn't know that until yesterday.
+Damals [ich] niemand die Antwort. = Nobody knew the answer at the time.
+[du] du damals schon, dass sie heiratet? = Did you already know back then that she was getting married?
+
+# denken | dachte | B1 | to think
+Ich [ich] zuerst, das ist ein Scherz. = At first I thought it was a joke.
+Früher [wir] viele Menschen, dass die Erde flach ist. = Many people used to think the earth was flat.
+Im Urlaub [ich] er keine Minute an die Arbeit. = On holiday he didn't think about work for a single minute.
+
+# bringen | brachte | B1 | to bring, to take
+Der Kellner [ich] uns damals die falsche Suppe. = The waiter brought us the wrong soup that time.
+Jeden Morgen [ich] mein Vater mich zur Schule. = My father took me to school every morning.
+Zum Fest [wir] alle Gäste etwas zu essen mit. = All the guests brought something to eat to the party.
+
+# kennen | kannte | B1 | to know (a person, place)
+Vor dem Umzug [ich] ich hier niemanden. = I didn't know anyone here before the move.
+Meine Großeltern [wir] sich schon als Kinder. = My grandparents already knew each other as children.
+Damals [ich] er die Stadt noch nicht. = He didn't know the city yet then.
+
+# nennen | nannte | B1 | to name, to call
+Früher [wir] ihn alle nur „den Professor“. = Everyone just used to call him “the professor”.
+Der Zeuge [ich] der Polizei gestern zwei Namen. = The witness gave the police two names yesterday.
+Als Kind [ich] ich meine Tante immer „Tati“. = As a child I always called my aunt “Tati”.
+
+# gehen | ging | A2 | to go (on foot)
+Nach der Schule [wir] wir immer zusammen nach Hause. = After school we always went home together.
+Damals [ich] es meiner Mutter nicht gut. = My mother wasn't well at that time.
+Um Mitternacht [ich] der letzte Gast. = The last guest left at midnight.
+
+# kommen | kam | A2 | to come
+Letzte Nacht [ich] die Polizei in unsere Straße. = The police came to our street last night.
+1990 [wir] meine Eltern nach Deutschland. = My parents came to Germany in 1990.
+Am ersten Tag [ich] ich zu spät zur Arbeit. = I was late for work on my first day.
+
+# geben | gab | A2 | to give
+Früher [ich] es hier ein kleines Kino. = There used to be a small cinema here.
+Zum Abschied [ich] sie mir die Hand. = She shook my hand when we said goodbye.
+Damals [wir] uns die Nachbarn oft Gemüse aus dem Garten. = The neighbours often gave us vegetables from their garden back then.
+
+# finden | fand | A2 | to find
+Den Film gestern [ich] ich langweilig. = I found the film yesterday boring.
+Nach zwei Stunden [wir] wir endlich den Weg. = After two hours we finally found the way.
+Ein Spaziergänger [ich] gestern Morgen die Tasche. = Someone out for a walk found the bag yesterday morning.
+
+# stehen | stand | B1 | to stand
+Vor dem Kino [ich] gestern eine lange Schlange. = There was a long queue outside the cinema yesterday.
+Früher [wir] hier drei alte Bäume. = Three old trees used to stand here.
+Als ich nach Hause kam, [ich] die Tür offen. = When I came home, the door was open.
+
+# sitzen | saß | B1 | to sit
+Als ich hereinkam, [ich] er am Fenster. = When I came in, he was sitting by the window.
+Gestern Abend [wir] wir lange auf dem Balkon. = We sat on the balcony for a long time last night.
+Im Zug [ich] neben mir ein kleiner Hund. = On the train there was a little dog sitting next to me.
+
+# liegen | lag | B1 | to lie
+Der Brief [ich] gestern noch auf dem Tisch. = The letter was still on the table yesterday.
+Letzten Winter [ich] hier viel Schnee. = There was a lot of snow here last winter.
+Als wir ankamen, [wir] die Kinder schon im Bett. = When we arrived, the children were already in bed.
+
+# sehen | sah | B1 | to see
+Plötzlich [ich] ich ein Licht im Garten. = Suddenly I saw a light in the garden.
+Gestern [ich] er sehr müde aus. = He looked very tired yesterday.
+Vom Balkon [wir] wir damals das Meer. = We could see the sea from the balcony back then.
+
+# nehmen | nahm | B1 | to take
+Wegen des Regens [wir] wir gestern ein Taxi. = Because of the rain we took a taxi yesterday.
+Sie [ich] ihren Mantel und verließ das Haus. = She took her coat and left the house.
+Damals [ich] ich jeden Tag den Bus um sieben. = I used to take the seven o'clock bus every day.
+
+# fahren | fuhr | B1 | to go (by vehicle), to drive
+Jeden Sommer [wir] wir damals an die Ostsee. = We went to the Baltic every summer back then.
+Der Bus [ich] gestern ohne mich los. = The bus left without me yesterday.
+Vor hundert Jahren [ich] hier noch eine Straßenbahn. = A hundred years ago there was still a tram here.
+
+# bleiben | blieb | B1 | to stay
+Wegen des Sturms [wir] die Schulen gestern geschlossen. = The schools stayed closed yesterday because of the storm.
+Er [ich] damals nur zwei Tage in Rom. = He only stayed in Rome for two days that time.
+Vor dem Schaufenster [ich] sie plötzlich stehen. = She suddenly stopped in front of the shop window.
+
+# sprechen | sprach | B1 | to speak
+Meine Großmutter [ich] fünf Sprachen, bis sie 90 war. = My grandmother spoke five languages until she was 90.
+Damals [wir] wir jeden Tag miteinander. = We talked to each other every day back then.
+Auf der Feier [ich] der Chef nur kurz. = The boss only spoke briefly at the party.
+
+# lesen | las | B1 | to read
+Jeden Abend [ich] mein Vater uns damals eine Geschichte vor. = My father read us a story every evening back then.
+Als Kind [ich] ich am liebsten Comics. = As a child I liked reading comics best.
+Früher [wir] die Leute im Zug Zeitung. = People used to read the newspaper on the train.
+
+# schreiben | schrieb | B1 | to write
+Mein Opa [ich] ihr damals jede Woche einen Brief. = My grandpa wrote her a letter every week back then.
+Mozart [ich] schon als Kind Musik. = Mozart was already writing music as a child.
+Früher [wir] wir uns viele Postkarten. = We used to write each other lots of postcards.
+
+# laufen | lief | B1 | to walk, to run
+Gestern [ich] im Fernsehen ein alter Krimi. = There was an old crime film on TV yesterday.
+Als es klingelte, [ich] der Hund sofort zur Tür. = When the bell rang, the dog ran straight to the door.
+Damals [wir] die Kinder jeden Tag drei Kilometer zur Schule. = The children walked three kilometres to school every day back then.
+
+# anfangen | fing an | B1 | to begin, to start
+Plötzlich [ich] es an zu regnen. = Suddenly it started to rain.
+Das Konzert [ich] gestern erst um neun an. = The concert didn't start until nine yesterday.
+Alle [wir] in diesem Moment an zu lachen. = Everyone started laughing at that moment.
+
+# anrufen | rief an | B1 | to call, to phone
+Gestern Abend [ich] meine Schwester aus Kanada an. = My sister called from Canada last night.
+Er [ich] sofort die Feuerwehr an, als er den Rauch sah. = He called the fire brigade as soon as he saw the smoke.
+Früher [wir] uns die Großeltern jeden Sonntag an. = Our grandparents used to call us every Sunday.
+
+# schlafen | schlief | B1 | to sleep
+Als ich nach Hause kam, [wir] alle schon. = When I came home, everyone was already asleep.
+In der ersten Nacht [ich] ich sehr schlecht. = I slept very badly the first night.
+Das Baby [ich] gestern bis neun Uhr. = The baby slept until nine o'clock yesterday.
+
+# essen | aß | B1 | to eat
+Früher [wir] wir nur sonntags Fleisch. = We used to eat meat only on Sundays.
+Als Kind [ich] er keinen Käse. = He didn't eat cheese as a child.
+Im Urlaub [ich] ich jeden Morgen frische Brötchen. = On holiday I ate fresh rolls every morning.
+
+# trinken | trank | B1 | to drink
+Sie [ich] ihren Tee und schaute aus dem Fenster. = She drank her tea and looked out of the window.
+Früher [ich] ich meinen Kaffee mit viel Zucker. = I used to drink my coffee with a lot of sugar.
+Damals [wir] die Leute das Wasser direkt aus dem Fluss. = People drank water straight from the river then.
+
+# heißen | hieß | B1 | to be called
+~ heißte hießte geheißen
+Wie [ich] eigentlich deine erste Lehrerin? = What was your first teacher's name?
+Vor der Hochzeit [ich] sie Schmidt. = Her name was Schmidt before the wedding.
+Früher [wir] viele Jungen Hans. = Many boys used to be called Hans.
+
+# helfen | half | B1 | to help
+Beim letzten Umzug [wir] uns alle Freunde. = All our friends helped us with the last move.
+Mein Bruder [ich] mir früher oft bei den Hausaufgaben. = My brother often used to help me with my homework.
+Damals [ich] uns kein Mensch. = Nobody helped us back then.
+
+# fallen | fiel | B1 | to fall
+Letzte Nacht [ich] der erste Schnee. = The first snow fell last night.
+Die Tasse [ich] auf den Boden und zerbrach. = The cup fell on the floor and broke.
+Nach der Krise [wir] die Preise. = After the crisis prices fell.
+
+# lassen | ließ | B1 | to leave, to let
+Er [ich] gestern seinen Schlüssel im Büro. = He left his key at the office yesterday.
+Meine Eltern [wir] mich damals nicht allein reisen. = My parents didn't let me travel alone back then.
+Sie [ich] das Fenster die ganze Nacht offen. = She left the window open all night.
+
+# verlieren | verlor | B1 | to lose
+~ verlierte verlorte verlorete
+Im letzten Spiel [wir] wir leider 1:4. = Unfortunately we lost the last match 1–4.
+Mein Onkel [ich] damals seine Arbeit. = My uncle lost his job at that time.
+Auf dem Heimweg [ich] sie ihre Handschuhe. = She lost her gloves on the way home.
+
+# beginnen | begann | B1 | to begin
+Der Zweite Weltkrieg [ich] 1939. = The Second World War began in 1939.
+Gestern [ich] die Sitzung erst um zehn. = The meeting didn't begin until ten yesterday.
+Nach der Pause [wir] die Schüler mit dem Test. = After the break the pupils began the test.
+
+# ziehen | zog | B1 | to pull, to move
+Nach dem Studium [ich] sie nach München. = She moved to Munich after university.
+Zwei Pferde [wir] früher den Wagen. = Two horses used to pull the cart.
+Der Zahnarzt [ich] ihm gestern zwei Zähne. = The dentist pulled out two of his teeth yesterday.
+
+# machen | machte | A2 | to do, to make
+Früher [ich] mein Vater jeden Sonntag Pfannkuchen. = My father used to make pancakes every Sunday.
+Nach drei Stunden [wir] wir gestern eine Pause. = We took a break after three hours yesterday.
+Der Hund [ich] die ganze Nacht Lärm. = The dog made noise all night.
+
+# arbeiten | arbeitete | A2 | to work
+~ arbeitte arbeitetete gearbeitet
+Meine Oma [ich] früher in einer Fabrik. = My grandma used to work in a factory.
+Damals [wir] viele Menschen auch samstags. = Many people also worked on Saturdays back then.
+Bis 2015 [ich] ich als Koch. = I worked as a cook until 2015.
+
+# wohnen | wohnte | A2 | to live
+~ wohnete wohntete gewohnt
+Als Studentin [ich] sie in einer WG. = As a student she lived in a shared flat.
+Früher [wir] wir auf dem Land. = We used to live in the country.
+Vor dem Umzug [ich] ich im fünften Stock. = Before the move I lived on the fifth floor.
+
+# sagen | sagte | A2 | to say
+~ sagete sagtete gesagt
+„Bis morgen!“, [ich] sie und ging. = “See you tomorrow!” she said and left.
+Der Arzt [ich] mir gestern, dass alles in Ordnung ist. = The doctor told me yesterday that everything was fine.
+Früher [wir] meine Eltern immer Nein. = My parents always used to say no.
