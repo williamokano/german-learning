@@ -1,0 +1,597 @@
+// Deklinations-Trainer. Format: README.md in this folder.
+
+// ── Satzglieder ─────────────────────────────────────────────
+# nom-subjekt | A1 | satz | Subjekt = Nominativ, auch nach dem Verb
+> nom Wer oder was macht oder ist etwas? Das **Subjekt** steht im **Nominativ**, auch wenn es erst nach dem Verb kommt.
+Heute kommt [nom m mein Bruder] zu Besuch. = My brother is coming to visit today.
+Am Montag beginnt [nom m der neu Kurs]. = The new course starts on Monday.
+Warum ist [nom f die Heizung] kalt? = Why is the heating cold?
+Leider funktioniert [nom m der Drucker] nicht. = Unfortunately the printer doesn't work.
+
+# akk-objekt | A1 | satz | direktes Objekt = Akkusativ
+Ich suche [akk:suchen m mein Schlüssel]. = I'm looking for my key.
+Wir kaufen [akk:kaufen m ein Tisch] für die Küche. = We're buying a table for the kitchen.
+Trinkst du noch [akk:trinken m ein Kaffee]? = Will you have another coffee?
+Ich finde [akk:finden f meine Brille] nicht. = I can't find my glasses.
+
+# akk-vorne | A2 | satz | Objekt am Satzanfang = Akkusativ
+> akk Auf Platz 1 steht nicht immer das Subjekt. Hier ist es das Objekt (Wen oder was?): **Akkusativ**.
+[akk m der Mann] kenne ich nicht. = I don't know that man.
+[akk m dieser Film] habe ich schon gesehen. = I've already seen this film.
+[akk m der Salat] macht heute mein Vater. = My father is making the salad today.
+[akk m der Brief] hat gestern meine Nachbarin gebracht. = It was my neighbour who brought the letter yesterday.
+! Nur beim Maskulinum siehst du es sofort: **der** wird zu **den**.
+
+# nom-sein | A2 | satz | Nominativ nach sein, werden, bleiben
+Das ist [nom:sein m mein neu Chef]. = This is my new boss.
+Er ist [nom:sein m ein gut Freund] von mir. = He's a good friend of mine.
+Mein Sohn wird bestimmt [nom:werden m ein gut Koch]. = My son will surely become a good cook.
+Das war [nom:sein m ein lang Tag]. = That was a long day.
+Für mich bleibt Paris [nom:bleiben f die schönst Stadt] der Welt. = For me, Paris remains the most beautiful city in the world.
+
+# akk-es-gibt | A2 | satz | es gibt + Akkusativ
+Gibt es hier [akk:es_gibt m ein Aufzug]? = Is there a lift here?
+In unserer Straße gibt es [akk:es_gibt m ein neu Supermarkt]. = There's a new supermarket in our street.
+Heute gibt es leider [akk:es_gibt m kein Nachtisch]. = Unfortunately there's no dessert today.
+Morgen gibt es bei der Bahn [akk:es_gibt m ein Streik]. = There's a rail strike tomorrow.
+
+# akk-zeit | A2 | satz | Zeitangabe ohne Präposition = Akkusativ
+> akk Zeitangaben ohne Präposition (Wann? Wie oft? Wie lange?) stehen im **Akkusativ**.
+Ich gehe [akk m jeder Tag] zu Fuß zur Arbeit. = I walk to work every day.
+Wir haben uns [akk m letzt Monat] kennengelernt. = We met last month.
+Sie war [akk m der ganz Abend] zu Hause. = She was at home all evening.
+Wir fahren [akk m nächst Sommer] nach Italien. = We're going to Italy next summer.
+
+// ── Verben mit Akkusativ ────────────────────────────────────
+# fragen | A2 | akk | to ask
+Frag doch [akk m dein Chef], ob du früher gehen kannst. = Why don't you ask your boss if you can leave earlier?
+Ich frage [akk m der Verkäufer] nach dem Preis. = I'm asking the shop assistant about the price.
+Sie hat [akk p ihre Eltern] um Rat gefragt. = She asked her parents for advice.
+! Auf Englisch und in vielen Sprachen klingt es nach „wem“, aber: Ich frage **dich**, du antwortest **mir**.
+
+# anrufen | A2 | akk | to call (by phone)
+Ruf bitte [akk m dein Bruder] an! = Please call your brother!
+Ich rufe morgen [akk m der Arzt] an. = I'll call the doctor tomorrow.
+Hast du schon [akk m der Vermieter] angerufen? = Have you called the landlord yet?
+
+# treffen | A2 | akk | to meet
+Ich treffe heute Abend [akk m ein alt Freund]. = I'm meeting an old friend tonight.
+Gestern habe ich im Supermarkt [akk m unser Nachbar/Nachbarn] getroffen. = Yesterday I met our neighbour at the supermarket.
+Morgen trifft sie [akk m ihr neu Chef] zum ersten Mal. = Tomorrow she's meeting her new boss for the first time.
+! Aber: Ich begegne **ihm** (Dativ).
+
+# heiraten | A2 | akk | to marry
+Sie heiratet nächste Woche [akk m ihr Freund]. = She's marrying her boyfriend next week.
+Er möchte im Sommer [akk f seine Freundin] heiraten. = He wants to marry his girlfriend in the summer.
+Meine Tante hat [akk m ein Spanier] geheiratet. = My aunt married a Spaniard.
+
+# stören | B1 | akk | to disturb, to bother
+Ich möchte [akk m der Chef] jetzt nicht stören. = I don't want to disturb the boss right now.
+Der Lärm stört [akk p alle Nachbarn]. = The noise bothers all the neighbours.
+Stört dich [nom f die Musik]? = Does the music bother you?
+
+# unterstützen | B1 | akk | to support
+Meine Eltern unterstützen [akk m mein jünger Bruder] finanziell. = My parents support my younger brother financially.
+Wir möchten [akk m der Verein] mit einer Spende unterstützen. = We'd like to support the club with a donation.
+Unterstützt du [akk p deine Kollegen] bei dem Projekt? = Are you supporting your colleagues on the project?
+! Gleiche Bedeutung, anderer Kasus: Ich helfe **ihm** (Dativ), ich unterstütze **ihn** (Akkusativ).
+
+// ── Verben mit Dativ ────────────────────────────────────────
+# helfen | A2 | dativ | to help
+Ich helfe [dat m mein alt Nachbar/Nachbarn] beim Umzug. = I'm helping my old neighbour move house.
+Kannst du [dat n das Kind] bei den Hausaufgaben helfen? = Can you help the child with the homework?
+Diese Tabletten helfen [dat f meine Mutter] sehr. = These tablets help my mother a lot.
+Der Verkäufer hilft [dat m ein Kunde/Kunden]. = The shop assistant is helping a customer.
+
+# danken | A2 | dativ | to thank
+Wir danken [dat m unser Lehrer] für seine Geduld. = We thank our teacher for his patience.
+Ich möchte [dat p alle Kollegen] für das Geschenk danken. = I'd like to thank all my colleagues for the present.
+Sie dankte [dat f ihre Ärztin] mit einem Blumenstrauß. = She thanked her doctor with a bunch of flowers.
+
+# gefallen | A2 | dativ | to please (= someone likes it)
+Das Hotel hat [dat p meine Eltern] gut gefallen. = My parents liked the hotel.
+Mir gefällt [nom m dein neu Haarschnitt]. = I like your new haircut.
+Der Film hat [dat m mein Freund] überhaupt nicht gefallen. = My boyfriend didn't like the film at all.
+Gefällt [dat f deine Freundin] der neue Job? = Does your girlfriend like the new job?
+
+# gehören | A2 | dativ | to belong to
+Gehört das Fahrrad [dat m dein Bruder]? = Does the bike belong to your brother?
+Die Jacke gehört [dat f meine Kollegin]. = The jacket belongs to my colleague.
+Wem gehört [nom m dieser Koffer]? = Whose suitcase is this?
+Das Haus gehört [dat m ein reich Arzt]. = The house belongs to a rich doctor.
+
+# schmecken | A2 | dativ | to taste good (to someone)
+Die Suppe schmeckt [dat p die Kinder/Kindern] nicht. = The children don't like the soup.
+Mir schmeckt [nom m der Käse] sehr gut. = I like the cheese a lot.
+Obst schmeckt [dat f meine Tochter] besser als Gemüse. = My daughter likes fruit better than vegetables.
+Schmeckt [dat m dein Mann] der Fisch? = Does your husband like the fish?
+
+# passen | A2 | dativ | to fit, to suit (time, size)
+Die Schuhe passen [dat m mein Sohn] nicht mehr. = The shoes don't fit my son any more.
+Passt dir [nom m der Termin] am Freitag? = Does the appointment on Friday suit you?
+Dieses Kleid passt [dat f meine Schwester] perfekt. = This dress fits my sister perfectly.
+Dienstag passt [dat f die Chefin] leider nicht. = Tuesday doesn't suit the boss, unfortunately.
+
+# antworten | A2 | dativ | to answer
+Antworte bitte [dat f die Lehrerin]! = Please answer the teacher!
+Der Chef hat [dat m der Kunde/Kunden] noch nicht geantwortet. = The boss hasn't answered the customer yet.
+Warum antwortest du [dat p deine Freunde/Freunden] nicht? = Why don't you answer your friends?
+
+# zuhören | A2 | dativ | to listen to
+Die Studenten hören [dat m der Professor] aufmerksam zu. = The students listen to the professor attentively.
+Hör bitte [dat f deine Schwester] zu! = Please listen to your sister!
+Er hört [dat p seine Kollegen] nie zu. = He never listens to his colleagues.
+! zuhören + Dativ, aber hören + Akkusativ: Ich höre **den** Professor nicht.
+
+# gratulieren | A2 | dativ | to congratulate
+Wir gratulieren [dat n das Brautpaar] zur Hochzeit. = We congratulate the bride and groom on their wedding.
+Hast du [dat m dein Opa] schon zum Geburtstag gratuliert? = Have you wished your grandpa a happy birthday yet?
+Alle gratulieren [dat f die Siegerin] zum Erfolg. = Everyone congratulates the winner on her success.
+
+# wehtun | A2 | dativ | to hurt
+Der Rücken tut [dat f meine Oma] weh. = My grandma's back hurts.
+Nach dem Training taten [dat m mein Bruder] die Beine weh. = My brother's legs hurt after training.
+Tut [dat n das Baby] der Bauch weh? = Does the baby's tummy hurt?
+
+# glauben | B1 | dativ | to believe (someone)
+Die Polizei glaubt [dat m der Zeuge/Zeugen] nicht. = The police don't believe the witness.
+Glaubst du [dat m dein Bruder]? = Do you believe your brother?
+Ich glaube [dat p die Politiker/Politikern] kein Wort. = I don't believe a word the politicians say.
+! Nur die Person steht im Dativ. Die Sache steht im Akkusativ: Ich glaube **das** nicht.
+
+# stehen (Kleidung) | B1 | dativ | to suit (clothes, colours)
+Die rote Brille steht [dat f deine Mutter] super. = The red glasses really suit your mother.
+Blau steht [dat m dein Freund] wirklich gut. = Blue really suits your boyfriend.
+Kurze Haare stehen [dat p viele Leute/Leuten] gut. = Short hair suits a lot of people.
+
+# fehlen | B1 | dativ | to be missing, to be missed by
+Im Ausland fehlt [dat f meine Frau] vor allem das deutsche Brot. = What my wife misses most abroad is German bread.
+[dat n das Team] fehlt noch ein Spieler. = The team is still one player short.
+Was fehlt [dat m der Patient/Patienten]? = What's wrong with the patient?
+[dat p unsere Kinder/Kindern] fehlt der alte Garten sehr. = Our children really miss the old garden.
+
+# folgen | B1 | dativ | to follow
+Folgen Sie bitte [dat n das rot Auto]! = Please follow the red car!
+Der Hund folgt [dat m der Mann] überallhin. = The dog follows the man everywhere.
+Tausende folgen [dat f die Sängerin] auf Instagram. = Thousands follow the singer on Instagram.
+
+# begegnen | B1 | dativ | to run into, to encounter
+Gestern bin ich [dat m mein früher Lehrer] begegnet. = Yesterday I ran into my former teacher.
+Im Treppenhaus begegne ich oft [dat f die neu Mieterin]. = I often run into the new tenant in the stairwell.
+Im Park begegneten wir [dat m ein groß Hund]. = In the park we came across a big dog.
+! begegnen + Dativ (Perfekt mit sein), aber treffen + Akkusativ.
+
+# vertrauen | B1 | dativ | to trust
+Ich vertraue [dat f meine Ärztin] völlig. = I trust my doctor completely.
+Vertraust du [dat m dein Chef]? = Do you trust your boss?
+Die Kinder vertrauen [dat m ihr neu Trainer]. = The children trust their new coach.
+
+# zustimmen | B1 | dativ | to agree with
+Ich stimme [dat f die Rednerin] zu. = I agree with the speaker.
+Die Mehrheit stimmte [dat m der Vorschlag] zu. = The majority agreed to the proposal.
+In diesem Punkt kann ich [dat m mein Kollege/Kollegen] nicht zustimmen. = I can't agree with my colleague on this point.
+
+# leidtun | B1 | dativ | to be sorry (about)
+Der Unfall tut [dat m der Fahrer] sehr leid. = The driver is very sorry about the accident.
+Der Fehler tut [dat f die Verkäuferin] leid. = The shop assistant is sorry about the mistake.
+Der Streit tut [dat p beide Freunde/Freunden] inzwischen leid. = Both friends are sorry about the argument by now.
+
+# schaden | B1 | dativ | to harm
+Rauchen schadet [dat f die Gesundheit]. = Smoking is bad for your health.
+Der Skandal hat [dat m der Präsident/Präsidenten] sehr geschadet. = The scandal did the president a lot of harm.
+Das trockene Wetter schadet [dat p die Pflanzen]. = The dry weather is harming the plants.
+Der Streit schadet [dat n das Projekt]. = The argument is harming the project.
+
+# einfallen | B1 | dativ | to occur to, to come to mind
+[dat m mein Kollege/Kollegen] fällt immer eine Lösung ein. = My colleague always thinks of a solution.
+Fällt [dat f deine Frau] ein gutes Restaurant ein? = Can your wife think of a good restaurant?
+Der Name fällt [dat m der Zeuge/Zeugen] nicht mehr ein. = The witness can't remember the name any more.
+
+# verzeihen | B1 | dativ | to forgive
+Sie hat [dat m ihr Ex-Freund] nie verziehen. = She never forgave her ex-boyfriend.
+Kannst du [dat f deine Schwester] verzeihen? = Can you forgive your sister?
+Ich verzeihe [dat m mein Bruder] alles. = I forgive my brother everything.
+
+# widersprechen | B2 | dativ | to contradict
+Sie widerspricht [dat m der Direktor] nie. = She never contradicts the headmaster.
+Warum widersprichst du [dat f deine Mutter] immer? = Why do you always contradict your mother?
+Die neuen Zahlen widersprechen [dat f die offiziell Statistik]. = The new figures contradict the official statistics.
+
+# ähneln | B2 | dativ | to resemble
+Der Junge ähnelt [dat m sein Vater]. = The boy looks like his father.
+Das Kleid ähnelt [dat n ein alt Modell] aus den Sechzigern. = The dress resembles an old design from the sixties.
+Sie ähnelt [dat f ihre Großmutter] sehr. = She looks a lot like her grandmother.
+
+# gelingen | B2 | dativ | to succeed, to turn out well
+Der Kuchen ist [dat m mein Mann] gut gelungen. = My husband's cake turned out well.
+[dat f die Forscherin] gelang ein wichtiger Durchbruch. = The researcher achieved an important breakthrough.
+Hoffentlich gelingt [dat n unser Team] der Start. = Hopefully our team gets off to a good start.
+
+// ── Verben mit Dativ und Akkusativ ──────────────────────────
+# geben | A2 | beide | to give
+Gib [dat n das Kind] bitte ein Glas Wasser. = Please give the child a glass of water.
+Ich gebe dir morgen [akk m der Schlüssel]. = I'll give you the key tomorrow.
+Der Kellner gibt [dat p die Gäste/Gästen] die Speisekarte. = The waiter gives the guests the menu.
+Kannst du mir kurz [akk m dein Kugelschreiber] geben? = Can you give me your pen for a moment?
+
+# schenken | A2 | beide | to give (as a present)
+Was schenkst du [dat f deine Freundin] zu Weihnachten? = What are you giving your girlfriend for Christmas?
+Wir schenken unserer Tochter [akk m ein Hund]. = We're giving our daughter a dog.
+Er hat [dat m sein Vater] eine Uhr geschenkt. = He gave his father a watch.
+Meine Oma schenkt mir [akk m ihr alt Schmuck]. = My grandma is giving me her old jewellery.
+
+# zeigen | A2 | beide | to show
+Zeig mir bitte [akk m dein Ausweis]! = Please show me your ID!
+Ich zeige [dat p meine Freunde/Freunden] die Stadt. = I'm showing my friends the city.
+Der Makler zeigt [dat n das Paar] die Wohnung. = The estate agent is showing the couple the flat.
+Können Sie mir [akk m der Weg] zum Bahnhof zeigen? = Can you show me the way to the station?
+
+# erklären | A2 | beide | to explain
+Die Lehrerin erklärt [dat m der Schüler] die Aufgabe. = The teacher explains the exercise to the pupil.
+Kannst du mir [akk m dieser Satz] erklären? = Can you explain this sentence to me?
+Ich erkläre [dat f meine Oma] das neue Handy. = I'm explaining the new phone to my grandma.
+
+# bringen | A2 | beide | to bring
+Bringen Sie [dat m der Herr/Herrn] bitte noch ein Bier. = Please bring the gentleman another beer.
+Bring mir bitte [akk m der Autoschlüssel]! = Please bring me the car key!
+Ich bringe [dat f meine Kollegin] einen Kaffee. = I'm bringing my colleague a coffee.
+
+# schicken | A2 | beide | to send
+Ich schicke [dat f die Firma] heute die Unterlagen. = I'm sending the company the documents today.
+Hast du mir [akk m der Link] geschickt? = Did you send me the link?
+Sie schickt [dat p ihre Großeltern] eine Postkarte. = She's sending her grandparents a postcard.
+
+# erzählen | A2 | beide | to tell
+Erzähl [dat p die Kinder/Kindern] doch eine Geschichte! = Why don't you tell the children a story!
+Sie erzählt [dat m ihr Mann] alles. = She tells her husband everything.
+Opa hat uns [akk m ein lustig Witz] erzählt. = Grandpa told us a funny joke.
+
+# wünschen | A2 | beide | to wish
+Ich wünsche [dat f deine Familie] ein schönes Fest. = I wish your family a happy holiday.
+Wir wünschen Ihnen [akk m ein schön Tag]! = We wish you a nice day!
+Alle wünschen [dat n das Brautpaar] viel Glück. = Everyone wishes the bride and groom good luck.
+
+# leihen | B1 | beide | to lend
+Kannst du [dat m mein Bruder] dein Fahrrad leihen? = Can you lend my brother your bike?
+Ich leihe dir gern [akk m mein Regenschirm]. = I'm happy to lend you my umbrella.
+Er hat [dat m ein Freund] viel Geld geliehen. = He lent a friend a lot of money.
+
+# empfehlen | B1 | beide | to recommend
+Der Arzt hat [dat f die Patientin] viel Bewegung empfohlen. = The doctor recommended plenty of exercise to the patient.
+Können Sie mir [akk m ein gut Wein] empfehlen? = Can you recommend a good wine?
+Ich empfehle [dat p alle Gäste/Gästen] den Fisch. = I recommend the fish to all guests.
+
+# anbieten | B1 | beide | to offer
+Die Firma hat [dat m der Bewerber] eine Stelle angeboten. = The company offered the applicant a job.
+Darf ich Ihnen [akk m ein Kaffee] anbieten? = May I offer you a coffee?
+Sie bietet [dat m der Handwerker] etwas zu trinken an. = She offers the workman something to drink.
+
+# erlauben | B1 | beide | to allow
+Die Eltern erlauben [dat f ihre Tochter] die Reise. = The parents allow their daughter to go on the trip.
+Der Arzt erlaubt [dat m mein Vater] keinen Alkohol. = The doctor doesn't allow my father any alcohol.
+Meine Eltern erlauben mir [akk m kein Hund]. = My parents don't allow me to have a dog.
+Wer hat [dat p die Schüler/Schülern] das Handy im Unterricht erlaubt? = Who allowed the pupils to use their phones in class?
+
+# versprechen | B1 | beide | to promise
+Ich habe [dat m mein Sohn] ein Eis versprochen. = I promised my son an ice cream.
+Die Politikerin verspricht [dat p die Bürger/Bürgern] niedrigere Steuern. = The politician promises the citizens lower taxes.
+Der Chef hat mir [akk m ein neu Vertrag] versprochen. = The boss promised me a new contract.
+
+# stehlen | B1 | beide | to steal (from)
+Jemand hat [dat m der Tourist/Touristen] die Kamera gestohlen. = Someone stole the tourist's camera.
+Im Zug hat man mir [akk m der Rucksack] gestohlen. = My backpack was stolen on the train.
+Ein Dieb hat [dat f die Frau] die Tasche gestohlen. = A thief stole the woman's bag.
+
+// ── Artikelwörter ───────────────────────────────────────────
+# kein | A1 | det | kein, keine, keinen
+Ich habe heute [akk:haben f keine Zeit]. = I don't have time today.
+Er hat [akk:haben m kein Führerschein]. = He doesn't have a driving licence.
+Im Zug gibt es [akk:es_gibt n kein Internet]. = There's no internet on the train.
+[nom m kein Mensch] versteht diese Regel. = Nobody understands this rule.
+
+# dieser | A2 | det | dieser, diese, dieses
+Kennst du [akk:kennen m dieser Schauspieler]? = Do you know this actor?
+[nom n dieses Handy] ist mir zu teuer. = This phone is too expensive for me.
+Wir helfen [dat:helfen f diese Familie]. = We're helping this family.
+Wo hast du [akk:kaufen m dieser schön Mantel] gekauft? = Where did you buy this lovely coat?
+
+# jeder | A2 | det | jeder, jede, jedes
+Sie begrüßt [akk:begrüßen m jeder Gast] persönlich. = She greets every guest personally.
+[nom n jedes Kind] bekommt ein Geschenk. = Every child gets a present.
+Der Lehrer gibt [dat:geben m jeder Schüler] ein Heft. = The teacher gives every pupil an exercise book.
+Die Firma dankt [dat:danken f jede Mitarbeiterin]. = The company thanks every employee.
+! jeder gibt es nur im Singular. Im Plural heißt es **alle**.
+
+# welcher | A2 | det | welcher, welche, welches
+[akk:sehen m welcher Film] möchtest du sehen? = Which film would you like to see?
+[nom m welcher Bus] fährt zum Bahnhof? = Which bus goes to the station?
+[dat:helfen m welcher Kollege/Kollegen] hilfst du gerade? = Which colleague are you helping at the moment?
+[akk:brauchen f welche Größe] brauchen Sie? = Which size do you need?
+
+# alle-viele | A2 | det | alle und viele im Plural
+Ich habe [akk:schließen p alle Fenster] geschlossen. = I've closed all the windows.
+[nom p viele Geschäfte] haben am Sonntag geschlossen. = Many shops are closed on Sundays.
+Das Essen hat [dat:schmecken p alle Gäste/Gästen] geschmeckt. = All the guests liked the food.
+Das Konzert hat [dat:gefallen p viele Besucher/Besuchern] gefallen. = Many visitors liked the concert.
+
+# euer | B1 | det | euer, eure, euren
+Habt ihr [akk:mitbringen m euer Hund] mitgebracht? = Did you bring your dog?
+Wann kommt [nom f eure Tochter] zurück? = When is your daughter coming back?
+Gehören die Räder [dat:gehören p eure Kinder/Kindern]? = Do the bikes belong to your children?
+Ich finde [akk:finden m euer neu Garten] wunderschön. = I think your new garden is lovely.
+! Vor einer Endung verliert **euer** ein e: eur**en**, eur**e**, eur**em**.
+
+// ── Adjektive ───────────────────────────────────────────────
+# adj-der-nom | A2 | adj | der/die/das + Adjektiv im Nominativ
+[nom m der neu Kollege] kommt aus Spanien. = The new colleague is from Spain.
+Wo ist [nom f die nächst Haltestelle]? = Where is the nearest stop?
+[nom n das klein Café] am Markt ist heute zu. = The little café by the market is closed today.
+Wem gehört [nom m der schwarz Koffer]? = Whose is the black suitcase?
+
+# adj-der-akk | A2 | adj | der/die/das + Adjektiv im Akkusativ
+Ich nehme [akk:nehmen m der grün Pullover]. = I'll take the green jumper.
+Mach bitte [akk:zumachen n das groß Fenster] zu! = Please close the big window!
+Hast du [akk:verpassen m der letzt Bus] verpasst? = Did you miss the last bus?
+Wir nehmen [akk:nehmen f die klein Wohnung]. = We'll take the small flat.
+
+# adj-der-plural | A2 | adj | die + Adjektiv im Plural
+Wo sind [nom p die sauber Gläser]? = Where are the clean glasses?
+Spül bitte [akk:spülen p die schmutzig Tassen]! = Please wash the dirty cups!
+Ich helfe [dat:helfen p die alt Leute/Leuten]. = I help the old people.
+[nom p die letzt Tage] waren stressig. = The last few days were stressful.
+
+# adj-der-dat | B1 | adj | der/die/das + Adjektiv im Dativ
+Der Hund gehört [dat:gehören f die alt Dame]. = The dog belongs to the old lady.
+Wir helfen [dat:helfen m der neu Mitarbeiter]. = We're helping the new employee.
+Die Ärztin gibt [dat:geben n das krank Kind] ein Medikament. = The doctor gives the sick child some medicine.
+
+# adj-ein-nom | A2 | adj | ein/mein + Adjektiv im Nominativ
+Das ist [nom:sein n ein schön Geschenk]. = That's a lovely present.
+[nom m mein best Freund] wohnt in Hamburg. = My best friend lives in Hamburg.
+[nom f eine jung Frau] hat nach dir gefragt. = A young woman asked for you.
+Wo ist [nom n dein alt Fahrrad]? = Where is your old bike?
+Das war [nom:sein m ein schön Abend]. = That was a lovely evening.
+
+# adj-ein-akk | A2 | adj | ein/mein + Adjektiv im Akkusativ
+Ich suche [akk:suchen m ein neu Job]. = I'm looking for a new job.
+Sie hat [akk:haben n ein groß Zimmer]. = She has a big room.
+Wir haben [akk:haben f eine nett Vermieterin]. = We have a nice landlady.
+Er trägt heute [akk:tragen n sein weiß Hemd]. = He's wearing his white shirt today.
+
+# adj-ein-plural | A2 | adj | meine/keine + Adjektiv im Plural
+Ich habe [akk:haben p keine sauber Socken] mehr. = I don't have any clean socks left.
+[nom p meine alt Schuhe] sind kaputt. = My old shoes are worn out.
+Er ruft [akk:anrufen p seine best Freunde] an. = He's calling his best friends.
+Sie schickt [dat:schicken p ihre neu Kollegen] eine E-Mail. = She's sending her new colleagues an email.
+
+# adj-ein-dat | B1 | adj | ein/mein + Adjektiv im Dativ
+Ich schenke [dat:schenken m mein klein Neffe/Neffen] ein Buch. = I'm giving my little nephew a book.
+Das Haus gehört [dat:gehören f eine reich Familie]. = The house belongs to a rich family.
+Sie hilft [dat:helfen m ein krank Freund]. = She's helping a sick friend.
+Er arbeitet bei [dat:bei f eine groß Firma]. = He works for a big company.
+
+# adj-null-plural | A2 | adj | Adjektiv ohne Artikel im Plural
+Wir kaufen [akk:kaufen p frisch Erdbeeren] auf dem Markt. = We buy fresh strawberries at the market.
+[nom p klein Kinder] brauchen viel Schlaf. = Small children need a lot of sleep.
+Ich mag [akk:mögen p alt Filme]. = I like old films.
+Er hilft gern [dat:helfen p alt Menschen]. = He likes helping old people.
+
+# adj-null-sing | B1 | adj | Adjektiv ohne Artikel im Singular
+Ich trinke gern [akk:trinken m schwarz Kaffee]. = I like drinking black coffee.
+[nom n frisch Brot] schmeckt am besten. = Fresh bread tastes best.
+Magst du [akk:mögen f scharf Soße]? = Do you like hot sauce?
+[nom m grün Tee] ist gesund. = Green tea is healthy.
+
+# adj-null-dat | B1 | adj | Adjektiv ohne Artikel im Dativ
+Bei [dat:bei n schlecht Wetter] bleiben wir zu Hause. = In bad weather we stay at home.
+Ich trinke Kakao immer mit [dat:mit f warm Milch]. = I always have cocoa with warm milk.
+Nach [dat:nach f lang Diskussion] haben wir uns geeinigt. = After a long discussion we came to an agreement.
+Zu [dat:zu m frisch Fisch] passt Weißwein. = White wine goes with fresh fish.
+
+# adj-viele | B1 | adj | viele, einige, mehrere, Zahlen + Adjektiv
+Ich habe hier [akk:kennenlernen p viele nett Leute] kennengelernt. = I've met a lot of nice people here.
+[nom p einige alt Freunde] waren auch da. = Some old friends were there too.
+Sie hat [akk:bekommen p mehrere gut Angebote] bekommen. = She got several good offers.
+Wir haben [akk:haben p zwei groß Hunde]. = We have two big dogs.
+Das Museum gefällt [dat:gefallen p viele jung Besucher/Besuchern]. = Many young visitors like the museum.
+
+# adj-alle | B1 | adj | alle, beide, diese + Adjektiv
+[nom p alle neu Mitarbeiter] bekommen einen Laptop. = All new employees get a laptop.
+[nom p beide klein Kinder] schlafen schon. = Both small children are already asleep.
+Hast du [akk:dabeihaben p alle wichtig Dokumente] dabei? = Have you got all the important documents with you?
+[nom p diese rot Tomaten] kommen aus Spanien. = These red tomatoes come from Spain.
+
+# adj-stamm | B1 | adj | teuer, dunkel, hoch: der Stamm ändert sich
+Er hat [akk:kaufen n ein teuer/teur Auto] gekauft. = He bought an expensive car.
+Das ist [nom:sein m ein hoch/hoh Berg]. = That's a high mountain.
+Ich suche [akk:suchen f eine dunkel/dunkl Jacke]. = I'm looking for a dark jacket.
+Magst du [akk:mögen p sauer/saur Gurken]? = Do you like pickled gherkins?
+! Mit Endung fällt das e weg: teuer → teur-, dunkel → dunkl-, sauer → saur-. Und hoch wird zu **hoh-**.
+
+# adj-zwei | B1 | adj | zwei Adjektive: beide mit derselben Endung
+Das ist [nom:sein n ein schön alt Haus]. = That's a beautiful old house.
+Er trägt [akk:tragen m ein lang schwarz Mantel]. = He's wearing a long black coat.
+Ich kenne [akk:kennen n ein gut italienisch Restaurant]. = I know a good Italian restaurant.
+Sie hat [akk:haben p zwei klein schwarz Katzen]. = She has two small black cats.
+! Mehrere Adjektive vor dem Nomen bekommen immer **dieselbe** Endung.
+
+# adj-nomen | B1 | adj | Adjektive als Nomen: der Bekannte, ein Bekannter
+Er ist [nom:sein m ein gut ~Bekannt] von mir. = He's a good acquaintance of mine.
+Sie hat [akk:heiraten m ein ~Deutsch] geheiratet. = She married a German man.
+Der Arzt hilft [dat:helfen m der ~Verletzt]. = The doctor is helping the injured man.
+[nom p viele ~Jugendlich] treffen sich im Park. = Many teenagers meet in the park.
+! Diese Nomen haben Endungen wie ein Adjektiv: der Deutsch**e**, ein Deutsch**er**, die Deutsch**en**.
+
+# etwas-neues | B1 | adj | etwas/nichts/viel + Adjektiv als Nomen
+Gibt es etwas [akk:es_gibt n ~Neu]? = Is there anything new?
+Ich habe heute nichts [akk:machen n ~Besonder] gemacht. = I didn't do anything special today.
+Wir möchten etwas [akk:essen n ~Warm] essen. = We'd like to eat something warm.
+Auf der Reise haben wir viel [akk:erleben n ~Schön] erlebt. = We had lots of lovely experiences on the trip.
+! Nach etwas, nichts, viel und wenig: groß und mit **-es**. Aber: alles Gut**e**.
+
+// ── Genitiv ─────────────────────────────────────────────────
+# gen-mn | B1 | gen | Genitiv maskulin/neutral: des, meines + Nomen mit -(e)s
+Das ist das Auto [gen m mein Bruder/Bruders]. = That's my brother's car.
+Die Farbe [gen n das Haus/Hauses] gefällt mir nicht. = I don't like the colour of the house.
+Wie ist der Titel [gen m der Film/Films]? = What's the title of the film?
+Die Eltern [gen n das Kind/Kindes] sind getrennt. = The child's parents are separated.
+
+# gen-fp | B1 | gen | Genitiv feminin/Plural: der, meiner
+Die Tasche [gen f meine Freundin] ist weg. = My girlfriend's bag is gone.
+Die Adresse [gen f die Firma] steht auf der Webseite. = The company's address is on the website.
+Die Zimmer [gen p die Kinder] sind oben. = The children's rooms are upstairs.
+Das Büro [gen f unsere Chefin] ist im dritten Stock. = Our boss's office is on the third floor.
+
+# gen-adj | B1 | gen | Genitiv mit Adjektiv: immer -en nach dem Artikelwort
+Der Freund [gen f meine klein Schwester] kocht gern. = My little sister's boyfriend likes cooking.
+Der Preis [gen n das neu Handy/Handys] ist zu hoch. = The price of the new phone is too high.
+Das Büro [gen m unser neu Chef/Chefs] ist sehr groß. = Our new boss's office is very big.
+Die Kosten [gen f die letzt Reise] waren höher als geplant. = The costs of the last trip were higher than planned.
+
+# gen-zeit | B1 | gen | Anfang/Mitte/Ende + Genitiv
+> gen Nach **Anfang**, **Mitte** und **Ende** steht der Zeitraum im **Genitiv** (Anfang wovon?).
+Am Anfang [gen m der Monat/Monats] habe ich viel Arbeit. = I have a lot of work at the beginning of the month.
+Am Ende [gen n das Jahr/Jahres] fahren wir in die Alpen. = At the end of the year we're going to the Alps.
+In der Mitte [gen f die Woche] sehen wir uns. = We'll see each other in the middle of the week.
+Am Ende [gen n das Gespräch/Gesprächs] waren alle zufrieden. = At the end of the conversation everyone was happy.
+
+# gen-einer-der | B2 | gen | einer/eine/eins + Genitiv Plural
+> gen Einer **wovon**? Nach einer, eine, eins steht die Gruppe im **Genitiv Plural**.
+Das ist einer [gen p die best Filme] des Jahres. = That's one of the best films of the year.
+Berlin ist eine [gen p die größt Städte] Europas. = Berlin is one of the biggest cities in Europe.
+Er ist einer [gen p meine ältest Freunde]. = He's one of my oldest friends.
+
+# gen-ohne-artikel | B2 | gen | Genitiv ohne Artikel: vieler, frischen Kaffees
+Die Meinung [gen p viele Experten] hat sich geändert. = The opinion of many experts has changed.
+Der Duft [gen m frisch Kaffee/Kaffees] weckt mich jeden Morgen. = The smell of fresh coffee wakes me every morning.
+Der Erfolg ist das Ergebnis [gen f hart Arbeit]. = The success is the result of hard work.
+Die Fotos [gen p einige alt Häuser] hängen im Museum. = The photos of some old houses hang in the museum.
+
+// ── n-Deklination ───────────────────────────────────────────
+# n-herr-nachbar | A2 | ndekl | n-Deklination: der Herr, der Nachbar
+Kennen Sie [akk:kennen m der Herr/Herrn] am Fenster? = Do you know the gentleman at the window?
+Wir helfen [dat:helfen m unser Nachbar/Nachbarn]. = We're helping our neighbour.
+[nom m unser Nachbar] hat einen Hund. = Our neighbour has a dog.
+Fragen Sie bitte [akk:fragen m der Herr/Herrn] an der Information. = Please ask the gentleman at the information desk.
+
+# n-kollege | B1 | ndekl | n-Deklination: männliche Nomen auf -e
+Ich frage [akk:fragen m mein Kollege/Kollegen]. = I'll ask my colleague.
+Die Verkäuferin berät [akk:beraten m ein Kunde/Kunden]. = The shop assistant is advising a customer.
+[nom m der Junge] spielt im Garten. = The boy is playing in the garden.
+Ich schenke [dat:schenken m mein Neffe/Neffen] ein Fahrrad. = I'm giving my nephew a bike.
+
+# n-student | B1 | ndekl | n-Deklination: -ent, -ant, -ist
+Die Polizistin hilft [dat:helfen m ein Tourist/Touristen]. = The police officer is helping a tourist.
+Die Ärztin untersucht [akk:untersuchen m der Patient/Patienten]. = The doctor examines the patient.
+Die Firma sucht [akk:suchen m ein Student/Studenten] für das Büro. = The company is looking for a student for the office.
+[nom m der Präsident] spricht heute im Fernsehen. = The president is speaking on TV today.
+
+# n-name | B1 | ndekl | n-Deklination: der Name, der Gedanke
+Buchstabieren Sie bitte [akk:buchstabieren m Ihr Name/Namen]! = Please spell your name!
+Ich habe [akk:vergessen m sein Name/Namen] vergessen. = I've forgotten his name.
+Die Bedeutung [gen m der Name/Namens] kenne ich nicht. = I don't know the meaning of the name.
+Das war [nom:sein m ein gut Gedanke]. = That was a good thought.
+! Name und Gedanke haben im Genitiv **-ns**: des Namens, des Gedankens.
+
+# n-mensch-tier | B1 | ndekl | n-Deklination: der Mensch und viele Tiere
+Im Zoo haben wir [akk:sehen m ein Löwe/Löwen] gesehen. = We saw a lion at the zoo.
+Die Tierpflegerin gibt [dat:geben m der Elefant/Elefanten] einen Apfel. = The zookeeper gives the elephant an apple.
+[nom m der Bär] schläft den ganzen Winter. = The bear sleeps all winter.
+Ich suche [akk:suchen m ein Mensch/Menschen] mit viel Geduld. = I'm looking for a person with a lot of patience.
+
+// ── Personalpronomen ────────────────────────────────────────
+# pron-ich | A1 | pers | ich, mich, mir
+Kannst du [dat:helfen x ich] helfen? = Can you help me?
+Ruf [akk:anrufen x ich] bitte morgen an! = Please call me tomorrow!
+Das Kleid gefällt [dat:gefallen x ich]. = I like the dress.
+Verstehst du [akk:verstehen x ich]? = Do you understand me?
+
+# pron-du | A1 | pers | du, dich, dir
+Ich liebe [akk:lieben x du]. = I love you.
+Ich schreibe [dat:schreiben x du] morgen eine Nachricht. = I'll write you a message tomorrow.
+Gehört das Handy [dat:gehören x du]? = Does the phone belong to you?
+Wir holen [akk:abholen x du] am Bahnhof ab. = We'll pick you up at the station.
+
+# pron-er | A2 | pers | er, ihn, ihm
+Ich kenne [akk:kennen x er] seit der Schule. = I've known him since school.
+Sie hat [dat:danken x er] schon gedankt. = She has already thanked him.
+Wo ist mein Schlüssel? Ich finde [akk:finden x er] nicht. = Where's my key? I can't find it.
+Wie geht es [dat:es_geht x er]? = How is he?
+
+# pron-sie | A2 | pers | sie, ihr (Singular)
+Ich habe [akk:sehen x sie] gestern gesehen. = I saw her yesterday.
+Wir haben [dat:schenken x sie] Blumen geschenkt. = We gave her flowers.
+Die Torte schmeckt [dat:schmecken x sie] nicht. = She doesn't like the cake.
+Hast du [akk:einladen x sie] eingeladen? = Have you invited her?
+
+# pron-wir | A2 | pers | wir, uns
+Könnt ihr [dat:helfen x wir] helfen? = Can you help us?
+Unsere Eltern besuchen [akk:besuchen x wir] am Sonntag. = Our parents are visiting us on Sunday.
+Das Haus gehört [dat:gehören x wir]. = The house belongs to us.
+! **uns** ist im Akkusativ und im Dativ gleich.
+
+# pron-ihr | A2 | pers | ihr, euch
+Ich rufe [akk:anrufen x ihr] später an. = I'll call you later.
+Wie gefällt [dat:gefallen x ihr] die Stadt? = How do you like the city?
+Ich verstehe [akk:verstehen x ihr] nicht. = I don't understand you.
+Wir bringen [dat:mitbringen x ihr] etwas mit. = We'll bring you something.
+! **euch** ist im Akkusativ und im Dativ gleich.
+
+# pron-sie-plural | A2 | pers | sie, ihnen (Plural)
+Die Kinder haben Durst. Gib [dat:geben x sie_pl] etwas Wasser. = The children are thirsty. Give them some water.
+Wir haben [akk:einladen x sie_pl] zum Essen eingeladen. = We've invited them for dinner.
+Meine Eltern wohnen hier. Das Haus gehört [dat:gehören x sie_pl]. = My parents live here. The house belongs to them.
+Das sind meine Nachbarn. Ich mag [akk:mögen x sie_pl] sehr. = Those are my neighbours. I like them a lot.
+
+# pron-sie-hoeflich | A2 | pers | Sie, Ihnen (höflich)
+Darf ich [dat:helfen x Sie] helfen? = May I help you?
+Ich rufe [akk:anrufen x Sie] morgen an. = I'll call you tomorrow.
+Wie geht es [dat:es_geht x Sie]? = How are you?
+Kann ich [akk:stören x Sie] kurz stören? = May I disturb you for a moment?
+
+// ── Reflexivpronomen ────────────────────────────────────────
+# refl-akk | A2 | refl | reflexiv ohne weiteres Objekt = Akkusativ
+Ich freue [akk r ich] auf das Wochenende. = I'm looking forward to the weekend.
+Ich habe [akk r ich] erkältet. = I've caught a cold.
+Hast du [akk r du] schon angemeldet? = Have you registered yet?
+Beeil [akk r du] bitte! = Please hurry up!
+
+# refl-dat | A2 | refl | reflexiv mit Akkusativobjekt = Dativ
+Ich putze [dat r ich] die Zähne. = I'm brushing my teeth.
+Hast du [dat r du] die Hände gewaschen? = Have you washed your hands?
+Ich habe [dat r ich] das Bein gebrochen. = I've broken my leg.
+Kauf [dat r du] doch ein neues Handy! = Why don't you buy yourself a new phone!
+
+# refl-dat-verb | B1 | refl | sich etwas merken, leisten, überlegen, wünschen
+Ich kann [dat r ich] keine Namen merken. = I can't remember names.
+Kannst du [dat r du] ein neues Auto leisten? = Can you afford a new car?
+Das muss ich [dat r ich] noch überlegen. = I still have to think about that.
+Was wünschst du [dat r du] zum Geburtstag? = What would you like for your birthday?
+
+# refl-wechsel | B1 | refl | ich ziehe mich an, ich ziehe mir etwas an
+Ich ziehe [akk r ich] schnell an. = I'll get dressed quickly.
+Ich ziehe [dat r ich] einen Mantel an. = I'm putting on a coat.
+Wasch [akk r du] bitte gründlich! = Please wash yourself thoroughly!
+Wasch [dat r du] bitte die Haare! = Please wash your hair!
+Ich möchte [akk r ich] kurz vorstellen. = I'd like to introduce myself briefly.
+Ich kann [dat r ich] ein Leben ohne Musik nicht vorstellen. = I can't imagine a life without music.
+
+// ── einer, keiner, meiner ───────────────────────────────────
+# einer | B1 | indef | einer, eine, eins ohne Nomen
+Brauchst du Stifte? Hier liegt noch [nom m *ein Stift]. = Do you need pens? There's another one here.
+Taxis gibt es genug. Da vorne steht [nom n *ein Taxi]. = There are plenty of taxis. There's one over there.
+Die Äpfel sind lecker. Ich nehme noch [akk:nehmen m *ein Apfel]. = The apples are delicious. I'll have another one.
+Lampen sind hier billig. Ich kaufe [akk:kaufen f *eine Lampe]. = Lamps are cheap here. I'll buy one.
+! Im Plural heißt es **welche**: Ich brauche Stifte. Hast du welche?
+
+# keiner | B1 | indef | keiner, keine, keins ohne Nomen
+Ich habe drei Bücher dabei, aber [nom n *kein Buch] ist spannend. = I have three books with me, but none of them is exciting.
+Wir haben zwei Parkplätze gesehen, aber [nom m *kein Parkplatz] war frei. = We saw two parking spaces, but neither was free.
+Im Haus gibt es drei Duschen, aber [nom f *keine Dusche] funktioniert. = There are three showers in the house, but none of them works.
+Er hat viele Hüte, aber ich mag [akk:mögen m *kein Hut] davon. = He has a lot of hats, but I don't like any of them.
+
+# meiner | B1 | indef | meiner, meine, meins ohne Nomen
+Ist das dein Koffer? Nein, [nom m *mein Koffer] ist blau. = Is that your suitcase? No, mine is blue.
+Dein Fahrrad ist kaputt? Dann nimm doch [akk:nehmen n *mein Fahrrad]! = Your bike is broken? Then take mine!
+Mein Handy ist leer. Kann ich kurz [akk:benutzen n *dein Handy] benutzen? = My phone's dead. Can I use yours for a moment?
+Dein Regenschirm ist weg? Hier, nimm [akk:nehmen m *mein Regenschirm]! = Your umbrella's gone? Here, take mine!

@@ -1,0 +1,26 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import DeklinationTrainer from '../../components/trainer/deklination/DeklinationTrainer.svelte';
+import { readTrainerFile } from '@core/content/trainer-files';
+import { parseDeklination } from '@core/engine/trainers/deklination';
+
+const patterns = parseDeklination(readTrainerFile('deklination/muster.txt'));
+---
+
+<AppShell title="Deklination" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>Deklination</h1>
+    <p class="lead">
+      Erst der Kasus, dann das Genus, dann die Form: So siehst du genau, wo es hakt.
+      In Klammern stehen die Wörter ohne Endung, du bringst sie in die richtige Form.
+    </p>
+  </header>
+
+  <DeklinationTrainer {patterns} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>
