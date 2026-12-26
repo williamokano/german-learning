@@ -1,0 +1,30 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import ArtikelTrainer from '../../components/trainer/artikel/ArtikelTrainer.svelte';
+import { readTrainerFile } from '@core/content/trainer-files';
+
+// der/die/das trainer. The raw text is a third of the parsed size, so the browser parses it.
+const texts = {
+  regeln: readTrainerFile('artikel/regeln.txt'),
+  woerter: readTrainerFile('artikel/woerter.txt'),
+  bedeutung: readTrainerFile('artikel/bedeutung.txt'),
+};
+---
+
+<AppShell title="der, die, das" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>der, die, das</h1>
+    <p class="lead">
+      Erst der Artikel, dann die Regel dahinter, dann die richtige Form im Satz. Oft verrät die Endung den
+      Artikel. Wo es keine Regel gibt, übst du das Wort so lange, bis es sitzt.
+    </p>
+  </header>
+
+  <ArtikelTrainer {texts} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>

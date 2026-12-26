@@ -1,0 +1,81 @@
+// Gleiches Wort, anderer Artikel: Die Bedeutung entscheidet. Format: README.md
+
+# See | A2 | der = Wasser im Binnenland (Bodensee) | die = das Meer (Nordsee)
+Wir rudern mit dem Boot über [akk der]. = We're rowing across the lake in the boat.
+Im Sommer fahren wir an [akk die], am liebsten nach Sylt. = In summer we go to the seaside, preferably to Sylt.
+Das Schiff war drei Wochen auf [dat die], weit weg von jedem Hafen. = The ship was at sea for three weeks, far from any port.
+In den Bergen haben wir in [dat ein] gebadet. = In the mountains we swam in a lake.
+
+# Band | B1 | das = Streifen aus Stoff | die = Musikgruppe | der = ein Buch aus einer Reihe
+Mein Bruder spielt Gitarre in [dat eine]. = My brother plays the guitar in a band.
+Sie hat [akk das:ein] aus roter Seide um das Geschenk gebunden. = She tied a ribbon of red silk around the present.
+Von dem Lexikon fehlt mir nur noch [akk der] mit den Buchstaben S bis Z. = The only volume of the encyclopaedia I'm missing is the one with the letters S to Z.
+Nach dem Konzert durften wir mit [dat die] sprechen. = After the concert we were allowed to talk to the band.
+Das Mädchen trägt die Haare mit [dat das:ein] zusammengebunden. = The girl wears her hair tied up with a ribbon.
+Ich lese gerade [akk der] mit Goethes Briefen. = I'm reading the volume with Goethe's letters at the moment.
+
+# Steuer | B1 | die = Geld für den Staat | das = Lenkrad im Auto
+Der Staat hat [akk die] auf Benzin erhöht. = The state has raised the tax on petrol.
+Setz dich nach dem Wein nicht mehr [an akk das]! = Don't get behind the wheel after drinking wine!
+Im Auto saß eine junge Frau hinter [dat das]. = A young woman was sitting behind the steering wheel in the car.
+Auf Zigaretten zahlt man [akk eine] an den Staat. = You pay a tax to the state on cigarettes.
+
+# Leiter | B1 | der = Chef | die = zum Hinaufsteigen
+Er steht auf [dat die] und putzt die Fenster oben. = He's standing on the ladder cleaning the upper windows.
+Die Mitarbeiter sprechen mit [dat der] der Filiale. = The employees are talking to the branch manager.
+Für das Projekt suchen wir [akk ein] mit Erfahrung. = We're looking for an experienced manager for the project.
+Um die Lampe aufzuhängen, brauche ich [akk eine]. = I need a ladder to hang up the lamp.
+
+# Schild | B1 | das = Tafel mit Information | der = Schutz beim Kämpfen
+Hast du [akk das] mit dem Parkverbot nicht gesehen? = Didn't you see the no-parking sign?
+Der Ritter schützt sich mit [dat der] vor dem Schwert. = The knight protects himself from the sword with his shield.
+An der Tür hängt ein Zettel neben [dat das] mit den Öffnungszeiten. = There's a note on the door next to the sign with the opening hours.
+Im Museum sieht man das Schwert und [akk der] eines Ritters. = In the museum you can see the sword and shield of a knight.
+
+# Kiefer | B2 | der = Knochen im Gesicht | die = Nadelbaum
+Der Zahnarzt röntgt [akk der]. = The dentist is X-raying the jaw.
+Hinter dem Haus haben wir [akk eine] gepflanzt. = We planted a pine tree behind the house.
+Unter [dat die] im Wald haben wir Pilze gefunden. = We found mushrooms under the pine tree in the forest.
+Seit der Operation [an dat der] kann er nur Suppe essen. = Since the operation on his jaw he can only eat soup.
+
+# Gehalt | B2 | das = Lohn für die Arbeit | der = Menge oder Inhalt eines Stoffes
+Die Firma überweist [akk das] am Ende des Monats. = The company transfers the salary at the end of the month.
+Der Arzt misst [akk der] an Zucker im Blut. = The doctor measures the sugar content of the blood.
+Mit [dat dieses] kann ich keine Familie ernähren. = I can't support a family on this salary.
+Im Labor bestimmt man [akk der] an Eisen im Wasser. = In the lab they measure the iron content of the water.
+
+# Verdienst | B2 | der = Geld, das man verdient | das = gute Tat, Leistung
+Als Kellner lebt er von [dat der:ein] von 1.800 Euro im Monat. = As a waiter he lives on earnings of 1,800 euros a month.
+Für [akk das:ihr] um den Frieden bekam sie einen Preis. = She was given an award for her services to peace.
+Dass alle gerettet wurden, sehen viele als [akk das] der Feuerwehr. = Many people credit the fire service with everyone being rescued.
+Durch die Überstunden hat sie [akk der:ihr] verdoppelt. = She has doubled her earnings by working overtime.
+
+# Erbe | B2 | das = was man erbt | der = Person, die etwas erbt
+Die Geschwister streiten sich um [akk das] der Großmutter. = The siblings are arguing over their grandmother's inheritance.
+Der alte Graf hat keine Kinder und sucht [akk der:ein/Erben]. = The old count has no children and is looking for an heir.
+Das Testament nennt neben der Tochter auch [akk der:ein/Erben] in Amerika. = Besides the daughter, the will also names an heir in America.
+Mit [dat das] ihrer Tante hat sie ein Haus gekauft. = She bought a house with the inheritance from her aunt.
+
+# Bund | B2 | das = zusammengebundene Kräuter, Gemüse | der = Staat; Verbindung von Menschen
+Auf dem Markt kaufe ich [akk das:ein] Petersilie. = I'm buying a bunch of parsley at the market.
+Die Armee wird [von dat der] bezahlt, nicht von den Ländern. = The army is paid for by the federal government, not by the federal states.
+Diese Autobahn bezahlen die Länder zusammen mit [dat der]. = The federal states are paying for this motorway together with the federal government.
+Für die Soße brauchst du [akk das:ein] Schnittlauch. = You need a bunch of chives for the sauce.
+
+# Tau | B2 | der = Wassertropfen am Morgen | das = dickes Seil
+Am Morgen waren meine Schuhe nass [von dat der] im Gras. = In the morning my shoes were wet from the dew in the grass.
+Der Matrose macht das Schiff mit [dat das:ein] fest. = The sailor is tying up the ship with a rope.
+Im Sportunterricht klettern die Kinder an [dat das:ein] nach oben. = In PE the children climb up a rope.
+Die Sonne trocknet [akk der] auf den Blumen. = The sun is drying the dew on the flowers.
+
+# Pony | B2 | das = kleines Pferd | der = Haare über der Stirn
+Meine Tochter reitet auf [dat das:ein]. = My daughter is riding a pony.
+Der Friseur schneidet mir [akk der] zu kurz. = The hairdresser cuts my fringe too short.
+Mit [dat der:ein] bis zu den Augen siehst du kaum etwas. = With a fringe down to your eyes you can hardly see anything.
+Die Kinder füttern [akk das] mit Äpfeln. = The children are feeding apples to the pony.
+
+# Teil | B2 | der = Stück von einem Ganzen | das = einzelnes Bauteil, Gegenstand
+Für die Reparatur muss die Werkstatt [akk dieses] erst bestellen. = The garage has to order this component for the repair first.
+Von dem Film habe ich nur [akk der] am Anfang gesehen. = I only saw the part at the beginning of the film.
+Kennst du [akk der] der Stadt südlich vom Fluss? = Do you know the part of the city south of the river?
+Die Waschmaschine läuft auch ohne [akk dieses] aus Plastik. = The washing machine works without this plastic component too.

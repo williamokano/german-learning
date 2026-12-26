@@ -1,0 +1,528 @@
+// Regeln und ihre Ausnahmen. Format: README.md
+
+// ── die ──────────────────────────────────────────────────────────────────────
+
+# ung | die | A1 | -ung | immer
+> Nomen auf **-ung** sind immer feminin.
+? alle Nomen auf -ng | alle Nomen, die von Verben kommen
+Wir suchen seit Monaten [akk eine Wohnung]. = We've been looking for a flat for months.
+Der Kellner bringt uns gleich [akk die Rechnung]. = The waiter will bring us the bill in a moment.
+Sie liest beim Frühstück [akk die Zeitung]. = She reads the newspaper at breakfast.
+Hast du auch [akk eine Einladung] bekommen? = Did you get an invitation too?
+Vor [dat die Prüfung] schlafe ich immer schlecht. = I always sleep badly before the exam.
+Du musst heute noch [akk eine Entscheidung] treffen. = You have to make a decision today.
+Mit [dat deine Meinung] bist du nicht allein. = You're not alone in your opinion.
+
+# heit-keit | die | A2 | -heit, -keit | immer
+> Nomen auf **-heit** und **-keit** sind immer feminin.
+? alle abstrakten Wörter | alle Nomen auf -t
+Rauchen schadet [dat die Gesundheit]. = Smoking damages your health.
+Bitte sag mir [akk die Wahrheit]. = Please tell me the truth.
+In [dat meine Kindheit] haben wir auf dem Land gewohnt. = In my childhood we lived in the country.
+Es gibt noch [akk eine Möglichkeit]. = There's one more possibility.
+In [dat die Dunkelheit] haben wir den Weg nicht gefunden. = We couldn't find the way in the darkness.
+Bei [dat diese Schwierigkeit] kann ich dir helfen. = I can help you with this difficulty.
+
+# schaft | die | B1 | -schaft | immer
+> Nomen auf **-schaft** sind immer feminin.
+? alle Wörter für Gruppen | alle Nomen auf -ft
+Wir haben auf [akk unsere Freundschaft] angestoßen. = We drank to our friendship.
+Vom Zug aus sieht man [akk eine Landschaft] wie im Bilderbuch. = From the train you can see a landscape like in a picture book.
+Spanien hat zum zweiten Mal [akk die Weltmeisterschaft] gewonnen. = Spain has won the World Cup for the second time.
+Nach [dat die Schwangerschaft] will sie wieder arbeiten. = After the pregnancy she wants to work again.
+Er ist seit Jahren in [dat eine Gewerkschaft]. = He's been in a trade union for years.
+Der Export ist wichtig für [akk die Wirtschaft]. = Exports are important for the economy.
+
+# ion | die | A2 | -ion | fast immer
+> Nomen auf **-ion** (-tion, -sion) sind fast immer feminin.
+- das Stadion
+? alle Fremdwörter | alle Nomen auf -on
+An [dat die Station] „Rathaus“ steigen wir aus. = We get off at "Rathaus" station.
+Ich brauche noch [akk eine Information] von Ihnen. = I need one more piece of information from you.
+In [dat diese Situation] hätte ich genauso reagiert. = In this situation I would have reacted the same way.
+Im Büro hatten wir [akk eine Diskussion] über die Pausen. = At the office we had a discussion about the breaks.
+Die Ärztin spricht mit ihm über [akk die Operation]. = The doctor is talking to him about the operation.
+Morgen muss ich [akk eine Präsentation] halten. = I have to give a presentation tomorrow.
+
+# taet | die | B1 | -tät | immer
+> Nomen auf **-tät** sind immer feminin.
+? alle abstrakten Wörter | alle Nomen auf -t
+Seine Schwester studiert an [dat die Universität]. = His sister studies at the university.
+Bei Schuhen achte ich auf [akk die Qualität]. = With shoes I pay attention to quality.
+In [dat die Realität] ist alles komplizierter. = In reality everything is more complicated.
+Für diesen Beruf brauchst du [akk deine Kreativität] jeden Tag. = In this job you need your creativity every day.
+Das Formular fragt nach [dat die Nationalität]. = The form asks for your nationality.
+
+# ik | die | A2 | -ik | fast immer
+> Nomen auf **-ik** sind fast immer feminin.
+- das Mosaik, der Atlantik
+? alle Schulfächer | alle Nomen auf -k
+Mach bitte [akk die Musik] leiser! = Please turn the music down!
+Sein Vater arbeitet in [dat eine Fabrik]. = His father works in a factory.
+Sie interessiert sich nicht für [akk die Politik]. = She isn't interested in politics.
+Über [akk deine Kritik] habe ich lange nachgedacht. = I thought about your criticism for a long time.
+Nach dem Unfall kam er sofort in [akk eine Klinik]. = After the accident he was taken straight to a clinic.
+Mit [dat die Technik] im neuen Auto kommt er nicht zurecht. = He can't cope with the technology in the new car.
+
+# ie | die | A2 | -ie | fast immer
+> Nomen auf **-ie** sind fast immer feminin.
+- das Genie, das Knie
+? alle Nomen auf -i | alle Fremdwörter
+Am Wochenende besuche ich [akk meine Familie]. = I'm visiting my family at the weekend.
+Für die Fernbedienung brauche ich [akk eine Batterie]. = I need a battery for the remote control.
+Woher nimmst du [akk die Energie] für so viel Sport? = Where do you get the energy for so much sport?
+Er hat [akk eine Allergie] gegen Nüsse. = He has a nut allergy.
+Hinter [dat diese Strategie] steckt eine gute Idee. = There's a good idea behind this strategy.
+Von [dat die Theorie] habe ich nur die Hälfte verstanden. = I only understood half of the theory.
+
+# enz-anz | die | B1 | -enz, -anz | fast immer
+> Fremdwörter auf **-enz** und **-anz** sind fast immer feminin.
+- deutsche Wörter wie der Tanz, der Glanz, der Schwanz
+? alle Nomen auf -z | alle abstrakten Wörter
+Die Chefin ist gerade in [dat eine Konferenz]. = The boss is in a conference right now.
+Der kleine Laden hat Angst vor [dat die Konkurrenz] im Internet. = The little shop is afraid of the online competition.
+Jeder Fehler hat [akk eine Konsequenz]. = Every mistake has a consequence.
+Bitte halten Sie [akk eine Distanz] von zwei Metern ein. = Please keep a distance of two metres.
+Mit [dat die Toleranz] ist es bei Lärm schnell vorbei. = When it comes to noise, tolerance runs out quickly.
+Er hat [akk die Tendenz], alles zu spät zu machen. = He has a tendency to do everything too late.
+
+# ur | die | A2 | -ur | fast immer
+> Fremdwörter auf **-ur** sind fast immer feminin.
+- das Abitur
+? alle Fremdwörter | alle Nomen auf -r
+Am Wochenende sind wir gern in [dat die Natur]. = We like being out in nature at the weekend.
+Für [akk die Reparatur] habe ich 200 Euro bezahlt. = I paid 200 euros for the repair.
+Ich interessiere mich für [akk die Kultur] in Japan. = I'm interested in Japanese culture.
+Bei [dat diese Temperatur] bleibe ich zu Hause. = At this temperature I'm staying at home.
+Für die Hochzeit sucht sie noch [akk eine Frisur]. = She's still looking for a hairstyle for the wedding.
+In [dat die Literatur] gibt es viele traurige Helden. = There are many sad heroes in literature.
+
+# in | die | A1 | -in bei Frauen | immer
+> Weibliche Personen auf **-in** sind immer feminin.
+? alle Berufe | alle Nomen auf -n
+Mein Bruder hat [akk eine Freundin] in Köln. = My brother has a girlfriend in Cologne.
+Frag doch [akk die Lehrerin]! = Why don't you ask the teacher?
+Morgen habe ich einen Termin bei [dat meine Ärztin]. = I have an appointment with my doctor tomorrow.
+Er spricht im Treppenhaus mit [dat die Nachbarin]. = He's talking to the neighbour in the stairwell.
+Wir haben seit Montag [akk eine Kollegin] aus Spanien. = Since Monday we've had a colleague from Spain.
+Gib das Geld bitte [dat die Verkäuferin]. = Please give the money to the shop assistant.
+
+# ei | die | A2 | -ei | fast immer
+> Nomen mit der Endung **-ei** sind fast immer feminin.
+- kurze Wörter wie das Ei, der Brei
+? alle Gebäude | alle Nomen auf -i
+Frische Brötchen gibt es in [dat die Bäckerei]. = You can get fresh rolls at the bakery.
+Ruf sofort [akk die Polizei]! = Call the police right away!
+Seit der letzten Wahl ist sie in [dat eine Partei]. = She's been in a political party since the last election.
+Ich finde [akk die Datei] auf meinem Computer nicht. = I can't find the file on my computer.
+Nach dem Spiel gab es [akk eine Schlägerei]. = There was a fight after the match.
+Sie leiht sich in [dat die Bücherei] oft Krimis aus. = She often borrows crime novels from the library.
+
+# e | die | A1 | -e | meistens
+> Nomen auf **-e** sind meistens feminin. Achtung: nicht bei männlichen Personen und nicht bei Ge-…-e.
+- der Käse, der Name, das Ende, das Auge
+? alle Gegenstände | alles, was man im Alltag braucht
+Mach bitte [akk die Lampe] an. = Please switch the lamp on.
+Der Schlüssel ist in [dat meine Tasche]. = The key is in my bag.
+Ohne [akk meine Brille] sehe ich nichts. = I can't see anything without my glasses.
+Die Kinder spielen auf [dat die Straße]. = The children are playing in the street.
+Er schenkt ihr [akk eine Blume]. = He's giving her a flower.
+Möchtest du noch [akk eine Tasse] Tee? = Would you like another cup of tea?
+Neben [dat die Schule] ist ein Spielplatz. = There's a playground next to the school.
+Zieh dir [akk eine Jacke] an, es ist kalt. = Put a jacket on, it's cold.
+
+# verb-t | die | B1 | Verb + -t (fahren, die Fahrt) | meistens
+> Nomen aus einem Verb und **-t** sind meistens feminin: fahren, **die** Fahrt; ankommen, **die** Ankunft.
+- der Dienst, der Durst, das Gift
+? alle Nomen auf -t | alle Nomen, die von Verben kommen
+Auf [dat die Fahrt] nach Wien habe ich geschlafen. = I slept on the journey to Vienna.
+Direkt nach [dat die Ankunft] gehen wir ins Hotel. = Right after arriving we'll go to the hotel.
+Ich kann [akk deine Schrift] nicht lesen. = I can't read your handwriting.
+Vom Balkon hat man [akk eine Aussicht] bis zum Meer. = From the balcony you have a view all the way to the sea.
+Wir suchen für zwei Nächte [akk eine Unterkunft]. = We're looking for accommodation for two nights.
+Seit [dat die Geburt] ihrer Tochter arbeitet sie weniger. = Since her daughter's birth she has been working less.
+
+# zahlen | die | B1 | Zahlen und Noten | immer
+> Zahlen und Noten sind als Nomen immer feminin: **die** Eins, **die** Zehn, **die** Million.
+? alles aus der Schule | alle Wörter für Mengen
+In Mathe hat sie [akk eine Eins] geschrieben. = She got the top grade in maths.
+Er hat dreimal hintereinander [akk eine Sechs] gewürfelt. = He rolled a six three times in a row.
+Viele Leute halten [akk die Sieben] für eine Glückszahl. = Many people think seven is a lucky number.
+Mit [dat eine Vier] hat man die Prüfung noch bestanden. = With a grade four you've still passed the exam.
+Im Lotto hat er [akk eine Million] gewonnen. = He won a million in the lottery.
+
+// ── der ──────────────────────────────────────────────────────────────────────
+
+# zeit | der | A1 | Tage, Monate, Jahreszeiten | immer
+> Tage, Monate und Jahreszeiten sind immer maskulin.
+- andere Zeitwörter: die Woche, das Jahr, die Nacht
+? alle Wörter für Zeit | alle Termine
+Wir treffen uns [an dat der Montag]. = We're meeting on Monday.
+Meine Tochter hat [in dat der Januar] Geburtstag. = My daughter's birthday is in January.
+Sie freut sich schon auf [akk der Sommer]. = She's already looking forward to the summer.
+Kannst du dir [akk der Freitag] freinehmen? = Can you take Friday off?
+Den Termin verschieben wir auf [akk der Donnerstag]. = We're moving the appointment to Thursday.
+Vor [dat der Winter] kaufe ich neue Reifen. = I'm buying new tyres before winter.
+
+# wetter | der | A2 | Regen, Schnee, Wind … | meistens
+> Wörter für Regen, Schnee, Wind und Co. sind meistens maskulin.
+- das Gewitter, das Eis, die Wolke, die Hitze
+? alles in der Natur | alles, was kalt ist
+Bei [dat dieser Regen] gehe ich nicht joggen. = I'm not going jogging in this rain.
+Die Kinder spielen [in dat der Schnee]. = The children are playing in the snow.
+Mach das Fenster zu, ich mag [akk der Wind] nicht. = Close the window, I don't like the wind.
+Nach [dat der Sturm] lagen Äste auf der Straße. = There were branches on the road after the storm.
+Fahr langsam, [in dat der Nebel] sieht man nichts! = Drive slowly, you can't see anything in the fog!
+Durch [akk der Frost] sind die Blumen kaputtgegangen. = The frost killed the flowers.
+
+# himmel | der | A2 | Himmelsrichtungen | immer
+> Himmelsrichtungen sind immer maskulin.
+? alle geografischen Wörter | alle Nomen auf -en
+Wir machen dieses Jahr [in dat der Norden] Urlaub. = We're spending our holiday in the north this year.
+Viele Vögel fliegen im Herbst in [akk der Süden]. = Many birds fly south in autumn.
+Die Sonne geht [in dat der Osten] auf. = The sun rises in the east.
+Aus [dat der Westen] kommen dunkle Wolken. = Dark clouds are coming from the west.
+
+# auto | der | A2 | Automarken | immer
+> Automarken sind immer maskulin: Man denkt „der Wagen“ mit.
+- Motorradmarken sind feminin: die BMW, die Honda
+? alles, was man fahren kann | alle Markennamen
+Meine Eltern haben sich [akk ein Opel] gekauft. = My parents have bought an Opel.
+Er fährt mit [dat sein BMW] jeden Tag ins Büro. = He drives his BMW to the office every day.
+In [dat ein Mercedes] sitzt man sehr bequem. = You sit very comfortably in a Mercedes.
+Mein Onkel repariert am Wochenende [akk ein Porsche]. = My uncle is repairing a Porsche at the weekend.
+Wo hast du [akk dein Audi] geparkt? = Where did you park your Audi?
+
+# er-person | der | A1 | Männer auf -er | immer
+> Männliche Personen auf **-er** sind immer maskulin.
+? alle Personen | alle Nomen auf -r
+Frag bitte [akk der Verkäufer]. = Please ask the shop assistant.
+Meine Tochter mag [akk ihr Lehrer] sehr. = My daughter likes her teacher a lot.
+Wir suchen für das Bad [akk ein Handwerker]. = We're looking for a tradesman for the bathroom.
+Mit [dat unser Vermieter] gibt es nie Ärger. = There's never any trouble with our landlord.
+Das Auto gehört [dat ein Schweizer]. = The car belongs to a Swiss man.
+Neben [dat der Fahrer] ist noch Platz. = There's still room next to the driver.
+
+# er-geraet | der | A2 | Geräte auf -er | fast immer
+> Geräte auf **-er**, die etwas tun (drucken: der Drucker), sind fast immer maskulin.
+- das Messer
+? alle technischen Dinge | alle Nomen auf -r
+Mach bitte [akk der Fernseher] aus. = Please turn off the TV.
+Ich arbeite den ganzen Tag [an dat der Computer]. = I work at the computer all day.
+Hast du [akk der Wecker] nicht gehört? = Didn't you hear the alarm clock?
+[in dat der Drucker] ist kein Papier mehr. = There's no paper left in the printer.
+Leihst du mir [akk dein Kugelschreiber]? = Will you lend me your pen?
+Mit [dat dieser Staubsauger] geht es viel schneller. = It's much quicker with this vacuum cleaner.
+
+# e-person | der | A2 | Männer auf -e | immer
+> Männliche Personen auf **-e** sind maskulin und bekommen außer im Nominativ immer ein **-n**: der Kollege, den Kollegen.
+? alle Nomen auf -e | alle Personen
+Kennst du schon [akk mein Kollege/Kollegen] aus Wien? = Have you met my colleague from Vienna?
+Der Chef spricht gerade mit [dat ein Kunde/Kunden]. = The boss is talking to a customer.
+Sie hat zwei Töchter und [akk ein Junge/Jungen]. = She has two daughters and a boy.
+Ich schenke [dat mein Neffe/Neffen] ein Fahrrad. = I'm giving my nephew a bicycle.
+Bei diesem Problem fragen wir besser [akk ein Experte/Experten]. = We'd better ask an expert about this problem.
+Meine Schwester hat [akk ein Franzose/Franzosen] geheiratet. = My sister married a Frenchman.
+
+# ismus | der | B1 | -ismus | immer
+> Nomen auf **-ismus** sind immer maskulin.
+? alle Fremdwörter | alle Nomen auf -us
+Die Insel lebt [von dat der Tourismus]. = The island lives on tourism.
+Trotz aller Probleme hat sie [akk ihr Optimismus] nicht verloren. = Despite all the problems she hasn't lost her optimism.
+In dem Buch geht es um [akk der Kapitalismus]. = The book is about capitalism.
+Nach dem Studium ging er in [akk der Journalismus]. = After university he went into journalism.
+Viele Fans kämpfen gegen [akk der Rassismus] im Stadion. = Many fans are fighting against racism in the stadium.
+
+# ling | der | B1 | -ling | immer
+> Nomen auf **-ling** sind immer maskulin, auch wenn eine Frau gemeint ist.
+? alle Personen | alle Nomen auf -ng
+Die Werkstatt sucht [akk ein Lehrling]. = The garage is looking for an apprentice.
+Auf der Blume habe ich [akk ein Schmetterling] gesehen. = I saw a butterfly on the flower.
+Die Familie hat [akk ein Flüchtling] aus Syrien aufgenommen. = The family has taken in a refugee from Syria.
+Mit [dat ein Säugling] schläft man nachts nicht viel. = With an infant you don't sleep much at night.
+Oma hat für [akk ihr Liebling] einen Kuchen gebacken. = Grandma has baked a cake for her darling.
+
+# ant-ent-ist | der | A2 | Personen auf -ant, -ent, -ist | immer
+> Männliche Personen auf **-ant**, **-ent** und **-ist** sind maskulin und bekommen außer im Nominativ immer ein **-en**: der Student, den Studenten.
+? alle Personen | alle Nomen auf -t
+Das Zimmer vermieten wir an [akk ein Student/Studenten]. = We're renting the room to a student.
+Die Ärztin kümmert sich um [akk der Patient/Patienten]. = The doctor is looking after the patient.
+Kannst du [dat der Praktikant/Praktikanten] den Drucker erklären? = Can you explain the printer to the intern?
+Sie gab [dat ein Journalist/Journalisten] ein langes Interview. = She gave a journalist a long interview.
+Ruf doch [akk der Polizist/Polizisten] dort drüben! = Why don't you call that police officer over there?
+
+# or | der | B1 | -or | fast immer
+> Nomen auf **-or** sind fast immer maskulin.
+- das Labor
+? alle Fremdwörter | alle technischen Dinge
+Mach bitte [akk der Motor] aus! = Please switch the engine off!
+Ich habe [akk der Autor] nach der Lesung getroffen. = I met the author after the reading.
+Sie schreibt [dat ihr Professor] eine E-Mail. = She's writing her professor an email.
+Für das Homeoffice habe ich mir [akk ein Monitor] bestellt. = I've ordered a monitor for working from home.
+Der Bauer fährt mit [dat der Traktor] aufs Feld. = The farmer is driving to the field on the tractor.
+
+# verb-stamm | der | A2 | Verb ohne Endung (anrufen, der Anruf) | meistens
+> Nomen aus einem Verb ohne Endung sind meistens maskulin: anrufen, **der** Anruf; beginnen, **der** Beginn.
+- das Spiel, das Verbot, das Lob
+? alle kurzen Nomen | alle Nomen, die von Verben kommen
+Ich warte auf [akk ein Anruf] aus der Klinik. = I'm waiting for a call from the clinic.
+Kommt bitte pünktlich [zu dat der Beginn] des Kurses. = Please be on time for the start of the course.
+Für [akk der Kauf] brauchen Sie einen Ausweis. = You need ID for the purchase.
+Nach [dat der Streit] haben sie eine Woche nicht geredet. = After the argument they didn't talk for a week.
+Darf ich dir [akk ein Rat] geben? = May I give you a piece of advice?
+Sie arbeitet seit [dat der Umzug] in Leipzig. = She has worked in Leipzig since the move.
+
+# alkohol | der | A2 | Alkohol | fast immer
+> Alkoholische Getränke sind fast immer maskulin.
+- das Bier
+? alle Getränke | alles, was aus Obst gemacht wird
+Zum Essen trinken wir [akk ein Wein] aus Italien. = We're having an Italian wine with the meal.
+Nach dem Essen gibt es [akk ein Schnaps]. = There's a schnapps after the meal.
+Für die Party habe ich [akk der Sekt] schon gekauft. = I've already bought the sparkling wine for the party.
+Er mischt [akk der Wodka] mit Orangensaft. = He mixes the vodka with orange juice.
+Die Rosinen liegen über Nacht [in dat der Rum]. = The raisins soak in the rum overnight.
+
+// ── das ──────────────────────────────────────────────────────────────────────
+
+# chen-lein | das | A1 | -chen, -lein | immer
+> Nomen auf **-chen** und **-lein** sind immer neutral. Deshalb heißt es auch **das Mädchen**.
+? alles, was klein ist | alle Nomen auf -n
+Ich möchte bitte [akk ein Brötchen] mit Käse. = I'd like a roll with cheese, please.
+Neben mir wohnt eine Familie mit [dat ein Mädchen]. = Next door there's a family with a girl.
+Lies den Kindern bitte [akk ein Märchen] vor. = Please read the children a fairy tale.
+Unsere Tochter wünscht sich [akk ein Kaninchen]. = Our daughter would like a rabbit.
+Die Post hat [akk ein Päckchen] für dich gebracht. = The post has brought a small parcel for you.
+Sie schreibt alle Ideen in [akk ein Büchlein]. = She writes all her ideas in a little book.
+
+# infinitiv | das | A2 | Verb im Infinitiv (essen, das Essen) | immer
+> Ein Infinitiv als Nomen ist immer neutral: essen, **das** Essen.
+? alle Nomen auf -en | alle Nomen, die von Verben kommen
+Vor [dat das Essen] waschen wir uns die Hände. = We wash our hands before the meal.
+Mein Arzt hat mir [akk das Rauchen] verboten. = My doctor has forbidden me to smoke.
+Ich habe mich [bei dat das Kochen] geschnitten. = I cut myself while cooking.
+Sie hat [akk ihr Leben] völlig verändert. = She has completely changed her life.
+Freitag haben wir [akk ein Treffen] mit den Eltern. = On Friday we have a meeting with the parents.
+Mit [dat das Einkaufen] bin ich schnell fertig. = I'll be done with the shopping quickly.
+
+# um | das | A2 | Fremdwort auf -um | fast immer
+> Fremdwörter auf **-um** sind fast immer neutral, meistens auch deutsche Wörter auf **-tum** (das Wachstum).
+- der Irrtum, der Reichtum
+? alle Fremdwörter | alle Nomen auf -m
+Bei Regen gehen wir in [akk ein Museum]. = If it rains we'll go to a museum.
+Sie wohnt direkt [in dat das Zentrum]. = She lives right in the centre.
+Nach [dat das Studium] will er ins Ausland. = After university he wants to go abroad.
+Haben Sie [akk das Datum] auf den Brief geschrieben? = Did you write the date on the letter?
+Im Sommer mache ich [akk ein Praktikum] bei einer Zeitung. = In the summer I'm doing an internship at a newspaper.
+Der Sänger winkt [dat das Publikum]. = The singer is waving to the audience.
+
+# ment | das | A2 | -ment | fast immer
+> Nomen auf **-ment** sind fast immer neutral.
+- der Moment, der Zement
+? alle Fremdwörter | alle Nomen auf -t
+Sie müssen [akk dieses Dokument] unterschreiben. = You have to sign this document.
+Spielst du [akk ein Instrument]? = Do you play an instrument?
+Der Arzt hat mir [akk ein Medikament] verschrieben. = The doctor has prescribed me some medicine.
+Mit [dat dieses Argument] hast du mich überzeugt. = You've convinced me with this argument.
+In der Schule haben wir heute [akk ein Experiment] gemacht. = We did an experiment at school today.
+Er wohnt allein in [dat ein Apartment]. = He lives alone in an apartment.
+
+# nis | das | B1 | -nis | meistens
+> Nomen auf **-nis** sind meistens neutral.
+- die Erlaubnis, die Kenntnis
+? alle abstrakten Wörter | alle Nomen auf -s
+Wir warten noch auf [akk das Ergebnis]. = We're still waiting for the result.
+Von [dat dieses Erlebnis] erzählt sie heute noch. = She still talks about this experience today.
+Kannst du [akk ein Geheimnis] für dich behalten? = Can you keep a secret to yourself?
+Mit [dat das Zeugnis] kannst du dich bewerben. = You can apply with the certificate.
+Er sitzt seit drei Jahren [in dat das Gefängnis]. = He's been in prison for three years.
+
+# ge | das | A2 | Ge- am Anfang | meistens
+> Nomen mit **Ge-** am Anfang sind meistens neutral, vor allem Wörter für eine Gruppe von Dingen: Berge, **das** Gebirge.
+- der Geschmack, der Geruch, die Geschichte, die Gefahr
+? alles, was man kaufen kann | alle abstrakten Wörter
+Ich kaufe [akk das Gemüse] lieber auf dem Markt. = I prefer to buy vegetables at the market.
+Wo können wir [akk unser Gepäck] abgeben? = Where can we drop off our luggage?
+Nach [dat das Gespräch] mit der Chefin ging es mir besser. = I felt better after the talk with the boss.
+Ich suche noch [akk ein Geschenk] für Oma. = I'm still looking for a present for Grandma.
+In [dat dieses Gebäude] sind nur Büros. = There are only offices in this building.
+Du hast noch Schokolade [in dat das Gesicht]. = You still have chocolate on your face.
+Auf [akk dein Gefühl] kannst du dich verlassen. = You can rely on your feeling.
+
+# farbe | das | B1 | Farben | immer
+> Farben sind als Nomen immer neutral: **das** Rot, **das** Blau.
+? alles aus der Kunst | alles, was man sehen kann
+Ich finde [akk das Rot] an deinem Auto toll. = I think the red of your car is great.
+Mit [dat das Gelb] an der Wand bin ich nicht zufrieden. = I'm not happy with the yellow on the wall.
+An [dat dieses Grün] sieht man sich schnell satt. = You soon get tired of this green.
+Sie mag [akk das Schwarz] an ihren neuen Schuhen. = She likes the black of her new shoes.
+
+# metall | das | B1 | Metalle | meistens
+> Metalle sind meistens neutral.
+- der Stahl, die Bronze
+? alle Materialien | alles, was teuer ist
+Die Diebe haben [akk das Gold] aus dem Museum gestohlen. = The thieves stole the gold from the museum.
+Für [akk das Silber] bekommst du nicht viel Geld. = You won't get much money for the silver.
+Aus [dat das Kupfer] macht die Fabrik neue Kabel. = The factory makes new cables from the copper.
+Der Schmied legt [akk das Eisen] ins Feuer. = The blacksmith puts the iron in the fire.
+Was passiert mit [dat das Aluminium] aus alten Dosen? = What happens to the aluminium from old cans?
+
+# ing | das | A2 | Englische Wörter auf -ing | fast immer
+> Englische Wörter auf **-ing** sind fast immer neutral.
+- deutsche Wörter wie der Ring und auch der Pudding
+? alle englischen Wörter | alle Nomen auf -g
+Nach [dat das Training] bin ich immer hungrig. = I'm always hungry after training.
+Um zehn Uhr habe ich [akk ein Meeting]. = I have a meeting at ten.
+Seine Freundin arbeitet [in dat das Marketing]. = His girlfriend works in marketing.
+Wir haben uns [bei dat das Shopping] verloren. = We lost each other while shopping.
+Für [akk das Camping] brauchen wir noch ein Zelt. = We still need a tent for camping.
+
+// ── Der Artikel steckt woanders ──────────────────────────────────────────────
+
+# komp-haus | * | A1 | Zusammensetzung: der letzte Teil | immer
+> Bei zusammengesetzten Nomen bestimmt immer der **letzte Teil** den Artikel.
+Mach bitte [akk die Haustür<Tür] zu. = Please close the front door.
+Die Milch steht [in dat der Kühlschrank<Schrank]. = The milk is in the fridge.
+Wir frühstücken [in dat das Wohnzimmer<Zimmer]. = We have breakfast in the living room.
+Dein Handy liegt auf [dat der Schreibtisch<Tisch]. = Your phone is on the desk.
+Wir brauchen [akk eine Waschmaschine<Maschine]. = We need a washing machine.
+Für das Baby kaufen wir [akk das:ein Kinderbett<Bett]. = We're buying a cot for the baby.
+
+# komp-stadt | * | A2 | Zusammensetzung: der letzte Teil | immer
+> Bei zusammengesetzten Nomen bestimmt immer der **letzte Teil** den Artikel.
+Ich warte an [dat die Bushaltestelle<Haltestelle] auf dich. = I'll wait for you at the bus stop.
+Wie komme ich [zu dat der Bahnhof<Hof]? = How do I get to the station?
+Er liegt seit gestern [in dat das Krankenhaus<Haus]. = He's been in hospital since yesterday.
+Hier findest du nie [akk der:ein Parkplatz<Platz]. = You'll never find a parking space here.
+Hast du schon [akk eine Fahrkarte<Karte] gekauft? = Have you bought a ticket yet?
+Heiraten kann man bei uns [in dat das Rathaus<Haus]. = Here you can get married in the town hall.
+Wir fahren mit dem Taxi [zu dat der Flughafen<Hafen]. = We're taking a taxi to the airport.
+
+# komp-alltag | * | B1 | Zusammensetzung: der letzte Teil | immer
+> Bei zusammengesetzten Nomen bestimmt immer der **letzte Teil** den Artikel.
+Lies [akk der Arbeitsvertrag<Vertrag] genau, bevor du unterschreibst. = Read the employment contract carefully before you sign.
+Schau doch [in dat das Wörterbuch<Buch] nach. = Why don't you look it up in the dictionary?
+Bei [dat die Hausaufgabe<Aufgabe] hat ihr Tim geholfen. = Tim helped her with the homework.
+Ich habe [akk meine Sonnenbrille<Brille] im Zug vergessen. = I left my sunglasses on the train.
+Nimm [akk der:ein Regenschirm<Schirm] mit. = Take an umbrella with you.
+Am Samstag gehen wir auf [akk das:ein Straßenfest<Fest]. = On Saturday we're going to a street party.
+
+# familie | * | A1 | Familie: Frauen die, Männer der | immer
+> Bei Familienmitgliedern passt der Artikel zur Person: Frauen **die**, Männer **der**.
+= Der Artikel passt zur Person: Frauen die, Männer der
+? Alle Personen haben den Artikel der | Der Artikel hängt nur von der Endung ab
+Am Sonntag besuche ich [akk der:mein Onkel]. = I'm visiting my uncle on Sunday.
+Das Geschenk ist für [akk meine Tante]. = The present is for my aunt.
+Ich habe [akk der:ein Bruder] in Kanada. = I have a brother in Canada.
+Er telefoniert jeden Abend mit [dat seine Mutter]. = He's on the phone with his mother every evening.
+Der Hund gehört [dat unsere Tochter]. = The dog belongs to our daughter.
+Sie geht mit [dat der:ihr Sohn] zum Zahnarzt. = She's taking her son to the dentist.
+
+// ── Ausnahmen ────────────────────────────────────────────────────────────────
+
+#! er-das | das | A1 | -er | der | meistens
+> Viele wichtige Dinge auf **-er** sind neutral: das Wasser, das Zimmer, das Fenster, das Messer, das Wetter.
+Mach bitte [akk das Fenster] auf. = Please open the window.
+Wir haben [akk ein Zimmer] mit Frühstück gebucht. = We've booked a room with breakfast.
+Bei [dat dieses Wetter] bleiben wir zu Hause. = We're staying at home in this weather.
+Spring doch [in akk das Wasser]! = Go on, jump into the water!
+Zum Schneiden brauche ich [akk ein Messer]. = I need a knife for cutting.
+Heute Abend gehen wir [in akk das Theater]. = We're going to the theatre tonight.
+In [dat dieses Semester] habe ich vier Kurse. = I have four courses this semester.
+
+#! er-die | die | A2 | -er | der | meistens
+> Einige Nomen auf **-er** sind feminin: die Butter, die Nummer, die Mauer, die Schulter, die Feier.
+Gibst du mir [akk die Butter]? = Will you pass me the butter?
+Kann ich [akk deine Nummer] haben? = Can I have your number?
+Die Katze sitzt auf [dat die Mauer]. = The cat is sitting on the wall.
+Er legt den Kopf an [akk ihre Schulter]. = He leans his head on her shoulder.
+Nach der Prüfung machen wir [akk eine Feier]. = We're having a party after the exam.
+
+#! e-der | der | A2 | -e | die | meistens
+> Einige Nomen auf **-e** sind maskulin: der Käse, der Name, der Gedanke, der Buchstabe. Außer dem Käse bekommen sie im Akkusativ und Dativ ein **-n**.
+Ich möchte ein Brötchen mit [dat der Käse] aus Holland. = I'd like a roll with the cheese from Holland.
+Wie schreibt man [akk Ihr Name/Namen]? = How do you spell your name?
+[bei dat der Gedanke/Gedanken] an morgen werde ich nervös. = I get nervous at the thought of tomorrow.
+Du hast in dem Wort [akk ein Buchstabe/Buchstaben] vergessen. = You left a letter out of the word.
+
+#! e-das | das | A2 | -e | die | meistens
+> Einige Nomen auf **-e** sind neutral: das Ende, das Auge, das Interesse, das Finale.
+Lies das Buch bis [zu dat das Ende]. = Read the book to the end.
+Ich glaube, ich habe etwas [in dat das Auge]. = I think I've got something in my eye.
+An Politik hat er [akk kein Interesse]. = He has no interest in politics.
+Unsere Mannschaft hat [akk das Finale] verloren. = Our team lost the final.
+Warte bitte [akk das Ende] der Sendung ab. = Please wait for the end of the programme.
+
+#! um-der | der | B1 | -um | das | fast immer
+> Zwei Nomen auf **-tum** sind maskulin: der Irrtum und der Reichtum.
+Bei der Rechnung handelt es sich um [akk ein Irrtum]. = The bill is a mistake.
+Er hat [akk sein Irrtum] sofort zugegeben. = He admitted his mistake immediately.
+[von dat der Reichtum] des Landes sehen die meisten nichts. = Most people see nothing of the country's wealth.
+
+#! nis-die | die | B2 | -nis | das | meistens
+> Einige Nomen auf **-nis** sind feminin: die Erlaubnis, die Kenntnis, die Finsternis.
+Für das Konzert brauchst du [akk die Erlaubnis] deiner Eltern. = You need your parents' permission for the concert.
+Ohne [akk meine Erlaubnis] geht hier keiner rein. = Nobody goes in here without my permission.
+Morgen kann man [akk eine Sonnenfinsternis] sehen. = Tomorrow you can see a solar eclipse.
+Der Test prüft [akk die Kenntnis] der wichtigsten Regeln. = The test checks knowledge of the most important rules.
+
+#! ge-der | der | B1 | Ge- am Anfang | das | meistens
+> Einige Nomen mit **Ge-** sind maskulin: der Geschmack, der Geruch, der Gewinn, der Gesang.
+Ich mag [akk der Geschmack] von Ingwer nicht. = I don't like the taste of ginger.
+Bei [dat dieser Geruch] wird mir schlecht. = This smell makes me feel sick.
+Die Firma hat letztes Jahr [akk ein Gewinn] gemacht. = The company made a profit last year.
+Man hört [akk der Gesang] der Vögel schon um vier. = You can hear the birds singing at four in the morning.
+
+#! ge-die | die | A2 | Ge- am Anfang | das | meistens
+> Einige Nomen mit **Ge-** sind feminin: die Geschichte, die Gefahr, die Gebühr, die Geduld, die Gemeinde.
+Opa erzählt uns [akk eine Geschichte]. = Grandpa is telling us a story.
+Kinder erkennen [akk die Gefahr] oft nicht. = Children often don't recognise the danger.
+Für den neuen Ausweis zahlt man [akk eine Gebühr]. = You pay a fee for the new ID card.
+Langsam verliere ich [akk die Geduld]. = I'm slowly losing patience.
+Sie arbeitet als Sekretärin bei [dat die Gemeinde]. = She works as a secretary for the local council.
+
+#! wetter-das | das | A2 | Regen, Schnee, Wind … | der | meistens
+> Nicht alle Wetterwörter sind maskulin: das Gewitter, das Eis und auch das Wetter selbst sind neutral.
+Heute Nacht gab es [akk ein Gewitter]. = There was a thunderstorm last night.
+Vor [dat das Gewitter] war es furchtbar heiß. = It was terribly hot before the thunderstorm.
+Sie ist auf [dat das Eis] vor der Tür ausgerutscht. = She slipped on the ice outside the door.
+
+#! ur-das | das | A2 | -ur | die | fast immer
+> **Das Abitur** ist die wichtigste Ausnahme bei **-ur**.
+Meine Nichte macht dieses Jahr [akk das Abitur]. = My niece is taking her A-levels this year.
+Nach [dat das Abitur] will er reisen. = He wants to travel after his A-levels.
+Für diesen Beruf braucht man [akk kein Abitur]. = You don't need A-levels for this job.
+
+#! ion-das | das | A2 | -ion | die | fast immer
+> **Das Stadion** ist die wichtigste Ausnahme bei **-ion**.
+Samstags geht er immer [in akk das Stadion]. = He always goes to the stadium on Saturdays.
+Neben [dat das Stadion] kann man parken. = You can park next to the stadium.
+Die Stadt baut [akk ein Stadion] für 40.000 Fans. = The city is building a stadium for 40,000 fans.
+
+#! or-das | das | B1 | -or | der | fast immer
+> **Das Labor** ist die wichtigste Ausnahme bei **-or**.
+Die Probe schicken wir [in akk das Labor]. = We'll send the sample to the lab.
+Sie arbeitet in [dat ein Labor] für Blutanalysen. = She works in a laboratory for blood tests.
+Die Schule hat [akk ein Labor] für Chemie bekommen. = The school has been given a chemistry lab.
+
+#! ment-der | der | A2 | -ment | das | fast immer
+> **Der Moment** ist die wichtigste Ausnahme bei **-ment**.
+Warten Sie bitte [akk ein Moment]. = Please wait a moment.
+In [dat dieser Moment] ging das Licht aus. = At that moment the light went out.
+Auf [akk dieser Moment] habe ich lange gewartet. = I've waited a long time for this moment.
+
+#! bier | das | A1 | Alkohol | der | fast immer
+> **Das Bier** ist die wichtigste Ausnahme bei alkoholischen Getränken.
+Ich nehme [akk ein Bier] und eine Pizza. = I'll have a beer and a pizza.
+Stell [akk das Bier] bitte kalt. = Please put the beer in the fridge.
+Nach [dat das Bier] fährst du nicht mehr Auto! = You're not driving after that beer!
+
+#! person | * | B1 | Fester Artikel für alle Personen | - | -
+> Bei manchen Wörtern ist der Artikel fest, egal ob ein Mann oder eine Frau gemeint ist: **die** Person, **der** Mensch, **der** Gast, **das** Kind, **das** Baby, **das** Mitglied.
+= Der Artikel ist fest, egal wer gemeint ist
+? Der Artikel passt zur Person: Frauen die, Männer der | Alle Personen haben den Artikel der
+Für wie viele Leute? Nur für [akk eine Person]. = For how many people? Just for one person.
+So nett habe ich [akk dieser Mensch/Menschen] noch nie erlebt. = I've never known this person to be so nice.
+Heute Abend haben wir [akk der:ein Gast] aus Japan. = We have a guest from Japan this evening.
+Meine Schwester bekommt [akk das:ein Baby]. = My sister is having a baby.
+Unser Verein hat [akk das:ein Mitglied] verloren. = Our club has lost a member.
+Er hat [akk das:ein Kind] aus erster Ehe. = He has a child from his first marriage.
