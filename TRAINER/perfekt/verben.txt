@@ -1,0 +1,776 @@
+// Format: see README.md
+//   # Infinitiv | Präteritum | Partizip II | Grund | Niveau | English
+//   Satz mit [Hilfsverb] und [*] für das Partizip = English
+//   > eigene Erklärung für haben/sein · ! Merke · ~ eigene falsche Partizipien (alle optional)
+
+// ───────────── Regelmäßig: ge-…-t ─────────────
+
+# machen | machte | gemacht | akk | A1 | to do, to make
+Was [hast] du am Wochenende [*]? = What did you do at the weekend?
+Ich [habe] heute noch keine Pause [*]. = I haven't taken a break yet today.
+Die Kinder [haben] ihre Hausaufgaben schon [*]. = The children have already done their homework.
+
+# kaufen | kaufte | gekauft | akk | A1 | to buy
+Ich [habe] mir gestern neue Schuhe [*]. = I bought myself new shoes yesterday.
+Wo [habt] ihr dieses schöne Sofa [*]? = Where did you buy this lovely sofa?
+Meine Eltern [haben] letztes Jahr ein kleines Haus [*]. = My parents bought a small house last year.
+
+# arbeiten | arbeitete | gearbeitet | sonst | A1 | to work
+Er [hat] früher in einer Bäckerei [*]. = He used to work in a bakery.
+Wir [haben] am Samstag bis 20 Uhr [*]. = We worked until 8 pm on Saturday.
+Ich bin müde, weil ich heute zehn Stunden [*] [habe]. = I'm tired because I worked ten hours today.
+
+# lernen | lernte | gelernt | akk | A1 | to learn, to study
+Sie [hat] drei Monate für die Prüfung [*]. = She studied for the exam for three months.
+Wo [hast] du so gut Deutsch [*]? = Where did you learn German so well?
+Im Kurs [haben] wir heute viele neue Wörter [*]. = We learned a lot of new words in class today.
+
+# kochen | kochte | gekocht | akk | A1 | to cook
+Mein Bruder [hat] gestern für alle [*]. = My brother cooked for everyone yesterday.
+[Hast] du die Suppe selbst [*]? = Did you make the soup yourself?
+Wir [haben] zusammen ein indisches Curry [*]. = We cooked an Indian curry together.
+
+# fragen | fragte | gefragt | akk | A1 | to ask
+Ich [habe] den Busfahrer nach dem Weg [*]. = I asked the bus driver the way.
+Warum [hast] du mich nicht [*]? = Why didn't you ask me?
+Die Lehrerin [hat] uns nach unseren Hobbys [*]. = The teacher asked us about our hobbies.
+
+# spielen | spielte | gespielt | akk | A1 | to play
+Am Sonntag [haben] wir im Park Fußball [*]. = On Sunday we played football in the park.
+Als Kind [habe] ich Klavier [*]. = I played the piano as a child.
+Die Kinder [haben] den ganzen Nachmittag draußen [*]. = The children played outside all afternoon.
+
+# warten | wartete | gewartet | sonst | A2 | to wait
+Ich [habe] eine halbe Stunde auf den Bus [*]. = I waited half an hour for the bus.
+[Habt] ihr lange [*]? = Did you wait long?
+Sie ist sauer, weil sie so lange auf dich [*] [hat]. = She's annoyed because she waited so long for you.
+
+# suchen | suchte | gesucht | akk | A2 | to look for
+Ich [habe] überall meinen Schlüssel [*]. = I looked everywhere for my key.
+Wir [haben] fast ein Jahr eine Wohnung [*]. = We looked for a flat for almost a year.
+Der Chef [hat] dich vorhin [*]. = The boss was looking for you earlier.
+
+# putzen | putzte | geputzt | akk | A2 | to clean
+[Hast] du dir schon die Zähne [*]? = Have you brushed your teeth yet?
+Er [hat] am Freitag das Bad [*]. = He cleaned the bathroom on Friday.
+Vor dem Besuch [haben] wir alle Fenster [*]. = We cleaned all the windows before the visit.
+
+# tanzen | tanzte | getanzt | sonst | A2 | to dance
+Auf der Hochzeit [haben] alle bis drei Uhr [*]. = Everyone danced until three at the wedding.
+Ich [habe] schon lange nicht mehr [*]. = I haven't danced for a long time.
+Mit wem [hast] du auf der Party [*]? = Who did you dance with at the party?
+
+# öffnen | öffnete | geöffnet | akk | A2 | to open
+Wer [hat] mein Paket [*]? = Who opened my parcel?
+Ich [habe] das Fenster [*], weil es so warm war. = I opened the window because it was so warm.
+Sie [hat] den Brief noch nicht [*]. = She hasn't opened the letter yet.
+
+# regnen | regnete | geregnet | sonst | A2 | to rain
+! Wetter immer mit haben: es hat geregnet, es hat geschneit.
+Gestern [hat] es den ganzen Tag [*]. = It rained all day yesterday.
+Im Urlaub [hat] es zum Glück nur einmal [*]. = Luckily it only rained once on holiday.
+Die Straße ist nass, weil es heute Nacht [*] [hat]. = The road is wet because it rained last night.
+
+# heiraten | heiratete | geheiratet | akk | A2 | to marry, to get married
+> **heiraten** steht immer mit **haben**, obwohl sich das Leben ändert: Man heiratet jemanden (Akkusativ).
+Meine Schwester [hat] im Mai [*]. = My sister got married in May.
+Wann [habt] ihr eigentlich [*]? = When did you actually get married?
+Er [hat] seine Jugendliebe [*]. = He married his childhood sweetheart.
+
+# sich freuen | freute | gefreut | sich | A2 | to be happy, to be pleased
+Ich [habe] mich sehr über deine Karte [*]. = I was very pleased about your card.
+Die Kinder [haben] sich auf die Ferien [*]. = The children looked forward to the holidays.
+[Hast] du dich über das Geschenk [*]? = Were you happy about the present?
+
+# haben | hatte | gehabt | akk | A2 | to have
+! In der Alltagssprache sagt man meistens „ich hatte“.
+~ gehaben gehattet gehat
+Ich [habe] diese Woche viel Stress [*]. = I've had a lot of stress this week.
+Wir [haben] im Urlaub großes Glück mit dem Wetter [*]. = We were very lucky with the weather on holiday.
+Er [hat] noch nie einen eigenen Hund [*]. = He's never had a dog of his own.
+
+# legen | legte | gelegt | akk | A2 | to put (lying down)
+! legen, legte, gelegt (Aktion) · liegen, lag, gelegen (Position)
+Ich [habe] die Post auf den Tisch [*]. = I put the post on the table.
+Sie [hat] das Baby ins Bett [*]. = She put the baby to bed.
+Wohin [hast] du meine Brille [*]? = Where did you put my glasses?
+
+# stellen | stellte | gestellt | akk | A2 | to put (upright), to place
+! stellen, stellte, gestellt (Aktion) · stehen, stand, gestanden (Position)
+Er [hat] die Blumen ans Fenster [*]. = He put the flowers by the window.
+Wer [hat] sein Fahrrad vor die Tür [*]? = Who put their bike in front of the door?
+Ich [habe] im Kurs eine Frage [*]. = I asked a question in class.
+
+# reisen | reiste | gereist | ort | A2 | to travel
+Letzten Sommer [sind] wir durch Italien [*]. = Last summer we travelled through Italy.
+Sie [ist] schon oft allein [*]. = She has often travelled alone.
+[Bist] du früher viel [*]? = Did you use to travel a lot?
+
+# wandern | wanderte | gewandert | ort | A2 | to hike
+Am Sonntag [sind] wir durch den Wald [*]. = On Sunday we hiked through the forest.
+Ich [bin] letztes Jahr von Hütte zu Hütte [*]. = Last year I hiked from hut to hut.
+Sie [sind] fünf Stunden bis zum See [*]. = They hiked for five hours to the lake.
+
+# landen | landete | gelandet | ort | B1 | to land
+Das Flugzeug [ist] pünktlich in Frankfurt [*]. = The plane landed in Frankfurt on time.
+[Seid] ihr schon [*]? = Have you landed yet?
+Wir haben Verspätung, weil wir erst um elf [*] [sind]. = We're late because we only landed at eleven.
+
+# folgen | folgte | gefolgt | ort | B1 | to follow
+> **folgen** steht mit **sein**, wenn man hinter jemandem hergeht oder herfährt. Der Dativ (dem Mann) ist kein Akkusativobjekt.
+Der Hund [ist] mir bis nach Hause [*]. = The dog followed me all the way home.
+Wir [sind] den Schildern bis zum Ausgang [*]. = We followed the signs to the exit.
+Ein Auto [ist] uns durch die ganze Stadt [*]. = A car followed us through the whole city.
+
+// ───────────── Stark: ge-…-en, mit sein ─────────────
+
+# gehen | ging | gegangen | ort | A1 | to go (on foot)
+Wir [sind] gestern Abend ins Kino [*]. = We went to the cinema last night.
+Warum [bist] du so früh nach Hause [*]? = Why did you go home so early?
+Er [ist] heute nicht zur Arbeit [*], weil er krank ist. = He didn't go to work today because he's ill.
+
+# kommen | kam | gekommen | ort | A1 | to come
+Wann [bist] du nach Deutschland [*]? = When did you come to Germany?
+Der Zug [ist] wieder zu spät [*]. = The train came late again.
+Zu meiner Feier [sind] zwanzig Leute [*]. = Twenty people came to my party.
+
+# fahren (Ziel) | fuhr | gefahren | ort | A1 | to go (by vehicle)
+! Ich bin nach Köln gefahren (Ziel) · Ich habe das Auto gefahren (Akkusativobjekt).
+Am Wochenende [sind] wir ans Meer [*]. = We went to the seaside at the weekend.
+[Bist] du mit dem Zug nach Köln [*]? = Did you go to Cologne by train?
+Sie [ist] heute mit dem Rad zur Arbeit [*]. = She cycled to work today.
+
+# fahren (Auto) | fuhr | gefahren | akk | B1 | to drive (a vehicle)
+> Hier hat **fahren** ein Akkusativobjekt (wen oder was? das Auto) → **haben**. Mit einem Ziel (nach Köln) steht **sein**.
+! Ich habe das Auto gefahren (Akkusativobjekt) · Ich bin nach Köln gefahren (Ziel).
+Ich [habe] noch nie einen Lkw [*]. = I've never driven a lorry.
+Wer [hat] den Wagen in die Werkstatt [*]? = Who drove the car to the garage?
+Mein Vater [hat] früher ein altes Motorrad [*]. = My father used to ride an old motorbike.
+
+# fliegen | flog | geflogen | ort | A2 | to fly
+Im März [bin] ich nach Lissabon [*]. = I flew to Lisbon in March.
+[Seid] ihr direkt oder über Wien [*]? = Did you fly direct or via Vienna?
+Meine Oma [ist] mit 70 zum ersten Mal [*]. = My grandma flew for the first time at 70.
+
+# laufen | lief | gelaufen | ort | A2 | to walk, to run
+Wir [sind] zu Fuß zum Bahnhof [*]. = We walked to the station.
+Das Kind [ist] über die Straße [*]. = The child ran across the road.
+Ich [bin] heute schon zehn Kilometer [*]. = I've already run ten kilometres today.
+
+# schwimmen | schwamm | geschwommen | ort | B1 | to swim
+! Mit Ziel oder Strecke immer sein. Ohne Ziel hört man auch „ich habe geschwommen“.
+Sie [ist] bis zur Insel [*]. = She swam to the island.
+Wir [sind] zweimal über den See [*]. = We swam across the lake twice.
+Der Hund [ist] ans andere Ufer [*]. = The dog swam to the other bank.
+
+# fallen | fiel | gefallen | ort | A2 | to fall
+! Gleiches Partizip: fallen → ist gefallen · gefallen → hat gefallen
+Mir [ist] das Glas aus der Hand [*]. = The glass fell out of my hand.
+Mein Sohn [ist] vom Fahrrad [*]. = My son fell off his bike.
+Im Januar [ist] viel Schnee [*]. = A lot of snow fell in January.
+
+# steigen | stieg | gestiegen | ort | B1 | to climb, to rise
+Wir [sind] auf den Turm [*]. = We climbed the tower.
+Die Mieten [sind] letztes Jahr stark [*]. = Rents rose sharply last year.
+Die Katze [ist] aufs Dach [*]. = The cat climbed onto the roof.
+
+# springen | sprang | gesprungen | ort | B1 | to jump
+Er [ist] vom Dreimeterbrett [*]. = He jumped off the three-metre board.
+Die Katze [ist] auf den Tisch [*]. = The cat jumped onto the table.
+Alle Kinder [sind] sofort ins Wasser [*]. = All the children jumped straight into the water.
+
+# bleiben | blieb | geblieben | fest | A2 | to stay
+Am Sonntag [bin] ich den ganzen Tag im Bett [*]. = I stayed in bed all day on Sunday.
+Wie lange [seid] ihr in Hamburg [*]? = How long did you stay in Hamburg?
+Er [ist] zu Hause [*], weil er Fieber hatte. = He stayed at home because he had a temperature.
+
+# sein | war | gewesen | fest | A2 | to be
+! In der Alltagssprache sagt man meistens „ich war“.
+~ geseint gesein gewart
+[Bist] du schon einmal in Wien [*]? = Have you ever been to Vienna?
+Ich [bin] gestern beim Arzt [*]. = I was at the doctor's yesterday.
+Wir [sind] noch nie in Asien [*]. = We've never been to Asia.
+
+# werden | wurde | geworden | wandel | A2 | to become, to get
+! Als Vollverb: ist geworden. Im Passiv ohne ge-: ist gebaut worden.
+Letzte Woche [bin] ich 40 [*]. = I turned 40 last week.
+Es [ist] plötzlich dunkel [*]. = It suddenly got dark.
+Ihre Tochter [ist] Ärztin [*]. = Her daughter became a doctor.
+
+# wachsen | wuchs | gewachsen | wandel | B1 | to grow
+Du [bist] aber [*]! = My, how you've grown!
+Die Pflanze [ist] sehr schnell [*]. = The plant has grown very fast.
+Unsere Firma [ist] in den letzten Jahren stark [*]. = Our company has grown a lot in recent years.
+
+# sterben | starb | gestorben | wandel | B1 | to die
+Sein Großvater [ist] vor zwei Jahren [*]. = His grandfather died two years ago.
+Goethe [ist] 1832 in Weimar [*]. = Goethe died in Weimar in 1832.
+Sie ist traurig, weil ihre Katze [*] [ist]. = She's sad because her cat has died.
+
+// ───────────── Stark: ge-…-en, mit haben ─────────────
+
+# essen | aß | gegessen | akk | A1 | to eat
+! Das Partizip hat ein zusätzliches g: ge-g-essen.
+~ geessen gegesst geesst
+[Hast] du heute schon etwas [*]? = Have you eaten anything yet today?
+Wir [haben] gestern beim Italiener [*]. = We ate at the Italian restaurant yesterday.
+Wer [hat] meinen Joghurt [*]? = Who ate my yoghurt?
+
+# trinken | trank | getrunken | akk | A1 | to drink
+Ich [habe] heute schon drei Kaffee [*]. = I've already drunk three coffees today.
+[Habt] ihr den ganzen Saft [*]? = Did you drink all the juice?
+Sie [hat] zum Essen nur Wasser [*]. = She only drank water with the meal.
+
+# lesen | las | gelesen | akk | A1 | to read
+[Hast] du meine Nachricht [*]? = Have you read my message?
+Ich [habe] das Buch in zwei Tagen [*]. = I read the book in two days.
+Er [hat] den Vertrag nicht genau [*]. = He didn't read the contract carefully.
+
+# schreiben | schrieb | geschrieben | akk | A1 | to write
+Ich [habe] dir gestern eine E-Mail [*]. = I wrote you an email yesterday.
+Wer [hat] diesen Roman [*]? = Who wrote this novel?
+Wir [haben] heute einen Test [*]. = We had a test today.
+
+# sehen | sah | gesehen | akk | A1 | to see
+~ geseht gesahen gesieht
+[Hast] du meine Brille [*]? = Have you seen my glasses?
+Ich [habe] ihn lange nicht [*]. = I haven't seen him for a long time.
+Wir [haben] im Zoo zwei kleine Eisbären [*]. = We saw two little polar bears at the zoo.
+
+# sprechen | sprach | gesprochen | akk | A2 | to speak
+Ich [habe] schon mit der Chefin [*]. = I've already spoken to the boss.
+[Habt] ihr über das Problem [*]? = Did you talk about the problem?
+Am Telefon [hat] er sehr leise [*]. = He spoke very quietly on the phone.
+
+# nehmen | nahm | genommen | akk | A2 | to take
+Ich [habe] heute den Bus [*]. = I took the bus today.
+[Hast] du deine Tabletten schon [*]? = Have you taken your tablets yet?
+Im Restaurant [haben] wir alle die Suppe [*]. = We all had the soup at the restaurant.
+
+# geben | gab | gegeben | akk | A2 | to give
+Sie [hat] mir ihre neue Nummer [*]. = She gave me her new number.
+Wem [hast] du den Schlüssel [*]? = Who did you give the key to?
+Gestern [hat] es im ganzen Haus kein warmes Wasser [*]. = There was no hot water in the whole building yesterday.
+
+# finden | fand | gefunden | akk | A1 | to find
+[Hast] du dein Handy wieder [*]? = Did you find your phone again?
+Wir [haben] endlich eine Wohnung [*]. = We've finally found a flat.
+Sie [hat] schnell neue Freunde [*]. = She quickly found new friends.
+
+# helfen | half | geholfen | sonst | A2 | to help
+Meine Nachbarin [hat] mir beim Umzug [*]. = My neighbour helped me with the move.
+[Haben] dir die Tabletten [*]? = Did the tablets help you?
+Danke, dass du mir [*] [hast]! = Thank you for helping me!
+
+# schlafen | schlief | geschlafen | sonst | A2 | to sleep
+> **schlafen** ist ein Zustand, nichts ändert sich → **haben**. Aber: einschlafen (wach → schlafend) steht mit sein.
+! Ich habe geschlafen (Zustand) · Ich bin eingeschlafen (neuer Zustand).
+[Hast] du gut [*]? = Did you sleep well?
+Das Baby [hat] nur drei Stunden [*]. = The baby only slept for three hours.
+Im Hotel [haben] wir schlecht [*]. = We slept badly at the hotel.
+
+# treffen | traf | getroffen | akk | A2 | to meet
+Ich [habe] in der Stadt einen alten Freund [*]. = I met an old friend in town.
+Wo [habt] ihr euch [*]? = Where did you meet?
+Sie [hat] gestern ihre neue Kollegin [*]. = She met her new colleague yesterday.
+
+# waschen | wusch | gewaschen | akk | A2 | to wash
+Er [hat] am Samstag sein Auto [*]. = He washed his car on Saturday.
+[Hast] du dir die Hände [*]? = Have you washed your hands?
+Ich [habe] den Pullover zu heiß [*]. = I washed the jumper too hot.
+
+# tragen | trug | getragen | akk | A2 | to carry, to wear
+Er [hat] den schweren Koffer in den dritten Stock [*]. = He carried the heavy suitcase up to the third floor.
+Auf der Hochzeit [hat] sie ein rotes Kleid [*]. = She wore a red dress at the wedding.
+Früher [habe] ich eine Brille [*]. = I used to wear glasses.
+
+# singen | sang | gesungen | akk | A2 | to sing
+Alle [haben] zusammen „Happy Birthday“ [*]. = Everyone sang “Happy Birthday” together.
+Meine Tochter [hat] lange im Chor [*]. = My daughter sang in the choir for a long time.
+[Hast] du gerade unter der Dusche [*]? = Were you just singing in the shower?
+
+# lassen | ließ | gelassen | akk | B1 | to leave, to let
+! Nach einem zweiten Infinitiv steht „lassen“: Ich habe mein Rad reparieren lassen.
+~ gelasst geließen geließt
+Ich [habe] meinen Schirm im Bus [*]. = I left my umbrella on the bus.
+Wo [hast] du das Auto [*]? = Where did you leave the car?
+Sie [hat] die Kinder bei der Oma [*]. = She left the children with their grandma.
+
+# schließen | schloss | geschlossen | akk | A2 | to close
+! Kurzer Vokal → ss: schloss, geschlossen. Langer Vokal → ß: schließen.
+[Hast] du alle Fenster [*]? = Have you closed all the windows?
+Die Bank [hat] zwei Filialen [*]. = The bank closed two branches.
+Sie [hat] die Augen [*] und tief geatmet. = She closed her eyes and breathed deeply.
+
+# schneiden | schnitt | geschnitten | akk | B1 | to cut
+Ich [habe] mir in den Finger [*]. = I cut my finger.
+Wer [hat] dir die Haare [*]? = Who cut your hair?
+Er [hat] das Brot in dicke Scheiben [*]. = He cut the bread into thick slices.
+
+# bitten | bat | gebeten | akk | B1 | to ask (for), to request
+! bitten – bat – gebeten · bieten – bot – geboten · beten – betete – gebetet
+~ gebitten gebittet gebaten
+Ich [habe] ihn um Hilfe [*]. = I asked him for help.
+Sie [hat] den Kellner um die Rechnung [*]. = She asked the waiter for the bill.
+Die Nachbarn [haben] uns um etwas Ruhe [*]. = The neighbours asked us for some quiet.
+
+# leihen | lieh | geliehen | akk | B1 | to lend, to borrow
+Ich [habe] mir das Fahrrad von Tom [*]. = I borrowed the bike from Tom.
+[Hast] du ihm wirklich Geld [*]? = Did you really lend him money?
+Meine Schwester [hat] mir ihr Kleid [*]. = My sister lent me her dress.
+
+# messen | maß | gemessen | akk | B1 | to measure
+! Langer Vokal → ß: maß. Kurzer Vokal → ss: gemessen.
+[Hast] du schon Fieber [*]? = Have you taken your temperature yet?
+Wir [haben] das Zimmer genau [*]. = We measured the room exactly.
+Die Ärztin [hat] meinen Blutdruck [*]. = The doctor measured my blood pressure.
+
+# werfen | warf | geworfen | akk | B1 | to throw
+Er [hat] den Ball über den Zaun [*]. = He threw the ball over the fence.
+Wer [hat] die Flasche in den Papiermüll [*]? = Who threw the bottle in the paper recycling?
+Ich [habe] den alten Brief in den Müll [*]. = I threw the old letter in the bin.
+
+# halten | hielt | gehalten | akk | B1 | to hold, to stop
+Sie [hat] beim Kongress einen Vortrag [*]. = She gave a talk at the conference.
+[Hast] du kurz meine Tasche [*]? = Did you hold my bag for a moment?
+Der Bus [hat] heute nicht an unserer Haltestelle [*]. = The bus didn't stop at our stop today.
+
+# brechen | brach | gebrochen | akk | B1 | to break
+~ gebrecht gebrechen gebrocht
+Ich [habe] mir beim Skifahren das Bein [*]. = I broke my leg skiing.
+Er [hat] sein Versprechen [*]. = He broke his promise.
+Sie [hat] sich den Arm [*], als sie gestürzt ist. = She broke her arm when she fell.
+
+# streiten | stritt | gestritten | sonst | B1 | to argue
+Die Nachbarn [haben] gestern laut [*]. = The neighbours argued loudly yesterday.
+Worüber [habt] ihr euch [*]? = What did you argue about?
+Wir [haben] oft über Geld [*]. = We often argued about money.
+
+# tun | tat | getan | akk | A2 | to do
+~ getut getaten getunt
+Was [habe] ich dir [*]? = What have I done to you?
+Es [hat] mir sehr leid [*]. = I was very sorry.
+Das [hat] er bestimmt nicht mit Absicht [*]. = I'm sure he didn't do that on purpose.
+
+# ziehen | zog | gezogen | akk | B1 | to pull
+! Mit Akkusativobjekt haben. Aber mit Ziel sein: Sie ist nach Berlin gezogen.
+Der Zahnarzt [hat] mir einen Zahn [*]. = The dentist pulled out one of my teeth.
+[Hast] du schon eine Nummer [*]? = Have you taken a number yet?
+Die Kinder [haben] den Schlitten den Berg hinauf [*]. = The children pulled the sledge up the hill.
+
+# stehen | stand | gestanden | lage | A2 | to stand
+Wir [haben] im Konzert die ganze Zeit [*]. = We stood the whole time at the concert.
+Das Auto [hat] tagelang vor unserer Garage [*]. = The car stood outside our garage for days.
+In der E-Mail [hat] nichts Wichtiges [*]. = There was nothing important in the email.
+
+# sitzen | saß | gesessen | lage | A2 | to sit
+Ich [habe] im Kino ganz vorne [*]. = I sat right at the front in the cinema.
+Wir [haben] bis Mitternacht auf dem Balkon [*]. = We sat on the balcony until midnight.
+Neben wem [hast] du beim Essen [*]? = Who did you sit next to at dinner?
+
+# liegen | lag | gelegen | lage | A2 | to lie
+! liegen, lag, gelegen (Position) · legen, legte, gelegt (Aktion)
+Er [hat] eine Woche im Krankenhaus [*]. = He was in hospital for a week.
+Dein Handy [hat] die ganze Zeit unter dem Sofa [*]. = Your phone was under the sofa the whole time.
+Im Urlaub [haben] wir nur am Strand [*]. = On holiday we just lay on the beach.
+
+// ───────────── Gemischt ─────────────
+
+# bringen | brachte | gebracht | akk | A2 | to bring, to take
+Der Kellner [hat] uns die Speisekarte [*]. = The waiter brought us the menu.
+Ich [habe] die Kinder in die Schule [*]. = I took the children to school.
+Wer [hat] dich nach Hause [*]? = Who took you home?
+
+# denken | dachte | gedacht | akk | A2 | to think
+Ich [habe] oft an dich [*]. = I often thought of you.
+Das [habe] ich mir schon [*]. = I thought as much.
+[Hast] du an die Milch [*]? = Did you remember the milk?
+
+# kennen | kannte | gekannt | akk | B1 | to know (a person, place)
+! In der Alltagssprache sagt man meistens „ich kannte“.
+Ich [habe] seinen Vater gut [*]. = I knew his father well.
+[Hast] du sie schon vor der Schule [*]? = Did you already know her before school?
+Meine Oma [hat] jeden im Dorf [*]. = My grandma knew everyone in the village.
+
+# wissen | wusste | gewusst | akk | A2 | to know (a fact)
+Das [habe] ich nicht [*]. = I didn't know that.
+Woher [hast] du meinen Namen [*]? = How did you know my name?
+Niemand [hat] die richtige Antwort [*]. = Nobody knew the right answer.
+
+# nennen | nannte | genannt | akk | B1 | to name, to call
+Sie [haben] ihren Sohn Emil [*]. = They named their son Emil.
+Er [hat] im Gespräch keine Zahlen [*]. = He didn't mention any figures in the conversation.
+Als Kind [hat] mich meine Oma „Mäuschen“ [*]. = My grandma called me “little mouse” when I was a child.
+
+# brennen | brannte | gebrannt | sonst | B1 | to burn
+Im Nachbarhaus [hat] es letzte Nacht [*]. = There was a fire in the house next door last night.
+Das Licht im Keller [hat] die ganze Nacht [*]. = The light in the cellar was on all night.
+Das Holz war nass und [hat] deshalb nicht [*]. = The wood was wet and so it didn't burn.
+
+# rennen | rannte | gerannt | ort | B1 | to run
+Ich [bin] zum Bus [*], aber er war schon weg. = I ran to the bus, but it had already gone.
+Die Kinder [sind] über die Wiese [*]. = The children ran across the meadow.
+Warum [bist] du so schnell aus dem Zimmer [*]? = Why did you run out of the room so fast?
+
+// ───────────── Trennbar: -ge- in der Mitte ─────────────
+
+# einkaufen | kaufte ein | eingekauft | akk | A2 | to shop
+Wir [haben] am Samstag auf dem Markt [*]. = We did our shopping at the market on Saturday.
+[Hast] du schon fürs Wochenende [*]? = Have you done the shopping for the weekend yet?
+Der Kühlschrank ist leer, weil niemand [*] [hat]. = The fridge is empty because nobody has been shopping.
+
+# aufräumen | räumte auf | aufgeräumt | akk | A2 | to tidy up
+Ich [habe] gestern den Keller [*]. = I tidied up the cellar yesterday.
+[Habt] ihr euer Zimmer [*]? = Have you tidied your room?
+Nach der Party [haben] alle zusammen [*]. = After the party everyone tidied up together.
+
+# abholen | holte ab | abgeholt | akk | A2 | to pick up
+Mein Vater [hat] mich vom Bahnhof [*]. = My father picked me up from the station.
+[Hast] du das Paket schon [*]? = Have you picked up the parcel yet?
+Wer [hat] heute die Kinder [*]? = Who picked up the children today?
+
+# zuhören | hörte zu | zugehört | sonst | A2 | to listen
+Entschuldigung, ich [habe] gerade nicht [*]. = Sorry, I wasn't listening just now.
+Alle [haben] dem Musiker [*]. = Everyone listened to the musician.
+Du [hast] mir wieder nicht [*]! = You weren't listening to me again!
+
+# aufhören | hörte auf | aufgehört | sonst | B1 | to stop
+> **aufhören, anfangen, beginnen** stehen immer mit **haben**, auch wenn sich etwas ändert.
+Es [hat] endlich [*] zu regnen. = It has finally stopped raining.
+Er [hat] letztes Jahr mit dem Rauchen [*]. = He stopped smoking last year.
+Warum [habt] ihr so früh [*]? = Why did you stop so early?
+
+# kennenlernen | lernte kennen | kennengelernt | akk | A2 | to get to know, to meet
+Wo [habt] ihr euch [*]? = Where did you meet?
+Ich [habe] meine Frau in Prag [*]. = I met my wife in Prague.
+Im Kurs [hat] sie viele nette Leute [*]. = She got to know a lot of nice people on the course.
+
+# aufwachen | wachte auf | aufgewacht | wandel | A2 | to wake up
+Ich [bin] heute schon um fünf [*]. = I woke up at five today.
+Das Baby [ist] in der Nacht dreimal [*]. = The baby woke up three times in the night.
+[Bist] du von dem Gewitter [*]? = Did the thunderstorm wake you up?
+
+# anrufen | rief an | angerufen | akk | A2 | to call, to phone
+Ich [habe] dich gestern dreimal [*]. = I called you three times yesterday.
+[Hat] der Arzt schon [*]? = Has the doctor called yet?
+Meine Mutter ist sauer, weil ich nicht [*] [habe]. = My mother is annoyed because I didn't call.
+
+# anfangen | fing an | angefangen | sonst | A2 | to begin, to start
+> **anfangen, beginnen, aufhören** stehen immer mit **haben**, auch wenn sich etwas ändert.
+Der Film [hat] schon [*]. = The film has already started.
+Wann [hast] du mit dem Deutschkurs [*]? = When did you start the German course?
+Es [hat] gerade [*] zu schneien. = It has just started to snow.
+
+# fernsehen | sah fern | ferngesehen | sonst | A2 | to watch TV
+Gestern Abend [haben] wir nur [*]. = We just watched TV last night.
+[Hast] du heute schon wieder [*]? = Did you watch TV again today?
+Die Kinder [haben] am Sonntag zu lange [*]. = The children watched TV for too long on Sunday.
+
+# einladen | lud ein | eingeladen | akk | A2 | to invite
+Sie [hat] uns zu ihrer Hochzeit [*]. = She invited us to her wedding.
+Wen [hast] du zum Essen [*]? = Who did you invite for dinner?
+Ich [habe] nur meine besten Freunde [*]. = I only invited my best friends.
+
+# mitbringen | brachte mit | mitgebracht | akk | A2 | to bring along
+Unsere Gäste [haben] einen Kuchen [*]. = Our guests brought a cake.
+[Hast] du deinen Ausweis [*]? = Did you bring your ID?
+Was [hast] du mir aus Paris [*]? = What did you bring me from Paris?
+
+# mitnehmen | nahm mit | mitgenommen | akk | A2 | to take along
+[Hast] du einen Regenschirm [*]? = Did you take an umbrella with you?
+Ein Kollege [hat] mich im Auto [*]. = A colleague gave me a lift in the car.
+Wir [haben] den Hund in den Urlaub [*]. = We took the dog with us on holiday.
+
+# anziehen | zog an | angezogen | akk | A2 | to put on
+Ich [habe] heute meine warme Jacke [*]. = I put on my warm jacket today.
+Er [hat] sich schnell [*]. = He got dressed quickly.
+Was [hast] du zum Vorstellungsgespräch [*]? = What did you wear to the job interview?
+
+# aufstehen | stand auf | aufgestanden | wandel | A2 | to get up
+Wann [bist] du heute [*]? = When did you get up today?
+Am Sonntag [sind] wir erst um elf [*]. = We didn't get up until eleven on Sunday.
+Er ist müde, weil er so früh [*] [ist]. = He's tired because he got up so early.
+
+# ankommen | kam an | angekommen | ort | A2 | to arrive
+[Seid] ihr gut [*]? = Did you arrive safely?
+Das Paket [ist] immer noch nicht [*]. = The parcel still hasn't arrived.
+Wir [sind] erst nach Mitternacht im Hotel [*]. = We didn't arrive at the hotel until after midnight.
+
+# abfahren | fuhr ab | abgefahren | ort | A2 | to leave, to depart
+Der Zug [ist] vor fünf Minuten [*]. = The train left five minutes ago.
+[Ist] der letzte Bus schon [*]? = Has the last bus already left?
+Wir [sind] in Hamburg pünktlich [*]. = We left Hamburg on time.
+
+# einschlafen | schlief ein | eingeschlafen | wandel | A2 | to fall asleep
+! Ich bin eingeschlafen (neuer Zustand) · Ich habe geschlafen (Zustand).
+Ich [bin] beim Film [*]. = I fell asleep during the film.
+[Sind] die Kinder schon [*]? = Have the children fallen asleep yet?
+Er [ist] gestern erst um drei [*]. = He didn't fall asleep until three yesterday.
+
+# aussteigen | stieg aus | ausgestiegen | ort | A2 | to get off
+Wir [sind] am Marktplatz [*]. = We got off at the market square.
+Ich [bin] aus Versehen zu früh [*]. = I accidentally got off too early.
+Alle Fahrgäste [sind] schon [*]. = All the passengers have already got off.
+
+# ausgehen | ging aus | ausgegangen | ort | B1 | to go out
+Wir [sind] am Samstag endlich wieder [*]. = We finally went out again on Saturday.
+Als Studentin [bin] ich fast jedes Wochenende [*]. = As a student I went out almost every weekend.
+[Seid] ihr gestern noch [*]? = Did you go out yesterday after all?
+
+# zurückkommen | kam zurück | zurückgekommen | ort | A2 | to come back
+Meine Kollegin [ist] gestern aus dem Urlaub [*]. = My colleague came back from holiday yesterday.
+Wann [seid] ihr aus Spanien [*]? = When did you get back from Spain?
+Die Katze [ist] nach drei Tagen von allein [*]. = The cat came back by itself after three days.
+
+# umziehen | zog um | umgezogen | ort | A2 | to move (house)
+! umziehen: ist umgezogen (neue Wohnung) · sich umziehen: hat sich umgezogen (andere Kleidung)
+Wir [sind] im Juni nach Leipzig [*]. = We moved to Leipzig in June.
+Warum [bist] du schon wieder [*]? = Why have you moved again?
+Meine Nachbarn [sind] in eine größere Wohnung [*]. = My neighbours moved to a bigger flat.
+
+# sich umziehen | zog um | umgezogen | sich | B1 | to get changed
+! sich umziehen: hat sich umgezogen (andere Kleidung) · umziehen: ist umgezogen (neue Wohnung)
+Ich [habe] mich nach der Arbeit schnell [*]. = I quickly got changed after work.
+[Hast] du dich für die Party schon [*]? = Have you got changed for the party yet?
+Nach dem Sport [haben] wir uns in der Halle [*]. = After sport we got changed in the gym.
+
+# nachdenken | dachte nach | nachgedacht | sonst | B1 | to think (about), to reflect
+Ich [habe] lange über dein Angebot [*]. = I thought about your offer for a long time.
+[Hast] du schon über das Thema [*]? = Have you thought about the topic yet?
+Sie [hat] kurz [*] und dann Ja gesagt. = She thought for a moment and then said yes.
+
+# teilnehmen | nahm teil | teilgenommen | sonst | B1 | to take part
+Über hundert Leute [haben] an dem Kurs [*]. = Over a hundred people took part in the course.
+[Hast] du an der Besprechung [*]? = Did you take part in the meeting?
+Unsere Schule [hat] an einem Wettbewerb [*]. = Our school took part in a competition.
+
+# ausgeben | gab aus | ausgegeben | akk | B1 | to spend (money)
+Diesen Monat [habe] ich zu viel Geld [*]. = I've spent too much money this month.
+Wie viel [hast] du für das Rad [*]? = How much did you spend on the bike?
+Er [hat] sein ganzes Gehalt für Kleidung [*]. = He spent his whole salary on clothes.
+
+# stattfinden | fand statt | stattgefunden | sonst | B1 | to take place
+Das Konzert [hat] im Stadtpark [*]. = The concert took place in the city park.
+Gestern [hat] kein Unterricht [*]. = There was no class yesterday.
+Die Feier [hat] trotz des Regens draußen [*]. = The party took place outside despite the rain.
+
+# vorschlagen | schlug vor | vorgeschlagen | akk | B1 | to suggest
+Meine Kollegin [hat] einen neuen Termin [*]. = My colleague suggested a new date.
+Wer [hat] dieses Restaurant [*]? = Who suggested this restaurant?
+Ich [habe] ihm [*], mit dem Zug zu fahren. = I suggested to him that he take the train.
+
+# anbieten | bot an | angeboten | akk | B1 | to offer
+Die Firma [hat] mir eine feste Stelle [*]. = The company offered me a permanent job.
+[Hast] du den Gästen etwas zu trinken [*]? = Did you offer the guests something to drink?
+Er [hat] mir das Du [*]. = He suggested we use the informal “du”.
+
+# zunehmen | nahm zu | zugenommen | sonst | B1 | to gain weight, to increase
+> **zunehmen** und **abnehmen** stehen immer mit **haben**, auch wenn sich der Zustand ändert.
+Im Winter [habe] ich drei Kilo [*]. = I put on three kilos in winter.
+Der Verkehr [hat] in den letzten Jahren stark [*]. = Traffic has increased a lot in recent years.
+Der Hund [hat] ziemlich [*], seit er weniger läuft. = The dog has put on quite some weight since he's been running less.
+
+// ───────────── Ohne ge-: untrennbar ─────────────
+
+# besuchen | besuchte | besucht | akk | A2 | to visit
+Am Sonntag [haben] wir meine Großeltern [*]. = We visited my grandparents on Sunday.
+[Hast] du schon das neue Museum [*]? = Have you visited the new museum yet?
+Sie [hat] einen Deutschkurs an der Volkshochschule [*]. = She attended a German course at the adult education centre.
+
+# bezahlen | bezahlte | bezahlt | akk | A2 | to pay
+Ich [habe] die Rechnung schon [*]. = I've already paid the bill.
+Wer [hat] gestern das Essen [*]? = Who paid for the meal yesterday?
+Wir [haben] die Tickets mit Karte [*]. = We paid for the tickets by card.
+
+# verkaufen | verkaufte | verkauft | akk | A2 | to sell
+Er [hat] sein altes Auto [*]. = He sold his old car.
+Wir [haben] die Möbel im Internet [*]. = We sold the furniture online.
+Warum [habt] ihr das Haus [*]? = Why did you sell the house?
+
+# erzählen | erzählte | erzählt | akk | A2 | to tell
+Mein Opa [hat] uns oft Geschichten [*]. = My grandpa often told us stories.
+Was [hat] sie dir über mich [*]? = What did she tell you about me?
+Du [hast] mir nie von deiner Reise [*]. = You never told me about your trip.
+
+# erklären | erklärte | erklärt | akk | A2 | to explain
+Die Lehrerin [hat] uns die Regel noch einmal [*]. = The teacher explained the rule to us again.
+[Hast] du ihm den Weg [*]? = Did you explain the way to him?
+Niemand [hat] mir das Formular [*]. = Nobody explained the form to me.
+
+# gehören | gehörte | gehört | sonst | B1 | to belong to
+! hören und gehören haben dasselbe Partizip: gehört.
+Das Haus [hat] früher meiner Tante [*]. = The house used to belong to my aunt.
+Wem [hat] dieser Garten [*]? = Who did this garden belong to?
+Das Fahrrad [hat] meinem Bruder [*], bevor er es mir geschenkt hat. = The bike belonged to my brother before he gave it to me.
+
+# übernachten | übernachtete | übernachtet | sonst | B1 | to stay overnight
+Wir [haben] in einer kleinen Pension [*]. = We stayed overnight in a small guest house.
+Wo [habt] ihr in Rom [*]? = Where did you stay in Rome?
+Ich [habe] am Freitag bei Freunden [*]. = I stayed at my friends' place on Friday night.
+
+# wiederholen | wiederholte | wiederholt | akk | B1 | to repeat, to revise
+Sie [hat] den Satz noch einmal langsam [*]. = She repeated the sentence slowly once more.
+[Hast] du die Vokabeln [*]? = Have you revised the vocabulary?
+Er [hat] die Prüfung im Herbst [*]. = He retook the exam in autumn.
+
+# vorbereiten | bereitete vor | vorbereitet | akk | B1 | to prepare
+Ich [habe] mich gut auf das Gespräch [*]. = I prepared well for the interview.
+Wer [hat] das Frühstück [*]? = Who prepared breakfast?
+Wir [haben] alles für die Feier [*]. = We've prepared everything for the party.
+
+# sich verlieben | verliebte | verliebt | sich | B1 | to fall in love
+Sie [hat] sich im Urlaub [*]. = She fell in love on holiday.
+Ich [habe] mich sofort in diese Stadt [*]. = I fell in love with this city straight away.
+Wann [habt] ihr euch [*]? = When did you fall in love?
+
+# begegnen | begegnete | begegnet | ort | B1 | to encounter, to run into
+> **begegnen** steht mit **sein**: Zwei Menschen bewegen sich aufeinander zu. Der Dativ (dem Mann) ist kein Akkusativobjekt.
+Ich [bin] heute im Treppenhaus dem neuen Nachbarn [*]. = I ran into the new neighbour on the stairs today.
+Wir [sind] uns schon einmal [*]. = We've met once before.
+Auf dem Weg [ist] uns niemand [*]. = We didn't meet anyone on the way.
+
+# vergessen | vergaß | vergessen | akk | A2 | to forget
+Ich [habe] mein Handy zu Hause [*]. = I forgot my phone at home.
+[Hast] du unseren Termin [*]? = Did you forget our appointment?
+Es tut mir leid, dass ich deinen Geburtstag [*] [habe]. = I'm sorry that I forgot your birthday.
+
+# verlieren | verlor | verloren | akk | A2 | to lose
+Ich [habe] meinen Schlüssel [*]. = I've lost my key.
+Unsere Mannschaft [hat] leider 0:3 [*]. = Unfortunately our team lost 0–3.
+Er [hat] letztes Jahr seine Arbeit [*]. = He lost his job last year.
+
+# verstehen | verstand | verstanden | akk | A2 | to understand
+Entschuldigung, das [habe] ich nicht [*]. = Sorry, I didn't understand that.
+[Habt] ihr die Aufgabe [*]? = Did you understand the task?
+Am Telefon [hat] er kein Wort [*]. = He didn't understand a word on the phone.
+
+# bekommen | bekam | bekommen | akk | A2 | to get, to receive
+Ich [habe] zum Geburtstag ein Fahrrad [*]. = I got a bike for my birthday.
+[Hast] du meine Nachricht [*]? = Did you get my message?
+Sie [hat] endlich eine Antwort vom Amt [*]. = She finally got an answer from the authorities.
+
+# beginnen | begann | begonnen | sonst | B1 | to begin
+> **beginnen, anfangen, aufhören** stehen immer mit **haben**, auch wenn sich etwas ändert.
+Der Unterricht [hat] schon um acht [*]. = The class already started at eight.
+Sie [hat] im Herbst eine Ausbildung [*]. = She started an apprenticeship in autumn.
+Wann [haben] die Bauarbeiten [*]? = When did the construction work begin?
+
+# gefallen | gefiel | gefallen | sonst | A2 | to please, to be liked
+! Gleiches Partizip: gefallen → hat gefallen · fallen → ist gefallen
+[Hat] dir der Film [*]? = Did you like the film?
+Das Hotel [hat] uns überhaupt nicht [*]. = We didn't like the hotel at all.
+Die Stadt [hat] meinen Eltern sehr gut [*]. = My parents liked the city very much.
+
+# gewinnen | gewann | gewonnen | akk | A2 | to win
+Unsere Mannschaft [hat] das Spiel [*]. = Our team won the match.
+Ich [habe] noch nie im Lotto [*]. = I've never won the lottery.
+Wer [hat] den ersten Preis [*]? = Who won first prize?
+
+# verbringen | verbrachte | verbracht | akk | B1 | to spend (time)
+Wir [haben] die Ferien am Bodensee [*]. = We spent the holidays at Lake Constance.
+Wo [hast] du Weihnachten [*]? = Where did you spend Christmas?
+Er [hat] das ganze Wochenende vor dem Computer [*]. = He spent the whole weekend at the computer.
+
+# sich entscheiden | entschied | entschieden | sich | B1 | to decide
+Ich [habe] mich für den blauen Mantel [*]. = I decided on the blue coat.
+[Habt] ihr euch schon [*]? = Have you decided yet?
+Sie [hat] sich gegen das Angebot [*]. = She decided against the offer.
+
+# unterschreiben | unterschrieb | unterschrieben | akk | B1 | to sign
+[Haben] Sie den Vertrag schon [*]? = Have you signed the contract yet?
+Ich [habe] das Formular auf der letzten Seite [*]. = I signed the form on the last page.
+Beide Eltern [haben] den Antrag [*]. = Both parents signed the application.
+
+# überweisen | überwies | überwiesen | akk | B1 | to transfer (money)
+Ich [habe] die Miete gestern [*]. = I transferred the rent yesterday.
+[Hast] du ihr das Geld schon [*]? = Have you transferred the money to her yet?
+Die Firma [hat] mein Gehalt zu spät [*]. = The company transferred my salary late.
+
+# empfehlen | empfahl | empfohlen | akk | B1 | to recommend
+Eine Freundin [hat] mir diese Ärztin [*]. = A friend recommended this doctor to me.
+Welches Gericht [hat] der Kellner [*]? = Which dish did the waiter recommend?
+Man [hat] uns dieses Hotel [*]. = This hotel was recommended to us.
+
+# erkennen | erkannte | erkannt | akk | B1 | to recognise
+Ich [habe] dich mit der neuen Frisur fast nicht [*]. = I almost didn't recognise you with your new haircut.
+Sie [hat] seine Stimme sofort [*]. = She recognised his voice immediately.
+Der Arzt [hat] die Krankheit zu spät [*]. = The doctor recognised the illness too late.
+
+# verlassen | verließ | verlassen | akk | B1 | to leave
+Er [hat] das Haus um sieben [*]. = He left the house at seven.
+Viele junge Leute [haben] das Dorf [*]. = Many young people have left the village.
+Warum [hast] du die Party so früh [*]? = Why did you leave the party so early?
+
+# versprechen | versprach | versprochen | akk | B1 | to promise
+Du [hast] es mir [*]! = You promised me!
+Er [hat] seiner Tochter einen Hund [*]. = He promised his daughter a dog.
+Wir [haben] den Kindern [*], ins Schwimmbad zu gehen. = We promised the children we'd go to the swimming pool.
+
+# passieren | passierte | passiert | geschehen | A2 | to happen
+Was [ist] denn hier [*]? = What happened here?
+Gestern [ist] mir etwas Peinliches [*]. = Something embarrassing happened to me yesterday.
+Zum Glück [ist] bei dem Unfall nichts Schlimmes [*]. = Luckily nothing bad happened in the accident.
+
+# geschehen | geschah | geschehen | geschehen | B2 | to happen, to occur
+Der Unfall [ist] kurz nach Mitternacht [*]. = The accident happened shortly after midnight.
+Seitdem [ist] viel [*]. = A lot has happened since then.
+Es [ist] ein kleines Wunder [*]. = A small miracle has happened.
+
+# gelingen | gelang | gelungen | geschehen | B2 | to succeed, to work out
+! Mir ist der Kuchen gelungen (Dativ + sein) · Ich habe es geschafft (Nominativ + haben).
+~ gelingt gegelungen gelingen
+Der Kuchen [ist] dir wirklich gut [*]. = Your cake turned out really well.
+Es [ist] ihr [*], den Chef zu überzeugen. = She managed to convince the boss.
+Die Überraschung [ist] uns [*]. = Our surprise worked.
+
+# verschwinden | verschwand | verschwunden | wandel | B1 | to disappear
+Mein Fahrrad [ist] über Nacht [*]. = My bike disappeared overnight.
+Plötzlich [sind] alle Dateien [*]. = Suddenly all the files disappeared.
+Er [ist] ohne ein Wort [*]. = He disappeared without a word.
+
+# entstehen | entstand | entstanden | wandel | B2 | to come into being, to arise
+Durch das Feuer [ist] ein großer Schaden [*]. = The fire caused major damage.
+Hier [sind] in den letzten Jahren viele Wohnungen [*]. = Many flats have been built here in recent years.
+So [ist] die Idee zu dem Film [*]. = That's how the idea for the film came about.
+
+// ───────────── Ohne ge-: -ieren ─────────────
+
+# studieren | studierte | studiert | akk | A2 | to study (at university)
+Meine Schwester [hat] in Heidelberg Medizin [*]. = My sister studied medicine in Heidelberg.
+Was [hast] du [*]? = What did you study?
+Er [hat] zwei Jahre im Ausland [*]. = He studied abroad for two years.
+
+# telefonieren | telefonierte | telefoniert | sonst | A2 | to talk on the phone
+Ich [habe] gestern lange mit meiner Mutter [*]. = I talked to my mother on the phone for a long time yesterday.
+Mit wem [hast] du gerade [*]? = Who were you just on the phone to?
+Sie [haben] fast zwei Stunden [*]. = They were on the phone for almost two hours.
+
+# reparieren | reparierte | repariert | akk | A2 | to repair
+Mein Nachbar [hat] mir das Fahrrad [*]. = My neighbour repaired my bike for me.
+[Haben] Sie die Heizung schon [*]? = Have you repaired the heating yet?
+Der Techniker [hat] den Aufzug endlich [*]. = The technician has finally repaired the lift.
+
+# fotografieren | fotografierte | fotografiert | akk | A2 | to photograph
+Im Urlaub [habe] ich viel [*]. = I took a lot of photos on holiday.
+Wer [hat] euch auf der Hochzeit [*]? = Who photographed you at the wedding?
+Sie [hat] die alten Häuser am Hafen [*]. = She photographed the old houses by the harbour.
+
+# funktionieren | funktionierte | funktioniert | sonst | A2 | to work, to function
+Der Drucker [hat] gestern noch [*]. = The printer was still working yesterday.
+Mein Plan [hat] leider nicht [*]. = Unfortunately my plan didn't work.
+[Hat] die App bei dir [*]? = Did the app work for you?
+
+# ausprobieren | probierte aus | ausprobiert | akk | B1 | to try out
+[Hast] du das neue Rezept schon [*]? = Have you tried out the new recipe yet?
+Wir [haben] gestern ein koreanisches Restaurant [*]. = We tried out a Korean restaurant yesterday.
+Ich [habe] schon viele Apps [*]. = I've already tried out lots of apps.
+
+# sich konzentrieren | konzentrierte | konzentriert | sich | B1 | to concentrate
+Ich [habe] mich nicht auf den Text [*]. = I didn't concentrate on the text.
+Bei dem Lärm [hat] sich niemand richtig [*]. = Nobody really concentrated with all that noise.
+Sie [haben] sich ganz auf das Spiel [*]. = They concentrated completely on the game.
+
+# explodieren | explodierte | explodiert | wandel | B2 | to explode
+In der Fabrik [ist] ein Tank [*]. = A tank exploded at the factory.
+Die Preise [sind] in den letzten Monaten [*]. = Prices have exploded in recent months.
+Als er das hörte, [ist] er fast [*]. = He almost exploded when he heard that.
