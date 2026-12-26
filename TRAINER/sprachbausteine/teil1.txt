@@ -1,0 +1,249 @@
+== t1-schwimmen | A2 | privat | Schwimmen am Samstag
+Hallo Pavel,
+
+danke für deine Nachricht! Ich {1} mich sehr gefreut. Mir geht es gut, aber ich habe im Moment viel Arbeit. Am Wochenende habe ich zum Glück frei. {2} du mit mir schwimmen gehen? In der Nordstadt gibt es ein {3} Schwimmbad. Es ist viel größer {4} das alte, und der Eintritt kostet nur fünf Euro.
+
+Wir können {5} am Samstag um zehn Uhr vor dem Bahnhof treffen. Von dort fahren wir {6} dem Bus. {7} es regnet, ist das kein Problem, denn das Schwimmbad hat ein Dach.
+
+Danach können wir bei {8} etwas essen. Ich koche ohne Fleisch, {9} du Vegetarier bist. Magst du Gemüsesuppe? Es gibt auch frisches Brot und einen Salat. Kannst du bitte ein großes Handtuch {10}? Im Schwimmbad bekommt man leider keins.
+
+Schreib mir bald!
+
+Viele Grüße
+Lena
+
+1 verbform | habe | bin, werde | **sich freuen** bildet das Perfekt mit **haben**, wie alle Verben mit „sich“.
+2 verbform | Möchtest | Möchte, Möchten | Zu **du** gehört die Endung **-st**: du möchtest.
+3 artikel | neues | neue, neuer | Nach **ein** zeigt das Adjektiv das Genus: das Schwimmbad → ein neu**es** Schwimmbad.
+4 wortschatz | als | wie, von | Nach dem Komparativ (größer) steht **als**.
+5 pronomen | uns | euch, sich | Das Reflexivpronomen passt zum Subjekt: **wir** treffen **uns**.
+6 praeposition | mit | bei, von | Das Verkehrsmittel steht mit **mit** + Dativ: mit dem Bus.
+7 konnektor | Wenn | Ob, Als | Eine Bedingung („in diesem Fall“) beginnt mit **wenn**.
+8 pronomen | mir | mich, mein | **bei** verlangt immer den Dativ: ich → bei **mir**.
+9 konnektor | weil | denn, deshalb | Das Verb „bist“ steht am Ende, also ist es ein Nebensatz mit **weil**; nach „denn“ und „deshalb“ kommt das Verb früher.
+10 verbform | mitbringen | mitbringst, mitgebracht | Nach dem Modalverb **können** steht der Infinitiv am Satzende.
+
+== t1-krank | A2 | halbformell | Krank im Deutschkurs
+Liebe Frau Baumann,
+
+leider kann ich heute nicht {1} Deutschkurs kommen. Ich bin krank und {2} im Bett bleiben. Gestern Abend hatte ich schon Kopfschmerzen, und in der Nacht habe ich auch noch Fieber {3}. Um elf Uhr habe ich einen Termin {4} Arzt. Ich glaube, {5} ich am Montag wieder gesund bin.
+
+Können Sie mir bitte {6} Hausaufgaben schicken? Ich möchte zu Hause ein bisschen lernen, {7} nächste Woche schreiben wir einen Test. Die neuen Wörter kann ich auch im Bett wiederholen. Meine Freundin Samira kann {8} die Blätter auch nach Hause bringen. Sie sitzt im Kurs am Fenster und wohnt in {9} Nähe.
+
+Vielen Dank {10} Ihre Hilfe und schöne Grüße an alle im Kurs!
+
+Mit freundlichen Grüßen
+Amir Rahimi
+
+1 praeposition | zum | beim, im | Bei einem Ziel („Wohin?“) steht **zu** + Dativ: zu dem Kurs → **zum** Kurs.
+2 verbform | muss | müssen, musst | Das Subjekt ist **ich**: ich **muss**, ohne Endung.
+3 wortschatz | bekommen | genommen, gekommen | Man **bekommt** Fieber; das Partizip heißt ebenfalls „bekommen“.
+4 praeposition | beim | zum, am | Man hat einen Termin **bei** einer Person: bei dem Arzt → **beim** Arzt.
+5 konnektor | dass | ob, weil | Nach **glauben** nennt ein Nebensatz mit **dass** den Inhalt.
+6 artikel | die | den, der | **schicken** hat ein Akkusativobjekt, und der Plural heißt im Akkusativ **die** Hausaufgaben.
+7 konnektor | denn | weil, dass | Das Verb „schreiben“ steht auf Position 2, also passt nur **denn**; nach „weil“ stünde es am Ende.
+8 pronomen | mir | mich, ich | **bringen** hat die Person im Dativ: jemand bringt **mir** etwas.
+9 artikel | meiner | meine, meinem | Bei „Wo?“ steht **in** mit Dativ: die Nähe → in mein**er** Nähe.
+10 praeposition | für | an, über | Es heißt **Dank für** + Akkusativ.
+
+== t1-heizung | B1 | formell | Heizung defekt
+Sehr geehrter Herr Brandt,
+
+ich wohne seit März in Ihrer Wohnung in der Lindenstraße 14 und {1} mich heute an Sie, weil es ein Problem mit der Heizung gibt. Seit drei Tagen wird das Wohnzimmer nicht mehr warm, {2} ich die Heizung auf die höchste Stufe gestellt habe. Für {3} Familie ist das sehr unangenehm, besonders für unser Baby.
+
+Am Montag habe ich schon bei der Hausverwaltung angerufen, aber dort {4} man mir nicht helfen. Eine Mitarbeiterin hat mir gesagt, {5} ich Ihnen schreiben soll.
+
+Ich bitte Sie {6}, so schnell wie möglich einen Techniker zu schicken. Ich bin jeden Tag {7} 16 Uhr zu Hause. Vormittags kann meine Nachbarin, Frau Yilmaz, {8} einen Schlüssel hat, die Tür öffnen.
+
+{9} die Reparatur länger als eine Woche dauert, möchte ich für diese Zeit weniger Miete bezahlen. Bitte teilen Sie {10} mit, wann der Techniker kommt.
+
+Mit freundlichen Grüßen
+Daria Kowalski
+
+1 wortschatz | wende | melde, spreche | Der feste Ausdruck heißt **sich an jemanden wenden**; „sich melden“ steht mit „bei“.
+2 konnektor | obwohl | trotzdem, denn | Das Verb „habe“ steht am Ende, und der Grund wirkt nicht wie erwartet: Nebensatz mit **obwohl**.
+3 artikel | meine | mein, meinen | **für** verlangt den Akkusativ, und „die Familie“ ist feminin: mein**e** Familie.
+4 verbform | konnte | konnten, könnten | **man** steht immer mit der 3. Person Singular: man **konnte**.
+5 konnektor | dass | das, damit | Nach **sagen** beginnt der Inhaltssatz mit der Konjunktion **dass** (mit ss).
+6 praeposition | darum | dafür, davon | Es heißt **bitten um**; vor einem Infinitivsatz wird daraus **darum**.
+7 praeposition | ab | seit, von | **ab** nennt den Anfang einer Zeit, die sich jeden Tag wiederholt; „von“ braucht hier ein „bis“ oder „an“.
+8 pronomen | die | der, sie | Das Relativpronomen ist Subjekt und bezieht sich auf „die Nachbarin“: **die** einen Schlüssel **hat**.
+9 konnektor | Falls | Ob, Als | Eine mögliche Bedingung beginnt mit **falls** (oder „wenn“).
+10 pronomen | mir | mich, ich | Bei **mitteilen** steht die Person im Dativ: jemandem etwas mitteilen.
+
+== t1-abendkurs | B1 | halbformell | Fragen zum Abendkurs
+Sehr geehrte Damen und Herren,
+
+auf Ihrer Internetseite habe ich gelesen, dass im Januar ein neuer Abendkurs {1}. Ich interessiere mich {2} diesen Kurs, habe aber noch einige Fragen.
+
+Ich lerne seit zwei Jahren Deutsch und habe im Sommer die Prüfung A2 {3}. Leider weiß ich nicht, {4} mein Niveau für den Kurs hoch genug ist. Kann ich vorher einen Test bei {5} machen?
+
+Außerdem möchte ich wissen, wie viele Personen in einer Gruppe sind. In meinem letzten Kurs waren wir 22 Teilnehmer, und {6} konnte ich nur selten sprechen. Ein {7} Kurs wäre besser für mich.
+
+Ich arbeite bis 17.30 Uhr und kann erst {8} 18 Uhr in der Schule sein. Ist es ein Problem, wenn ich manchmal ein paar Minuten {9} spät komme? Und muss ich das Kursbuch selbst kaufen, oder ist es im Preis enthalten?
+
+Über eine schnelle Antwort {10} ich mich freuen.
+
+Mit freundlichen Grüßen
+Thiago Moreira
+
+1 verbform | beginnt | begonnen, zu beginnen | Im Nebensatz mit **dass** steht das konjugierte Verb am Ende: dass ein Kurs **beginnt**.
+2 praeposition | für | an, über | Es heißt **sich interessieren für** + Akkusativ.
+3 wortschatz | bestanden | besucht, verstanden | Wer genug Punkte hat, hat die Prüfung **bestanden**.
+4 konnektor | ob | dass, wenn | Eine indirekte Ja/Nein-Frage beginnt mit **ob**: Ist mein Niveau hoch genug?
+5 pronomen | Ihnen | Sie, Ihr | **bei** verlangt den Dativ, und die Höflichkeitsform heißt dann **Ihnen**.
+6 konnektor | deshalb | trotzdem, weil | Die große Gruppe ist der Grund, und nach **deshalb** steht direkt das Verb.
+7 artikel | kleiner | kleine, kleinen | Nach **ein** zeigt das Adjektiv das Genus: der Kurs → ein klein**er** Kurs.
+8 praeposition | um | am, im | Vor der Uhrzeit steht **um**.
+9 wortschatz | zu | sehr, so | **zu spät** kommen bedeutet: später als erlaubt oder geplant.
+10 verbform | würde | wäre, hätte | Ein höflicher Wunsch steht mit **würde** + Infinitiv: ich **würde** mich **freuen**.
+
+== t1-buchhandlung | B1 | formell | Bewerbung in der Buchhandlung
+Sehr geehrte Frau Hoffmann,
+
+in der Stadtzeitung habe ich Ihre Anzeige gelesen. Sie suchen eine Verkäuferin {1} Ihre Buchhandlung, und ich möchte mich {2} diese Stelle bewerben.
+
+Nach meiner Schulzeit habe ich in Lissabon eine Ausbildung zur Buchhändlerin {3} und danach vier Jahre in einem großen Geschäft gearbeitet. Dort war ich nicht nur für den Verkauf verantwortlich, {4} auch für die Bestellungen. Seit zwei Jahren lebe ich in Deutschland und arbeite in einem Supermarkt. Die Arbeit ist in Ordnung, aber der Kontakt mit Büchern {5} mir sehr.
+
+Ich bin freundlich und zuverlässig und habe Freude {6}, Kunden zu beraten. Neben Deutsch spreche ich Portugiesisch und Englisch, {7} für Ihre internationalen Kunden sicher nützlich ist.
+
+Wenn Sie möchten, {8} ich schon am 1. Februar anfangen. Zu einem {9} Gespräch komme ich gern bei Ihnen vorbei. Meinen Lebenslauf finden Sie {10} Anhang.
+
+Mit freundlichen Grüßen
+Inês Carvalho
+
+1 praeposition | für | zu, an | Man sucht jemanden **für** eine Aufgabe oder einen Ort: für + Akkusativ.
+2 praeposition | um | an, nach | Es heißt **sich bewerben um** + Akkusativ: um diese Stelle.
+3 wortschatz | gemacht | gewesen, geworden | Der feste Ausdruck heißt **eine Ausbildung machen**, Perfekt mit „haben“.
+4 konnektor | sondern | aber, und | Der Doppelkonnektor heißt **nicht nur …, sondern auch**.
+5 wortschatz | fehlt | vermisst, braucht | **fehlen** steht mit Dativ: Etwas **fehlt mir**; „vermissen“ hätte „ich“ als Subjekt.
+6 praeposition | daran | darauf, dafür | Es heißt **Freude an**; vor einem Infinitivsatz wird daraus **daran**.
+7 pronomen | was | wer, dass | **was** bezieht sich auf den ganzen Satz davor (dass ich diese Sprachen spreche).
+8 verbform | könnte | hätte, wäre | Ein höfliches Angebot steht mit **könnte** + Infinitiv: ich **könnte** anfangen.
+9 artikel | persönlichen | persönliches, persönlicher | Nach **einem** (Dativ) endet das Adjektiv immer auf **-en**.
+10 praeposition | im | am, in | Es heißt **im** Anhang: in + dem (Dativ, „Wo?“).
+
+== t1-neue-wohnung | B1 | privat | Einladung in die neue Wohnung
+Liebe Miriam,
+
+endlich ist es so weit: Wir haben eine neue Wohnung! Letzten Samstag sind wir {1}, und jetzt stehen überall noch Kisten. Trotzdem wollen wir am 14. Mai mit unseren Freunden feiern und laden {2} herzlich ein.
+
+Die Wohnung liegt im dritten Stock und hat einen großen Balkon, auf {3} wir im Sommer frühstücken können. Sie ist zwar etwas teurer {4} unsere alte, {5} dafür viel heller und ruhiger.
+
+Vom Bahnhof kommst du am besten {6} der Linie 5 zu uns. Die Haltestelle ist direkt vor dem Haus. Du brauchst nichts mitzubringen, nur gute Laune. Aber wenn du {7} hast, kannst du natürlich deinen berühmten Kartoffelsalat machen. Du kannst auch gern bei uns übernachten, {8} du nicht so spät nach Hause fahren musst.
+
+Sag mir bitte {9} nächsten Freitag Bescheid, ob du kommst. Ich freue mich schon {10}, dir alles zu zeigen!
+
+Liebe Grüße
+Sophie und Jonas
+
+1 wortschatz | umgezogen | angezogen, erzogen | Wer die Wohnung wechselt, **zieht um**; „anziehen“ sagt man bei Kleidung, „erziehen“ bei Kindern.
+2 pronomen | dich | dir, du | **einladen** hat ein Akkusativobjekt: Wir laden **dich** ein.
+3 pronomen | dem | den, der | Das Relativpronomen bezieht sich auf „der Balkon“, und „auf“ steht hier mit Dativ (Wo?): auf **dem**.
+4 wortschatz | als | wie, wenn | Nach dem Komparativ (teurer) steht **als**.
+5 konnektor | aber | denn, sondern | Der Doppelkonnektor heißt **zwar …, aber**; „sondern“ steht nur nach einer Verneinung.
+6 praeposition | mit | bei, aus | Das Verkehrsmittel steht mit **mit** + Dativ: mit der Linie 5.
+7 wortschatz | Lust | Spaß, Wunsch | **Lust haben** bedeutet: etwas gern tun wollen.
+8 konnektor | damit | um, denn | Ein Ziel mit eigenem Subjekt und konjugiertem Verb am Ende steht mit **damit**; „um“ braucht „zu“ + Infinitiv.
+9 praeposition | bis | seit, von | **bis** nennt den letzten möglichen Termin.
+10 praeposition | darauf | daran, davon | Bei etwas in der Zukunft heißt es **sich freuen auf**; vor einem Infinitivsatz wird daraus **darauf**.
+
+== t1-kaffeemaschine | B1 | formell | Reklamation einer Kaffeemaschine
+Sehr geehrte Damen und Herren,
+
+am 3. November habe ich in Ihrem Online-Shop eine Kaffeemaschine {1}. Gestern ist das Paket endlich angekommen, aber leider bin ich {2} dem Gerät nicht zufrieden.
+
+Erstens hat die Maschine die falsche Farbe: Ich wollte eine {3} Maschine und habe eine rote bekommen. Zweitens funktioniert sie nicht richtig. {4} ich sie einschalte, hört man ein lautes Geräusch, und nach einer Minute geht sie wieder aus. Ich habe die Anleitung genau gelesen und alles noch einmal versucht, aber leider {5} Erfolg.
+
+Ich möchte die Maschine deshalb zurückgeben und {6} Geld zurückbekommen. Können Sie mir bitte erklären, {7} das funktioniert? Nehmen Sie die Maschine in einem Ihrer Geschäfte zurück, oder {8} ich sie mit der Post schicken?
+
+Die Rechnung und zwei Fotos schicke ich {9} im Anhang. Ich hoffe {10} eine schnelle Lösung.
+
+Mit freundlichen Grüßen
+Markus Engel
+
+1 wortschatz | bestellt | gestellt, erstellt | Waren in einem Online-Shop **bestellt** man.
+2 praeposition | mit | von, über | Es heißt **zufrieden mit** + Dativ.
+3 artikel | schwarze | schwarzen, schwarzer | Nach **eine** (Akkusativ feminin) endet das Adjektiv auf **-e**: eine schwarz**e** Maschine.
+4 konnektor | Wenn | Als, Wann | Etwas passiert jedes Mal, also **wenn**; „als“ steht nur für ein einmaliges Ereignis in der Vergangenheit.
+5 praeposition | ohne | außer, gegen | Der feste Ausdruck heißt **ohne Erfolg**, ohne Artikel.
+6 artikel | mein | meinen, meine | „Das Geld“ ist neutral, im Akkusativ hat **mein** dann keine Endung.
+7 pronomen | wie | was, wer | Die indirekte Frage fragt nach der Art und Weise: **Wie** funktioniert das?
+8 verbform | muss | musst, müssen | Das Subjekt ist **ich**, es steht nach dem Verb: **muss ich**.
+9 pronomen | Ihnen | Sie, Ihre | **schicken** hat die Person im Dativ, in der Höflichkeitsform: **Ihnen**.
+10 praeposition | auf | an, für | Es heißt **hoffen auf** + Akkusativ.
+
+== t1-mannschaft | B1 | halbformell | Emil kann nicht trainieren
+Lieber Herr Schuster,
+
+seit September spielt mein Sohn Emil in {1} Mannschaft. Das Training macht ihm großen Spaß, und er erzählt zu Hause oft {2}.
+
+Leider kann er in den nächsten Wochen nicht kommen. Er {3} am Sonntag vom Fahrrad gefallen und hat sich den Arm gebrochen. Der Arzt hat ihm {4}, Sport zu machen, bis der Arm wieder gesund ist. Emil ist natürlich traurig, {5} am 20. Oktober findet das wichtige Spiel gegen Neustadt statt. Er kann nicht mitspielen, aber er möchte {6} dabei sein und seine Freunde unterstützen. Darf er mit {7} Bus der Mannschaft mitfahren?
+
+Außerdem habe ich eine Frage {8} Mitgliedsbeitrag. Müssen wir {9} auch für die Zeit bezahlen, in der Emil nicht trainieren kann?
+
+Sie können mich am besten abends ab 19 Uhr unter der Nummer 0561 48820 {10}. Vielen Dank für Ihre Mühe!
+
+Mit freundlichen Grüßen
+Sandra Vogt
+
+1 artikel | Ihrer | Ihre, Ihr | Bei „Wo?“ steht **in** mit Dativ: die Mannschaft → in Ihr**er** Mannschaft.
+2 praeposition | davon | darauf, damit | Es heißt **erzählen von**; für eine Sache sagt man **davon**.
+3 verbform | ist | hat, wurde | **fallen** beschreibt eine Bewegung und bildet das Perfekt mit **sein**.
+4 wortschatz | verboten | verbunden, verloren | Der Arzt sagt, dass Emil keinen Sport machen darf: Er hat es ihm **verboten**.
+5 konnektor | denn | weil, deshalb | Es folgt ein Grund, und das Verb „findet“ steht auf Position 2: **denn**.
+6 konnektor | trotzdem | obwohl, sondern | **trotzdem** ist ein Adverb und kann mitten im Hauptsatz stehen: Er ist verletzt und will **trotzdem** dabei sein.
+7 artikel | dem | den, der | **mit** verlangt immer den Dativ: der Bus → mit **dem** Bus.
+8 praeposition | zum | am, beim | Es heißt **eine Frage zu** + Dativ: zu dem → **zum** Mitgliedsbeitrag.
+9 pronomen | ihn | ihm, er | **bezahlen** hat ein Akkusativobjekt: der Beitrag → **ihn**.
+10 verbform | erreichen | erreicht, zu erreichen | Nach dem Modalverb **können** steht der Infinitiv ohne „zu“.
+
+== t1-blumen | B1 | privat | Blumen gießen im August
+Liebe Frau Ritter,
+
+wie geht es Ihnen? Ich hoffe, dass Ihr Knie nicht mehr so {1}.
+
+Heute schreibe ich Ihnen, {2} ich eine Bitte habe. Vom 5. bis zum 19. August fahre ich mit meiner Schwester {3} Schottland. {4} dieser Zeit ist niemand in meiner Wohnung. Könnten Sie vielleicht zweimal in der Woche meine Blumen gießen und den Briefkasten {5}?
+
+Die Pflanzen {6} dem Balkon brauchen etwas mehr Wasser als die anderen, besonders {7} es sehr heiß ist. Den Schlüssel würde ich Ihnen am Abend {8} meiner Reise bringen. Dann zeige ich Ihnen auch, wo die Gießkanne steht. Natürlich bringe ich Ihnen etwas {9} aus Schottland mit!
+
+Falls Sie im August selbst verreisen, ist das kein Problem. Dann frage ich {10} Studenten aus dem zweiten Stock. Er ist immer sehr hilfsbereit und den ganzen Sommer zu Hause.
+
+Herzliche Grüße
+Ihre Carla Neumann
+
+1 verbform | wehtut | wehtun, wehgetan | Im Nebensatz mit **dass** steht das konjugierte Verb am Ende: dass Ihr Knie **wehtut**.
+2 konnektor | weil | denn, deshalb | Das Verb „habe“ steht am Ende, also ist es ein Nebensatz mit **weil**.
+3 praeposition | nach | an, zu | Vor Ländern ohne Artikel steht bei „Wohin?“ **nach**.
+4 praeposition | Während | Bei, Zwischen | Einen Zeitraum nennt man mit **während** + Genitiv: während dieser Zeit.
+5 wortschatz | leeren | lernen, lehren | Man **leert** den Briefkasten: Man nimmt die Post heraus, dann ist er leer.
+6 praeposition | auf | in, zu | Es heißt **auf** dem Balkon, denn er ist eine offene Fläche.
+7 konnektor | wenn | als, ob | Es passiert immer wieder, also **wenn**; „als“ steht nur für ein einmaliges Ereignis in der Vergangenheit.
+8 praeposition | vor | bevor, vorher | Vor einem Nomen steht die Präposition **vor** + Dativ; „bevor“ leitet einen Nebensatz ein.
+9 artikel | Schönes | Schöne, Schönen | Nach **etwas** wird das Adjektiv zum Nomen mit der Endung **-es**: etwas Schön**es**.
+10 artikel | den | dem, der | **fragen** steht mit Akkusativ: der Student → **den** Studenten.
+
+== t1-bibliothek | B1 | formell | Brief von der Bibliothek
+Sehr geehrte Damen und Herren,
+
+gestern habe ich einen Brief von Ihnen bekommen. Darin steht, dass ich zwei Bücher nicht {1} habe und {2} 12 Euro bezahlen soll. Das muss ein Irrtum {3}.
+
+Ich war {4} 2. Juni bei Ihnen, also lange vor dem Ende der Leihfrist. Die Bibliothek war schon geschlossen. Ich hatte die Bücher dabei und habe {5} in den Kasten neben dem Eingang {6}. Meine Freundin Paula, {7} mich an diesem Tag begleitet hat, kann das bestätigen.
+
+Könnten Sie bitte noch einmal {8} Ihren Regalen nachsehen? Vielleicht stehen die Bücher schon lange wieder dort, und im Computer ist ein Fehler. Ich leihe seit acht Jahren Bücher bei Ihnen aus und habe sie immer {9} zurückgebracht. Deshalb möchte ich die Gebühr nicht bezahlen.
+
+Bitte {10} Sie mich, sobald Sie etwas gefunden haben.
+
+Mit freundlichen Grüßen
+Robert Lindner
+
+1 verbform | zurückgegeben | zurückgeben, zurückzugeben | Das Perfekt braucht das Partizip II, bei trennbaren Verben mit **-ge-** in der Mitte: zurück**ge**geben.
+2 konnektor | deshalb | weil, obwohl | **deshalb** nennt die Folge und kann mitten im Satz stehen; „weil“ und „obwohl“ brauchen ein eigenes Subjekt.
+3 verbform | sein | haben, werden | **Das muss … sein** drückt eine sichere Vermutung aus: Das ist bestimmt ein Irrtum.
+4 praeposition | am | im, um | Vor einem Datum steht **am**.
+5 pronomen | sie | ihnen, es | „Die Bücher“ sind Akkusativobjekt im Plural: **sie**.
+6 wortschatz | geworfen | geworben, geworden | Das Partizip von **werfen** heißt **geworfen**; „geworben“ gehört zu „werben“, „geworden“ zu „werden“.
+7 pronomen | die | der, sie | Das Relativpronomen ist Subjekt und bezieht sich auf „die Freundin“: **die** mich begleitet **hat**.
+8 praeposition | in | aus, nach | Man sieht **in** den Regalen nach (Wo? → Dativ).
+9 artikel | pünktlich | pünktliche, pünktlichen | Das Adjektiv beschreibt hier das Verb (**Wie** zurückgebracht?) und bekommt keine Endung.
+10 wortschatz | informieren | mitteilen, sagen | **informieren** hat die Person im Akkusativ (mich); „mitteilen“ und „sagen“ brauchen den Dativ (mir).
