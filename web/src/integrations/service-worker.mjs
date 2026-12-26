@@ -7,7 +7,7 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /** Pages precached at install, relative to the base. */
-export const PRECACHE_PAGES = ['', 'today/', 'einbuergerungstest/', 'flashcards/einbuergerung/', 'sicherung/'];
+export const PRECACHE_PAGES = ['', 'today/', 'einbuergerungstest/', 'praepositionen/', 'flashcards/einbuergerung/', 'sicherung/'];
 /** Folders precached completely. */
 const PRECACHE_DIRS = ['_astro', 'einbuergerungstest', 'icons'];
 const PRECACHE_FILES = ['manifest.webmanifest', 'favicon.svg', 'favicon.ico'];
