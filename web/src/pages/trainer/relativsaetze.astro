@@ -1,0 +1,26 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import RelativsaetzeTrainer from '../../components/trainer/relativsaetze/RelativsaetzeTrainer.svelte';
+import { readTrainerFile } from '@core/content/trainer-files';
+import { parseRelativsaetze } from '@core/engine/trainers/relativsaetze';
+
+const patterns = parseRelativsaetze(readTrainerFile('relativsaetze/saetze.txt'));
+---
+
+<AppShell title="Relativsätze" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>Relativsätze</h1>
+    <p class="lead">
+      Welches Wort ist gemeint? Welcher Kasus im Relativsatz? Welches Pronomen? Drei kleine Fragen
+      pro Satz zeigen dir genau, wo es hakt. Dazu: was, wo und worüber.
+    </p>
+  </header>
+
+  <RelativsaetzeTrainer {patterns} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>
