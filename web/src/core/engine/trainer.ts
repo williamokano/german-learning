@@ -17,19 +17,37 @@ export interface TrainerPattern {
   level: TrainerLevel;
 }
 
+/** Sentence building: the learner puts tiles in order instead of picking an option. */
+export interface TrainerBuild {
+  /** 3–9 different tiles in display order (shuffled), written as in the middle of a sentence. */
+  tiles: string[];
+  /** Words already in place before the first tile ("weil", "Am Samstag"). */
+  before?: string;
+  /** Punctuation after the last tile. */
+  after: string;
+  /** The tiles start the sentence: show the first one with a capital letter. */
+  capital?: boolean;
+  /** Tile indices of the model answer; `buildText` of it is the step's `answer`. */
+  solution: number[];
+  /** null = an acceptable order, otherwise which rule is broken (`**x**` = bold). Gets every tile once. */
+  check: (order: readonly number[]) => string | null;
+}
+
 export interface TrainerStep {
   /** Skill this step tests; key into the trainer's `stepNames`. */
   kind: string;
   question: string;
   /** Extra information next to the question ("ihr neuer Freund → Akkusativ"). */
   hint?: string;
-  /** Distinct options including the answer, in display order. */
+  /** Distinct options including the answer, in display order; empty for a `build` step. */
   options: string[];
   answer: string;
   /** Why the answer is right, shown after every answer; `**x**` = bold. */
   why: string;
   /** Present = the learner may type this step (setting "tippen"); decides if the input is right. */
   accept?: (given: string) => boolean;
+  /** Present = the learner builds the sentence from tiles. */
+  build?: TrainerBuild;
 }
 
 export interface TrainerCard {
@@ -77,6 +95,12 @@ export interface TrainerMeta {
 /** Text without the `**` markers, e.g. for read-aloud. */
 export const plain = (text: string) => text.replace(/\*\*/g, '');
 
+/** What the learner has built so far, e.g. "Am Samstag besuchen wir". */
+export function buildText(b: TrainerBuild, order: readonly number[]): string {
+  const text = [b.before, ...order.map(i => b.tiles[i])].filter(Boolean).join(' ');
+  return b.capital ? text.charAt(0).toUpperCase() + text.slice(1) : text;
+}
+
 export function upToLevel<P extends TrainerPattern>(patterns: readonly P[], max: TrainerLevel): P[] {
   const m = TRAINER_LEVELS.indexOf(max);
   return patterns.filter(p => TRAINER_LEVELS.indexOf(p.level) <= m);
@@ -115,6 +139,20 @@ export function buildSession(
   return shuffle([...reviews, ...fresh.slice(0, SESSION_SIZE - reviews.length)], rng);
 }
 
+function buildProblems(s: TrainerStep, b: TrainerBuild): string[] {
+  const out: string[] = [];
+  const n = b.tiles.length;
+  if (n < 3 || n > 9) out.push(`${s.kind}: 3–9 tiles, has ${n}`); // number keys go up to 9
+  if (new Set(b.tiles).size !== n) out.push(`${s.kind}: duplicate tiles`);
+  if (s.options.length > 0 || s.accept) out.push(`${s.kind}: a build step has no options and can't be typed`);
+  if ([...b.solution].sort((x, y) => x - y).join() !== b.tiles.map((_, i) => i).join()) out.push(`${s.kind}: solution must use every tile once`);
+  else if (b.check(b.solution) !== null) out.push(`${s.kind}: solution rejected`);
+  if (b.check(b.tiles.map((_, i) => i)) === null) out.push(`${s.kind}: tiles are already in order`);
+  if (buildText(b, b.solution) !== s.answer) out.push(`${s.kind}: answer differs from the solution`);
+  if (!s.why.trim()) out.push(`${s.kind}: no explanation`);
+  return out;
+}
+
 /** Problems of a card that would confuse a learner; every trainer's test runs this on all its cards. */
 export function cardProblems(c: TrainerCard): string[] {
   const out: string[] = [];
@@ -124,6 +162,7 @@ export function cardProblems(c: TrainerCard): string[] {
   if (/_{3}/.test(c.solved)) out.push('solved sentence still has a gap');
   if (!c.en.trim() || !c.summary.trim()) out.push('en/summary missing');
   for (const s of c.steps) {
+    if (s.build) { out.push(...buildProblems(s, s.build)); continue; }
     if (new Set(s.options).size !== s.options.length) out.push(`${s.kind}: duplicate options`);
     if (s.options.length < 2 || s.options.length > 6) out.push(`${s.kind}: 2–6 options, has ${s.options.length}`);
     if (!s.options.includes(s.answer)) out.push(`${s.kind}: answer missing from options`);

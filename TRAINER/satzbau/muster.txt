@@ -1,0 +1,330 @@
+// Format: see README.md
+//   # Titel | id | Gruppe | Niveau | Typ | Fragen vor dem Bauen | Regel
+//   ! Merke (optional)
+//   Kontext (fester Anfang) Rolle Text | Rolle Text … . = English
+
+// ═════════════ Verb auf Position 2, Position 1 ═════════════
+
+# Zeit zuerst | v2-zeit | v2 | A1 | v2 | pos | Zeit, Verb, Subjekt
+! Steht die Zeit vorn, rutscht das Subjekt hinter das Verb.
+(Am Samstag) v besuchen | sp wir | a meine Eltern | l in Hamburg. = On Saturday we're visiting my parents in Hamburg.
+(Heute Abend) v koche | sp ich | ai eine Suppe | o für meine Freunde. = Tonight I'm cooking soup for my friends.
+(Nächste Woche) v fliegt | s meine Schwester | m mit ihrem Freund | g nach Spanien. = Next week my sister is flying to Spain with her boyfriend.
+(Morgens) v trinkt | sp er | l zu Hause | ai nur einen Kaffee. = In the morning he only drinks a coffee at home.
+
+# Freier Anfang | v2-frei | v2 | A1 | v2 | pos | ein Satzteil, dann das Verb
+! Vor dem Verb steht genau ein Satzteil. Welcher, das kannst du oft wählen.
+() sp ich | v fahre | t morgen | m mit dem Bus | g nach Köln. = I'm going to Cologne by bus tomorrow.
+() sp wir | v essen | t am Sonntag | l bei meinen Eltern. = We're eating at my parents' on Sunday.
+() s mein Bruder | v arbeitet | t seit März | l in einem Krankenhaus. = My brother has been working in a hospital since March.
+() sp ich | v treffe | t heute | a meine Freunde | l im Park. = I'm meeting my friends in the park today.
+
+# Objekt oder Ort zuerst | v2-objekt | v2 | A2 | v2 | pos | Position 1, Verb, Subjekt
+(Den Schlüssel) v lege | sp ich | t immer | g auf den Tisch. = I always put the key on the table.
+(In diesem Café) v treffen | sp wir | t oft | a unsere Nachbarn. = We often meet our neighbours in this café.
+(Meinen Bruder) v sehe | sp ich | t nur an Weihnachten. = I only see my brother at Christmas.
+(Das Fahrrad) v brauche | sp ich | t heute | o für den Weg zur Arbeit. = I need the bike for my commute today.
+
+# Deshalb, trotzdem, dann | v2-adverb | v2 | A2 | v2 | pos | Adverb, Verb, Subjekt
+! deshalb, trotzdem und dann stehen auf Position 1, also kommt danach sofort das Verb.
+Es regnet. (Trotzdem) v gehen | sp wir | t jetzt | g in den Park. = It's raining. We're going to the park now anyway.
+Ich bin müde. (Deshalb) v trinke | sp ich | t jetzt | ai einen Kaffee. = I'm tired. That's why I'm having a coffee now.
+Mein Auto ist kaputt. (Deshalb) v fahre | sp ich | t diese Woche | m mit dem Bus. = My car is broken. That's why I'm taking the bus this week.
+Zuerst dusche ich. (Dann) v frühstücke | sp ich | m in Ruhe | l auf dem Balkon. = First I shower. Then I have breakfast in peace on the balcony.
+
+# Nach aber, und, denn | v2-null | v2 | A2 | v2 | pos | Position 0, dann ein normaler Hauptsatz
+! und, aber, oder, denn und sondern zählen nicht mit. weil dagegen schickt das Verb ans Ende.
+Ich möchte kommen, aber () sp ich | v arbeite | t am Samstag | l im Restaurant. = I'd like to come, but I'm working at the restaurant on Saturday.
+Wir nehmen ein Taxi, denn () s der letzte Bus | v fährt | t schon um elf. = We're taking a taxi because the last bus leaves at eleven.
+Sie ist krank und () s ihr Mann | v kommt | t erst morgen | g nach Hause. = She's ill and her husband isn't coming home until tomorrow.
+Das Essen ist fertig, aber () s die Kinder | v spielen | t noch | l im Garten. = The food is ready, but the children are still playing in the garden.
+
+# W-Fragen | v2-wfrage | v2 | A1 | v2 | pos | Fragewort, Verb, Subjekt
+() w wann | v kommst | sp du | t heute | g nach Hause? = When are you coming home today?
+() w wo | v arbeitet | s deine Schwester | t jetzt? = Where does your sister work now?
+() w warum | v kommt | sp ihr | t immer | x zu spät? = Why are you always late?
+() w wie viel Geld | v brauchst | sp du | o für die Reise? = How much money do you need for the trip?
+
+# Ja/Nein-Fragen | v1-frage | v2 | A1 | v1 | pos | Verb auf Position 1
+() v kommst | sp du | t heute Abend | g ins Kino? = Are you coming to the cinema tonight?
+() v hat | s deine Tochter | t morgen | ai eine Prüfung? = Does your daughter have an exam tomorrow?
+() v sprechen | sp Sie | l zu Hause | ai Deutsch? = Do you speak German at home?
+() v fahrt | sp ihr | t am Wochenende | g ans Meer? = Are you going to the seaside at the weekend?
+
+# Imperativ | v1-imperativ | v2 | A2 | v1 | pos | Verb auf Position 1
+() v ruf | ap mich | t morgen | pv an! = Call me tomorrow!
+() v nimm | a den Schirm | pv mit! = Take the umbrella with you!
+() v schreiben | sp Sie | dp mir | ai eine E-Mail! = Write me an email!
+() v macht | t abends | a die Fenster | pv zu! = Close the windows in the evening!
+
+# Nebensatz zuerst | v2-nebensatz | v2 | A2 | v2 | pos | Nebensatz, Verb, Subjekt
+! Der Nebensatz ist Position 1. Deshalb stehen am Komma oft zwei Verben nebeneinander.
+(Wenn es morgen regnet,) v bleiben | sp wir | t den ganzen Tag | l zu Hause. = If it rains tomorrow, we'll stay at home all day.
+(Weil ich krank bin,) v gehe | sp ich | t heute | n nicht | g zur Arbeit. = Because I'm ill, I'm not going to work today.
+(Als ich klein war,) v wohnte | s meine Oma | l bei uns. = When I was little, my grandma lived with us.
+(Obwohl es spät ist,) v trinkt | sp er | t jetzt noch | ai einen Kaffee. = Although it's late, he's still having a coffee now.
+
+# je …, desto … | v2-desto | v2 | B2 | v2 | pos | desto + Komparativ, Verb, Subjekt
+! je-Satz: Verb am Ende. Danach steht desto + Komparativ auf Position 1 und das Verb auf Position 2.
+Je mehr ich lese, (desto besser) v verstehe | sp ich | a die Nachrichten. = The more I read, the better I understand the news.
+Je öfter wir üben, (desto weniger Fehler) v machen | sp wir | l in der Prüfung. = The more often we practise, the fewer mistakes we make in the exam.
+Je kälter es ist, (desto länger) v bleibe | sp ich | t morgens | l im Bett. = The colder it is, the longer I stay in bed in the morning.
+
+// ═════════════ Satzklammer ═════════════
+
+# Trennbare Verben | kl-trennbar | klammer | A1 | v2 | pos klammer | Verb auf Position 2, Vorsilbe am Ende
+(Morgen) v stehe | sp ich | t um sechs Uhr | pv auf. = Tomorrow I'm getting up at six.
+(Der Zug) v kommt | t um zehn Uhr | l in Berlin | pv an. = The train arrives in Berlin at ten.
+(Am Abend) v rufe | sp ich | a meine Eltern | pv an. = In the evening I'm calling my parents.
+(Im Supermarkt) v kaufen | sp wir | t freitags | pv ein. = We shop at the supermarket on Fridays.
+
+# Modalverben | kl-modal | klammer | A1 | v2 | pos klammer | Modalverb auf Position 2, Infinitiv am Ende
+(Ich) v muss | t am Samstag | l im Büro | pi arbeiten. = I have to work at the office on Saturday.
+(Meine Kinder) v wollen | t am Abend | ai einen Film | pi sehen. = My children want to watch a film in the evening.
+(Morgen) v kann | sp ich | dp dir | o beim Umzug | pi helfen. = Tomorrow I can help you with the move.
+(Im Sommer) v möchten | sp wir | m mit dem Auto | g nach Italien | pi fahren. = In summer we'd like to drive to Italy.
+
+# Perfekt | kl-perfekt | klammer | A2 | v2 | pos klammer | haben/sein auf Position 2, Partizip am Ende
+(Gestern) v habe | sp ich | o mit meiner Schwester | pp telefoniert. = Yesterday I talked to my sister on the phone.
+(Wir) v sind | t letztes Jahr | g nach Wien | pp gefahren. = We went to Vienna last year.
+(Am Montag) v hat | s mein Kollege | ai einen Kuchen | pp mitgebracht. = On Monday my colleague brought a cake.
+(Ich) v habe | t heute Morgen | a den Bus | pp verpasst. = I missed the bus this morning.
+
+# würde und werden | kl-werden | klammer | B1 | v2 | pos klammer | würde/werden auf Position 2, Infinitiv am Ende
+(Ich) v würde | m gern | l am Meer | pi wohnen. = I'd like to live by the sea.
+(Nächstes Jahr) v werde | sp ich | l in Berlin | pi studieren. = Next year I'll be studying in Berlin.
+(An deiner Stelle) v würde | sp ich | o mit dem Chef | pi sprechen. = If I were you, I'd talk to the boss.
+(Morgen) v wird | sp es | l im Norden | pi regnen. = Tomorrow it will rain in the north.
+
+# Fragen mit zwei Verbteilen | kl-frage | klammer | A2 | v1 | pos klammer | ein Verbteil am Anfang, einer am Ende
+() v kannst | sp du | dp mir | t morgen | pi helfen? = Can you help me tomorrow?
+() v hast | sp du | t schon | a die Zeitung | pp gelesen? = Have you read the newspaper yet?
+() v seid | sp ihr | m gut | g nach Hause | pp gekommen? = Did you get home all right?
+() v bringst | sp du | t heute Abend | ai einen Salat | pv mit? = Are you bringing a salad tonight?
+
+# Passiv mit Modalverb | kl-passiv | klammer | B1 | v2 | pos verben | muss … repariert werden
+(Das Auto) v muss | t bis Freitag | pp repariert | pi werden. = The car has to be repaired by Friday.
+(Die Rechnung) v kann | m online | pp bezahlt | pi werden. = The bill can be paid online.
+(Der Müll) v soll | t jeden Abend | g nach draußen | pp gebracht | pi werden. = The rubbish is supposed to be taken out every evening.
+(Das Formular) v muss | t heute noch | pp unterschrieben | pi werden. = The form has to be signed today.
+
+# hat … arbeiten müssen | kl-doppel | klammer | B2 | v2 | pos verben | zwei Infinitive am Ende, Modalverb zuletzt
+! Modalverben und lassen im Perfekt: kein Partizip, sondern der Infinitiv (hat arbeiten müssen).
+(Ich) v habe | t gestern | l im Büro | pi bleiben | pi müssen. = I had to stay at the office yesterday.
+(Er) v hat | a sein Auto | l in der Werkstatt | pi reparieren | pi lassen. = He had his car repaired at the garage.
+(Wir) v haben | t am Montag | n nicht | pi kommen | pi können. = We weren't able to come on Monday.
+(Sie) v hat | t als Kind | ai kein Fleisch | pi essen | pi wollen. = As a child she didn't want to eat meat.
+
+# Nebensatz zuerst, zwei Verben | kl-nebensatz | klammer | B1 | v2 | pos klammer | Nebensatz, Verb, Subjekt … zweiter Verbteil
+(Wenn du Zeit hast,) v können | sp wir | t am Sonntag | a das Museum | pi besuchen. = If you have time, we can visit the museum on Sunday.
+(Nachdem wir gegessen hatten,) v sind | sp wir | m zu Fuß | g ins Kino | pp gegangen. = After we had eaten, we walked to the cinema.
+(Bevor du gehst,) v musst | sp du | t noch | a das Licht | pi ausmachen. = Before you leave, you still have to turn off the light.
+(Da der Aufzug kaputt ist,) v müssen | sp wir | a die Möbel | g in den vierten Stock | pi tragen. = As the lift is broken, we have to carry the furniture up to the fourth floor.
+
+// ═════════════ Nebensätze ═════════════
+
+# weil | nb-weil | neben | A2 | neben | pos | Verb am Ende
+Ich bleibe zu Hause, (weil) sp ich | t heute | x krank | v bin. = I'm staying at home because I'm ill today.
+Sie lernt Deutsch, (weil) s ihr Freund | l in Köln | v wohnt. = She's learning German because her boyfriend lives in Cologne.
+Wir gehen nicht spazieren, (weil) sp es | t seit Stunden | v regnet. = We're not going for a walk because it's been raining for hours.
+Er kauft nichts, (weil) sp er | t im Moment | ai wenig Geld | v hat. = He isn't buying anything because he has little money at the moment.
+
+# dass | nb-dass | neben | A2 | neben | pos | Verb am Ende
+Ich glaube, (dass) s der Film | t um acht | v beginnt. = I think the film starts at eight.
+Es ist schön, (dass) sp du | t heute | l bei uns | v bist. = It's nice that you're with us today.
+Sie sagt, (dass) sp sie | t morgen | m mit dem Zug | v kommt. = She says she's coming by train tomorrow.
+Ich weiß, (dass) sp du | t abends | ai keinen Kaffee | v trinkst. = I know you don't drink coffee in the evening.
+
+# wenn und als | nb-wenn | neben | A2 | neben | pos | Verb am Ende
+Wir fahren ans Meer, (wenn) s das Wetter | t am Wochenende | x gut | v ist. = We'll go to the seaside if the weather is good at the weekend.
+Ich war sehr schüchtern, (als) sp ich | t noch | x ein Kind | v war. = I was very shy when I was still a child.
+Sie wohnte in Rom, (als) sp sie | t vor zehn Jahren | a ihren Mann | v traf. = She was living in Rome when she met her husband ten years ago.
+Ich bin glücklich, (wenn) sp ich | t morgens | l im Garten | v sitze. = I'm happy when I'm sitting in the garden in the morning.
+
+# Trennbare Verben am Ende | nb-trennbar | neben | A2 | neben | verben | ein Wort am Ende
+! Hauptsatz: Ich stehe um fünf auf. Nebensatz: …, weil ich um fünf aufstehe.
+Ich gehe früh ins Bett, (weil) sp ich | t morgen | m mit dem ersten Zug | v ab+fahre. = I'm going to bed early because I'm leaving on the first train tomorrow.
+Weißt du, (wann) s der Zug | l in München | v an+kommt? = Do you know when the train arrives in Munich?
+Schreib mir, (wenn) sp du | t heute Abend | l im Supermarkt | v ein+kaufst. = Text me when you're shopping at the supermarket this evening.
+Es stört mich, (dass) s mein Nachbar | t jeden Abend | ai laute Musik | v an+macht. = It bothers me that my neighbour puts on loud music every evening.
+
+# Nebensatz mit Modalverb | nb-modal | neben | A2 | neben | verben | Infinitiv + Modalverb
+Ich kann nicht kommen, (weil) sp ich | t am Samstag | pi arbeiten | v muss. = I can't come because I have to work on Saturday.
+Er lernt viel, (weil) sp er | t im Sommer | a die Prüfung | pi bestehen | v will. = He's studying a lot because he wants to pass the exam in the summer.
+Wir suchen ein Hotel, (weil) sp wir | t heute Nacht | l in Dresden | pi schlafen | v wollen. = We're looking for a hotel because we want to sleep in Dresden tonight.
+Ich freue mich, (dass) sp du | dp mir | o beim Umzug | pi helfen | v kannst. = I'm glad you can help me with the move.
+
+# Nebensatz mit Perfekt | nb-perfekt | neben | B1 | neben | verben | Partizip + haben/sein
+Sie ist müde, (weil) sp sie | t letzte Nacht | ai nur drei Stunden | pp geschlafen | v hat. = She's tired because she only slept three hours last night.
+Ich finde es toll, (dass) sp ihr | t im Urlaub | ai so viele Fotos | pp gemacht | v habt. = I think it's great that you took so many photos on holiday.
+Weißt du, (ob) sp sie | t gestern | g nach Hause | pp gekommen | v ist? = Do you know whether she came home yesterday?
+Wir sind zu spät, (weil) sp wir | t heute Morgen | a den Bus | pp verpasst | v haben. = We're late because we missed the bus this morning.
+
+# Indirekte Fragen | nb-indirekt | neben | B1 | neben | pos | Fragewort oder ob, Verb am Ende
+! Direkt: Wann fährt der Zug? Indirekt: Weißt du, wann der Zug fährt?
+Weißt du, (wo) sp ich | t heute Abend | ai ein Taxi | v finde? = Do you know where I can find a taxi tonight?
+Können Sie mir sagen, (wann) s der nächste Zug | g nach Kiel | v fährt? = Can you tell me when the next train to Kiel leaves?
+Ich möchte wissen, (ob) s das Museum | t am Montag | x geöffnet | v ist. = I'd like to know whether the museum is open on Monday.
+Sie fragt, (warum) sp du | t immer | x so müde | v bist. = She's asking why you're always so tired.
+
+# Relativsätze | nb-relativ | neben | B1 | neben | pos | Relativpronomen, Verb am Ende
+Das ist der Mann, (der) t seit Kurzem | l im dritten Stock | v wohnt. = That's the man who has been living on the third floor for a short while.
+Ich suche eine Wohnung, (die) o für zwei Personen | x groß genug | v ist. = I'm looking for a flat that's big enough for two people.
+Das ist die Kollegin, (mit der) sp ich | t jeden Tag | g zur Arbeit | v fahre. = That's the colleague I travel to work with every day.
+Wo ist das Buch, (das) sp ich | t gestern | g auf den Tisch | pp gelegt | v habe? = Where's the book I put on the table yesterday?
+
+# zu + Infinitiv | nb-zu | neben | A2 | inf | form | zu + Infinitiv am Ende
+Ich habe vergessen, () t heute | a meine Mutter | pz an+rufen. = I forgot to call my mother today.
+Hast du Lust, () t am Samstag | m mit uns | g ins Kino | pz gehen? = Do you feel like going to the cinema with us on Saturday?
+Es ist wichtig, () t jeden Tag | ai neue Wörter | pz lernen. = It's important to learn new words every day.
+Wir versuchen, () t diesen Monat | ai weniger Geld | pz aus+geben. = We're trying to spend less money this month.
+
+# um, ohne, statt … zu | nb-umzu | neben | B1 | inf | form | um … zu + Infinitiv
+Sie spart Geld, (um) t im Sommer | g nach Japan | pz fliegen. = She's saving money to fly to Japan in the summer.
+Er ging weg, (ohne) dp mir | ai ein Wort | pz sagen. = He left without saying a word to me.
+Ich mache einen Kurs, (um) t im Herbst | a die Prüfung | pz bestehen. = I'm taking a course in order to pass the exam in the autumn.
+Er spielt am Handy, (statt) t endlich | a sein Zimmer | pz auf+räumen. = He's playing on his phone instead of finally tidying his room.
+
+# zu mit zwei Verben | nb-zu-zwei | neben | B2 | inf | verben | zu vor dem letzten Verb
+Ich bin froh, () t heute | n nicht | pi arbeiten | pz müssen. = I'm glad I don't have to work today.
+Er behauptet, () a den Brief | t gestern | pp abgeschickt | pz haben. = He claims to have sent the letter yesterday.
+Sie hofft, () t bald | l in Berlin | pi studieren | pz können. = She hopes to be able to study in Berlin soon.
+Wir sind stolz, () a das Projekt | m ohne Hilfe | pp beendet | pz haben. = We're proud to have finished the project without help.
+
+# haben vor zwei Infinitiven | nb-ersatz | neben | B2 | ersatz | verben | hat + Infinitiv + Infinitiv
+! Die Ausnahme: Bei zwei Infinitiven steht haben im Nebensatz nicht am Ende, sondern davor.
+Es ärgert mich, (dass) sp ich | v habe | pi absagen | pi müssen. = It annoys me that I had to cancel.
+Er erzählt, (dass) sp er | ap es | v hat | pi reparieren | pi lassen. = He says that he had it repaired.
+Schade, (dass) sp ihr | v habt | pi umziehen | pi müssen. = It's a pity that you had to move.
+Ich wusste nicht, (dass) sp du | ap ihn | v hast | pi warten | pi lassen. = I didn't know that you had kept him waiting.
+
+# Nebensatz mit Passiv Perfekt | nb-passiv | neben | B2 | neben | verben | Partizip + worden + sein
+Ich habe gehört, (dass) s die Straße | t gestern | pp gesperrt | pp worden | v ist. = I heard that the road was closed yesterday.
+Sie freut sich, (weil) sp sie | g zum Gespräch | pp eingeladen | pp worden | v ist. = She's happy because she has been invited to the interview.
+Weißt du, (ob) s das Fahrrad | t schon | pp verkauft | pp worden | v ist? = Do you know whether the bike has already been sold?
+Er ist wütend, (weil) dp ihm | s das Handy | pp gestohlen | pp worden | v ist. = He's furious because his phone was stolen.
+
+// ═════════════ Reihenfolge im Mittelfeld ═════════════
+
+# Dativ vor Akkusativ | mf-dat-akk | mittel | A2 | v2 | folge:d-ai | zwei Nomen: Dativ vor Akkusativ
+! Erst die Person (Dativ), dann die Sache (Akkusativ).
+(Ich) v schenke | d meiner Schwester | ai ein Buch. = I'm giving my sister a book.
+(Der Kellner) v bringt | d dem Mann | ai einen Tee. = The waiter brings the man a tea.
+(Ich) v habe | d meinem Chef | ai eine E-Mail | pp geschrieben. = I wrote my boss an email.
+(Sie) v kauft | d ihrem Sohn | t heute | ai ein Fahrrad. = She's buying her son a bike today.
+
+# Dativpronomen vor Nomen | mf-dativpronomen | mittel | A2 | v2 | folge:dp-t | das Pronomen direkt nach dem Verb
+(Ich) v gebe | dp dir | t morgen | a das Geld. = I'll give you the money tomorrow.
+(Meine Oma) v erzählt | dp uns | t oft | ai lustige Geschichten. = My grandma often tells us funny stories.
+(Der Arzt) v hat | dp ihr | t gestern | ai ein Medikament | pp verschrieben. = The doctor prescribed her some medicine yesterday.
+(Wir) v schicken | dp euch | t heute | ai ein Foto. = We'll send you a photo today.
+
+# Akkusativpronomen vor Nomen | mf-akkusativpronomen | mittel | B1 | v2 | folge:ap-d | Pronomen vor Nomen, auch im Akkusativ
+! Zwei Nomen: Dativ zuerst. Ist der Akkusativ aber ein Pronomen (es, ihn, sie), steht er vorn.
+Das Buch ist gut. (Ich) v leihe | ap es | d meiner Freundin. = The book is good. I'm lending it to my friend.
+Der Ring ist schön. (Er) v schenkt | ap ihn | d seiner Frau | t zum Geburtstag. = The ring is beautiful. He's giving it to his wife for her birthday.
+Die Tickets sind da. (Ich) v habe | ap sie | d den Kindern | pp gezeigt. = The tickets are here. I showed them to the children.
+Die Suppe ist fertig. (Wir) v bringen | ap sie | t gleich | d den Nachbarn. = The soup is ready. We'll take it to the neighbours in a minute.
+
+# es ihm: zwei Pronomen | mf-zwei-pronomen | mittel | B1 | v2 | folge:ap-dp | zwei Pronomen: Akkusativ vor Dativ
+! Zwei Nomen: Dativ vor Akkusativ. Zwei Pronomen: umgekehrt, also „es dir“, „ihn ihm“.
+Brauchst du das Geld? (Ich) v gebe | ap es | dp dir | t morgen. = Do you need the money? I'll give it to you tomorrow.
+Er kennt den Weg. (Ich) v habe | ap ihn | dp ihm | t gestern | pp erklärt. = He knows the way. I explained it to him yesterday.
+Ich habe viele Fotos. (Ich) v schicke | ap sie | dp euch | t heute Abend. = I have lots of photos. I'll send them to you tonight.
+Die Jacke ist neu. (Meine Mutter) v hat | ap sie | dp mir | pp geschenkt. = The jacket is new. My mother gave it to me.
+
+# Pronomen vor Zeit | mf-pronomen-zeit | mittel | A2 | v2 | folge:ap-t | ihn, mich, dich vor der Zeit
+(Ich) v habe | ap ihn | t gestern | l in der Stadt | pp gesehen. = I saw him in town yesterday.
+(Meine Nachbarin) v besucht | ap mich | t jeden Sonntag. = My neighbour visits me every Sunday.
+(Wir) v holen | ap dich | t morgen | l am Bahnhof | pv ab. = We'll pick you up at the station tomorrow.
+(Ich) v rufe | ap Sie | t am Nachmittag | pv an. = I'll call you in the afternoon.
+
+# Zeit vor neuem Objekt | mf-zeit-objekt | mittel | A2 | v2n | folge:t-ai | Zeit vor ein/eine + Nomen
+! Neues (ein, eine) steht nach der Zeit. Bekanntes (der, die, das) darf auch davor stehen.
+(Ich) v habe | t gestern | ai einen guten Film | pp gesehen. = I saw a good film yesterday.
+(Wir) v brauchen | t bald | ai eine neue Wohnung. = We'll need a new flat soon.
+(Er) v hat | t letzte Woche | ai einen Unfall | pp gehabt. = He had an accident last week.
+(Sie) v möchte | t morgen | ai einen Kuchen | pi backen. = She'd like to bake a cake tomorrow.
+
+# Objekt vor Richtung | mf-objekt-richtung | mittel | A2 | v2 | folge:a-g | die Richtung (wohin?) zuletzt
+(Ich) v stelle | a die Blumen | g auf den Tisch. = I'm putting the flowers on the table.
+(Er) v bringt | a die Kinder | t jeden Morgen | g in die Schule. = He takes the children to school every morning.
+(Wir) v haben | a das Sofa | g ins Wohnzimmer | pp gestellt. = We put the sofa in the living room.
+(Sie) v legt | a das Handy | t abends | g in die Küche. = She puts her phone in the kitchen in the evening.
+
+# sich im Hauptsatz | mf-reflexiv | mittel | A2 | v2 | folge:r-t | mich, sich, uns direkt nach dem Verb
+(Ich) v interessiere | r mich | t seit Jahren | o für Musik. = I've been interested in music for years.
+(Wir) v treffen | r uns | t am Freitag | l im Park. = We're meeting in the park on Friday.
+(Er) v hat | r sich | t gestern | l beim Sport | pp verletzt. = He got injured doing sport yesterday.
+(Ich) v muss | r mich | t heute | o auf die Prüfung | pi vorbereiten. = I have to prepare for the exam today.
+
+# sich nach wir, er, sie | mf-reflexiv-subjekt | mittel | B1 | v2 | folge:sp-r | Subjektpronomen, dann sich
+! Steht das Subjektpronomen hinter dem Verb, kommt sich erst danach: Morgen trifft er sich …
+(Morgen) v treffen | sp wir | r uns | l vor dem Kino. = Tomorrow we're meeting outside the cinema.
+(Gestern) v hat | sp sie | r sich | o über den Brief | pp gefreut. = Yesterday she was happy about the letter.
+(Nach der Arbeit) v ruht | sp er | r sich | l auf dem Sofa | pv aus. = After work he rests on the sofa.
+(Leider) v habe | sp ich | r mich | l im Datum | pp geirrt. = Unfortunately I got the date wrong.
+
+# sich im Nebensatz | mf-reflexiv-neben | mittel | B1 | neben | folge:sp-r | Konjunktion, Subjektpronomen, sich
+Ich bin froh, (dass) sp du | r dich | m so schnell | pp erholt | v hast. = I'm glad you recovered so quickly.
+Er kommt später, (weil) sp er | r sich | t noch | pi umziehen | v muss. = He's coming later because he still has to get changed.
+Weißt du, (ob) sp sie | r sich | t schon | pp angemeldet | v haben? = Do you know whether they've already registered?
+Ich lese viel, (weil) sp ich | r mich | o für Geschichte | v interessiere. = I read a lot because I'm interested in history.
+
+# Zeit vor Ort | mf-te-lo | mittel | A2 | v2n | angabe | erst wann, dann wo oder wohin
+! Deutsch: Zeit vor Ort. Englisch ist es oft umgekehrt: to the cinema tonight.
+(Ich) v gehe | t heute Abend | g ins Kino. = I'm going to the cinema tonight.
+(Wir) v fliegen | t im Sommer | g nach Portugal. = We're flying to Portugal in the summer.
+(Sie) v ist | t gestern | g nach Hause | pp gefahren. = She went home yesterday.
+(Er) v kommt | t jeden Tag | g ins Büro. = He comes to the office every day.
+
+# Zeit, Art, Ort | mf-te-mo-lo | mittel | B1 | v2n | angabe | wann, wie, wohin
+(Ich) v fahre | t morgen | m mit dem Rad | g zur Arbeit. = I'm cycling to work tomorrow.
+(Wir) v sind | t am Montag | m zu Fuß | g in die Stadt | pp gegangen. = On Monday we walked into town.
+(Sie) v fährt | t jedes Wochenende | m mit dem Zug | g zu ihren Eltern. = She takes the train to her parents' every weekend.
+(Er) v ist | t gestern | m ganz schnell | g nach Hause | pp gelaufen. = He ran home very quickly yesterday.
+
+# Zeit, Grund, Art, Ort | mf-te-ka-lo | mittel | B1 | v2n | angabe | Te-Ka-Mo-Lo
+! Te-Ka-Mo-Lo ist die neutrale Reihenfolge. Zeit und Grund können auch tauschen.
+(Ich) v fahre | t im Winter | c wegen der Kälte | m mit dem Auto | g zur Arbeit. = In winter I drive to work because of the cold.
+(Sie) v musste | t gestern | c wegen einer Grippe | g zum Arzt | pi gehen. = She had to go to the doctor's yesterday because of the flu.
+(Er) v wohnt | t zurzeit | c aus Kostengründen | l bei seinen Eltern. = He's currently living with his parents for financial reasons.
+(Wir) v bleiben | t heute | c wegen des Regens | l zu Hause. = We're staying at home today because of the rain.
+
+// ═════════════ nicht ═════════════
+
+# nicht am Ende | ni-ende | nicht | A1 | v2 | nicht | nach Zeit und Akkusativ
+(Ich) v kenne | a den Mann | n nicht. = I don't know the man.
+(Er) v kommt | t heute | n nicht. = He isn't coming today.
+(Ich) v brauche | a das Auto | t morgen | n nicht. = I don't need the car tomorrow.
+(Wir) v verstehen | a die Frage | n nicht. = We don't understand the question.
+
+# nicht vor dem Adjektiv | ni-adjektiv | nicht | A1 | v2 | nicht | nicht + Adjektiv
+(Das Hotel) v ist | n nicht | x teuer. = The hotel isn't expensive.
+(Ich) v bin | t heute | n nicht | x müde. = I'm not tired today.
+(Der Film) v war | n nicht | x besonders gut. = The film wasn't particularly good.
+(Das Wetter) v war | t gestern | n nicht | x schön. = The weather wasn't nice yesterday.
+
+# nicht vor der Richtung | ni-richtung | nicht | A2 | v2 | nicht | nicht + wohin
+(Ich) v gehe | t heute | n nicht | g ins Kino. = I'm not going to the cinema today.
+(Wir) v fahren | t dieses Jahr | n nicht | g in den Urlaub. = We're not going on holiday this year.
+(Die Kinder) v gehen | t am Samstag | n nicht | g in die Schule. = The children don't go to school on Saturday.
+(Ich) v fliege | t im Juni | n nicht | g nach Hause. = I'm not flying home in June.
+
+# nicht vor der Präposition | ni-praeposition | nicht | B1 | v2 | nicht | nicht + Präposition
+(Ich) v interessiere | r mich | n nicht | o für Autos. = I'm not interested in cars.
+(Er) v wartet | t heute | n nicht | o auf mich. = He isn't waiting for me today.
+(Wir) v denken | t im Urlaub | n nicht | o an die Arbeit. = We don't think about work on holiday.
+(Sie) v ärgert | r sich | t heute | n nicht | o über das Wetter. = She isn't annoyed about the weather today.
+
+# nicht vor dem zweiten Verbteil | ni-verbteil | nicht | A2 | v2 | nicht | nicht + Partizip, Infinitiv, Vorsilbe
+(Ich) v habe | a den Brief | n nicht | pp gelesen. = I haven't read the letter.
+(Wir) v können | t morgen | n nicht | pi kommen. = We can't come tomorrow.
+(Sie) v hat | ap mich | t gestern | n nicht | pp angerufen. = She didn't call me yesterday.
+(Er) v ruft | ap mich | t heute | n nicht | pv zurück. = He isn't calling me back today.
+
+# nicht im Nebensatz | ni-nebensatz | nicht | B1 | neben | nicht | nicht vor dem Verb am Ende
+Ich bin traurig, (weil) sp du | t morgen | n nicht | v kommst. = I'm sad because you're not coming tomorrow.
+Er sagt, (dass) sp er | a den Film | n nicht | v kennt. = He says he doesn't know the film.
+Es stört mich, (wenn) sp du | dp mir | n nicht | v antwortest. = It bothers me when you don't answer me.
+Ich finde es schade, (dass) sp ihr | a die Wohnung | n nicht | v nehmt. = I think it's a pity that you're not taking the flat.
