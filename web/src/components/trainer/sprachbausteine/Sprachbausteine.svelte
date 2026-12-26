@@ -62,7 +62,17 @@
   );
   /** Named only after enough gaps, so that one slip isn't called a weakness. */
   const weakest = $derived(tallies.find(t => t.total >= 10 && t.pct < 100)?.skill);
-  const linkFor = (s: Skill) => (s === 'praeposition' ? { href: `${base}/praepositionen/`, name: 'Präpositionen-Trainer' } : { href: `${base}/trainer/`, name: 'alle Trainer' });
+  const TRAINER_FOR: Partial<Record<Skill, { path: string; name: string }>> = {
+    praeposition: { path: 'praepositionen', name: 'Präpositionen' },
+    konnektor: { path: 'trainer/konnektoren', name: 'Konnektoren' },
+    artikel: { path: 'trainer/deklination', name: 'Deklination' },
+    pronomen: { path: 'trainer/deklination', name: 'Deklination' },
+    verbform: { path: 'trainer/verbformen', name: 'Konjunktiv II & Passiv' },
+  };
+  const linkFor = (s: Skill) => {
+    const { path, name } = TRAINER_FOR[s] ?? { path: 'trainer', name: 'alle Trainer' };
+    return { href: `${base}/${path}/`, name };
+  };
 
   function refresh(): void {
     log = store.log();
