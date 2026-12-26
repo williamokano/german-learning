@@ -1,0 +1,290 @@
+// Format: README.md. Zwei Sätze + Konnektor; Wortstellung, falsche Varianten und Erklärungen werden berechnet.
+
+// ── Grund ────────────────────────────────────────────────────────────────────
+# weil | grund | A2 | because | obwohl deshalb damit | folge gegengrund zweck
+> Nach **weil** kommt der Grund. Bei **deshalb** ist es umgekehrt: Dort kommt die Folge.
+Ich bleibe heute im Bett + ich / habe / seit gestern Fieber = I'm staying in bed today … I've had a fever since yesterday.
+Der Unterricht fällt heute aus + die Lehrerin / ist / seit Montag krank = Class is cancelled today … the teacher has been ill since Monday.
+Sie hat den Job bekommen + sie / spricht / sehr gut Spanisch = She got the job … she speaks very good Spanish.
+Wir sind zu Fuß gegangen + der letzte Bus / war / schon weg = We walked … the last bus had already gone.
+
+# da | grund | B1 | as, because | obwohl trotzdem sodass | folge gegengrund zweck
+> **da** nennt einen Grund wie „weil“, klingt aber etwas förmlicher.
+Wir nehmen ein Taxi + der letzte Zug / ist / schon / abgefahren = We're taking a taxi … the last train has already left.
+Das Konzert wurde abgesagt + der Sänger / ist / plötzlich krank / geworden = The concert was cancelled … the singer suddenly fell ill.
+Ich konnte nicht bezahlen + ich / hatte / mein Portemonnaie zu Hause / vergessen = I couldn't pay … I had left my wallet at home.
+Er muss die Prüfung wiederholen + er / hat / zu wenige Punkte / bekommen = He has to retake the exam … he didn't get enough points.
+
+# denn | grund | A2 | because | aber oder deshalb | folge gegensatz zweck
+> **denn** nennt den Grund, genau wie „weil“. Der Unterschied liegt nur im Satzbau.
+! „denn“ (Grund) und „dann“ (Zeit) nicht verwechseln.
+Ich kann heute nicht kommen + ich / muss / bis acht Uhr / arbeiten = I can't come today … I have to work until eight.
+Wir kaufen kein Auto + wir / brauchen / in der Stadt keins = We're not buying a car … we don't need one in the city.
+Sie lernt jeden Abend + sie / hat / am Montag eine Prüfung = She studies every evening … she has an exam on Monday.
+Nimm eine Jacke mit + es / wird / am Abend kühl = Take a jacket … it gets chilly in the evening.
+
+// ── Folge ────────────────────────────────────────────────────────────────────
+# deshalb | folge | A2 | therefore, that's why | trotzdem weil obwohl | grund unerwartet zweck
+> Satz 1 ist der Grund, nach **deshalb** kommt die Folge. Bei **weil** ist es umgekehrt.
+Ich bin krank + ich / bleibe / heute zu Hause = I'm ill … I'm staying at home today.
+Morgen ist Feiertag + die Geschäfte / haben / den ganzen Tag / geschlossen = Tomorrow is a public holiday … the shops are closed all day.
+Er hat den Bus verpasst + er / kommt / zu spät zur Arbeit = He missed the bus … he's late for work.
+Der Aufzug ist kaputt + wir / müssen / die Treppe / nehmen = The lift is broken … we have to take the stairs.
+
+# deswegen | folge | B1 | because of that | trotzdem denn obwohl | grund unerwartet zweck
+> **deswegen** bedeutet dasselbe wie „deshalb“: Danach kommt die Folge.
+Mein Fahrrad ist kaputt + ich / fahre / diese Woche mit dem Bus = My bike is broken … I'm taking the bus this week.
+Die Miete ist stark gestiegen + wir / suchen / eine kleinere Wohnung = The rent has gone up a lot … we're looking for a smaller flat.
+Er hat sich das Bein gebrochen + er / kann / im Moment nicht / arbeiten = He broke his leg … he can't work at the moment.
+Das Baby schläft gerade + wir / müssen / ganz leise / sein = The baby is asleep … we have to be very quiet.
+
+# darum | folge | B1 | that's why | trotzdem weil obwohl | grund unerwartet zweck
+> **darum** bedeutet dasselbe wie „deshalb“: Danach kommt die Folge, nicht der Grund.
+Das Handy war zu teuer + ich / habe / es nicht / gekauft = The phone was too expensive … I didn't buy it.
+Sie hat bald eine Prüfung + sie / lernt / jeden Tag zwei Stunden = She has an exam soon … she studies two hours every day.
+Unser Zug fährt sehr früh + wir / müssen / um fünf Uhr / aufstehen = Our train leaves very early … we have to get up at five.
+Der Film hatte tolle Kritiken + die Karten / waren / schnell ausverkauft = The film had great reviews … the tickets sold out quickly.
+
+# sodass | folge | B1 | so, with the result that | weil obwohl falls | grund gegengrund zweck
+> **sodass** nennt ein Ergebnis. Eine Absicht („Wozu?“) drückt man mit **damit** aus.
+! Man schreibt „sodass“ oder „so dass“.
+Es hat die ganze Nacht geschneit + die Züge / fuhren / am Morgen nicht = It snowed all night … the trains weren't running in the morning.
+Die Musik war sehr laut + ich / konnte / die ganze Nacht nicht / schlafen = The music was very loud … I couldn't sleep all night.
+Sie hat ihr Handy verloren + wir / konnten / sie nicht / erreichen = She lost her phone … we couldn't reach her.
+Mein Akku war leer + ich / musste / nach dem Weg / fragen = My battery was dead … I had to ask for directions.
+
+# sonst | sonstfolge | A2 | otherwise, or else | deshalb trotzdem damit | zweck gegengrund vorher
+> **sonst** = wenn man Satz 1 nicht macht. Danach kommt die schlechte Folge.
+Beeil dich + wir / verpassen / noch den Zug = Hurry up, or else we'll miss the train.
+Zieh dich warm an + du / wirst / noch krank = Dress warmly, otherwise you'll get ill.
+Stell bitte den Wecker + ich / wache~auf / morgen nicht pünktlich = Please set the alarm, otherwise I won't wake up on time tomorrow.
+Wir müssen jetzt gehen + wir / kommen / zu spät ins Theater = We have to go now, otherwise we'll be late for the theatre.
+
+// ── Gegengrund, Gegensatz ────────────────────────────────────────────────────
+# obwohl | gegengrund | A2 | although | trotzdem weil deshalb | grund folge unerwartet
+> Nach **obwohl** kommt der Gegengrund. Bei **trotzdem** ist es umgekehrt: Dort kommt das überraschende Ergebnis.
+Wir gehen spazieren + es / regnet / ziemlich stark = We're going for a walk … it's raining quite hard.
+Er trägt keine Jacke + es / ist / draußen sehr kalt = He isn't wearing a jacket … it's very cold outside.
+Er ist heute sehr müde + er / hat / zehn Stunden / geschlafen = He's very tired today … he slept for ten hours.
+Ich habe den Zug verpasst + ich / bin / pünktlich / losgegangen = I missed the train … I set off on time.
+
+# trotzdem | unerwartet | A2 | nevertheless, still | obwohl deshalb weil | folge gegengrund grund
+> Satz 1 ist der Gegengrund, nach **trotzdem** kommt das überraschende Ergebnis. Bei **obwohl** ist es umgekehrt.
+Es regnet stark + wir / gehen / eine Stunde / spazieren = It's raining hard … we're going for an hour's walk.
+Er ist stark erkältet + er / geht / heute zur Arbeit = He has a bad cold … he's going to work today.
+Ich habe drei Tassen Kaffee getrunken + ich / bin / immer noch müde = I've had three cups of coffee … I'm still tired.
+Die Jacke war sehr teuer + er / hat / sie sofort / gekauft = The jacket was very expensive … he bought it straight away.
+
+# dennoch | unerwartet | B2 | nevertheless | obwohl deswegen denn | folge gegengrund grund
+> **dennoch** bedeutet dasselbe wie „trotzdem“, klingt aber förmlicher.
+Der Arzt hat es ihm verboten + er / raucht / weiterhin jeden Tag = The doctor has forbidden it … he still smokes every day.
+Die Straße war gesperrt + viele Autos / sind / einfach / weitergefahren = The road was closed … many cars simply drove on.
+Sie hatte große Angst vor dem Fliegen + sie / ist / allein nach Kanada / geflogen = She was very afraid of flying … she flew to Canada on her own.
+Das Angebot klang sehr gut + wir / haben / es nach langem Überlegen / abgelehnt = The offer sounded very good … after much thought we turned it down.
+
+# aber | gegensatz | A1 | but | denn oder deshalb | grund folge alternative
+> **aber** zeigt einen Gegensatz: Satz 1 stimmt, und Satz 2 stimmt auch.
+Ich möchte gern mitkommen + ich / habe / leider keine Zeit = I'd like to come along … unfortunately I don't have time.
+Die Wohnung ist schön + sie / kostet / zu viel Geld = The flat is nice … it costs too much money.
+Er wohnt schon lange hier + er / spricht / kaum Deutsch = He has lived here for a long time … he hardly speaks any German.
+Das Restaurant ist klein + das Essen / schmeckt / dort sehr gut = The restaurant is small … the food there is very good.
+
+# sondern | korrektur | A2 | but (rather) | aber oder obwohl | bedingung zweck gegengrund
+> Nach **nicht/kein** und einer Korrektur steht **sondern**: nicht A, sondern B. Bei **aber** gelten beide Teile.
+Er fährt nicht mit dem Auto + er / nimmt / immer das Fahrrad = He doesn't go by car but always takes his bike instead.
+Das Buch gehört nicht mir + es / gehört / meiner Schwester = The book doesn't belong to me but to my sister.
+Wir fliegen im Sommer nicht nach Spanien + wir / bleiben / die ganze Zeit zu Hause = We're not flying to Spain in the summer but staying at home the whole time.
+Der Kurs beginnt nicht am Montag + er / fängt~an / erst am Mittwoch = The course doesn't start on Monday but only on Wednesday.
+
+# während (Gegensatz) | gegensatz | B2 | whereas | weil damit nachdem | grund folge zweck
+> **während** kann auch einen Gegensatz zeigen: Zwei Personen oder Dinge werden verglichen.
+! „während“ hat zwei Bedeutungen: gleichzeitig (Zeit) oder Gegensatz (Vergleich).
+Meine Schwester ist sehr ordentlich + mein Bruder / räumt~auf / sein Zimmer nie = My sister is very tidy, whereas my brother never cleans up his room.
+Im Süden scheint die Sonne + es / regnet / im Norden seit Tagen = In the south the sun is shining, whereas in the north it has been raining for days.
+Ich trinke nur Kaffee + mein Mann / mag / am liebsten grünen Tee = I only drink coffee, whereas my husband likes green tea best.
+In der Stadt sind die Mieten hoch + man / findet / auf dem Land noch günstige Wohnungen = Rents are high in the city, whereas you can still find affordable flats in the country.
+
+// ── Zeit ─────────────────────────────────────────────────────────────────────
+# als | einmal | A2 | when (once, in the past) | wenn wann ob | wiederholt zeitfrage spaeter
+> Einmal in der Vergangenheit → **als**. Immer wieder oder in der Zukunft → **wenn**. Frage nach der Zeit → **wann**.
+Wir haben in Bonn gewohnt + ich / war / noch ein Kind = We lived in Bonn when I was still a child.
+Ich habe gerade geduscht + der Paketbote / hat / an der Tür / geklingelt = I was just having a shower when the parcel carrier rang at the door.
+Sie war sehr nervös + sie / hat / zum ersten Mal vor der Klasse / gesprochen = She was very nervous when she spoke in front of the class for the first time.
+Ich habe meine Frau kennengelernt + wir / haben / in derselben Firma / gearbeitet = I met my wife when we were working at the same company.
+
+# wenn (Zeit) | wiederholt | A2 | when, whenever | als wann ob | einmal zeitfrage janein
+> Etwas passiert immer wieder → **wenn**, auch in der Vergangenheit. Nur für etwas Einmaliges von früher nimmt man **als**.
+Ich war jedes Mal glücklich + meine Oma / hat / uns / besucht = I was happy every time my grandma visited us.
+Ich höre immer Musik + ich / räume~auf / die Küche = I always listen to music when I tidy up the kitchen.
+Er wird jedes Mal rot + er / muss / vor vielen Leuten / sprechen = He blushes every time he has to speak in front of a lot of people.
+Früher gab es oft Streit + mein Bruder / wollte / mein Fahrrad / haben = In the past there were often arguments when my brother wanted my bike.
+
+# wann | zeitfrage | A2 | when (question) | wenn als ob | einmal bedingung janein
+> Hier steckt eine Frage nach dem Zeitpunkt → **wann**, auch mitten im Satz. **wenn** und **als** fragen nie.
+Weißt du? + der Zug / kommt~an / in Köln {Um wie viel Uhr kommt der Zug in Köln an?} = Do you know when the train arrives in Cologne?
+Ich weiß noch nicht + ich / habe / nächste Woche Zeit {An welchem Tag habe ich nächste Woche Zeit?} = I don't know yet when I have time next week.
+Sie hat mir nicht gesagt + sie / kommt~zurück / aus dem Urlaub {An welchem Tag kommt sie aus dem Urlaub zurück?} = She didn't tell me when she's coming back from her holiday.
+Können Sie mir sagen? + der Arzt / hat / am Freitag Sprechstunde {Um welche Uhrzeit hat der Arzt am Freitag Sprechstunde?} = Can you tell me when the doctor's office hours are on Friday?
+
+# während (Zeit) | gleichzeitig | B1 | while | bevor seit bis | vorher spaeter ende
+> Zwei Dinge passieren zur selben Zeit → **während**.
+Ich höre gern Podcasts + ich / koche / das Abendessen = I like listening to podcasts while I'm cooking dinner.
+Das Telefon hat dreimal geklingelt + wir / saßen / beim Essen = The phone rang three times while we were eating.
+Die Kinder haben im Garten gespielt + ihre Eltern / haben / den Grill / aufgebaut = The children played in the garden while their parents were setting up the barbecue.
+Man darf nicht telefonieren + man / fährt / Auto = You're not allowed to make calls while you're driving.
+
+# bevor | spaeter | A2 | before | nachdem seit während | vorher gleichzeitig start
+> Was nach **bevor** steht, passiert später. Zuerst kommt der andere Satz.
+Ich putze mir die Zähne + ich / gehe / ins Bett = I brush my teeth before I go to bed.
+Lies den Vertrag genau + du / unterschreibst / ihn = Read the contract carefully before you sign it.
+Wir müssen noch einkaufen + die Gäste / kommen / heute Abend = We still have to go shopping before the guests come this evening.
+Sie hat in Wien studiert + sie / ist / nach Berlin / gezogen = She studied in Vienna before she moved to Berlin.
+
+# nachdem | vorher | B1 | after | bevor bis während | spaeter gleichzeitig ende
+> Was nach **nachdem** steht, ist schon fertig. Erst danach kommt der andere Satz.
+! „nachdem“ steht mit einem Satz, „danach“ allein: „Danach gehen wir spazieren.“
+Wir gehen spazieren + wir / haben / zu Mittag / gegessen {Wir essen zu Mittag.} = We're going for a walk after we've had lunch.
+Ich rufe dich an + ich / habe / die Kinder ins Bett / gebracht {Ich bringe die Kinder ins Bett.} = I'll call you after I've put the children to bed.
+Sie war viel entspannter + sie / hatte / die Prüfung / bestanden {Sie besteht die Prüfung.} = She was much more relaxed after she had passed the exam.
+Wir machten das Licht aus + alle Gäste / waren / nach Hause / gegangen {Alle Gäste gehen nach Hause.} = We turned off the light after all the guests had gone home.
+
+# sobald | vorher | B1 | as soon as | bis bevor obwohl | spaeter ende gegengrund
+> **sobald** = sofort, wenn das passiert ist.
+Ich schreibe dir + ich / komme~an / am Flughafen = I'll text you as soon as I arrive at the airport.
+Wir können anfangen + alle Teilnehmer / sind / im Raum = We can start as soon as all the participants are in the room.
+Ich bezahle die Rechnung + mein Gehalt / ist / auf dem Konto = I'll pay the bill as soon as my salary is in my account.
+Sag mir bitte Bescheid + du / hast / das Ergebnis / bekommen = Please let me know as soon as you've got the result.
+
+# seit | start | B1 | since | bis bevor wann | ende einmal spaeter
+> Etwas hat früher angefangen und gilt noch heute → **seit**. Das Ende nennt man mit **bis**.
+! Statt „seit“ kann man in diesen Sätzen auch „seitdem“ sagen.
+Es geht mir viel besser + ich / mache / jeden Tag Sport = I've been feeling much better since I started exercising every day.
+Er geht zu Fuß ins Büro + er / wohnt / in der Innenstadt = He has been walking to the office since he's been living in the city centre.
+Wir sehen uns nur noch selten + sie / ist / nach Hamburg / gezogen = We've hardly seen each other since she moved to Hamburg.
+Ich schlafe schlecht + unsere Nachbarn / haben / einen Hund = I've been sleeping badly since our neighbours got a dog.
+
+# bis | ende | A2 | until | seit nachdem während | start vorher gleichzeitig
+> **bis** nennt das Ende: So lange dauert Satz 1. Den Anfang nennt man mit **seit**.
+Warte bitte hier + ich / komme~zurück / vom Arzt = Please wait here until I come back from the doctor's.
+Es dauert noch zwei Wochen + wir / fahren / endlich in den Urlaub = It's another two weeks until we finally go on holiday.
+Ich bleibe bei dir + du / bist / wieder gesund = I'll stay with you until you're well again.
+Rühren Sie die Soße + der Zucker / hat / sich ganz / aufgelöst = Stir the sauce until the sugar has completely dissolved.
+
+# dann | spaeter | A1 | then | nachdem während seit | vorher gleichzeitig start
+> Erst passiert Satz 1, **dann** Satz 2. Die Sätze stehen in der Reihenfolge der Zeit.
+Zuerst dusche ich + ich / frühstücke / in aller Ruhe = First I have a shower, then I have breakfast in peace.
+Sie macht zuerst die Hausaufgaben + sie / trifft / ihre Freundinnen = She does her homework first, then she meets her friends.
+Gehen Sie hundert Meter geradeaus + Sie / sehen / links den Bahnhof = Go straight on for a hundred metres, then you'll see the station on the left.
+Wir essen erst etwas + wir / gehen / zusammen ins Kino = We'll eat something first, then we'll go to the cinema together.
+
+# danach | spaeter | A2 | after that | nachdem während bis | vorher gleichzeitig ende
+> **danach** = nach Satz 1. Bei **nachdem** ist es umgekehrt: Dort steht das, was zuerst passiert.
+Wir waren lange schwimmen + wir / haben / ein großes Eis / gegessen = We were swimming for a long time; after that we had a big ice cream.
+Ich bringe die Kinder zur Schule + ich / fahre / direkt ins Büro = I take the children to school; after that I go straight to the office.
+Er hat zwei Jahre in Rom gelebt + er / ist / nach Köln / gezogen = He lived in Rome for two years; after that he moved to Cologne.
+Zuerst war ich beim Arzt + ich / bin / zur Apotheke / gegangen = First I was at the doctor's; after that I went to the pharmacy.
+
+# inzwischen | gleichzeitig | B1 | meanwhile | danach sonst trotzdem | vorher spaeter ende
+> **inzwischen** = in der Zeit, in der Satz 1 passiert.
+Ich koche das Essen + du / kannst / schon den Tisch / decken = I'll cook the food; meanwhile you can set the table.
+Der Kuchen ist noch im Ofen + wir / räumen~auf / die Küche = The cake is still in the oven; meanwhile we'll tidy up the kitchen.
+Sie sucht einen Parkplatz + ich / kaufe / schon die Karten = She's looking for a parking space; meanwhile I'll buy the tickets.
+Mach du die Suppe warm + ich / schneide / das Brot = You heat up the soup; meanwhile I'll slice the bread.
+
+// ── Bedingung, Zweck, Mittel ─────────────────────────────────────────────────
+# wenn (Bedingung) | bedingung | A2 | if | ob als wann | gegengrund janein einmal
+> Bedingung → **wenn**. Englisch „if“ ist nur dann **ob**, wenn eine Ja/Nein-Frage dahintersteckt.
+Wir grillen am Samstag + das Wetter / bleibt / so schön = We'll have a barbecue on Saturday if the weather stays this nice.
+Du wirst schneller gesund + du / trinkst / genug Wasser = You'll get well faster if you drink enough water.
+Ich helfe dir gern + du / verstehst / die Aufgabe nicht = I'm happy to help you if you don't understand the exercise.
+Wir verpassen den Bus + wir / gehen~los / nicht sofort = We'll miss the bus if we don't leave right away.
+
+# falls | bedingung | B1 | in case, if | ob obwohl als | gegengrund janein einmal
+> **falls** = wenn es vielleicht so ist. Man weiß es noch nicht.
+Ruf mich bitte an + du / brauchst / noch Hilfe = Please call me if you still need help.
+Hier ist mein Schlüssel + ich / bin / morgen nicht da = Here's my key in case I'm not there tomorrow.
+Nimm lieber einen Schirm mit + es / regnet / heute Nachmittag = Better take an umbrella in case it rains this afternoon.
+Wir können später essen + der Zug / hat / wieder Verspätung = We can eat later if the train is delayed again.
+
+# damit | zweck | B1 | so that | um…zu obwohl weil | gegengrund bedingung vorher
+> Ziel und zwei verschiedene Subjekte → **damit**. **um … zu** geht nur, wenn beide Sätze dasselbe Subjekt haben.
+Ich spreche langsam + du / kannst / mich besser / verstehen = I speak slowly so that you can understand me better.
+Sie schließt das Fenster + die Kinder / können / in Ruhe / schlafen = She closes the window so that the children can sleep in peace.
+Er gibt mir seine Nummer + ich / kann / ihn jederzeit / anrufen = He gives me his number so that I can call him at any time.
+Die Stadt baut neue Radwege + die Leute / können / sicherer zur Arbeit / fahren = The city is building new cycle paths so that people can ride to work more safely.
+
+# um…zu | zweck | A2 | (in order) to | ohne…zu statt…zu dass | gegengrund bedingung fehlt
+> Ziel und dasselbe Subjekt in beiden Sätzen → **um … zu**. Bei zwei verschiedenen Subjekten braucht man **damit**.
+! „Wollen“ fällt weg, denn „um … zu“ drückt das Ziel schon aus.
+Ich lerne Deutsch + ich / will / in Berlin / arbeiten = I'm learning German to work in Berlin.
+Sie spart Geld + sie / will / eine Weltreise / machen = She's saving money to go on a trip around the world.
+Er ist kurz rausgegangen + er / wollte / seine Mutter / an~rufen = He went outside for a moment to call his mother.
+Wir fahren früh los + wir / wollen / nicht im Stau / stehen = We're leaving early so as not to get stuck in traffic.
+
+# indem | mittel | B2 | by (doing) | damit obwohl bevor | zweck gegengrund spaeter
+> **indem** antwortet auf „Wie? Auf welche Weise?“. **damit** antwortet auf „Wozu?“.
+Man kann Strom sparen + man / schaltet~aus / nachts alle Geräte = You can save electricity by switching off all devices at night.
+Sie lernt neue Wörter + sie / schreibt / jedes Wort auf eine kleine Karte = She learns new words by writing each word on a small card.
+Du kannst mir helfen + du / holst~ab / heute die Kinder = You can help me by picking up the children today.
+Er hat das Problem gelöst + er / hat / den Computer neu / gestartet = He solved the problem by restarting the computer.
+
+// ── Zusatz, Alternative, nicht gemacht ───────────────────────────────────────
+# und | zusatz | A1 | and | denn oder sondern | grund alternative korrektur
+> **und** fügt einfach etwas hinzu.
+Meine Schwester studiert Medizin + mein Bruder / arbeitet / bei der Post = My sister is studying medicine and my brother works for the post office.
+Am Samstag kommen meine Eltern + wir / essen / zusammen zu Mittag = My parents are coming on Saturday and we'll have lunch together.
+Ich koche heute die Suppe + du / machst / den Salat = I'll cook the soup today and you'll make the salad.
+Wir waren im Museum + wir / haben / viele Fotos / gemacht = We were at the museum and we took a lot of photos.
+
+# außerdem | zusatz | B1 | besides, what's more | trotzdem deshalb sonst | folge unerwartet bedingung
+> **außerdem** = und noch etwas: ein weiteres Argument in dieselbe Richtung.
+Die Wohnung ist zu klein + sie / liegt / weit weg vom Zentrum = The flat is too small; what's more, it's far from the centre.
+Das Hotel war sauber und ruhig + es / hatte / ein tolles Frühstück = The hotel was clean and quiet; what's more, it had a great breakfast.
+Ich habe heute keine Lust auf Kino + ich / muss / noch für morgen / lernen = I don't feel like going to the cinema today; besides, I still have to study for tomorrow.
+Sie spricht drei Sprachen + sie / kennt~aus / sich gut mit Computern = She speaks three languages; what's more, she knows a lot about computers.
+
+# oder | alternative | A1 | or | denn sondern deshalb | grund folge korrektur
+> **oder** nennt eine zweite Möglichkeit.
+Wir gehen heute ins Kino + wir / bleiben / einfach zu Hause = We'll go to the cinema today or we'll just stay at home.
+Ich rufe dich an + ich / schreibe / dir eine Nachricht = I'll call you or I'll write you a message.
+Du fährst mit dem Bus + ich / bringe / dich mit dem Auto = You take the bus or I'll take you by car.
+Wir kochen heute Abend + wir / bestellen / uns eine Pizza = We'll cook this evening or we'll order a pizza.
+
+# ohne…zu | fehlt | B1 | without (doing) | um…zu statt…zu damit | zweck grund bedingung
+> Etwas, was man erwartet, passiert nicht → **ohne … zu**.
+! Das „nicht“ oder „kein“ steckt schon in „ohne“. Deshalb fällt es weg.
+Er ist gegangen + er / verabschiedet / sich von uns / verabschieden {Er hat sich nicht von uns verabschiedet.} = He left without saying goodbye to us.
+Sie hat mein Fahrrad genommen + sie / fragt / mich vorher / fragen {Sie hat mich vorher nicht gefragt.} = She took my bike without asking me first.
+Ich habe fünf Stunden gearbeitet + ich / mache / eine Pause / machen {Ich habe keine Pause gemacht.} = I worked for five hours without taking a break.
+Er hat den Vertrag unterschrieben + er / liest~durch / ihn vorher / durch~lesen {Er hat ihn vorher nicht durchgelesen.} = He signed the contract without reading it through first.
+
+# statt…zu | ersatz | B1 | instead of (doing) | um…zu ohne…zu damit | zweck grund bedingung
+> Man macht das eine und nicht das andere → **statt … zu**. Danach steht, was man **nicht** macht.
+! Man kann auch „anstatt … zu“ sagen.
+Er spielt am Handy + er / macht / seine Hausaufgaben / machen {Er macht seine Hausaufgaben nicht.} = He's playing on his phone instead of doing his homework.
+Wir bestellen heute Pizza + wir / kochen / wieder selbst / kochen {Wir kochen nicht wieder selbst.} = We're ordering pizza today instead of making dinner ourselves again.
+Sie fährt mit dem Rad + sie / nimmt / das Auto / nehmen {Sie nimmt nicht das Auto.} = She's going by bike instead of taking the car.
+Ruf ihn doch an + du / schreibst / ihm zehn Nachrichten / schreiben {Schreib ihm nicht zehn Nachrichten.} = Just call him instead of writing him ten messages.
+
+// ── dass, ob, das ────────────────────────────────────────────────────────────
+# dass | inhalt | A2 | that | ob das weil | janein grund nomen
+> Nach Verben wie glauben, sagen, hoffen kommt der Inhalt mit **dass**. **das** (ein s) kann man durch „dieses“ oder „welches“ ersetzen, **dass** nicht.
+Ich glaube + er / kommt / heute etwas später = I think that he's coming a bit later today.
+Meine Ärztin sagt + ich / soll / mehr Sport / machen = My doctor says that I should do more exercise.
+Wir hoffen + das Wetter / bleibt / am Wochenende schön = We hope that the weather stays nice at the weekend.
+Es stimmt leider + der Laden / hat / für immer / geschlossen = Unfortunately it's true that the shop has closed for good.
+
+# ob | janein | A2 | if, whether | dass wenn als | inhalt bedingung zeitfrage
+> Dahinter steckt eine Ja/Nein-Frage → **ob**. Eine Bedingung hätte **wenn**, eine Tatsache **dass**.
+Ich weiß nicht + er / kommt / heute Abend = I don't know if he's coming this evening.
+Sie möchte wissen + der Kurs / ist / schon voll = She'd like to know if the course is already full.
+Kannst du mal nachsehen? + wir / haben / noch Milch = Can you check if we still have milk?
+Er hat mich gefragt + ich / kann / ihm beim Umzug / helfen = He asked me if I can help him move.
+
+# das (Relativpronomen) | nomen | A2 | that, which | dass den ob | inhalt grund janein
+> **das** gehört zu einem Nomen mit „das“ und lässt sich durch „welches“ ersetzen → nur ein **s**.
+! Das „es“ fällt weg, denn „das“ steht schon dafür.
+Das ist das Haus + ich / habe / letztes Jahr / gekauft {Ich habe es letztes Jahr gekauft.} = This is the house that I bought last year.
+Wo ist das Buch? + ich / habe / dir / geliehen {Ich habe es dir geliehen.} = Where is the book that I lent you?
+Wie heißt das Lied? + du / hast / gestern / gesungen {Du hast es gestern gesungen.} = What's the name of the song that you sang yesterday?
+Sie trägt das Kleid + ihre Oma / hat / selbst / genäht {Ihre Oma hat es selbst genäht.} = She's wearing the dress that her grandma made herself.
