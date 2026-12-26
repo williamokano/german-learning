@@ -1,0 +1,27 @@
+---
+import AppShell from '../../layouts/AppShell.astro';
+import DaWoTrainer from '../../components/trainer/da-wo/DaWoTrainer.svelte';
+import { readTrainerFile } from '../../core/content/trainer-files';
+import { parseDaWo } from '../../core/engine/trainers/da-wo';
+
+// da-/wo-Komposita — patterns from TRAINER/da-wo/muster.txt.
+const patterns = parseDaWo(readTrainerFile('da-wo/muster.txt'));
+---
+
+<AppShell title="worauf & darauf" navKey="trainer" variant="app">
+  <header class="page-head">
+    <h1>worauf & darauf</h1>
+    <p class="lead">
+      Erst fragst du dich: Person oder Sache? Dann: Welche Präposition braucht das Verb? Daraus baust du
+      die Form: <em>worauf</em> oder <em>auf wen</em>, <em>darauf</em> oder <em>auf ihn</em>.
+    </p>
+  </header>
+
+  <DaWoTrainer {patterns} client:load />
+</AppShell>
+
+<style>
+  .page-head { margin-bottom: var(--space-6); }
+  .page-head h1 { margin: 0 0 var(--space-2); font-size: var(--text-2xl); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--text-muted); max-width: 60ch; }
+</style>
