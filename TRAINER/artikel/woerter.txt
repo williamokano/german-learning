@@ -1,0 +1,735 @@
+// Alltagswörter ohne sichere Regel. Format: README.md
+
+== Essen und Trinken
+# Apfel | der | A1 | Äpfel | apple
+Iss doch [akk ein]! = Have an apple!
+Mit [dat dieser] stimmt etwas nicht, innen ist alles braun. = Something is wrong with this apple; it's all brown inside.
+Willst du [akk der] mit oder ohne Schale? = Do you want the apple with or without the peel?
+# Brot | das | A1 | Brote | bread
+Wir müssen noch [akk ein] kaufen. = We still have to buy a loaf of bread.
+Schneidest du bitte [akk das]? = Could you slice the bread, please?
+Auf [dat dieses] ist zu viel Butter. = There's too much butter on this bread.
+# Ei | das | A1 | Eier | egg
+Zum Frühstück esse ich [akk ein]. = I have an egg for breakfast.
+Koch [akk das] bitte sechs Minuten. = Boil the egg for six minutes, please.
+Von [dat ein] allein werde ich nicht satt. = One egg alone doesn't fill me up.
+# Kartoffel | die | A1 | Kartoffeln | potato
+Willst du noch [akk eine] zum Fisch? = Would you like another potato with your fish?
+In [dat diese] ist ein Wurm. = There's a worm in this potato.
+Schäl bitte zuerst [akk diese] hier. = Please peel this potato here first.
+# Fisch | der | A1 | Fische | fish
+Freitags gibt es bei uns [akk ein] aus dem Ofen. = On Fridays we have baked fish.
+Zu [dat dieser] passt Weißwein. = White wine goes with this fish.
+Hast du [akk der] schon gewürzt? = Have you seasoned the fish yet?
+# Fleisch | das | A1 | - | meat
+Leg [akk das] in den Kühlschrank. = Put the meat in the fridge.
+[in dat das] ist noch Blut. = There's still blood in the meat.
+Er isst nur die Soße und lässt [akk das] liegen. = He only eats the sauce and leaves the meat.
+# Salat | der | A1 | Salate | salad
+Als Vorspeise nehme ich [akk ein]. = I'll have a salad as a starter.
+In [dat dieser] sind keine Tomaten. = There aren't any tomatoes in this salad.
+Machst du [akk der] mit Essig oder Zitrone? = Do you make the salad with vinegar or lemon?
+# Reis | der | A1 | - | rice
+Koch [akk der] bitte zehn Minuten. = Cook the rice for ten minutes, please.
+Zu [dat dieser] gibt es eine scharfe Soße. = There's a spicy sauce with this rice.
+Isst du [akk dein] mit Stäbchen? = Do you eat your rice with chopsticks?
+# Salz | das | A1 | - | salt
+Gibst du mir bitte [akk das]? = Could you pass me the salt, please?
+Sei vorsichtig mit [dat das]! = Be careful with the salt!
+Wo hast du [akk das] hingestellt? = Where did you put the salt?
+# Zucker | der | A1 | - | sugar
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Für den Kuchen brauche ich noch [akk der] von dort oben. = I still need the sugar from up there for the cake.
+Mit [dat der] in der Limonade übertreiben sie es. = They overdo it with the sugar in the lemonade.
+Verrühr zuerst die Eier und [akk der]. = Mix the eggs and the sugar first.
+# Wurst | die | A1 | Würste | sausage
+Auf dem Markt esse ich immer [akk eine]. = I always eat a sausage at the market.
+Der Hund hat [akk die] vom Grill geklaut. = The dog stole the sausage from the barbecue.
+Zum Bier passt gut ein Brot mit [dat diese]. = Bread with this sausage goes well with beer.
+# Milch | die | A1 | - | milk
+Stell [akk die] in den Kühlschrank. = Put the milk in the fridge.
+Der Kaffee schmeckt mir mit [dat diese] nicht. = I don't like the coffee with this milk.
+Mach bitte [akk die] warm. = Warm up the milk, please.
+# Saft | der | A1 | Säfte | juice
+Die Kleine möchte [akk ein]. = The little one would like a juice.
+In [dat dieser] ist viel Zucker. = There's a lot of sugar in this juice.
+Trink [akk der] nicht so schnell! = Don't drink the juice so fast!
+# Kaffee | der | A1 | - | coffee
+! Getränke wie der Tee, der Kaffee, der Saft und der Wein sind oft maskulin, aber: die Milch, das Bier, das Wasser.
+Trinkst du [akk dein] mit Milch? = Do you take milk in your coffee?
+Ohne [akk ein] am Morgen geht bei mir nichts. = I can't do anything without a coffee in the morning.
+Nach [dat der] gehen wir spazieren. = After coffee we'll go for a walk.
+# Tee | der | A1 | - | tea
+! Getränke wie der Tee, der Kaffee, der Saft und der Wein sind oft maskulin, aber: die Milch, das Bier, das Wasser.
+Ich mache mir [akk ein]. = I'm making myself a tea.
+In [dat dieser] ist Ingwer. = There's ginger in this tea.
+Lass [akk der] fünf Minuten ziehen. = Let the tea steep for five minutes.
+# Kuchen | der | A1 | Kuchen | cake
+! Vorsicht: Hier ist **-chen** keine Endung für etwas Kleines, sondern Teil des Wortes.
+Zum Geburtstag backe ich dir [akk ein]. = I'll bake you a cake for your birthday.
+[von dat der] ist nichts mehr da. = There's nothing left of the cake.
+Schneidest du [akk der] an? = Will you cut the cake?
+# Obst | das | A1 | - | fruit
+Wir kaufen [akk das] immer auf dem Markt. = We always buy our fruit at the market.
+Aus [dat das] machen wir Marmelade. = We're making jam from the fruit.
+Stell die Schale mit [dat das] auf den Tisch. = Put the bowl of fruit on the table.
+# Nuss | die | A2 | Nüsse | nut
+Das Eichhörnchen frisst [akk eine]. = The squirrel is eating a nut.
+In [dat diese] ist nichts drin. = There's nothing inside this nut.
+Ich bekomme [akk die] nicht auf. = I can't get the nut open.
+
+== Küche
+# Löffel | der | A1 | Löffel | spoon
+! Merk dir das Besteck zusammen: **der** Löffel, **die** Gabel, **das** Messer.
+Kann ich bitte noch [akk ein] haben? = Could I have another spoon, please?
+Mit [dat dieser] kann man keine Suppe essen. = You can't eat soup with this spoon.
+Leg [akk der] rechts neben den Teller. = Put the spoon to the right of the plate.
+# Gabel | die | A1 | Gabeln | fork
+! Merk dir das Besteck zusammen: **der** Löffel, **die** Gabel, **das** Messer.
+Mir fehlt noch [akk eine]. = I still need a fork.
+Pizza isst er nie mit [dat die]. = He never eats pizza with a fork.
+Nimm [akk die] in die linke Hand. = Take the fork in your left hand.
+# Teller | der | A1 | Teller | plate
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Stell bitte noch [akk ein] auf den Tisch. = Please put another plate on the table.
+Auf [dat dein] liegt noch Fisch. = There's still some fish on your plate.
+Vorsicht, ich habe [akk der] gerade aus dem Ofen geholt! = Careful, I've just taken the plate out of the oven!
+# Glas | das | A1 | Gläser~Glas | glass
+Möchtest du [akk ein] Wasser? = Would you like a glass of water?
+Aus [dat dieses] hat schon jemand getrunken. = Someone has already drunk from this glass.
+Er hat [akk das] fallen lassen. = He dropped the glass.
+# Topf | der | A2 | Töpfe | pot
+Für die Nudeln brauchst du [akk ein] mit Deckel. = You need a pot with a lid for the pasta.
+Was riecht so gut in [dat dieser]? = What smells so good in this pot?
+Nimm [akk der] vom Herd! = Take the pot off the stove!
+# Herd | der | A2 | Herde | cooker
+Hast du [akk der] ausgemacht? = Did you switch off the cooker?
+Er steht den ganzen Tag [an dat der]. = He stands at the cooker all day.
+In der neuen Küche fehlt nur noch der Kühlschrank, [akk ein] haben wir schon. = In the new kitchen only the fridge is missing; we already have a cooker.
+# Rezept | das | A2 | Rezepte | recipe; prescription
+Gibst du mir [akk das] für den Kuchen? = Will you give me the recipe for the cake?
+In [dat dieses] stehen nur drei Zutaten. = There are only three ingredients in this recipe.
+Für diese Tabletten brauchen Sie [akk ein] vom Arzt. = You need a prescription from the doctor for these pills.
+
+== Wohnen
+# Haus | das | A1 | Häuser | house
+Sie bauen [akk ein] am Stadtrand. = They're building a house on the edge of town.
+Hinter [dat das] gibt es einen Garten. = There's a garden behind the house.
+Meine Eltern wollen [akk ihr] verkaufen. = My parents want to sell their house.
+# Tisch | der | A1 | Tische | table
+Wir haben [akk ein] für vier Personen reserviert. = We've reserved a table for four.
+Dein Handy liegt auf [dat der]. = Your phone is on the table.
+Deckst du bitte [akk der]? = Could you set the table, please?
+# Stuhl | der | A1 | Stühle | chair
+Holst du bitte noch [akk ein]? = Could you fetch another chair, please?
+Auf [dat dieser] sitzt man schlecht. = This chair is uncomfortable to sit on.
+Er hängt die Jacke über [akk der]. = He hangs the jacket over the chair.
+# Bett | das | A1 | Betten | bed
+Um zehn gehe ich [in akk das]. = I go to bed at ten.
+Unter [dat das] liegt eine Socke. = There's a sock under the bed.
+Wir brauchen [akk ein] für die Gäste. = We need a bed for the guests.
+# Schrank | der | A1 | Schränke | cupboard; wardrobe
+Häng das Hemd bitte in [akk der]. = Hang the shirt in the wardrobe, please.
+Die Tassen stehen [in dat der] links. = The cups are in the cupboard on the left.
+Für das Schlafzimmer suchen wir [akk ein]. = We're looking for a wardrobe for the bedroom.
+# Sofa | das | A1 | Sofas | sofa
+! Kurze Fremdwörter auf -o und -a sind oft neutral: das Auto, das Kino, das Sofa (aber: die Pizza, die Firma).
+Abends liege ich gern auf [dat das]. = I like lying on the sofa in the evening.
+Wir haben [akk ein] aus Leder gekauft. = We've bought a leather sofa.
+Setz dich doch auf [akk das]! = Do sit down on the sofa!
+# Regal | das | A2 | Regale | shelf
+Stell das Buch zurück [in akk das]. = Put the book back on the shelf.
+Auf [dat dieses] passt nichts mehr. = Nothing more will fit on this shelf.
+Er baut [akk ein] für seine Bücher. = He's building a bookshelf for his books.
+# Bild | das | A1 | Bilder | picture
+Wir hängen [akk das] über das Sofa. = We're hanging the picture above the sofa.
+Auf [dat dieses] erkennt man dich kaum. = You're hardly recognisable in this picture.
+Mein Sohn malt [akk ein] für Oma. = My son is painting a picture for Grandma.
+# Wand | die | A1 | Wände | wall
+An [dat die] hängt ein Kalender. = There's a calendar on the wall.
+Wir streichen [akk eine] im Wohnzimmer grün. = We're painting one wall in the living room green.
+Schieb das Regal näher an [akk die]. = Push the shelf closer to the wall.
+# Tür | die | A1 | Türen | door
+Mach bitte [akk die] zu! = Please close the door!
+Es klingelt an [dat die]. = There's someone ringing at the door.
+Durch [akk diese] passt das Sofa nicht. = The sofa won't fit through this door.
+# Boden | der | A2 | Böden | floor
+Die Kinder sitzen auf [dat der]. = The children are sitting on the floor.
+Ich muss noch [akk der] putzen. = I still have to clean the floor.
+Die Wohnung hat [akk ein] aus Holz. = The flat has a wooden floor.
+# Dach | das | A2 | Dächer | roof
+Auf [dat das] sitzt eine Katze. = There's a cat sitting on the roof.
+Der Sturm hat [akk das] beschädigt. = The storm damaged the roof.
+Viele Flüchtlinge haben [akk kein] über dem Kopf. = Many refugees don't have a roof over their heads.
+# Keller | der | A2 | Keller | cellar
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Die Fahrräder stehen [in dat der]. = The bikes are in the cellar.
+Wir räumen am Samstag [akk der] auf. = We're tidying up the cellar on Saturday.
+Hat euer Haus [akk ein]? = Does your house have a cellar?
+# Balkon | der | A1 | Balkone~Balkons | balcony
+Im Sommer frühstücken wir auf [dat der]. = In summer we have breakfast on the balcony.
+Wir suchen eine Wohnung mit [dat ein]. = We're looking for a flat with a balcony.
+Stell die Pflanze auf [akk der]. = Put the plant on the balcony.
+# Garten | der | A1 | Gärten | garden
+Die Kinder spielen [in dat der]. = The children are playing in the garden.
+Meine Oma hat [akk ein] mit vielen Rosen. = My grandma has a garden with lots of roses.
+Kommt doch mit raus in [akk der]! = Come out into the garden with us!
+# Schlüssel | der | A1 | Schlüssel | key
+Ich finde [akk mein] nicht. = I can't find my key.
+Mit [dat dieser] geht die Tür nicht auf. = The door doesn't open with this key.
+Gib [akk der] bitte dem Nachbarn. = Please give the key to the neighbour.
+# Teppich | der | A2 | Teppiche | carpet
+Im Flur liegt Schmutz auf [dat der]. = There's dirt on the carpet in the hall.
+Wir haben [akk ein] aus Marokko mitgebracht. = We brought back a carpet from Morocco.
+Der Hund schläft am liebsten neben [dat der]. = The dog likes best to sleep next to the carpet.
+# Kissen | das | A2 | Kissen | pillow; cushion
+Ich brauche [akk ein] für meinen Rücken. = I need a cushion for my back.
+Auf [dat dieses] kann ich nicht schlafen. = I can't sleep on this pillow.
+Leg [akk das] auf das Sofa. = Put the cushion on the sofa.
+# Spiegel | der | A2 | Spiegel | mirror
+Schau mal in [akk der]! = Look in the mirror!
+Im Bad hängt eine Lampe über [dat der]. = There's a lamp above the mirror in the bathroom.
+Für den Flur suchen wir [akk ein]. = We're looking for a mirror for the hall.
+# Bad | das | A1 | Bäder | bathroom; bath
+Wo ist hier die Tür [zu dat das]? = Where's the door to the bathroom here?
+Ich putze heute [akk das]. = I'm cleaning the bathroom today.
+Die Wohnung hat [akk ein] mit Fenster. = The flat has a bathroom with a window.
+# Licht | das | A1 | Lichter~Lichte | light
+Mach bitte [akk das] aus. = Turn off the light, please.
+Bei [dat dieses] kann ich nicht lesen. = I can't read in this light.
+Dort hinten sehe ich [akk ein]. = I can see a light back there.
+# Müll | der | A2 | - | rubbish
+Bringst du bitte [akk der] raus? = Could you take the rubbish out, please?
+Das alte Brot gehört in [akk der]. = The old bread belongs in the rubbish.
+Was macht die Stadt mit [dat der]? = What does the city do with the rubbish?
+
+== Kleidung
+# Hemd | das | A1 | Hemden | shirt
+Er bügelt [akk das] für morgen. = He's ironing the shirt for tomorrow.
+Zu [dat dieses] passt die rote Krawatte. = The red tie goes with this shirt.
+Für das Gespräch ziehe ich [akk ein] an. = I'm putting on a shirt for the interview.
+# Kleid | das | A1 | Kleider | dress
+Zur Hochzeit trägt sie [akk ein] aus Seide. = She's wearing a silk dress to the wedding.
+In [dat dieses] siehst du toll aus. = You look great in this dress.
+Kann ich [akk das] umtauschen? = Can I exchange the dress?
+# Rock | der | A1 | Röcke | skirt
+Im Büro trägt sie meistens [akk ein]. = She usually wears a skirt at the office.
+Zu [dat dieser] brauche ich andere Schuhe. = I need different shoes with this skirt.
+Haben Sie [akk der] auch in Größe 40? = Do you have the skirt in size 40 too?
+# Schuh | der | A1 | Schuhe | shoe
+Ich habe [akk ein] im Bus verloren. = I lost a shoe on the bus.
+In [dat mein] ist ein Stein. = There's a stone in my shoe.
+Der Hund hat [akk der] kaputt gemacht. = The dog has ruined the shoe.
+# Mantel | der | A1 | Mäntel | coat
+Zieh [akk der] an, draußen schneit es. = Put on the coat, it's snowing outside.
+In [dat dieser] ist mir zu warm. = I'm too warm in this coat.
+Für den Winter braucht er [akk ein]. = He needs a coat for the winter.
+# Pullover | der | A1 | Pullover~Pullovers | jumper
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Mir ist kalt, ich hole [akk ein]. = I'm cold, I'll get a jumper.
+Auf [dat dein] ist ein Fleck. = There's a stain on your jumper.
+Oma strickt [akk der] für das Baby. = Grandma is knitting the jumper for the baby.
+# Knopf | der | B1 | Knöpfe | button
+Kannst du mir [akk ein] annähen? = Can you sew a button on for me?
+Drück auf [akk der] links! = Press the button on the left!
+Mit [dat dieser] startet man die Maschine. = You start the machine with this button.
+# Schal | der | A2 | Schals~Schale | scarf
+Bei dem Wind brauchst du [akk ein]. = You need a scarf in this wind.
+Mit [dat dieser] bleibt der Hals warm. = This scarf keeps your neck warm.
+Ich habe [akk mein] im Café vergessen. = I left my scarf in the café.
+# Gürtel | der | A2 | Gürtel | belt
+Ohne [akk ein] rutscht die Hose. = Without a belt the trousers slip down.
+In [dat dieser] sind zu wenig Löcher. = There aren't enough holes in this belt.
+Mach [akk der] enger. = Tighten the belt.
+
+== Körper
+# Kopf | der | A1 | Köpfe | head
+Er schüttelt [akk der]. = He shakes his head.
+Auf [dat der] trägt sie eine Mütze. = She's wearing a woolly hat on her head.
+Pass auf [akk dein] auf, die Tür ist niedrig! = Mind your head, the door is low!
+# Hand | die | A1 | Hände | hand
+Gib mir [akk die]! = Give me your hand!
+Was hast du in [dat die]? = What have you got in your hand?
+Sie hält [akk eine] vor den Mund. = She's holding a hand over her mouth.
+# Fuß | der | A1 | Füße~Fuß | foot
+Mir ist jemand auf [akk der] getreten. = Someone stepped on my foot.
+Er hat sich [an dat der] verletzt. = He has injured his foot.
+Beim Fußball hat sie sich [akk ein] gebrochen. = She broke a foot playing football.
+# Bein | das | A1 | Beine | leg
+Er hat sich [akk das] gebrochen. = He's broken his leg.
+Sie steht auf [dat ein]. = She's standing on one leg.
+Nach der Operation darf ich [akk das] nicht bewegen. = I'm not allowed to move my leg after the operation.
+# Arm | der | A1 | Arme | arm
+Sie nimmt das Baby auf [akk der]. = She picks the baby up in her arms.
+Er trägt eine Uhr [an dat der]. = He's wearing a watch on his arm.
+Heb bitte [akk ein] hoch. = Please raise one arm.
+
+# Ohr | das | A1 | Ohren | ear
+Mir tut etwas [in dat das] weh. = Something hurts in my ear.
+Er hört nur noch auf [dat ein]. = He can only hear in one ear.
+Sag es mir leise [in akk das]. = Say it quietly in my ear.
+# Haar | das | A2 | Haare | hair
+In der Suppe habe ich [akk ein] gefunden! = I found a hair in the soup!
+Die Polizei hat den Täter mit [dat ein] überführt. = The police convicted the culprit with a single hair.
+Wegen dieser Farbe trägt sie [akk ihr] jetzt kurz. = Because of this colour she now wears her hair short.
+# Mund | der | A1 | Münder~Munde~Münde | mouth
+Mach bitte [akk der] weit auf. = Open your mouth wide, please.
+Das Kind steckt alles in [akk der]. = The child puts everything in its mouth.
+Was hast du da [in dat der]? = What have you got there in your mouth?
+# Zahn | der | A1 | Zähne | tooth
+Der Arzt muss [akk der] ziehen. = The dentist has to pull the tooth.
+Mit [dat dieser] habe ich ständig Probleme. = I constantly have problems with this tooth.
+Unser Baby bekommt [akk ein]. = Our baby is getting a tooth.
+# Bauch | der | A1 | Bäuche | stomach
+Ich schlafe immer auf [dat der]. = I always sleep on my stomach.
+Der Hund legt sich auf [akk der]. = The dog lies down on its stomach.
+Nach dem Essen habe ich [akk ein] wie ein Ballon. = After the meal I have a belly like a balloon.
+# Herz | das | A2 | Herzen | heart
+! Achtung, Dativ: dem Herz**en**.
+Er hat ihr [akk das] gebrochen. = He broke her heart.
+Sie hat etwas [an dat das/Herzen]. = She has something wrong with her heart.
+Mein Opa hat [akk ein] aus Gold. = My grandpa has a heart of gold.
+# Rücken | der | A1 | Rücken | back
+Kannst du mir [akk der] massieren? = Can you massage my back?
+Ich habe Schmerzen [in dat der]. = I have pain in my back.
+Dreh dich bitte auf [akk der]. = Turn onto your back, please.
+# Hals | der | A1 | Hälse | neck; throat
+Er wickelt den Schal um [akk der]. = He wraps the scarf around his neck.
+Ich habe etwas [in dat der]. = I have something in my throat.
+Die Giraffe hat [akk ein] von zwei Metern. = The giraffe has a neck two metres long.
+# Finger | der | A1 | Finger | finger
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Ich habe mir in [akk der] geschnitten. = I've cut my finger.
+Sie trägt den Ring an [dat dieser]. = She wears the ring on this finger.
+Nimm [akk der] aus der Nase! = Take your finger out of your nose!
+# Haut | die | A2 | - | skin
+Die Creme ist gut für [akk die]. = The cream is good for your skin.
+Auf [dat die] habe ich rote Punkte. = I have red spots on my skin.
+Das Baby hat [akk eine] wie Seide. = The baby has skin like silk.
+# Knie | das | A2 | Knie | knee
+! Hier ist **-ie** keine Endung, sondern Teil eines kurzen Wortes.
+Beim Laufen tut mir etwas [in dat das] weh. = Something hurts in my knee when I run.
+Das Kind ist auf [akk das] gefallen. = The child fell on its knee.
+Der Arzt untersucht [akk das]. = The doctor is examining the knee.
+
+== Stadt und Verkehr
+# Stadt | die | A1 | Städte | city; town
+Am Samstag fahren wir in [akk die]. = We're going into town on Saturday.
+In [dat diese] kenne ich niemanden. = I don't know anyone in this town.
+Venedig ist auf Wasser gebaut, so [akk eine] gibt es nur einmal. = Venice is built on water; there's only one city like that.
+# Dorf | das | A1 | Dörfer | village
+Meine Großeltern leben in [dat ein]. = My grandparents live in a village.
+Durch [akk dieses] fährt nur ein Bus am Tag. = Only one bus a day goes through this village.
+Nach dem Studium zog er zurück [in akk das]. = After university he moved back to the village.
+# Land | das | A1 | Länder~Lande | country
+In [dat dieses] war ich noch nie. = I've never been to this country.
+Die Familie musste [akk das] verlassen. = The family had to leave the country.
+Er träumt von [dat ein] ohne Krieg. = He dreams of a country without war.
+# Bus | der | A1 | Busse | bus
+Beeil dich, sonst verpassen wir [akk der]! = Hurry up or we'll miss the bus!
+Ich fahre mit [dat der] zur Arbeit. = I go to work by bus.
+Die Schule hat für den Ausflug [akk ein] gemietet. = The school has hired a bus for the trip.
+# Zug | der | A1 | Züge | train
+Ich nehme [akk der] um acht. = I'm taking the train at eight.
+Wir fahren lieber mit [dat der]. = We prefer to go by train.
+Am Sonntag gibt es nur [akk ein] nach Ulm. = On Sundays there's only one train to Ulm.
+# Auto | das | A1 | Autos | car
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Sie wäscht [akk ihr] jeden Samstag. = She washes her car every Saturday.
+Mit [dat das] brauchst du zwei Stunden. = It takes you two hours by car.
+Wir brauchen in der Stadt [akk kein]. = We don't need a car in the city.
+# Rad | das | A2 | Räder | wheel; bike
+Bei gutem Wetter fahre ich mit [dat das]. = In good weather I go by bike.
+Er hat sich [akk ein] mit Motor gekauft. = He's bought himself a bike with a motor.
+Stell [akk dein] in den Keller. = Put your bike in the cellar.
+# Weg | der | A1 | Wege | way; path
+Kennen Sie [akk der] zum Bahnhof? = Do you know the way to the station?
+Auf [dat der] nach Hause kaufe ich noch Milch. = I'll buy some milk on the way home.
+Wir müssen [akk ein] durch den Wald finden. = We have to find a path through the forest.
+# Platz | der | A1 | Plätze | seat; square
+Entschuldigung, Sie sitzen auf [dat mein]. = Excuse me, you're sitting in my seat.
+Halten Sie mir bitte [akk der] frei? = Could you keep the seat free for me, please?
+Im Kurs haben wir noch [akk ein] für dich. = We still have a place for you on the course.
+# Park | der | A1 | Parks~Parke~Pärke | park
+Mittags gehe ich gern in [akk der]. = I like going to the park at lunchtime.
+Die Bank steht mitten [in dat der]. = The bench is right in the middle of the park.
+Neben der Schule bauen sie [akk ein]. = They're building a park next to the school.
+# Ampel | die | A2 | Ampeln | traffic lights
+Biegen Sie an [dat die] links ab. = Turn left at the traffic lights.
+Er hat [akk die] nicht gesehen. = He didn't see the traffic lights.
+An der Kreuzung brauchen wir [akk eine]. = We need traffic lights at the crossing.
+# Markt | der | A1 | Märkte | market
+Samstags kaufe ich auf [dat der] ein. = On Saturdays I shop at the market.
+Wir gehen über [akk der] zur Kirche. = We walk across the market to the church.
+Hier gibt es jeden Mittwoch [akk ein]. = There's a market here every Wednesday.
+# Schiff | das | A2 | Schiffe | ship
+Wir fahren mit [dat das] nach Helgoland. = We're going to Helgoland by ship.
+Am Horizont sieht man [akk ein]. = You can see a ship on the horizon.
+Die Touristen steigen auf [akk das]. = The tourists are boarding the ship.
+# Hotel | das | A1 | Hotels | hotel
+Wir haben [akk ein] am Strand gebucht. = We've booked a hotel by the beach.
+In [dat dieses] gibt es kein Frühstück. = There's no breakfast in this hotel.
+Ich bringe die Koffer schon mal [in akk das]. = I'll take the suitcases to the hotel.
+# Restaurant | das | A1 | Restaurants | restaurant
+Kennst du hier [akk ein] mit Terrasse? = Do you know a restaurant with a terrace here?
+Neben [dat das] ist eine Bar. = There's a bar next to the restaurant.
+Sie hat [akk das] von ihrem Vater übernommen. = She took over the restaurant from her father.
+# Kino | das | A1 | Kinos | cinema
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Heute Abend gehen wir [in akk das]. = We're going to the cinema tonight.
+Vor [dat das] steht eine lange Schlange. = There's a long queue in front of the cinema.
+Unser Dorf hat [akk ein] mit nur 50 Plätzen. = Our village has a cinema with only 50 seats.
+# Büro | das | A1 | Büros | office
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Freitags bin ich nicht [in dat das]. = I'm not in the office on Fridays.
+Sie teilt sich [akk ein] mit zwei Kollegen. = She shares an office with two colleagues.
+Kommen Sie bitte in [akk mein]. = Please come into my office.
+# Ort | der | A2 | Orte~Örter | place
+An [dat dieser] fühle ich mich wohl. = I feel good in this place.
+Wir suchen [akk ein] für das Fest. = We're looking for a place for the party.
+Der Täter kommt oft an [akk der] der Tat zurück. = The culprit often returns to the scene of the crime.
+# Stau | der | B1 | Staus~Staue | traffic jam
+Wir stehen seit einer Stunde [in dat der]. = We've been stuck in the traffic jam for an hour.
+Auf der A3 gibt es [akk ein] von zehn Kilometern. = There's a ten-kilometre traffic jam on the A3.
+Um [akk der] zu vermeiden, fahren wir nachts. = We're driving at night to avoid the traffic jam.
+# Koffer | der | A1 | Koffer | suitcase
+! Dinge auf **-er** sind meistens maskulin, aber nicht immer: das Zimmer, die Butter.
+Hast du [akk der] schon gepackt? = Have you packed the suitcase yet?
+In [dat mein] ist noch Platz. = There's still room in my suitcase.
+Für drei Tage brauchst du [akk kein]. = You don't need a suitcase for three days.
+# Hof | der | A2 | Höfe | yard
+Die Kinder spielen unten [in dat der]. = The children are playing down in the yard.
+Das Fenster geht auf [akk der]. = The window looks out onto the yard.
+Meine Tante hat [akk ein] mit vielen Kühen. = My aunt has a farm with a lot of cows.
+
+== Natur und Tiere
+# Baum | der | A1 | Bäume | tree
+Unter [dat der] ist Schatten. = There's shade under the tree.
+Wir pflanzen [akk ein] im Garten. = We're planting a tree in the garden.
+Die Katze klettert auf [akk der]. = The cat is climbing up the tree.
+# Wald | der | A1 | Wälder | forest
+Am Sonntag wandern wir durch [akk der]. = On Sunday we're hiking through the forest.
+Pilze findet man [in dat der]. = You find mushrooms in the forest.
+Hinter dem Dorf gibt es [akk ein]. = There's a forest behind the village.
+# Berg | der | A1 | Berge | mountain
+Wir steigen morgen auf [akk der]. = We're climbing the mountain tomorrow.
+Oben auf [dat der] liegt noch Schnee. = There's still snow on top of the mountain.
+Vom Hotel aus sieht man [akk ein]. = You can see a mountain from the hotel.
+# Fluss | der | A2 | Flüsse | river
+In [dat dieser] darf man nicht baden. = You're not allowed to swim in this river.
+Die Brücke führt über [akk der]. = The bridge crosses the river.
+Viele große Städte liegen an [dat ein]. = Many big cities are on a river.
+# Meer | das | A1 | Meere | sea
+Im Sommer fahren wir [an akk das]. = We go to the seaside in summer.
+Von hier kann man [akk das] sehen. = You can see the sea from here.
+Sie wohnt in einem Haus [an dat das]. = She lives in a house by the sea.
+# Strand | der | A1 | Strände | beach
+Wir liegen den ganzen Tag [an dat der]. = We lie on the beach all day.
+Gehen wir an [akk der]? = Shall we go to the beach?
+Das Hotel hat [akk ein] nur für Gäste. = The hotel has a beach just for guests.
+# Himmel | der | A2 | - | sky
+Heute sieht man Sterne [an dat der]. = You can see stars in the sky today.
+Schau mal in [akk der], ein Regenbogen! = Look up at the sky, a rainbow!
+Der Maler malt [akk der] immer rot. = The painter always paints the sky red.
+# Stern | der | A2 | Sterne | star
+Siehst du [akk der] neben dem Mond? = Can you see the star next to the moon?
+Auf [dat dieser] gibt es kein Leben. = There's no life on this star.
+Das Hotel hat nur [akk ein]. = The hotel only has one star.
+# Mond | der | A2 | Monde | moon
+Heute kann man [akk der] gut sehen. = You can see the moon well today.
+1969 war der erste Mensch auf [dat der]. = In 1969 the first human was on the moon.
+Die Rakete fliegt [zu dat der]. = The rocket is flying to the moon.
+# Luft | die | A2 | - | air
+Ich gehe kurz raus an [akk die]. = I'm popping out for some air.
+In [dat die] liegt ein Geruch von Rauch. = There's a smell of smoke in the air.
+Der Ball fliegt hoch in [akk die]. = The ball flies high into the air.
+# Feuer | das | A2 | Feuer | fire
+! Nomen auf **-er** sind meistens maskulin, **das Feuer** ist eine Ausnahme, genauso wie das Wasser.
+Am Strand machen wir [akk ein]. = We're making a fire on the beach.
+Setz dich doch [an akk das]! = Do sit down by the fire!
+Alle Tiere haben Angst vor [dat das]. = All animals are afraid of the fire.
+# Tier | das | A1 | Tiere | animal
+Mein Sohn wünscht sich [akk ein]. = My son wants a pet.
+Mit [dat dieses] muss man vorsichtig sein. = You have to be careful with this animal.
+Bitte [akk das] nicht füttern! = Please don't feed the animal!
+# Hund | der | A1 | Hunde | dog
+Ich gehe jeden Morgen mit [dat der] raus. = I take the dog out every morning.
+Unsere Nachbarn haben [akk ein]. = Our neighbours have a dog.
+Wer füttert [akk der] am Wochenende? = Who's feeding the dog at the weekend?
+# Vogel | der | A2 | Vögel | bird
+Von [dat dieser] habe ich ein Foto gemacht. = I took a photo of this bird.
+Hörst du [akk der] im Baum? = Can you hear the bird in the tree?
+Er hat [akk ein] mit nur einem Bein gerettet. = He rescued a bird with only one leg.
+# Pferd | das | A2 | Pferde | horse
+Sie reitet auf [dat ein] durch den Wald. = She's riding through the forest on a horse.
+Gib [dat das] einen Apfel. = Give the horse an apple.
+Mein Opa hatte früher [akk ein]. = My grandpa used to have a horse.
+# Schwein | das | A2 | Schweine | pig
+Der Bauer verkauft [akk ein]. = The farmer is selling a pig.
+Das Fleisch ist von [dat ein]. = The meat is from a pig.
+Auf dem Bild sieht man [akk ein] im Schlamm. = In the picture you can see a pig in the mud.
+# Kuh | die | A2 | Kühe | cow
+Auf der Wiese sehe ich nur [akk eine]. = I can see only one cow in the meadow.
+Die Milch kommt von [dat die]. = Milk comes from the cow.
+Der Bauer melkt [akk die]. = The farmer is milking the cow.
+# Maus | die | A2 | Mäuse | mouse
+In der Küche habe ich [akk eine] gesehen! = I saw a mouse in the kitchen!
+Die Katze spielt mit [dat die]. = The cat is playing with the mouse.
+Am Laptop benutze ich lieber [akk eine]. = I prefer to use a mouse with my laptop.
+# Insel | die | A2 | Inseln | island
+Wir machen auf [dat eine] Urlaub. = We're spending our holiday on an island.
+Die Fähre fährt zweimal am Tag auf [akk die]. = The ferry goes to the island twice a day.
+Der Millionär hat sich [akk eine] gekauft. = The millionaire has bought himself an island.
+# Stein | der | A2 | Steine | stone
+Sie wirft [akk ein] ins Wasser. = She throws a stone into the water.
+Unter [dat dieser] sitzt ein Käfer. = There's a beetle under this stone.
+Er ist über [akk ein] gestolpert. = He tripped over a stone.
+# Holz | das | A2 | Hölzer | wood
+Wir brauchen [akk das] für den Ofen. = We need the wood for the stove.
+Aus [dat dieses] baue ich einen Tisch. = I'm building a table from this wood.
+Sägst du [akk das] in kleine Stücke? = Will you saw the wood into small pieces?
+# Blatt | das | A2 | Blätter~Blatt | leaf; sheet
+Schreiben Sie den Namen auf [akk ein] Papier. = Write the name on a sheet of paper.
+Auf [dat dieses] sitzt eine Raupe. = There's a caterpillar on this leaf.
+Hast du [akk ein] für mich? Ich will etwas notieren. = Do you have a sheet of paper for me? I want to write something down.
+
+== Zeit
+# Jahr | das | A1 | Jahre | year
+Er war [akk ein] in Australien. = He was in Australia for a year.
+In [dat dieses] ziehen wir um. = We're moving this year.
+Der Kurs dauert über [akk ein]. = The course lasts more than a year.
+# Nacht | die | A1 | Nächte | night
+! Merke: der Morgen, der Mittag, der Abend, aber **die** Nacht.
+Wir bleiben nur [akk eine] in Prag. = We're only staying one night in Prague.
+In [dat diese] habe ich kaum geschlafen. = I hardly slept that night.
+Sie hat [akk die] im Zug verbracht. = She spent the night on the train.
+# Uhr | die | A1 | Uhren | clock; watch
+Zum Geburtstag bekommt er [akk eine]. = He's getting a watch for his birthday.
+Schau mal auf [akk die]! = Look at the clock!
+An [dat diese] fehlt ein Zeiger. = One of the hands is missing on this clock.
+# Zeit | die | A1 | Zeiten | time
+Für Hobbys habe ich nicht [akk die]. = I don't have the time for hobbies.
+In [dat diese] haben wir uns oft gestritten. = We often argued during that time.
+Wir hatten [akk eine] ohne Kontakt. = We had a time without contact.
+
+== Lernen und Medien
+# Buch | das | A1 | Bücher | book
+Ich lese gerade [akk ein] über China. = I'm reading a book about China at the moment.
+In [dat dieses] geht es um Liebe. = This book is about love.
+Kannst du mir [akk das] leihen? = Can you lend me the book?
+# Heft | das | A1 | Hefte | exercise book
+Schreib die Wörter in [akk dein]. = Write the words in your exercise book.
+In [dat dieses] ist kein Platz mehr. = There's no more space in this exercise book.
+Für den Deutschkurs brauche ich [akk ein]. = I need an exercise book for the German course.
+# Stift | der | A1 | Stifte | pen
+Hast du [akk ein] für mich? = Do you have a pen for me?
+Mit [dat dieser] kann ich nicht schreiben. = I can't write with this pen.
+Gib mir bitte [akk der] da. = Pass me that pen, please.
+# Wort | das | A1 | Wörter~Worte | word
+Ich verstehe [akk das] nicht. = I don't understand the word.
+Mit [dat ein] kann man viel sagen. = You can say a lot with one word.
+Kennst du [akk ein] mit fünf Vokalen? = Do you know a word with five vowels?
+# Satz | der | A1 | Sätze | sentence
+Lesen Sie bitte [akk der] laut. = Please read the sentence aloud.
+In [dat dieser] steht das Verb am Ende. = In this sentence the verb is at the end.
+Bilden Sie [akk ein] mit „weil“. = Make a sentence with "weil".
+# Text | der | A1 | Texte | text
+Ich muss [akk ein] auf Deutsch schreiben. = I have to write a text in German.
+Die Antwort steht [in dat der]. = The answer is in the text.
+Übersetzt du mir [akk der]? = Will you translate the text for me?
+# Brief | der | A1 | Briefe | letter
+Sie hat mir [akk ein] geschickt. = She sent me a letter.
+In [dat dieser] steht nichts Neues. = There's nothing new in this letter.
+Bring [akk der] bitte zur Post. = Please take the letter to the post office.
+# Papier | das | A2 | Papiere | paper
+Auf [dat dieses] kann man gut malen. = This paper is good for painting on.
+Leg [akk das] in den Drucker. = Put the paper in the printer.
+Wickel das Glas in [akk dieses]. = Wrap the glass in this paper.
+# Handy | das | A1 | Handys | mobile phone
+Ich habe [akk mein] zu Hause vergessen. = I left my mobile at home.
+Mit [dat dieses] macht man tolle Fotos. = You can take great photos with this phone.
+Mach bitte [akk das] leise. = Please put your phone on silent.
+# Radio | das | A1 | Radios | radio
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Beim Kochen höre ich Musik [in dat das]. = I listen to music on the radio while cooking.
+Mach doch mal [akk das] an! = Turn on the radio, will you!
+Sein erstes Geld gab er für [akk ein] aus. = He spent his first money on a radio.
+# Foto | das | A1 | Fotos | photo
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Können Sie [akk ein] von uns machen? = Could you take a photo of us?
+Auf [dat dieses] war ich fünf. = I was five in this photo.
+Schickst du mir [akk das]? = Will you send me the photo?
+# Film | der | A1 | Filme | film
+Wir haben [akk ein] mit Romy Schneider gesehen. = We watched a film with Romy Schneider.
+In [dat dieser] passiert nicht viel. = Not much happens in this film.
+Wie fandest du [akk der]? = How did you like the film?
+# Spiel | das | A1 | Spiele | game; match
+Hast du [akk das] gestern gesehen? = Did you see the match yesterday?
+Nach [dat das] gehen die Fans in die Kneipe. = After the match the fans go to the pub.
+Die Kinder haben sich [akk ein] ausgedacht. = The children have made up a game.
+# Sport | der | A1 | - | sport
+Für [akk der] habe ich keine Zeit. = I have no time for sport.
+In [dat dieser] verdient man wenig. = There's little money to be earned in this sport.
+Nach [dat der] dusche ich immer. = I always shower after doing sport.
+# Projekt | das | A2 | Projekte | project
+Wir starten im Mai [akk ein] mit einer Schule. = We're starting a project with a school in May.
+An [dat dieses] arbeiten zehn Leute. = Ten people are working on this project.
+Die Chefin hat [akk das] gestoppt. = The boss has stopped the project.
+# Problem | das | A1 | Probleme | problem
+! Griechische Fremdwörter auf **-ma**, **-em** und **-gramm** sind neutral: das Thema, das Problem, das Programm.
+Wir haben [akk ein] mit der Heizung. = We have a problem with the heating.
+Mit [dat dieses] bist du nicht allein. = You're not alone with this problem.
+Wie hast du [akk das] gelöst? = How did you solve the problem?
+# Test | der | A1 | Tests~Teste | test
+Morgen schreiben wir [akk ein]. = We're having a test tomorrow.
+In [dat dieser] hatte ich keinen Fehler. = I had no mistakes in this test.
+Ich muss [akk der] wiederholen. = I have to repeat the test.
+# Kurs | der | A1 | Kurse | course
+Ich mache abends [akk ein] in Spanisch. = I'm doing an evening course in Spanish.
+In [dat dieser] sind nur acht Leute. = There are only eight people in this course.
+Wann beginnt der Test für [akk der]? = When does the test for the course start?
+# Thema | das | A2 | Themen~Themata | topic
+! Griechische Fremdwörter auf **-ma**, **-em** und **-gramm** sind neutral: das Thema, das Problem, das Programm.
+Über [akk dieses] spreche ich nicht gern. = I don't like talking about this topic.
+Zu [dat dieses] gibt es viele Bücher. = There are lots of books on this topic.
+Für die Präsentation suche ich noch [akk ein]. = I'm still looking for a topic for the presentation.
+# Programm | das | A2 | Programme | programme
+! Griechische Fremdwörter auf **-ma**, **-em** und **-gramm** sind neutral: das Thema, das Problem, das Programm.
+In [dat dieses] laufen nur alte Filme. = Only old films are shown on this channel.
+Hast du [akk das] für das Festival? = Do you have the programme for the festival?
+Für die Gäste haben wir [akk ein] vorbereitet. = We've prepared a programme for the guests.
+
+== Arbeit und Geld
+# Beruf | der | A1 | Berufe | profession
+In [dat dieser] verdient man gut. = You earn good money in this profession.
+Mein Sohn lernt [akk ein] mit Zukunft. = My son is learning a profession with a future.
+Sie liebt [akk ihr]. = She loves her profession.
+# Geld | das | A1 | - | money
+Gib mir [akk das] morgen zurück. = Give me the money back tomorrow.
+Was machst du mit [dat das]? = What are you going to do with the money?
+Für [akk dieses] habe ich hart gearbeitet. = I worked hard for this money.
+# Konto | das | A2 | Konten~Kontos~Konti | account
+! Fremdwörter auf **-o** sind meistens neutral: das Auto, das Kino, das Büro, das Konto.
+Ich möchte [akk ein] eröffnen. = I'd like to open an account.
+Auf [dat mein] sind nur noch zehn Euro. = There are only ten euros left in my account.
+Bitte überweisen Sie die Miete auf [akk dieses]. = Please transfer the rent to this account.
+# Preis | der | A1 | Preise | price; prize
+Für [akk dieser] bekommst du kein Auto. = You won't get a car for this price.
+Mit [dat der] bin ich einverstanden. = I agree with the price.
+Der Film hat in Cannes [akk ein] gewonnen. = The film won a prize in Cannes.
+# Firma | die | A1 | Firmen | company
+Er arbeitet bei [dat eine] in Stuttgart. = He works for a company in Stuttgart.
+Ihre Mutter hat [akk die] vor 30 Jahren gegründet. = Her mother founded the company 30 years ago.
+In [dat diese] duzen sich alle. = Everyone is on first-name terms in this company.
+# Plan | der | A2 | Pläne | plan
+Hast du [akk ein] für das Wochenende? = Do you have a plan for the weekend?
+Nach [dat dieser] sind wir im Juni fertig. = According to this plan we'll be finished in June.
+Wir müssen [akk der] ändern. = We have to change the plan.
+# Post | die | A1 | - | post office; mail
+Der Brief ist mit [dat die] gekommen. = The letter came by post.
+Hast du heute schon [akk die] geholt? = Have you fetched the mail yet today?
+Neben [dat die] ist ein Geldautomat. = There's a cash machine next to the post office.
+# Internet | das | A1 | - | internet
+Das habe ich [in dat das] gelesen. = I read that on the internet.
+Stell die Fotos bitte nicht [in akk das]! = Please don't put the photos on the internet!
+Ohne [akk das] kann ich nicht arbeiten. = I can't work without the internet.
+
+== Leben und Gesellschaft
+# Glück | das | A2 | - | luck; happiness
+Ich kann [akk mein] kaum glauben. = I can hardly believe my luck.
+Viele suchen [akk das] in der Liebe. = Many people look for happiness in love.
+Er redet ständig [von dat das] der anderen. = He's always talking about other people's happiness.
+# Grund | der | A2 | Gründe | reason
+Hast du [akk ein] für deine Verspätung? = Do you have a reason for being late?
+Aus [dat dieser] bleibe ich zu Hause. = For this reason I'm staying at home.
+Den Freunden hat sie [akk der] nie gesagt. = She never told her friends the reason.
+# Spaß | der | A1 | Späße | fun; joke
+Das war nicht ernst, ich habe nur [akk ein] gemacht. = That wasn't serious, I was only joking.
+Aus [dat ein] wurde plötzlich Ernst. = What started as a joke suddenly turned serious.
+Der Regen hat uns [akk der] verdorben. = The rain spoiled our fun.
+# Angst | die | A2 | Ängste | fear
+Mit der Zeit verlor sie [akk die] vor Hunden. = Over time she lost her fear of dogs.
+Aus [dat diese] heraus trifft man falsche Entscheidungen. = You make bad decisions out of this fear.
+Du musst [akk deine] überwinden. = You have to overcome your fear.
+# Kraft | die | B1 | Kräfte | strength
+Nach der Krankheit hat er noch nicht [akk die] für lange Wege. = After his illness he doesn't have the strength for long walks yet.
+Mit [dat diese] hebt sie 100 Kilo. = With this strength she can lift 100 kilos.
+Woher nimmst du [akk die] dafür? = Where do you get the strength for that?
+# Krieg | der | B1 | Kriege | war
+Mein Opa hat [akk der] als Kind erlebt. = My grandpa lived through the war as a child.
+Nach [dat der] war die Stadt zerstört. = The city was destroyed after the war.
+Niemand hier will [akk ein]. = Nobody here wants a war.
+# Recht | das | B1 | Rechte | right; law
+Sie haben [akk das] auf eine Pause. = You have the right to a break.
+Mit [dat dieses] muss man vorsichtig umgehen. = This right has to be handled with care.
+Jedes Kind hat [akk ein] auf Bildung. = Every child has a right to education.
+# Gesetz | das | B1 | Gesetze | law
+Die Regierung plant [akk ein] gegen Plastikmüll. = The government is planning a law against plastic waste.
+Nach [dat dieses] ist das verboten. = That's forbidden under this law.
+Wer [akk das] bricht, zahlt eine Strafe. = Anyone who breaks the law pays a fine.
+# Ziel | das | A2 | Ziele | goal; destination
+In zwei Stunden sind wir [an dat das]. = We'll be at our destination in two hours.
+Setz dir für jeden Tag [akk ein]. = Set yourself a goal for each day.
+Er hat [akk sein] erreicht. = He has achieved his goal.
+# Traum | der | A2 | Träume | dream
+Heute Nacht hatte ich [akk ein]. = I had a dream last night.
+In [dat dieser] konnte ich fliegen. = In this dream I could fly.
+Mit dem Haus am See haben sie sich [akk ihr] erfüllt. = With the house by the lake they've made their dream come true.
+# Mut | der | B1 | - | courage
+Sie hat [akk der], Nein zu sagen. = She has the courage to say no.
+Für [akk dein] bewundere ich dich. = I admire you for your courage.
+Mit [dat der] kommt auch der Erfolg. = With courage comes success.
+# Stress | der | A2 | - | stress
+Wegen der Prüfung kommt sie mit [dat der] nicht klar. = She can't cope with the stress because of the exam.
+Mit Yoga baue ich [akk der] ab. = I reduce my stress with yoga.
+Ohne [akk der] im Büro würde ich besser schlafen. = I'd sleep better without the stress at the office.
+# Idee | die | A1 | Ideen | idea
+! Hier passt die Regel für **-e**: meistens feminin. Aber bei -ee gibt es viele Ausnahmen: der Tee, der Kaffee, der Schnee.
+Ich habe [akk eine]! = I've got an idea!
+Von [dat diese] halte ich nichts. = I don't think much of this idea.
+Wer hatte [akk die] mit dem Picknick? = Who had the idea of the picnic?
+# Welt | die | A2 | Welten | world
+Sie möchte einmal um [akk die] reisen. = She'd like to travel around the world one day.
+Nirgends auf [dat die] schmeckt Eis so gut wie hier. = Nowhere in the world does ice cream taste as good as here.
+Kinder leben in [dat eine] voller Wunder. = Children live in a world full of wonders.
+# Volk | das | B2 | Völker | people
+Der König spricht zu [dat sein]. = The king is speaking to his people.
+Die Politiker haben [akk das] nicht gefragt. = The politicians didn't ask the people.
+Das Gesetz schützt [akk ein] im Regenwald. = The law protects a people in the rainforest.
+# Kunst | die | B1 | Künste | art
+Er interessiert sich sehr für [akk die]. = He's very interested in art.
+Von [dat die] allein kann kaum jemand leben. = Hardly anyone can live from art alone.
+Aus dem Kochen kann man [akk eine] machen. = You can make an art out of cooking.
+# Staat | der | B1 | Staaten | state
+Wir zahlen Steuern an [akk der]. = We pay taxes to the state.
+Die Familie bekommt Geld [von dat der]. = The family gets money from the state.
+Nach dem Krieg gründeten sie [akk ein]. = After the war they founded a state.
+# Zufall | der | B1 | Zufälle | coincidence
+Ich glaube nicht an [akk ein]. = I don't believe it was a coincidence.
+Durch [akk ein] haben wir uns wiedergetroffen. = We met again by chance.
+Das hängt nur [von dat der] ab. = That depends purely on chance.
+# Macht | die | B2 | Mächte | power
+Nach der Wahl verlor er [akk die]. = He lost power after the election.
+Die Partei ist seit zehn Jahren an [dat die]. = The party has been in power for ten years.
+Mit [dat diese] kann sie viel verändern. = With this power she can change a lot.
+# System | das | B1 | Systeme | system
+! Griechische Fremdwörter auf **-ma**, **-em** und **-gramm** sind neutral: das Thema, das Problem, das Programm.
+In [dat dieses] finde ich nie etwas. = I never find anything in this system.
+Die Firma führt [akk ein] für Urlaubsanträge ein. = The company is introducing a system for holiday requests.
+Ich verstehe [akk das] mit den Punkten nicht. = I don't understand the system with the points.
+# Vertrag | der | A2 | Verträge | contract
+Lies [akk der] genau, bevor du unterschreibst. = Read the contract carefully before signing.
+In [dat dieser] steht nichts über Urlaub. = There's nothing about holidays in this contract.
+Wir haben [akk ein] mit der Bank. = We have a contract with the bank.
+# Erfolg | der | B1 | Erfolge | success
+Mit [dat dieser] hat niemand gerechnet. = Nobody expected this success.
+Das Team feiert [akk der]. = The team is celebrating its success.
+Mit der Band hatte sie [akk ein] nach dem anderen. = She had one success after another with the band.
+# Antwort | die | A1 | Antworten | answer
+Ich warte noch auf [akk eine]. = I'm still waiting for an answer.
+Mit [dat diese] bin ich nicht zufrieden. = I'm not satisfied with this answer.
+Weißt du [akk die]? = Do you know the answer?
+# Arbeit | die | A1 | Arbeiten | work; job
+Nach [dat die] gehe ich zum Sport. = After work I go to the gym.
+Sie hat [akk eine] in Bremen gefunden. = She's found a job in Bremen.
+Er geht nicht gern [zu dat die]. = He doesn't like going to work.
