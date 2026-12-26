@@ -1,0 +1,281 @@
+// Relativsätze – Format: siehe README.md
+
+// ── Subjekt ──────────────────────────────────────────────────────────────────
+# subj-m | nom | A2
+{Der Nachbar}, [m Nachbar | | über uns wohnt], spielt jeden Abend Klavier. = The neighbour who lives above us plays the piano every evening.
+{Der Kollege}, [m Kollege | | mir immer hilft], hat heute frei. = The colleague who always helps me has the day off today.
+Wo ist {der Schlüssel}, [m Schlüssel | | gerade noch auf dem Tisch lag]? = Where is the key that was on the table just now?
+Ich suche {einen Laptop}, [m Laptop | | nicht so teuer ist]. = I'm looking for a laptop that isn't so expensive.
+
+# subj-f | nom | A2
+{Die Ärztin}, [f Ärztin | | mich gestern untersucht hat], war sehr nett. = The doctor who examined me yesterday was very nice.
+Ich habe {eine Schwester}, [f Schwester | | in Hamburg studiert]. = I have a sister who studies in Hamburg.
+{Die Bahn}, [f Bahn | | um acht ab_fährt], ist immer voll. = The train that leaves at eight is always full.
+Er sitzt neben {der Frau}, [f Frau | | so laut telefoniert]. = He's sitting next to the woman who is talking so loudly on the phone.
+
+# subj-n | nom | A2
+{Das Kind}, [n Kind | | dort so laut weint], hat sein Eis verloren. = The child who is crying so loudly over there has lost their ice cream.
+Wir suchen {ein Hotel}, [n Hotel | | nicht weit vom Strand liegt]. = We're looking for a hotel that isn't far from the beach.
+{Das Paket}, [n Paket | | heute angekommen ist], ist für dich. = The parcel that arrived today is for you.
+Kommst du mit {dem Fahrrad}, [n Fahrrad | | im Keller steht]? = Are you coming on the bike that is in the basement?
+
+# subj-p | nom | A2
+{Die Kinder}, [p Kinder | | im Hof spielen], wohnen alle in diesem Haus. = The children who are playing in the courtyard all live in this building.
+Ich mag {Leute}, [p Leute | | pünktlich sind]. = I like people who are punctual.
+{Die Äpfel}, [p Äpfel | | auf dem Tisch liegen], sind aus unserem Garten. = The apples that are on the table are from our garden.
+Wir haben {Freunde}, [p Freunde | | in Spanien leben]. = We have friends who live in Spain.
+
+# person-subj | nom | B1
+! Nach jemand, niemand und jeder steht das Relativpronomen im Maskulinum, nach alle im Plural.
+Ich suche {jemanden}, [m jemand | | sich mit Computern aus_kennt]. = I'm looking for someone who knows about computers.
+Es gibt {niemanden}, [m niemand | | so gut erklären kann wie du]. = There is no one who can explain things as well as you.
+- {Jeder}, [m jeder | | mitkommen möchte], muss sich bis Freitag anmelden. = Everyone who wants to come along has to sign up by Friday.
+- {Alle}, [p alle | | zu spät kommen], müssen draußen warten. = All those who come late have to wait outside.
+
+# bezug-subj | nom | B1
+! Das Bezugswort steht nicht immer direkt vor dem Komma. Frag: Wer oder was ist gemeint?
+Kennst du {den Hund} <unserer Nachbarin>, [m Hund | | jede Nacht bellt]? = Do you know our neighbour's dog, the one that barks every night?
+{Das Auto} <meines Bruders>, [n Auto | | nur wenig Benzin verbraucht], ist schon zwölf Jahre alt. = My brother's car, which uses very little petrol, is already twelve years old.
+{Die Tochter} <unseres Chefs>, [f Tochter | | erst fünf Jahre alt ist], kann schon lesen. = Our boss's daughter, who is only five years old, can already read.
+Ich habe {die Nachbarn} <in der Stadt> getroffen, [p Nachbarn | | letztes Jahr ausgezogen sind]. = In town I met the neighbours who moved out last year.
+Das ist <der Schreibtisch> {der Kollegin}, [f Kollegin | | heute krank ist]. = That's the desk of the colleague who is ill today.
+
+// ── Akkusativ ────────────────────────────────────────────────────────────────
+# akk-m | akk | A2
+{Der Film}, [m Film | sehen | wir gestern gesehen haben], war langweilig. = The film we saw yesterday was boring.
+Das ist {der Mantel}, [m Mantel | kaufen | ich mir gestern gekauft habe]. = This is the coat I bought myself yesterday.
+{Der Kuchen}, [m Kuchen | backen | mein Opa / am Sonntag gebacken hat], ist schon weg. = The cake my grandpa baked on Sunday is already gone.
+Ist das {der Mann}, [m Mann | kennenlernen | du im Urlaub kennengelernt hast]? = Is that the man you met on holiday?
+Hast du {den Stift} gesehen, [m Stift | suchen | ich die ganze Zeit suche]? = Have you seen the pen I've been looking for the whole time?
+
+# akk-f | akk | A2
+{Die Jacke}, [f Jacke | tragen | du heute trägst], steht dir gut. = The jacket you're wearing today suits you.
+{Die Wohnung}, [f Wohnung | mieten | wir gemietet haben], hat einen Balkon. = The flat we've rented has a balcony.
+Das ist {die Kollegin}, [f Kollegin | einladen | ich zum Essen eingeladen habe]. = This is the colleague I invited to dinner.
+Hast du {die Nachricht} gelesen, [f Nachricht | schicken | ich dir gestern geschickt habe]? = Have you read the message I sent you yesterday?
+
+# akk-n | akk | A2
+{Das Buch}, [n Buch | lesen | ich gerade lese], ist total spannend. = The book I'm reading at the moment is really exciting.
+Wo ist {das Fahrrad}, [n Fahrrad | leihen | ich dir geliehen habe]? = Where is the bike I lent you?
+{Das Restaurant}, [n Restaurant | empfehlen | du uns empfohlen hast], war leider geschlossen. = The restaurant you recommended to us was closed, unfortunately.
+Ich nehme {das Kleid}, [n Kleid | anprobieren | ich zuerst anprobiert habe]. = I'll take the dress I tried on first.
+
+# akk-p | akk | A2
+{Die Fotos}, [p Fotos | machen | wir im Urlaub gemacht haben], sind sehr schön geworden. = The photos we took on holiday turned out really nice.
+Das sind {die Schuhe}, [p Schuhe | anziehen | ich zur Hochzeit anziehen möchte]. = These are the shoes I'd like to wear to the wedding.
+{Die Blumen}, [p Blumen | mitbringen | du mitgebracht hast], duften herrlich. = The flowers you brought smell wonderful.
+{Die Gäste}, [p Gäste | abholen | ich morgen vom Bahnhof ab_hole], kommen aus Polen. = The guests I'm picking up from the station tomorrow come from Poland.
+Vergiss {die Bücher} nicht, [p Bücher | zurückbringen | wir heute zurückbringen müssen]. = Don't forget the books we have to return today.
+
+# bezug-akk | akk | B1
+! Das Bezugswort steht nicht immer direkt vor dem Komma. Frag: Wer oder was ist gemeint?
+{Der Brief} <von der Bank>, [m Brief | öffnen | ich gestern geöffnet habe], war nur Werbung. = The letter from the bank that I opened yesterday was just advertising.
+{Die Schokolade} <aus dem Kühlschrank>, [f Schokolade | essen | du gegessen hast], gehörte mir. = The chocolate from the fridge that you ate was mine.
+{Das Foto} <von meinem Opa>, [n Foto | machen | ich selbst gemacht habe], hängt jetzt im Flur. = The photo of my grandpa that I took myself is now hanging in the hall.
+Hast du {die Schlüssel} <fürs Büro> gefunden, [p Schlüssel | verlieren | du letzte Woche verloren hast]? = Have you found the keys to the office that you lost last week?
+
+// ── Dativ ────────────────────────────────────────────────────────────────────
+# dat-m | dat | B1
+{Der Kollege}, [m Kollege | helfen | ich gestern geholfen habe], hat mir Blumen geschenkt. = The colleague I helped yesterday gave me flowers.
+Das ist {der Mann}, [m Mann | gehören | das rote Auto / gehört]. = That's the man the red car belongs to.
+{Der Freund}, [m Freund | leihen | ich mein Fahrrad geliehen habe], meldet sich nicht mehr. = The friend I lent my bike to doesn't get in touch any more.
+Kennst du {den Gast}, [m Gast | schmecken | das Essen / nicht geschmeckt hat]? = Do you know the guest who didn't like the food?
+
+# dat-f | dat | B1
+{Die Frau}, [f Frau | danken | ich eben gedankt habe], hat meine Tasche gefunden. = The woman I just thanked found my bag.
+{Die Freundin}, [f Freundin | schreiben | ich jede Woche schreibe], lebt in Kanada. = The friend I write to every week lives in Canada.
+{Die Kundin}, [f Kundin | passen | der Mantel / nicht gepasst hat], war ziemlich enttäuscht. = The customer the coat didn't fit was rather disappointed.
+Das ist {die Nachbarin}, [f Nachbarin | gehören | die graue Katze / gehört]. = That's the neighbour the grey cat belongs to.
+
+# dat-n | dat | B1
+- {Das Mädchen}, [n Mädchen | helfen | ich bei den Hausaufgaben helfe], ist zehn Jahre alt. = The girl I help with her homework is ten years old.
+{Das Kind}, [n Kind | zuhören | alle / gespannt zugehört haben], hat ein Gedicht vorgelesen. = The child everyone listened to so intently read out a poem.
+- Das ist {das Team}, [n Team | fehlen | noch ein Torwart / fehlt]. = That's the team that still needs a goalkeeper.
+{Das Paar}, [n Paar | gratulieren | wir gestern gratuliert haben], ist seit fünfzig Jahren verheiratet. = The couple we congratulated yesterday has been married for fifty years.
+
+# dat-p | dat | B1
+{Die Leute}, [p Leute | gefallen | die Wohnung / gefallen hat], haben sofort unterschrieben. = The people who liked the flat signed immediately.
+Das sind {die Nachbarn}, [p Nachbarn | gehören | der große Garten / gehört]. = Those are the neighbours the big garden belongs to.
+{Die Touristen}, [p Touristen | erklären | ich den Weg erklärt habe], kamen aus Japan. = The tourists I explained the way to came from Japan.
+{Die Kunden}, [p Kunden | antworten | ich noch antworten muss], warten schon seit Montag. = The customers I still have to reply to have been waiting since Monday.
+
+// ── Präposition + Dativ ──────────────────────────────────────────────────────
+# praep-dat-m | praep-dat | B1
+{Der Kollege}, [m Kollege | mit | ich mir das Büro teile], telefoniert den ganzen Tag. = The colleague I share the office with is on the phone all day.
+{Der Zug}, [m Zug | in ?wo | wir sitzen], hat eine Stunde Verspätung. = The train we're sitting in is an hour late.
+Das ist {der Arzt}, [m Arzt | zu | ich immer gehe]. = That's the doctor I always go to.
+{Der Stuhl}, [m Stuhl | auf ?wo | du sitzt], ist kaputt. = The chair you're sitting on is broken.
+
+# praep-dat-f | praep-dat | B1
+{Die Frau}, [f Frau | neben ?wo | ich im Flugzeug saß], hat die ganze Zeit geschlafen. = The woman I sat next to on the plane slept the whole time.
+{Die Firma}, [f Firma | bei | sie arbeitet], sucht neue Leute. = The company she works for is looking for new people.
+{Die Freundin}, [f Freundin | mit | ich in den Urlaub fahre], spricht gut Spanisch. = The friend I'm going on holiday with speaks good Spanish.
+{Die Stadt}, [f Stadt | aus | er kommt], liegt am Meer. = The city he comes from is by the sea.
+
+# praep-dat-n | praep-dat | B1
+{Das Haus}, [n Haus | in ?wo | wir wohnen], ist über hundert Jahre alt. = The house we live in is over a hundred years old.
+Das ist {ein Thema}, [n Thema | mit | ich mich gerade beschäftige]. = That's a topic I'm working on at the moment.
+{Das Fest}, [n Fest | auf ?wo | wir uns kennengelernt haben], findet jedes Jahr statt. = The festival where we met takes place every year.
+{Das Mädchen}, [n Mädchen | von | ich dir erzählt habe], kommt morgen zu Besuch. = The girl I told you about is coming to visit tomorrow.
+
+# praep-dat-p | praep-dat | B1
+{Die Freunde}, [p Freunde | mit | wir am Samstag grillen], bringen Salat mit. = The friends we're having a barbecue with on Saturday are bringing salad.
+{Die Leute}, [p Leute | von | ich die Wohnung gekauft habe], ziehen nach Österreich. = The people I bought the flat from are moving to Austria.
+Lärm und Stau sind {Probleme}, [p Probleme | unter !leiden unter | viele Städte leiden]. = Noise and traffic jams are problems many cities suffer from.
+{Die Nachbarn}, [p Nachbarn | zu | wir guten Kontakt haben], gießen unsere Blumen. = The neighbours we're on good terms with water our flowers.
+
+# person-praep | praep-dat | B1
+! Nach jemand und niemand steht das Relativpronomen im Maskulinum.
+Ich brauche {jemanden}, [m jemand | mit | ich reden kann]. = I need someone I can talk to.
+Kennst du {jemanden}, [m jemand | bei | ich übernachten könnte]? = Do you know anyone I could stay the night with?
+Es gibt {niemanden}, [m niemand | zu | ich mehr Vertrauen habe]. = There is no one I trust more.
+
+# zeit | praep-dat | B1
+! Bei Zeitangaben steht in der Standardsprache Präposition + Pronomen: der Tag, an dem … „Der Tag, wo …“ ist Umgangssprache.
+Erinnerst du dich an {den Tag}, [m Tag | an ?wann | wir uns kennengelernt haben]? = Do you remember the day we met?
+{Die Woche}, [f Woche | in ?wann | du im Urlaub warst], war ziemlich stressig. = The week you were on holiday was pretty stressful.
+{Das Jahr}, [n Jahr | in ?wann | ich im Ausland gelebt habe], war das beste meines Lebens. = The year I lived abroad was the best of my life.
+{Die Tage}, [p Tage | an ?wann | ich zu Hause arbeite], sind ruhiger. = The days when I work from home are quieter.
+
+// ── Präposition + Akkusativ ──────────────────────────────────────────────────
+# praep-akk-m | praep-akk | B1
+{Der Bus}, [m Bus | auf !warten auf | wir warten], kommt heute nicht. = The bus we're waiting for isn't coming today.
+{Der Urlaub}, [m Urlaub | auf !sich freuen auf | ich mich so freue], beginnt am Freitag. = The holiday I'm looking forward to so much starts on Friday.
+Das ist {ein Freund}, [m Freund | für | ich alles tun würde]. = That's a friend I would do anything for.
+{Der Park}, [m Park | durch | wir jeden Morgen laufen], ist um diese Zeit fast leer. = The park we run through every morning is almost empty at that time.
+{Der Tisch}, [m Tisch | auf ?wohin | du die Gläser gestellt hast], wackelt. = The table you put the glasses on is wobbly.
+
+# praep-akk-f | praep-akk | B1
+{Die Frau}, [f Frau | in !sich verlieben in | er sich verliebt hat], wohnt in Wien. = The woman he fell in love with lives in Vienna.
+{Die Reise}, [f Reise | auf !sich freuen auf | wir uns so gefreut haben], wurde abgesagt. = The trip we had been looking forward to so much was cancelled.
+Das ist {eine Frage}, [f Frage | auf !die Antwort auf | ich keine Antwort weiß]. = That's a question I don't know an answer to.
+{Die Tasche}, [f Tasche | in ?wohin | ich den Pass gesteckt habe], ist weg. = The bag I put the passport in is gone.
+
+# praep-akk-n | praep-akk | B1
+{Das Geschenk}, [n Geschenk | über !sich freuen über | sie sich am meisten gefreut hat], war von ihrer Oma. = The present she was happiest about was from her grandma.
+{Das Ergebnis}, [n Ergebnis | auf !warten auf | alle warten], kommt erst morgen. = The result everyone is waiting for won't come until tomorrow.
+{Das Regal}, [n Regal | in ?wohin | ich die Bücher gestellt habe], ist zu klein. = The shelf I put the books on is too small.
+Das ist {ein Problem}, [n Problem | um !sich kümmern um | wir uns bald kümmern müssen]. = That's a problem we need to deal with soon.
+
+# praep-akk-p | praep-akk | B1
+{Die Kinder}, [p Kinder | auf !aufpassen auf | ich heute aufpasse], sind drei und fünf. = The children I'm looking after today are three and five.
+{Die Themen}, [p Themen | über !sprechen über | wir heute gesprochen haben], kommen in der Prüfung vor. = The topics we talked about today will be in the exam.
+Es gibt {Menschen}, [p Menschen | für | Geld nicht so wichtig ist]. = There are people for whom money isn't that important.
+Es gibt {Dinge}, [p Dinge | an !sich gewöhnen an | man sich nie gewöhnt]. = There are things you never get used to.
+
+// ── Genitiv ──────────────────────────────────────────────────────────────────
+# gen-m | gen | B1
+{Der Nachbar}, [m Nachbar | | Hund ständig bellt], entschuldigt sich nie. = The neighbour whose dog is always barking never apologises.
+Das ist {der Autor}, [m Autor | | Bücher ich so gern lese]. = That's the author whose books I like reading so much.
+{Ein Freund}, [m Freund | | Eltern ein Restaurant haben], kocht heute für uns. = A friend whose parents have a restaurant is cooking for us today.
+{Der Mann}, [m Mann | | Auto vor der Einfahrt steht], ist nicht zu finden. = The man whose car is parked in front of the driveway is nowhere to be found.
+
+# gen-f | gen | B1
+{Die Kollegin}, [f Kollegin | | Stelle ich übernehme], geht in Rente. = The colleague whose job I'm taking over is retiring.
+{Die Sängerin}, [f Sängerin | | neues Album gerade erschienen ist], gibt hier ein Konzert. = The singer whose new album has just come out is giving a concert here.
+Ich kenne {eine Frau}, [f Frau | | Sohn bei der Feuerwehr arbeitet]. = I know a woman whose son works for the fire service.
+{Die Firma}, [f Firma | | Produkte wir verkaufen], sitzt in Dänemark. = The company whose products we sell is based in Denmark.
+
+# gen-n | gen | B1
+{Das Kind}, [n Kind | | Eltern noch nicht da sind], wartet im Büro. = The child whose parents aren't here yet is waiting in the office.
+{Das Haus}, [n Haus | | Dach kaputt ist], steht seit Jahren leer. = The house whose roof is damaged has been empty for years.
+{Das Café}, [n Café | | Kuchen so berühmt ist], hat nur am Wochenende offen. = The café whose cake is so famous is only open at the weekend.
+Wie heißt {das Land}, [n Land | | Hauptstadt Riga ist]? = What is the name of the country whose capital is Riga?
+
+# gen-p | gen | B1
+{Die Nachbarn}, [p Nachbarn | | Katze wir füttern], sind gerade im Urlaub. = The neighbours whose cat we're feeding are on holiday at the moment.
+{Schüler}, [p Schüler | | Noten schlecht sind], bekommen hier kostenlos Nachhilfe. = Pupils whose marks are bad get free tutoring here.
+Es gibt {Wörter}, [p Wörter | | Bedeutung ich ständig vergesse]. = There are words whose meaning I keep forgetting.
+{Die Kollegen}, [p Kollegen | | Kinder krank sind], arbeiten heute zu Hause. = The colleagues whose children are ill are working from home today.
+
+# gen-praep | gen | B2
+! Die Präposition steht vor dessen/deren, ändert es aber nicht: mit dessen Auto, zu deren Hochzeit.
+{Der Freund}, [m Freund | mit | Auto wir gefahren sind], wollte kein Geld für das Benzin. = The friend whose car we went in didn't want any money for the petrol.
+{Die Familie}, [f Familie | in | Haus ich ein Zimmer gemietet habe], ist sehr freundlich. = The family in whose house I've rented a room is very friendly.
+{Das Kind}, [n Kind | mit | Eltern ich gesprochen habe], geht in die zweite Klasse. = The child whose parents I spoke to is in second grade.
+{Die Freunde}, [p Freunde | zu | Hochzeit wir eingeladen sind], heiraten in Italien. = The friends whose wedding we're invited to are getting married in Italy.
+
+// ── was / das ────────────────────────────────────────────────────────────────
+# was-alles | was | B1
+{Alles}, [was | du hier siehst], habe ich selbst gemacht. = I made everything you see here myself.
+Das ist {alles}, [was | ich weiß]. = That's all I know.
+Hast du {alles} eingepackt, [was | wir brauchen]? = Have you packed everything we need?
+Erzähl mir {alles}, [was | passiert ist]. = Tell me everything that happened.
+
+# was-etwas | was | B1
+! Nach etwas ist auch das richtig: etwas, das mir gefällt.
+Gibt es {etwas}, [was | du nicht isst]? = Is there anything you don't eat?
+In dem Laden gab es {nichts}, [was | mir gefallen hat]. = There was nothing in the shop that I liked.
+{Vieles}, [was | im Internet steht], stimmt nicht. = A lot of what's on the internet isn't true.
+Es gibt noch {einiges}, [was | wir besprechen müssen]. = There are still a few things we need to discuss.
+
+# was-das | was | B1
+{Das}, [was | du sagst], stimmt nicht. = What you're saying isn't true.
+Vergiss {das}, [was | ich gestern gesagt habe]. = Forget what I said yesterday.
+Mach doch {das}, [was | dir Spaß macht]. = Just do what you enjoy.
+{Das}, [was | wir heute gelernt haben], kommt in der Prüfung vor. = What we learned today will be in the exam.
+
+# was-superlativ | was | B1
+! Mit Nomen heißt es das: das Beste, was … – aber: das beste Buch, das …
+{Das Beste}, [was | mir je passiert ist], bist du. = The best thing that ever happened to me is you.
+{Das Einzige}, [was | noch fehlt], ist das Salz. = The only thing still missing is the salt.
+{Das Erste}, [was | ich morgens mache], ist Kaffee kochen. = The first thing I do in the morning is make coffee.
+Das ist {das Schönste}, [was | ich je gesehen habe]. = That's the most beautiful thing I've ever seen.
+
+# was-satz | was | B1
+Er hat die Prüfung bestanden, [was | uns alle sehr freut]. = He passed the exam, which makes us all very happy.
+Sie kommt immer zu spät, [was | mich langsam nervt]. = She's always late, which is starting to annoy me.
+Wir mussten zwei Stunden warten, [was | niemand erwartet hatte]. = We had to wait two hours, which no one had expected.
+Er hat sich nicht entschuldigt, [was | ich ziemlich unhöflich finde]. = He didn't apologise, which I find rather rude.
+
+# das-nomen | nomen | B1
+! Entscheidend ist das Nomen: das beste Eis, das … – aber ohne Nomen: das Beste, was …
+Das ist {das Geschenk}, [n Geschenk | ich dir geben wollte]. = This is the present I wanted to give you.
+{Das Wort}, [n Wort | ich gesucht habe], ist mir gerade eingefallen. = The word I was looking for has just come to me.
+Das ist {das beste Eis}, [n Eis | ich je gegessen habe]. = That's the best ice cream I've ever eaten.
+{Das einzige Hemd}, [n Hemd | ich noch habe], muss erst gewaschen werden. = The only shirt I have left needs to be washed first.
+Das war {das schönste Wochenende}, [n Wochenende | wir seit Langem hatten]. = That was the nicest weekend we'd had in a long time.
+
+// ── wo / wohin ───────────────────────────────────────────────────────────────
+# wo-ort | wo | B1
+! Bei Orten geht auch Präposition + Pronomen: die Stadt, in der …
+{Die Stadt}, [f Stadt | ich geboren bin | in der], hat sich sehr verändert. = The city where I was born has changed a lot.
+Das ist {das Café}, [n Café | wir uns immer treffen | in dem]. = That's the café where we always meet.
+Kennst du {einen Laden}, [m Laden | man gebrauchte Möbel kaufen kann | in dem]? = Do you know a shop where you can buy second-hand furniture?
+{Die Straße}, [f Straße | ich als Kind gespielt habe | auf der, in der], ist heute voller Autos. = The street where I used to play as a child is full of cars today.
+
+# wo-name | wo | B1
+! Nach Städten, Ländern und Wörtern wie dort oder überall steht wo, nicht „in dem“.
+Sie ist nach {Leipzig} gezogen, [n Leipzig | ihr Freund studiert]. = She moved to Leipzig, where her boyfriend is studying.
+Im Sommer fahren wir nach {Italien}, [n Italien | meine Großeltern leben]. = In summer we're going to Italy, where my grandparents live.
+Bleib bitte {dort}, [n dort | ich dich sehen kann]. = Please stay where I can see you.
+{Überall}, [n überall | es WLAN gibt], kann ich arbeiten. = I can work anywhere there's Wi-Fi.
+
+# wohin | wohin | B2
+! Wo? → wo, Wohin? → wohin. In der Alltagssprache hört man auch: Köln, wo meine Schwester hingezogen ist.
+{Köln}, [n Köln | meine Schwester gezogen ist], ist eine lebendige Stadt. = Cologne, where my sister has moved to, is a lively city.
+Im Winter geht es wieder nach {Norwegen}, [n Norwegen | wir letztes Jahr zum ersten Mal geflogen sind]. = In winter we're off to Norway again, where we flew for the first time last year.
+Meine Tante lebt in {Kanada}, [n Kanada | sie vor zehn Jahren ausgewandert ist]. = My aunt lives in Canada, where she emigrated to ten years ago.
+{Die Insel}, [f Insel | uns das Schiff gebracht hat | auf die, zu der], hat nur hundert Einwohner. = The island the ship took us to has only a hundred inhabitants.
+
+# ort-pronomen | ort | B1
+! Ein Ort allein reicht nicht für wo. Nur wenn der Relativsatz auf „Wo?“ antwortet, steht wo.
+{Die Stadt}, [f Stadt | akk besuchen | wir im Mai besucht haben], war wunderschön. = The city we visited in May was beautiful.
+{Das Restaurant}, [n Restaurant | nom | gleich um die Ecke liegt], hat heute zu. = The restaurant that's just round the corner is closed today.
+{Der Strand}, [m Strand | akk entdecken | wir zufällig entdeckt haben], war ganz leer. = The beach we discovered by chance was completely empty.
+{Das Dorf}, [n Dorf | nom | nur zweihundert Einwohner hat], hat trotzdem eine Schule. = The village, which has only two hundred inhabitants, still has a school.
+{Ein Land}, [n Land | akk kennen | ich noch gar nicht kenne], ist Portugal. = One country I don't know at all yet is Portugal.
+
+// ── worüber, womit … ─────────────────────────────────────────────────────────
+# wo-praep-etwas | wor | B2
+! Bei Nomen steht dagegen Präposition + Pronomen: der Urlaub, an den ich mich gern erinnere.
+Das ist {etwas}, [an !sich erinnern an / womit | ich mich gern erinnere | an das]. = That's something I like to remember.
+Es gibt {nichts}, [vor !Angst haben vor / womit | du Angst haben musst | vor dem]. = There's nothing you need to be afraid of.
+{Das Einzige}, [auf !sich freuen auf / womit | ich mich heute noch freue | auf das], ist mein Bett. = The only thing I'm still looking forward to today is my bed.
+{Das}, [um !sich kümmern um / womit | ich mich kümmern sollte], habe ich leider vergessen. = Unfortunately I forgot the thing I was supposed to take care of.
+
+# wo-praep-satz | wor | B2
+Meine Kollegin hat für mich eingekauft, [für !dankbar sein für / worauf | ich ihr sehr dankbar bin]. = My colleague did the shopping for me, for which I'm very grateful to her.
+Der Kurs fällt aus, [über !sich ärgern über / womit | sich viele geärgert haben]. = The course has been cancelled, which many people were annoyed about.
+Er hat doch noch angerufen, [mit !rechnen mit / worauf | niemand mehr gerechnet hatte]. = He did call after all, which no one had expected any more.
+Am Freitag haben wir frei, [auf !sich freuen auf / womit | sich die Kinder schon lange freuen]. = We have Friday off, which the children have been looking forward to for a long time.
