@@ -13,7 +13,7 @@ import { PathService } from '@core/services/path-service';
 import { PillSettingsService } from '@core/services/pill-settings-service';
 import { StudyPlanService } from '@core/services/study-plan-service';
 import { EinbuergerungService } from '@core/services/einbuergerung-service';
-import { PraepositionenService } from '@core/services/praepositionen-service';
+import { TrainerService } from '@core/services/trainer-service';
 import { EnglishHelpService } from '@core/services/english-help';
 
 const storage  = new LocalStorageStorage();
@@ -27,10 +27,12 @@ const path              = new PathService(storage, () => progress.passedLessonId
 const pillSettings      = new PillSettingsService(storage);
 const studyPlan          = new StudyPlanService(storage);
 const einbuergerung      = new EinbuergerungService(storage);
-const praepositionen     = new PraepositionenService(storage);
+const praepositionen     = new TrainerService(storage, 'praepositionen');
+/** Progress of the step trainer at /trainer/<slug>/. */
+const createTrainerService = (slug: string) => new TrainerService(storage, `trainer:${slug}`);
 const englishHelp        = new EnglishHelpService(storage);
 
-export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan, einbuergerung, praepositionen, englishHelp };
+export { storage, progress, audio, content, srs, flashcardSession, DEEP_REVIEW_DECK_KEY, fehlerbuch, path, pillSettings, studyPlan, einbuergerung, praepositionen, createTrainerService, englishHelp };
 export type { StorageService }   from '@core/services/storage';
 export type { CourseProgress }   from '@core/services/progress';
 export type { AudioServiceInterface } from '@core/services/audio';

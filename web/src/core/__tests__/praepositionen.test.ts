@@ -4,11 +4,12 @@ import { resolve } from 'node:path';
 import { PraepPattern, parseMuster } from '@core/content/praepositionen';
 import { adjectiveEnding, contract, declineDeterminer, declinePhrase, type Genus, type Kasus } from '@core/engine/deklination';
 import {
-  MIN_NEW, NUR_AKKUSATIV, NUR_DATIV, NUR_GENITIV, SESSION_SIZE, WECHSEL,
-  baseForm, buildSession, buildSteps, checkTypedForm, poolFor, sentenceFor, solvedSentence,
+  NUR_AKKUSATIV, NUR_DATIV, NUR_GENITIV, WECHSEL,
+  baseForm, buildCard, buildSteps, checkTypedForm, inTrack, solvedSentence,
 } from '@core/engine/praepositionen';
+import { MIN_NEW, SESSION_SIZE, buildSession, cardProblems, upToLevel } from '@core/engine/trainer';
 import { nextStat, type QuestionStat } from '@core/engine/einbuergerung-learn';
-import { PraepositionenService } from '@core/services/praepositionen-service';
+import { TrainerService } from '@core/services/trainer-service';
 import type { StorageService } from '@core/services/storage';
 
 const patterns = parseMuster(readFileSync(resolve(__dirname, '../../../../PRAEPOSITIONEN/muster.txt'), 'utf8'));
@@ -118,6 +119,16 @@ describe('sentences', () => {
     expect(buildSteps(p, p.sentences[0]!).map(s => s.kind)).toEqual(['frage', 'kasus', 'form']);
     expect(buildSteps(p, p.sentences[0]!, { formOnly: true }).map(s => s.kind)).toEqual(['form']);
   });
+  it('builds clean cards for every sentence, in both modes', () => {
+    const bad = patterns.flatMap(p => p.sentences.flatMap((_, i) => [buildCard(p, i), buildCard(p, i, { formOnly: true })].flatMap(cardProblems)));
+    expect(bad).toEqual([]);
+    const later = 'Ich warte **auf** _____ Bus schon seit zehn Minuten.';
+    expect(buildCard(byId.get('warten-auf')!, 0)).toMatchObject({
+      prompts: ['Ich warte ___ _____ Bus schon seit zehn Minuten.', later, later],
+      solved: 'Ich warte **auf den Bus** schon seit zehn Minuten.',
+      summary: 'warten auf + Akkusativ',
+    });
+  });
   it('rejects malformed input', () => {
     const head = '# x | auf | akk | A2 | verb | x | an in um\n';
     expect(() => parseMuster(`${head}Ich warte [m die Bus]. = x`)).toThrow(/Genus/);
@@ -129,15 +140,15 @@ describe('sentences', () => {
 describe('sessions', () => {
   const now = new Date('2026-12-26T10:00:00');
   it('starts with the easiest patterns and filters by track and level', () => {
-    const pool = poolFor(patterns, 'alle', 'A2');
+    const pool = upToLevel(patterns, 'A2');
     expect(pool.every(p => p.level <= 'A2')).toBe(true);
     const ids = buildSession(pool, {}, Math.random, now);
     expect(ids).toHaveLength(SESSION_SIZE);
     for (const p of pool.filter(x => x.level === 'A1')) expect(ids).toContain(p.id);
-    expect(poolFor(patterns, 'wechsel', 'B2').every(p => p.kind === 'wechsel')).toBe(true);
+    expect(patterns.filter(inTrack('wechsel')).every(p => p.kind === 'wechsel')).toBe(true);
   });
   it('keeps room for new patterns however many reviews are due', () => {
-    const pool = poolFor(patterns, 'alle', 'B2');
+    const pool = upToLevel(patterns, 'B2');
     const stats: Record<string, QuestionStat> = {};
     for (const p of pool.slice(0, 60)) stats[p.id] = nextStat(undefined, false, now);
     const ids = buildSession(pool, stats, Math.random, now);
@@ -145,29 +156,30 @@ describe('sessions', () => {
   });
   it('rotates sentences', () => {
     const p = byId.get('warten-auf')!;
-    expect(sentenceFor(p, undefined)).toBe(p.sentences[0]);
-    expect(sentenceFor(p, nextStat(undefined, true, now))).toBe(p.sentences[1]);
+    expect(buildCard(p, 0).en).toBe(p.sentences[0]!.en);
+    expect(buildCard(p, 1).en).toBe(p.sentences[1]!.en);
+    expect(buildCard(p, p.sentences.length).en).toBe(p.sentences[0]!.en);
   });
 });
 
-describe('PraepositionenService', () => {
+describe('TrainerService', () => {
   const now = new Date('2026-12-26T10:00:00');
   it('counts each step, but the pattern only when all steps were right', () => {
-    const s = new PraepositionenService(memory());
+    const s = new TrainerService(memory(), 'praepositionen');
     const stat = s.answer('warten-auf', [{ kind: 'prep', ok: true }, { kind: 'kasus', ok: false }, { kind: 'form', ok: true }], { now });
     expect(stat).toMatchObject({ box: 0, lastCorrect: false });
     expect(s.steps()).toMatchObject({ prep: { right: 1, total: 1 }, kasus: { right: 0, total: 1 }, form: { right: 1, total: 1 } });
     expect(s.days()['2026-12-26']).toMatchObject({ answered: 1, correct: 0 });
   });
   it('leaves the Karteikasten alone in declension practice', () => {
-    const s = new PraepositionenService(memory());
+    const s = new TrainerService(memory(), 'praepositionen');
     s.answer('warten-auf', [{ kind: 'form', ok: false }], { schedule: false, now });
     expect(s.stats()).toEqual({});
-    expect(s.steps().form.total).toBe(1);
+    expect(s.steps().form!.total).toBe(1);
   });
   it('falls back to defaults on broken prefs', () => {
     const m = memory();
     m.set('gl:v1:praepositionen:prefs', { level: 'Z9', dailyGoal: 7 });
-    expect(new PraepositionenService(m).prefs()).toEqual({ level: 'B1', input: 'choice', dailyGoal: 20 });
+    expect(new TrainerService(m, 'praepositionen').prefs()).toEqual({ level: 'B1', input: 'choice', dailyGoal: 20 });
   });
 });

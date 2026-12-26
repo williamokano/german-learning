@@ -1,19 +1,16 @@
 <script lang="ts">
-  // One sentence, asked step by step. A wrong step is corrected and the next one goes on
-  // from the right answer, so a single slip doesn't spoil the rest.
+  // One card, asked step by step. A wrong step is corrected and the next one goes on from
+  // the right answer, so a single slip doesn't spoil the rest.
   import { onDestroy, tick } from 'svelte';
   import { explanationHtml } from '@core/content/einbuergerung';
-  import type { PraepPattern, PraepSentence } from '@core/content/praepositionen';
   import { englishHelpDefault } from '@core/services/english-help';
-  import { KASUS_NAME } from '@core/engine/deklination';
-  import { STEP_NAME, baseForm, buildSteps, checkTypedForm, nounAfterGap, solvedPhrase, solvedSentence } from '@core/engine/praepositionen';
-  import type { StepResult } from '@core/services/praepositionen-service';
+  import { plain, type TrainerCard } from '@core/engine/trainer';
+  import type { StepResult } from '@core/services/trainer-service';
   import { canSpeak, speak, stopSpeaking } from '../ebt/speech';
 
-  let { pattern, sentence, formOnly, typed, progress, onAnswered, onNext, onQuit }: {
-    pattern: PraepPattern;
-    sentence: PraepSentence;
-    formOnly: boolean;
+  let { card, stepNames, typed, progress, onAnswered, onNext, onQuit }: {
+    card: TrainerCard;
+    stepNames: Record<string, string>;
     typed: boolean;
     progress: string;
     /** Called once, when the last step is answered. */
@@ -22,9 +19,7 @@
     onQuit: () => void;
   } = $props();
 
-  // The parent re-creates this component per sentence ({#key}), so the initial props are final.
-  // svelte-ignore state_referenced_locally
-  const steps = buildSteps(pattern, sentence, { formOnly });
+  const steps = $derived(card.steps);
 
   let results: (StepResult & { given: string })[] = $state([]);
   let text = $state('');
@@ -35,16 +30,15 @@
   const current = $derived(steps[results.length]);
   const finished = $derived(results.length === steps.length);
   const allOk = $derived(results.every(r => r.ok));
-  const typing = $derived(typed && current?.kind === 'form');
-  // The preposition is known once its step is done; Wechsel and declension sentences show it from the start.
-  const prepShown = $derived(formOnly || pattern.kind === 'wechsel' || results.length > 0);
-  const noun = $derived(nounAfterGap(sentence));
-  const label = $derived(pattern.kind === 'fest' || pattern.kind === 'wechsel' ? null : pattern.word);
-  const enDefault = $derived(englishHelpDefault(pattern.level) ? 'on' : 'off');
+  const typing = $derived(typed && !!current?.accept);
+  /** Sentence → safe HTML: escaped, `**x**` bold, runs of `_` as gaps. */
+  const sentenceHtml = (text: string) =>
+    explanationHtml(text).replace(/_{3,}/g, m => `<span class="gap" style="width:${(m.length * 0.85).toFixed(1)}rem" role="img" aria-label="Lücke"></span>`);
+  const enDefault = $derived(englishHelpDefault(card.level) ? 'on' : 'off');
 
   async function give(given: string): Promise<void> {
     if (!current) return;
-    const ok = typing ? checkTypedForm(sentence, pattern.kasus, given) : given === current.answer;
+    const ok = typing ? current.accept!(given) : given === current.answer;
     results.push({ kind: current.kind, ok, given });
     if (results.length === steps.length) onAnswered(results.map(({ kind, ok: o }) => ({ kind, ok: o })));
     await tick();
@@ -75,22 +69,14 @@
     <button type="button" class="btn btn-ghost btn-sm" onclick={onQuit}>Beenden</button>
   </div>
 
-  {#if label}<p class="word">{label} <span class="en-help" lang="en" data-en-default={enDefault}>{pattern.en}</span></p>{/if}
+  {#if card.label}<p class="word">{card.label}{#if card.labelEn}<span class="en-help" lang="en" data-en-default={enDefault}>{` ${card.labelEn}`}</span>{/if}</p>{/if}
 
-  <p class="sentence">
-    {sentence.before}
-    {#if finished}
-      <mark class:bad={!allOk}>{solvedPhrase(sentence, pattern.kasus)}</mark>{sentence.after}
-    {:else}
-      {#if prepShown}<strong>{sentence.prep}</strong>{:else}<span class="gap" aria-label="Lücke: Präposition"></span>{/if}
-      <span class="gap wide" aria-label="Lücke: Form"></span>{noun ? ` ${noun}` : ''}{sentence.after}
-    {/if}
-  </p>
-  {#if pattern.kind === 'fest'}
-    <!-- Only the meaning tells "mit" from "ohne", so the English isn't optional here. -->
-    <p class="en" lang="en">{sentence.en}</p>
+  <!-- eslint-disable-next-line svelte/no-at-html-tags -- explanationHtml escapes everything first -->
+  <p class="sentence" class:solved={finished} class:bad={finished && !allOk}>{@html sentenceHtml(finished ? card.solved : card.prompts[results.length]!)}</p>
+  {#if card.enAlways}
+    <p class="en" lang="en">{card.en}</p>
   {:else}
-    <p class="en en-help" lang="en" data-en-default={enDefault}>{sentence.en}</p>
+    <p class="en en-help" lang="en" data-en-default={enDefault}>{card.en}</p>
   {/if}
 
   {#if results.length > 0}
@@ -100,7 +86,7 @@
           <span class="mark" aria-hidden="true">{r.ok ? '✓' : '✗'}</span>
           <div>
             <span class="sr">{r.ok ? 'Richtig.' : 'Falsch.'}</span>
-            {STEP_NAME[r.kind]}: <strong>{steps[i]!.answer}</strong>{#if !r.ok}<span class="given">{` statt „${r.given}“`}</span>{/if}
+            {stepNames[r.kind]}: <strong>{steps[i]!.answer}</strong>{#if !r.ok}<span class="given">{` statt „${r.given}“`}</span>{/if}
             <!-- eslint-disable-next-line svelte/no-at-html-tags -- explanationHtml escapes everything first -->
             <span class="why">{@html explanationHtml(steps[i]!.why)}</span>
           </div>
@@ -113,12 +99,12 @@
     <div class="ask">
       <p class="q" role="status" tabindex="-1" bind:this={question}>
         {current.question}
-        {#if current.kind === 'form'}<span class="base">{baseForm(sentence)} → {KASUS_NAME[pattern.kasus]}</span>{/if}
+        {#if current.hint}<span class="base">{current.hint}</span>{/if}
       </p>
       {#if typing}
         <form onsubmit={submit}>
           <!-- svelte-ignore a11y_autofocus -->
-          <input bind:this={input} bind:value={text} autofocus={formOnly} aria-label="Form eingeben" autocomplete="off" autocapitalize="off" spellcheck="false" lang="de" />
+          <input bind:this={input} bind:value={text} autofocus={steps.length === 1} aria-label="Form eingeben" autocomplete="off" autocapitalize="off" spellcheck="false" lang="de" />
           <button type="submit" class="btn btn-primary" disabled={!text.trim()}>Prüfen</button>
         </form>
       {:else}
@@ -130,11 +116,11 @@
       {/if}
     </div>
   {:else}
-    {#if pattern.note}<p class="note"><strong>Merke:</strong> {pattern.note}</p>{/if}
+    {#if card.note}<p class="note"><strong>Merke:</strong> {card.note}</p>{/if}
     <div class="actions">
       <button bind:this={nextBtn} type="button" class="btn btn-primary" onclick={onNext}>Weiter →</button>
       {#if canSpeak()}
-        <button type="button" class="btn btn-secondary" onclick={() => speak([solvedSentence(sentence, pattern.kasus)])}>Anhören</button>
+        <button type="button" class="btn btn-secondary" onclick={() => speak([plain(card.solved)])}>Anhören</button>
       {/if}
     </div>
   {/if}
@@ -149,10 +135,9 @@
   .word { font-weight: 650; color: var(--info-fg); }
   .word span { font-weight: 400; font-style: italic; color: var(--text-muted); font-size: var(--text-sm); margin-left: var(--space-1); }
   .sentence { font-size: var(--text-xl); line-height: 1.6; color: var(--text); }
-  .gap { display: inline-block; width: 2.6rem; border-bottom: 2.5px solid var(--brand-400); }
-  .gap.wide { width: 4.2rem; }
-  mark { padding: 0 0.25rem; border-radius: var(--radius-sm); background: var(--ok-bg); color: var(--ok-fg); font-weight: 700; }
-  mark.bad { background: var(--warn-bg); color: var(--warn-fg); }
+  .sentence :global(.gap) { display: inline-block; border-bottom: 2.5px solid var(--brand-400); }
+  .solved :global(strong) { padding: 0 0.25rem; border-radius: var(--radius-sm); background: var(--ok-bg); color: var(--ok-fg); }
+  .solved.bad :global(strong) { background: var(--warn-bg); color: var(--warn-fg); }
   .en { font-style: italic; color: var(--text-muted); font-size: var(--text-sm); }
   .log { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
   .log li { display: flex; gap: var(--space-2); padding: var(--space-2) var(--space-3); border-radius: var(--radius); background: var(--err-bg); border: 1px solid var(--err-border); }
